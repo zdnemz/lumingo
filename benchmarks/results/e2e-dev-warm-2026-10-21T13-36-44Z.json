@@ -1,0 +1,72 @@
+{
+  "suite": "e2e",
+  "run_id": "2026-10-21T13-36-44Z",
+  "profile": "dev",
+  "machine": {
+    "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+    "logical_processors": 16,
+    "ram_mb": 7941,
+    "os": "Linux (Ubuntu 24.04)"
+  },
+  "engine": {
+    "id": "fake-stt",
+    "version": "test",
+    "model_sha256": null,
+    "quantization": null,
+    "threads": 16
+  },
+  "state": "warm",
+  "fixture_set": "e2e-tone@1",
+  "samples": 100,
+  "metrics": {
+    "complete_turns": 100.0,
+    "e2e_ms": {
+      "count": 100,
+      "min": 681.605,
+      "p50": 687.89,
+      "p95": 693.231,
+      "p99": 695.252,
+      "max": 695.684
+    },
+    "endpoint_ms": {
+      "count": 100,
+      "min": 678.449,
+      "p50": 680.766,
+      "p95": 682.623,
+      "p99": 682.898,
+      "max": 683.064
+    },
+    "frames_dropped": 0.0,
+    "inbox_dropped": 0.0,
+    "llm_first_sentence_ms": {
+      "count": 100,
+      "min": 0.615,
+      "p50": 0.794,
+      "p95": 1.061,
+      "p99": 1.166,
+      "max": 1.416
+    },
+    "recorder_dropped": 0.0,
+    "server_turn_failures": 0.0,
+    "server_turns_completed": 100.0,
+    "stt_ms": {
+      "count": 100,
+      "min": 0.195,
+      "p50": 0.283,
+      "p95": 0.387,
+      "p99": 0.536,
+      "max": 0.543
+    },
+    "tts_first_ms": {
+      "count": 100,
+      "min": 0.082,
+      "p50": 0.111,
+      "p95": 0.141,
+      "p99": 0.328,
+      "max": 0.507
+    },
+    "turn_failures": 0.0,
+    "turns": 100.0,
+    "utterances_dropped": 0.0
+  }
+}
