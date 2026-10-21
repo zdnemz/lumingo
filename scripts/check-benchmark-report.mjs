@@ -1,23 +1,47 @@
 #!/usr/bin/env node
-// Fails when the benchmark report does not cover every PRD target.
+// Fails when the benchmark report does not cover every PRD target, or when a
+// number in its soak section has drifted from the result file it names.
 //
-// What this script IS: a reader of `docs/BENCHMARK_REPORT.md`. It finds the
-// closing `## PRD targets` table and checks that every PRD non-functional
-// requirement and every line of the PRD's definition of done has a row, that
-// every row's verdict is one of the three words the plan allows — met,
-// revised, open — and that every cell a reader looks at is filled and holds
-// no placeholder.
+// What this script IS: a reader of `docs/BENCHMARK_REPORT.md`.
+//   1. It finds the closing `## PRD targets` table and checks that every PRD
+//      non-functional requirement and every line of the PRD's definition of
+//      done has a row, that every row's verdict is one of the three words the
+//      plan allows — met, revised, open — and that every cell a reader looks
+//      at is filled and holds no placeholder.
+//   2. It finds the result files in the report's own header table, resolves
+//      them against the repository root, and holds the soak section's numbers
+//      to the soak result file. Every row of the field, checkpoint and
+//      sample-distribution tables whose label names a key of that file must
+//      equal the key's value — numbers numerically and exactly, strings as
+//      strings. Every inline number the section's prose quotes must be a value
+//      the file holds: the value itself, a correct rounding at the precision
+//      the section wrote, or the difference of two values the file holds. The
+//      roundings and the differences are worked out from the file at run time;
+//      no number is written down here, so this script cannot drift the way
+//      the numbers it polices do. A number written in a unit the file never
+//      records — the PRD's ceiling of `1.2 GB`, where the file holds MB — is a
+//      threshold quoted from the PRD, which the report's own opening says it
+//      is, and not a reading of this run; it is skipped and counted.
 //
-// What this script is NOT: a check that the numbers are true. It does not read
-// the result files, it does not run the harness, and it cannot know whether a
-// value in the report is the value its result file holds. A clean run means
-// the table is complete and every cell is filled — read it that way.
+// What this script is NOT: a check of the end-to-end section, or of the
+// closing table's numbers. Those are held to their result files by later
+// checks; this one reads the end-to-end result file only to prove it can be
+// read.
 //
 // Exit codes:
-//   0  the table covers every target and every cell is filled
+//   0  the table covers every target, every cell is filled, and the soak
+//      section's numbers are the ones its result file holds
 //   1  violations found (one line per offender on stderr)
-//   2  the report could not be read, or the script was called without a path
+//   2  the report or a result file could not be read, or the script was called
+//      without a path
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, resolve } from "node:path";
+
+// The repository root: the parent of the scripts directory. The report names
+// its result files relative to the root, so they are resolved against it and
+// not against the caller's directory.
+const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 // Every target the table must carry: the PRD's non-functional requirements
 // (PRD section 6) and the ten lines of the PRD's definition of done for v1
@@ -58,6 +82,16 @@ const EMPTY_CELLS = new Set([
   "", "-", "--", "---", "—", "–", "?", "??", "n/a", "na", "none", "null", "nil",
   "unknown", "placeholder", "todo", "tbd", "tbc", "xxx", "lorem", "ipsum",
 ]);
+
+// The units a report may write that the result files spell differently.
+const UNIT_ALIASES = {
+  "%": "percent",
+  "pct": "percent",
+  "min": "minutes",
+  "mins": "minutes",
+  "sec": "seconds",
+  "s": "seconds",
+};
 
 /** The cells of a table row, without the outer pipes. */
 function cells(line) {
@@ -172,6 +206,311 @@ function check(text, path) {
   return violations;
 }
 
+// The numbers, and where they come from.
+
+/** The report's header table: the one that names each suite's result file. */
+function headerTable(lines) {
+  for (const run of tableRuns(lines)) {
+    const head = cells(run[0]);
+    if (head && head.some((cell) => /result file/i.test(cell))) return run;
+  }
+  return null;
+}
+
+/** Each suite's result file, as the header table names it. */
+function resultFiles(header) {
+  const entries = [];
+  for (const line of header.slice(2)) {
+    const row = cells(line);
+    if (row === null || row.length < 3) continue;
+    const suite = row[0].replace(/[`*]/g, "").trim();
+    const anchor = /#([\w-]+)/.exec(row[1]);
+    const file = /`([^`]+)`/.exec(row[2]);
+    if (suite === "" || file === null) continue;
+    entries.push({ suite, anchor: anchor ? anchor[1] : null, file: file[1] });
+  }
+  return entries;
+}
+
+/** The anchor a heading's link would carry. */
+function slug(heading) {
+  return heading.toLowerCase().replace(/[^\w\s-]/g, "").trim().replace(/\s+/g, "-");
+}
+
+/** The lines of the section a link points at, with the line numbers they sit on. */
+function linkedSection(lines, anchor) {
+  let start = -1;
+  let level = 0;
+  lines.forEach((line, index) => {
+    if (start !== -1) return;
+    const heading = /^(#{1,6})\s+(.*)$/.exec(line);
+    if (heading && slug(heading[2]) === anchor) {
+      start = index;
+      level = heading[1].length;
+    }
+  });
+  if (start === -1) return null;
+  const body = [];
+  for (let index = start + 1; index < lines.length; index += 1) {
+    const heading = /^(#{1,6})\s/.exec(lines[index]);
+    if (heading && heading[1].length <= level) break;
+    body.push({ line: index + 1, text: lines[index] });
+  }
+  return body;
+}
+
+/** Every leaf of a result file, as the dotted path that names it. */
+function fileKeys(value, prefix = "") {
+  if (value !== null && typeof value === "object" && !Array.isArray(value)) {
+    const keys = [];
+    for (const [name, child] of Object.entries(value)) {
+      keys.push(...fileKeys(child, prefix ? `${prefix}.${name}` : name));
+    }
+    return keys;
+  }
+  return [{ path: prefix, value }];
+}
+
+/** How a name in a report finds its key: the path as written, the top-level
+ *  field, the key under `metrics`, or the one key in the file whose name is
+ *  the last segment of the path. */
+function makeLookup(keys) {
+  const byPath = new Map(keys.map((key) => [key.path, key]));
+  return (name) => {
+    if (byPath.has(name)) return byPath.get(name);
+    if (byPath.has(`metrics.${name}`)) return byPath.get(`metrics.${name}`);
+    const leaves = keys.filter((key) => key.path.split(".").pop() === name);
+    return leaves.length === 1 ? leaves[0] : null;
+  };
+}
+
+/** Whether a key names a unit: `rss_peak_mb` names MB, and so does every key
+ *  under it. */
+function namesUnit(path, unit) {
+  const segments = path.split(".");
+  const suffix = new RegExp(`_${unit}$`, "i");
+  if (suffix.test(segments[segments.length - 1])) return true;
+  return segments.length > 1 && suffix.test(segments[segments.length - 2]);
+}
+
+/** The unit a span writes, in the spelling the keys use. */
+function normaliseUnit(unit) {
+  if (!unit) return null;
+  const lower = unit.toLowerCase();
+  return UNIT_ALIASES[lower] ?? lower;
+}
+
+/** The key names a row label names: the code spans in it and the bare
+ *  identifiers, so a label that says `count` names the same key a label that
+ *  says `rss_samples_mb.count` does. */
+function labelNames(label) {
+  const spans = [...label.matchAll(/`([^`]+)`/g)].map((match) => match[1]);
+  const bare = label.replace(/`[^`]*`/g, " ").match(/[A-Za-z_][A-Za-z0-9_]*(?:\.[A-Za-z_][A-Za-z0-9_]*)*/g) ?? [];
+  return [...new Set([...spans, ...bare])];
+}
+
+/** A cell's text without the code marks around it. */
+function stripCode(text) {
+  const span = /^`([^`]+)`$/.exec(text.trim());
+  return span ? span[1] : text.replace(/`/g, "").trim();
+}
+
+/** The decimals a number was written with: the precision a rounding must hit. */
+function decimalsOf(text) {
+  const dot = text.indexOf(".");
+  return dot === -1 ? 0 : text.length - dot - 1;
+}
+
+/** A value rounded to a number of decimals, the way a report writes one. */
+function roundedTo(value, decimals) {
+  return Number(value.toFixed(Math.max(0, Math.min(decimals, 100))));
+}
+
+/** Whether a code span is a measurement: a number, a number with a unit, or
+ *  `<metric> = <number>`. */
+function parseMeasurement(text) {
+  const trimmed = text.trim();
+  const metric = /^([A-Za-z_][A-Za-z0-9_.]*)\s*=\s*(-?\d+(?:\.\d+)?)$/.exec(trimmed);
+  if (metric) {
+    return {
+      kind: "metric",
+      metric: metric[1],
+      number: Number(metric[2]),
+      decimals: decimalsOf(metric[2]),
+    };
+  }
+  const plain = /^(-?\d+(?:\.\d+)?)(?:\s*([A-Za-z%]+))?$/.exec(trimmed);
+  if (plain) {
+    return {
+      kind: "number",
+      number: Number(plain[1]),
+      unit: normaliseUnit(plain[2]),
+      decimals: decimalsOf(plain[1]),
+    };
+  }
+  return null;
+}
+
+/** The differences of two values, which a report may quote as a movement. */
+function differences(candidates) {
+  const out = [];
+  for (let i = 0; i < candidates.length; i += 1) {
+    for (let j = i + 1; j < candidates.length; j += 1) {
+      out.push(Math.abs(candidates[i].value - candidates[j].value));
+    }
+  }
+  return out;
+}
+
+/** Whether a measurement is a value the file holds: the value itself, a
+ *  correct rounding of it at the precision the report wrote, or the difference
+ *  of two values it holds. */
+function holds(measurement, numbers, lookup) {
+  if (measurement.kind === "metric") {
+    const key = lookup(measurement.metric);
+    if (key === null || typeof key.value !== "number") return { ok: false };
+    const ok = key.value === measurement.number
+      || roundedTo(key.value, measurement.decimals) === measurement.number;
+    return { ok, value: key.value, path: key.path };
+  }
+  // A number with a unit is a reading of the file's own unit; a number in a
+  // unit the file never records is a threshold quoted from the PRD, and the
+  // report says so in its own opening, so it is not a measurement of this run.
+  const candidates = measurement.unit === null
+    ? numbers
+    : numbers.filter((candidate) => namesUnit(candidate.path, measurement.unit));
+  if (candidates.length === 0) return { ok: false, skip: true };
+  const ok = candidates.some((candidate) => candidate.value === measurement.number)
+    || candidates.some((candidate) => roundedTo(candidate.value, measurement.decimals) === measurement.number)
+    || differences(candidates).includes(measurement.number);
+  return { ok };
+}
+
+/** Whether a cell holds a value, the way the file holds it. */
+function cellHolds(text, value) {
+  if (typeof value === "number") {
+    const measurement = parseMeasurement(text);
+    return measurement !== null && measurement.number === value;
+  }
+  if (value === null) return text.toLowerCase() === "null";
+  if (typeof value === "boolean") return text.toLowerCase() === String(value);
+  return text === String(value);
+}
+
+/** How a value is written in a violation: the way the file writes it. */
+function formatValue(value) {
+  return typeof value === "string" ? JSON.stringify(value) : String(value);
+}
+
+/** The tables of a section, with the line every row sits on. */
+function tablesOf(body) {
+  const tables = [];
+  let current = null;
+  for (const entry of body) {
+    const row = cells(entry.text);
+    if (row !== null) {
+      if (current === null) current = { rows: [] };
+      current.rows.push({ line: entry.line, text: entry.text, cells: row });
+    } else if (current !== null) {
+      tables.push(current);
+      current = null;
+    }
+  }
+  if (current !== null) tables.push(current);
+  return tables;
+}
+
+/** The inline code spans of a line. */
+function spansOf(text) {
+  return [...text.matchAll(/`([^`]+)`/g)].map((match) => match[1]);
+}
+
+/** The violations a soak section's numbers carry, and what it compared. */
+function checkNumbers(body, file, fileLabel, reportPath) {
+  const violations = [];
+  const keys = fileKeys(file);
+  const lookup = makeLookup(keys);
+  const numbers = keys.filter((key) => typeof key.value === "number" && Number.isFinite(key.value));
+  const compared = { rows: 0, spans: 0, skippedRows: 0, skippedSpans: 0 };
+  const tableLines = new Set();
+
+  /** Every inline number of a piece of text is a measurement of this run. */
+  function checkSpans(text, line) {
+    for (const span of spansOf(text)) {
+      const measurement = parseMeasurement(span);
+      if (measurement === null) continue;
+      const result = holds(measurement, numbers, lookup);
+      if (result.skip) {
+        compared.skippedSpans += 1;
+        continue;
+      }
+      compared.spans += 1;
+      if (!result.ok) {
+        violations.push(
+          `${reportPath}: line ${line}: "${span}" is not a value ${fileLabel} holds${result.value === undefined ? "" : ` (it holds ${formatValue(result.value)} for ${result.path})`}`,
+        );
+      }
+    }
+  }
+
+  // The tables: a row whose label names a key of the file must hold that key's
+  // value. A label that names no key is not a measurement row.
+  for (const table of tablesOf(body)) {
+    const header = table.rows[0];
+    const labelValue = header.cells.length === 2
+      && table.rows.length > 1
+      && isSeparator(table.rows[1].text);
+    for (const row of table.rows.slice(labelValue ? 2 : 0)) {
+      tableLines.add(row.line);
+      if (!labelValue || row.cells.length !== 2) continue;
+      const label = row.cells[0];
+      const value = stripCode(row.cells[1]);
+      const named = labelNames(label)
+        .map((name) => ({ name, key: lookup(name) }))
+        .filter((entry) => entry.key !== null);
+      if (named.length === 0) {
+        compared.skippedRows += 1;
+        // The row is not a measurement row, but a number in its value cell is
+        // still a number the section quotes, so it is checked as a span.
+        checkSpans(row.cells[1], row.line);
+        continue;
+      }
+      compared.rows += 1;
+      const values = new Set(named.map((entry) => JSON.stringify(entry.key.value)));
+      if (values.size > 1) {
+        violations.push(
+          `${reportPath}: line ${row.line}: the row "${label}" names keys with different values: ${named.map((entry) => `${entry.name} = ${formatValue(entry.key.value)}`).join(", ")}`,
+        );
+        continue;
+      }
+      const key = named[0].key;
+      if (!cellHolds(value, key.value)) {
+        violations.push(
+          `${reportPath}: line ${row.line}: the row "${label}" holds "${value}", but ${fileLabel} holds ${formatValue(key.value)} for ${key.path}`,
+        );
+      }
+    }
+  }
+
+  // The prose: every inline number is a measurement of this run.
+  let fenced = false;
+  for (const entry of body) {
+    if (/^\s*(```|~~~)/.test(entry.text)) {
+      fenced = !fenced;
+      continue;
+    }
+    if (fenced || tableLines.has(entry.line)) continue;
+    checkSpans(entry.text, entry.line);
+  }
+
+  if (compared.rows + compared.spans === 0) {
+    violations.push(
+      `${reportPath}: the soak section was compared with nothing: no row names a key of ${fileLabel} and no number is quoted. The check would pass without reading a single value.`,
+    );
+  }
+  return { violations, compared };
+}
+
 function main() {
   const path = process.argv[2];
   if (!path) {
@@ -187,14 +526,66 @@ function main() {
     process.exitCode = 2;
     return;
   }
+  const lines = text.split(/\r?\n/);
+
+  // The result files the report names, read before anything is checked: a
+  // check that cannot read its source must never exit 0.
+  const header = headerTable(lines);
+  const entries = header === null ? [] : resultFiles(header);
+  const files = new Map();
+  for (const entry of entries) {
+    const absolute = resolve(REPO_ROOT, entry.file);
+    let raw;
+    try {
+      raw = readFileSync(absolute, "utf8");
+    } catch (error) {
+      console.error(`benchmark report check: cannot read the result file ${entry.file}: ${error.message}`);
+      process.exitCode = 2;
+      return;
+    }
+    let data;
+    try {
+      data = JSON.parse(raw);
+    } catch (error) {
+      console.error(`benchmark report check: the result file ${entry.file} is not JSON: ${error.message}`);
+      process.exitCode = 2;
+      return;
+    }
+    files.set(entry.suite, { data, label: entry.file });
+  }
+
   const violations = check(text, path);
+
+  const soak = files.get("soak");
+  let compared = { rows: 0, spans: 0, skippedRows: 0, skippedSpans: 0 };
+  if (header === null) {
+    violations.push(`${path}: has no header table naming the result files`);
+  } else if (soak === undefined) {
+    violations.push(`${path}: the header table names no soak suite`);
+  } else {
+    const entry = entries.find((candidate) => candidate.suite === "soak");
+    const body = entry && entry.anchor ? linkedSection(lines, entry.anchor) : null;
+    if (body === null) {
+      violations.push(`${path}: the header table links to a soak section that is not in the report`);
+    } else {
+      const numbers = checkNumbers(body, soak.data, soak.label, path);
+      violations.push(...numbers.violations);
+      compared = numbers.compared;
+    }
+  }
+
   if (violations.length > 0) {
-    console.error("The benchmark report must cover every PRD target. These do not:");
+    console.log(
+      `Benchmark report check compared ${compared.rows} rows and ${compared.spans} spans with ${soak ? soak.label : "no result file"} (${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped).`,
+    );
+    console.error("The benchmark report must cover every PRD target and quote the numbers its result files hold. These do not:");
     for (const violation of violations) console.error(`  ${violation}`);
     process.exitCode = 1;
     return;
   }
-  console.log(`Benchmark report check passed (${TARGETS.length} targets, every row filled).`);
+  console.log(
+    `Benchmark report check passed (${TARGETS.length} targets, every row filled; soak numbers: ${compared.rows} rows and ${compared.spans} spans held to ${soak.label}, ${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped).`,
+  );
 }
 
 try {

@@ -22,6 +22,10 @@
 #
 # The full mode adds clippy, the tests, the build and the dependency license
 # checks; the quick mode skips them, so a quick commit can still fail CI.
+#
+# The benchmark report's check reads the result files the report names and
+# holds the numbers the report quotes to them: a number that has drifted from
+# the file it was read from fails the gate.
 set -eu
 
 # Run from the repository root, whatever the caller's directory was. A clear
@@ -86,9 +90,10 @@ step "the release documents match the code"
 node scripts/check-docs.mjs
 
 # The benchmark report holds one row per PRD target, with a verdict the plan
-# allows and every cell filled. This runs in the quick mode too: it is a
-# second of work, and a report that has lost a row states less than it
-# measured.
+# allows and every cell filled, and the numbers its soak section quotes are
+# held to the result file they were read from. This runs in the quick mode
+# too: it is a second of work, and a report that has lost a row, or that
+# quotes a number its file does not hold, states less than it measured.
 step "the benchmark report covers every PRD target"
 node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
 
