@@ -6,7 +6,19 @@
 #    green commit is a green push.
 #
 # Faster loop while iterating:
-#   LUMINGO_PRECOMMIT=quick git commit ...   (path case check, export-only check, document check, format, license register check, lint, typecheck)
+#   LUMINGO_PRECOMMIT=quick git commit ...
+#
+# The quick mode of scripts/verify.sh runs exactly these commands:
+#   scripts/check-case-collisions.mjs
+#   scripts/check-export-only.mjs
+#   scripts/check-docs.mjs
+#   scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
+#   scripts/check-bench-contract.mjs
+#   cargo fmt --all -- --check
+#   scripts/check-license-register.mjs
+#   pnpm --dir apps/web lint
+#   pnpm --dir apps/web typecheck
+#
 # Skip everything:
 #   git commit --no-verify                   (CI still runs every check)
 cd "$(git rev-parse --show-toplevel)" || exit 1
