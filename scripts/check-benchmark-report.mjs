@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Fails when the benchmark report does not cover every PRD target, or when a
-// number in its soak or end-to-end section has drifted from the result file
-// it names.
+// number in its soak section, its end-to-end section or its closing table has
+// drifted from the result file it names.
 //
 // What this script IS: a reader of `docs/BENCHMARK_REPORT.md`.
 //   1. It finds the closing `## PRD targets` table and checks that every PRD
@@ -37,15 +37,32 @@
 //      none of them is written down here. Every distribution the file holds
 //      must be measured by the section, so a table that has lost a row or a
 //      column fails rather than comparing less.
+//   4. It holds the closing table's Measured column to the same two result
+//      files. Every number in a Measured cell must sit inside a bound
+//      measurement — a code span of the form `<metric> = <number>` or
+//      `<metric>.<statistic> = <number>` — whose metric names a key of one of
+//      those files and whose number is that key's value, or a rounding of it
+//      worked out from the file at run time. The metric name comes from the
+//      cell, the statistic name from the distribution's own keys and the value
+//      from the file, so no measured value, metric name or statistic name is
+//      written down here. A number in the cell bound to no metric is a
+//      threshold quoted from the PRD or a typo, not a measurement of this run.
+//      A cell with no measurement must say it was not measured, and a row may
+//      not claim `met` while its own cell says it was not measured.
 //
-// What this script is NOT: a check of the closing table's numbers. That table
-// quotes what was measured for each PRD target, and holding it to its result
-// files is a later task; this one reads the end-to-end result file to hold
-// the end-to-end section to it, not to hold the closing table.
+// What this script is NOT: a judge of the verdicts, or of the PRD's own
+// thresholds. It holds the closing table's numbers to the result files, and
+// the rule that a row may not claim `met` while its own cell says it was not
+// measured closes the cheap half of the verdict rule; deciding whether a
+// measurement passes a threshold needs the PRD's numbers, which the
+// repository does not track. The table's "What it says" column is the PRD's
+// own text and is not checked, and the prose around a bound number can still
+// misdescribe it: this check binds numbers, not claims.
 //
 // Exit codes:
-//   0  the table covers every target, every cell is filled, and the soak and
-//      end-to-end sections' numbers are the ones their result files hold
+//   0  the table covers every target, every cell is filled, and the soak,
+//      end-to-end and closing-table numbers are the ones their result files
+//      hold
 //   1  violations found (one line per offender on stderr)
 //   2  the report or a result file could not be read, or the script was called
 //      without a path
@@ -150,29 +167,33 @@ function tableRuns(lines) {
   return runs;
 }
 
-/** The violations a report's PRD-target table carries. */
+/** The violations a report's PRD-target table carries, and the rows it read.
+ *  The rows come back so the closing table's Measured column can be held to
+ *  the result files without this table's own rules being read a second time.
+ */
 function check(text, path) {
   const violations = [];
+  const rows = [];
   const section = sectionLines(text.split(/\r?\n/));
   if (section === null) {
     violations.push(`${path}: has no "${SECTION}" section`);
-    return violations;
+    return { violations, rows };
   }
   const runs = tableRuns(section);
   if (runs.length === 0) {
     violations.push(`${path}: the "${SECTION}" section has no table`);
-    return violations;
+    return { violations, rows };
   }
   const run = runs[0];
   const header = cells(run[0]);
   if (!header || header.join(" | ") !== COLUMNS.join(" | ")) {
     const found = header ? header.join(" | ") : "";
     violations.push(`${path}: the table's header is "${found}", not "${COLUMNS.join(" | ")}"`);
-    return violations;
+    return { violations, rows };
   }
   if (run.length < 2 || !isSeparator(run[1])) {
     violations.push(`${path}: the table has no separator row under its header`);
-    return violations;
+    return { violations, rows };
   }
 
   const seen = new Map();
@@ -211,6 +232,12 @@ function check(text, path) {
         `${path}: the row for ${target} has the verdict "${verdict}", which is not one of ${VERDICTS.join(", ")}`,
       );
     }
+    // A row whose Measured cell says something is a row the closing-table
+    // rule can read. An empty cell is already a violation above, and there is
+    // nothing to compare in it.
+    if (measured !== "" && !EMPTY_CELLS.has(measured.toLowerCase())) {
+      rows.push({ target, measured, verdict });
+    }
   }
 
   for (const target of TARGETS) {
@@ -218,7 +245,7 @@ function check(text, path) {
     if (count === 0) violations.push(`${path}: has no row for ${target}`);
     else if (count > 1) violations.push(`${path}: has ${count} rows for ${target}`);
   }
-  return violations;
+  return { violations, rows };
 }
 
 // The numbers, and where they come from.
@@ -713,6 +740,133 @@ function checkEndToEndNumbers(body, file, fileLabel, reportPath) {
   return { violations, compared };
 }
 
+/** The digit runs of a piece of text, and the character before each. */
+function digitRuns(text) {
+  return [...text.matchAll(/\d+(?:\.\d+)*/g)].map((match) => ({
+    text: match[0],
+    index: match.index,
+    before: match.index === 0 ? "" : text[match.index - 1],
+  }));
+}
+
+/** The characters that make a digit run part of a name rather than a number:
+ *  a digit run inside an identifier — a letter, an underscore, an `@`, a `/`
+ *  or a `-` before it — is part of the name, not a reading. */
+const NAME_CHARACTER = /[A-Za-z_@\/-]/;
+
+/** Whether a digit run is a number the report writes rather than part of a
+ *  name. */
+function isNumber(run) {
+  return !NAME_CHARACTER.test(run.before);
+}
+
+/** The violations the closing table's Measured cells carry, and what it
+ *  compared.
+ *
+ *  The closing table is where a reader looks up what was measured for each
+ *  PRD target, so every number in a Measured cell must say which metric it
+ *  came from: a bound measurement, a code span of the form
+ *  `<metric> = <number>` or `<metric>.<statistic> = <number>`. The metric
+ *  name comes from the cell, the statistic name from the distribution's own
+ *  keys and the value from the result file, so nothing measured is written
+ *  down here and this rule cannot drift the way the numbers it polices do. A
+ *  number in the cell bound to no metric is a threshold quoted from the PRD
+ *  or a typo, not a measurement of this run.
+ */
+function checkClosingTable(rows, files, reportPath) {
+  const violations = [];
+  const compared = { cells: 0, bindings: 0 };
+  const lookups = [...files.values()].map((entry) => ({
+    label: entry.label,
+    lookup: makeLookup(fileKeys(entry.data)),
+  }));
+
+  for (const row of rows) {
+    const { target, measured, verdict } = row;
+    compared.cells += 1;
+
+    // The cell's bound measurements, and the parts of the cell they cover.
+    const bindings = [];
+    const covered = [];
+    for (const span of measured.matchAll(/`([^`]+)`/g)) {
+      const measurement = parseMeasurement(span[1]);
+      if (measurement === null || measurement.kind !== "metric") continue;
+      bindings.push(measurement);
+      covered.push([span.index, span.index + span[0].length]);
+    }
+
+    for (const measurement of bindings) {
+      const found = lookups
+        .map((entry) => ({ label: entry.label, key: entry.lookup(measurement.metric) }))
+        .filter((entry) => entry.key !== null);
+      if (found.length === 0) {
+        violations.push(
+          `${reportPath}: the row for ${target} binds "${measurement.metric}" to ${measurement.number}, but no result file the report names holds a metric by that name`,
+        );
+        continue;
+      }
+      const values = new Set(found.map((entry) => JSON.stringify(entry.key.value)));
+      if (values.size > 1) {
+        violations.push(
+          `${reportPath}: the row for ${target} binds "${measurement.metric}" to ${measurement.number}, but the result files hold it with different values: ${found.map((entry) => `${entry.label} holds ${formatValue(entry.key.value)} for ${entry.key.path}`).join("; ")}`,
+        );
+        continue;
+      }
+      const { key, label } = found[0];
+      if (typeof key.value !== "number" || !Number.isFinite(key.value)) {
+        violations.push(
+          `${reportPath}: the row for ${target} binds "${measurement.metric}" to ${measurement.number}, but ${label} holds ${formatValue(key.value)} for ${key.path}, which is not a number`,
+        );
+        continue;
+      }
+      compared.bindings += 1;
+      const ok = key.value === measurement.number
+        || roundedTo(key.value, measurement.decimals) === measurement.number;
+      if (!ok) {
+        violations.push(
+          `${reportPath}: the row for ${target} has a Measured cell that binds "${measurement.metric}" to ${measurement.number}, but ${label} holds ${formatValue(key.value)} for ${key.path}`,
+        );
+      }
+    }
+
+    // Every other number in the cell is a number the report quotes that no
+    // metric holds: a threshold of the PRD's own, or a typo.
+    for (const run of digitRuns(measured)) {
+      if (!isNumber(run)) continue;
+      if (covered.some(([start, end]) => run.index >= start && run.index < end)) continue;
+      violations.push(
+        `${reportPath}: the row for ${target} has a Measured cell with the number "${run.text}", which is bound to no measurement`,
+      );
+    }
+
+    // A cell with no measurement must say it was not measured, and a row may
+    // not claim `met` while its own cell says it was not measured.
+    const saysNotMeasured = /not measured/i.test(measured);
+    if (bindings.length === 0 && !saysNotMeasured) {
+      violations.push(
+        `${reportPath}: the row for ${target} has a Measured cell that carries no measurement and does not say it was not measured`,
+      );
+    }
+    if (verdict === "met" && saysNotMeasured) {
+      violations.push(
+        `${reportPath}: the row for ${target} claims "met" while its own Measured cell says it was not measured`,
+      );
+    }
+  }
+
+  if (compared.cells === 0) {
+    violations.push(
+      `${reportPath}: the closing table's Measured column was compared with nothing: it has no cell to read. The check would pass without reading a single value.`,
+    );
+  }
+  if (compared.bindings === 0) {
+    violations.push(
+      `${reportPath}: the closing table's Measured column carries no bound measurement, so the check would pass without reading a single value.`,
+    );
+  }
+  return { violations, compared };
+}
+
 function main() {
   const path = process.argv[2];
   if (!path) {
@@ -756,7 +910,8 @@ function main() {
     files.set(entry.suite, { data, label: entry.file });
   }
 
-  const violations = check(text, path);
+  const table = check(text, path);
+  const violations = [...table.violations];
 
   const soak = files.get("soak");
   let compared = { rows: 0, spans: 0, skippedRows: 0, skippedSpans: 0 };
@@ -794,9 +949,19 @@ function main() {
     }
   }
 
+  // The closing table's Measured column: every number in it bound to the
+  // metric it was read from. Without a result file to read, the rule cannot
+  // run, and the missing header table is already a violation above.
+  let closingCompared = { cells: 0, bindings: 0 };
+  if (files.size > 0) {
+    const closing = checkClosingTable(table.rows, files, path);
+    violations.push(...closing.violations);
+    closingCompared = closing.compared;
+  }
+
   if (violations.length > 0) {
     console.log(
-      `Benchmark report check compared ${compared.rows} rows and ${compared.spans} spans with ${soak ? soak.label : "no result file"} (${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped), and ${e2eCompared.rows} rows, ${e2eCompared.distributionCells} distribution cells and ${e2eCompared.spans} spans with ${e2e ? e2e.label : "no result file"} (${e2eCompared.skippedRows} rows and ${e2eCompared.skippedSpans} spans skipped).`,
+      `Benchmark report check compared ${compared.rows} rows and ${compared.spans} spans with ${soak ? soak.label : "no result file"} (${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped), and ${e2eCompared.rows} rows, ${e2eCompared.distributionCells} distribution cells and ${e2eCompared.spans} spans with ${e2e ? e2e.label : "no result file"} (${e2eCompared.skippedRows} rows and ${e2eCompared.skippedSpans} spans skipped), and the closing table's ${closingCompared.cells} Measured cells with ${closingCompared.bindings} bound measurements.`,
     );
     console.error("The benchmark report must cover every PRD target and quote the numbers its result files hold. These do not:");
     for (const violation of violations) console.error(`  ${violation}`);
@@ -804,7 +969,7 @@ function main() {
     return;
   }
   console.log(
-    `Benchmark report check passed (${TARGETS.length} targets, every row filled; soak numbers: ${compared.rows} rows and ${compared.spans} spans held to ${soak.label}, ${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped; end-to-end numbers: ${e2eCompared.rows} rows, ${e2eCompared.distributionCells} distribution cells and ${e2eCompared.spans} spans held to ${e2e.label}, ${e2eCompared.skippedRows} rows and ${e2eCompared.skippedSpans} spans skipped).`,
+    `Benchmark report check passed (${TARGETS.length} targets, every row filled; soak numbers: ${compared.rows} rows and ${compared.spans} spans held to ${soak.label}, ${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped; end-to-end numbers: ${e2eCompared.rows} rows, ${e2eCompared.distributionCells} distribution cells and ${e2eCompared.spans} spans held to ${e2e.label}, ${e2eCompared.skippedRows} rows and ${e2eCompared.skippedSpans} spans skipped; closing table: ${closingCompared.cells} Measured cells and ${closingCompared.bindings} bound measurements held to the result files).`,
   );
 }
 
