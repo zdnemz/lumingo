@@ -34,11 +34,13 @@ in [RELEASE_NOTES.md](RELEASE_NOTES.md).
   is still empty.
 - **The benchmark recordings the plan called for were skipped.** The
   benchmark plan's fixture sets F2, F3, F5 and F6 are recordings the owner has
-  to make: read scripts, room noise, deliberate sound substitutions. Only F1,
-  the generated sweep set, is in the repository. The suites that need the
-  owner's voice — the STT, TTS, VAD and phoneme suites — therefore never ran,
-  and `benchmarks/results/` holds no engine-suite result file. The outcome is
-  not a bad number. It is no number.
+  to make: read scripts, room noise, deliberate sound substitutions. The
+  repository holds the generated sweep set F1 and the generated end-to-end
+  fixture — the tone `benchmarks/fixtures/e2e/tone-2s.wav` and the script
+  `benchmarks/fixtures/e2e/script.txt` — but none of the owner's own
+  recordings. The suites that need the owner's voice — the STT, TTS, VAD and
+  phoneme suites — therefore never ran, and `benchmarks/results/` holds no
+  engine-suite result file. The outcome is not a bad number. It is no number.
 
 ## The engines
 
@@ -159,7 +161,7 @@ order is the owner's to set.
 | Gap | Owner | What closes it |
 |---|---|---|
 | No engine has been measured | The owner | The benchmark suites run on the owner's machine, with the F2, F3, F5 and F6 recordings made and result files written |
-| The `3000 ms` target is unmeasured | The owner | The same run on the 8 GB profile, producing the end-to-end result files |
+| The `3000 ms` target is unmeasured | The owner | The same run on the 8 GB profile — `sh scripts/e2e-run.sh --profile floor`, on a machine that is really capped to it — producing the end-to-end result files |
 | Gate G1 is not met, and no gate is approved | The owner | The owner's approval, with the date written next to the gate |
 | The Windows half of the pipeline is unproven | The owner | A real `windows-latest` run of the release pipeline, on the tagged commit |
 | The zip cannot complete a unit | The owner | A curriculum in the artifact, which changes the member list and the size gate |

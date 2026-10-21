@@ -376,7 +376,15 @@ async fn a_write_that_fails_is_a_warning_and_the_turn_still_ends() {
         .expect("the warning about the failed write");
     assert_eq!(level, Level::WARN, "{line}");
     assert!(line.contains(&format!("turn={}", measured.turn)), "{line}");
-    assert!(line.contains("profile_tag=dev"), "{line}");
+    // The tag belongs to the machine, not to a constant: the core's own
+    // snapshot carries the hardware it measured, and the tag follows it.
+    assert!(
+        line.contains(&format!(
+            "profile_tag={}",
+            hardware::profile_tag(&r.core().snapshot().hardware)
+        )),
+        "{line}"
+    );
     assert!(!line.contains("my name is Dewi"), "{line}");
 
     // The session can still be stopped: a failed measurement breaks nothing.

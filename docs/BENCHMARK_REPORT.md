@@ -122,14 +122,19 @@ The wrapper that builds the server first, keeps the log, and writes the result
 into `benchmarks/results/`:
 
 ```
-sh scripts/soak-run.sh [--minutes N] [--dry-run]
+sh scripts/soak-run.sh [--minutes N] [--profile TAG] [--dry-run]
 ```
 
 `--minutes N` shortens the run; `--dry-run` prints the commands and runs
-nothing. The work directory defaults to `/var/tmp/lumingo-soak/<run_id>` (the
-OS temporary directory on Windows), and it holds the server's `.env`, its data
-folder and `soak.log`. Each run writes its own result file,
-`benchmarks/results/soak-dev-warm-<run_id>.json`, so two runs never overwrite
+nothing. `--profile TAG` says which profile the result is tagged with: `dev` by
+default, and `floor` for a run on a machine that is really capped to the floor
+profile. The harness refuses a `floor` tag on any other machine, so the caller
+chooses the tag and the harness decides whether it is allowed. The work
+directory defaults to `/var/tmp/lumingo-soak/<run_id>` (the OS temporary
+directory on Windows), and it holds the server's `.env`, its data folder and
+`soak.log`. Each run writes its own result file: a `dev` run writes
+`benchmarks/results/soak-dev-warm-<run_id>.json` and a `floor` run writes
+`benchmarks/results/soak-floor-warm-<run_id>.json`, so two runs never overwrite
 each other.
 
 ### What this run does not prove
@@ -272,14 +277,19 @@ strength of this run.
 ### How to repeat it
 
 ```
-sh scripts/e2e-run.sh [--turns N] [--fixture-set NAME] [--dry-run]
+sh scripts/e2e-run.sh [--turns N] [--fixture-set NAME] [--profile TAG] [--dry-run]
 ```
 
 The wrapper builds the release server and the release voice client, runs
 `bench e2e`, and keeps the run's log under `/var/tmp/lumingo-e2e/<run_id>`
 (the OS temporary directory on Windows). `--dry-run` prints the three commands
-it would run and runs nothing. Each run writes its own result file,
-`benchmarks/results/e2e-dev-warm-<run_id>.json`.
+it would run and runs nothing. `--profile TAG` says which profile the result
+is tagged with: `dev` by default, and `floor` for a run on a machine that is
+really capped to the floor profile. The harness refuses a `floor` tag on any
+other machine, so the caller chooses the tag and the harness decides whether
+it is allowed. Each run writes its own result file: a `dev` run writes
+`benchmarks/results/e2e-dev-warm-<run_id>.json` and a `floor` run writes
+`benchmarks/results/e2e-floor-warm-<run_id>.json`.
 
 ### What this run does not prove
 
