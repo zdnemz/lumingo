@@ -5,6 +5,7 @@ use bench::machine::MachineInfo;
 use bench::profile::{Profile, check_profile};
 use bench::result::BenchResult;
 use bench::selftest;
+use bench::soak::{self, SoakOptions};
 use clap::{Parser, Subcommand, ValueEnum};
 
 #[derive(Debug, Clone, Copy, ValueEnum)]
@@ -44,6 +45,32 @@ enum Command {
     },
     /// Validate result files, or every `.json` file in a folder.
     Check { paths: Vec<PathBuf> },
+    /// Drive the real server for a long time and measure whether its working
+    /// set grows.
+    Soak {
+        /// How long the session runs, in minutes.
+        #[arg(long, default_value_t = 30)]
+        minutes: u64,
+        /// Where the result file is written.
+        #[arg(long, default_value = "benchmarks/results")]
+        out: PathBuf,
+        /// The server to drive.
+        #[arg(long, default_value = "target/release/tutor-server")]
+        server_bin: PathBuf,
+        /// The tag the result carries.
+        #[arg(long, value_enum, default_value = "dev")]
+        profile: ProfileArg,
+        /// The seconds between two turns.
+        #[arg(long, default_value_t = 10)]
+        pace_seconds: u64,
+        /// The scripted turns the session sends.
+        #[arg(long, default_value = "benchmarks/fixtures/soak/turns.txt")]
+        turns_file: PathBuf,
+        /// Where the run keeps its own `.env` and its own data folder. The
+        /// default is `<var-tmp>/lumingo-soak/<run_id>`.
+        #[arg(long)]
+        work_dir: Option<PathBuf>,
+    },
 }
 
 fn main() -> Result<()> {
@@ -99,6 +126,28 @@ fn main() -> Result<()> {
             if failed {
                 bail!("at least one result file is invalid");
             }
+            Ok(())
+        }
+        Command::Soak {
+            minutes,
+            out,
+            server_bin,
+            profile,
+            pace_seconds,
+            turns_file,
+            work_dir,
+        } => {
+            let options = SoakOptions {
+                minutes,
+                out,
+                server_bin,
+                profile: profile.into(),
+                pace_seconds,
+                turns_file,
+                work_dir,
+            };
+            let outcome = soak::run(&options)?;
+            println!("wrote {}", outcome.result_path.display());
             Ok(())
         }
     }
