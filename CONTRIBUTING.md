@@ -61,6 +61,7 @@ runs, in order:
 node scripts/check-case-collisions.mjs
 node scripts/check-export-only.mjs
 node scripts/check-docs.mjs
+node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
 cargo fmt --all -- --check
 node scripts/check-license-register.mjs
 cargo clippy --workspace --all-targets -- -D warnings
@@ -81,13 +82,14 @@ line is the check that the generated TypeScript types match what is committed,
 and the `cargo deny check licenses` line runs only when `cargo deny` is
 installed.
 
-`LUMINGO_PRECOMMIT=quick` runs seven checks only:
+`LUMINGO_PRECOMMIT=quick` runs eight checks only:
 `scripts/check-case-collisions.mjs`, `scripts/check-export-only.mjs`,
-`scripts/check-docs.mjs`, `cargo fmt --all -- --check`,
-`scripts/check-license-register.mjs`, `pnpm --dir apps/web lint` and
-`pnpm --dir apps/web typecheck`. It is an iteration shortcut, not a way to
-skip CI, and CI still runs everything. `git commit --no-verify` skips the hook;
-CI still runs every check.
+`scripts/check-docs.mjs`,
+`scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md`,
+`cargo fmt --all -- --check`, `scripts/check-license-register.mjs`,
+`pnpm --dir apps/web lint` and `pnpm --dir apps/web typecheck`. It is an
+iteration shortcut, not a way to skip CI, and CI still runs everything.
+`git commit --no-verify` skips the hook; CI still runs every check.
 
 The browser suite, `pnpm test:e2e`, is manual. It never runs in the hook and
 never runs in CI, so a green commit does not mean the browser suite passed.

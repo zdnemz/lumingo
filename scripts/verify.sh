@@ -9,9 +9,9 @@
 #   sh scripts/verify.sh                      # everything, like CI
 #   LUMINGO_PRECOMMIT=quick sh scripts/verify.sh
 #       the path case check, the export-only check, the document check,
-#       the format check, the license register check, lint and typecheck
-#       only. clippy, the tests, the build and the dependency license
-#       checks are skipped and CI may still fail.
+#       the benchmark report check, the format check, the license register
+#       check, lint and typecheck only. clippy, the tests, the build and the
+#       dependency license checks are skipped and CI may still fail.
 set -eu
 
 # Run from the repository root, whatever the caller's directory was. A clear
@@ -52,7 +52,7 @@ step() {
 }
 
 if [ "$quick" = 1 ]; then
-    printf 'pre-commit: LUMINGO_PRECOMMIT=quick — running the path case check, the export-only check, the document check, the format check, the license register check, lint and typecheck.\n'
+    printf 'pre-commit: LUMINGO_PRECOMMIT=quick — running the path case check, the export-only check, the document check, the benchmark report check, the format check, the license register check, lint and typecheck.\n'
     printf 'pre-commit: clippy, the tests, the build and the dependency license checks are skipped.\n'
 fi
 
@@ -74,6 +74,13 @@ node scripts/check-export-only.mjs
 # document that has drifted from the code is a document that lies.
 step "the release documents match the code"
 node scripts/check-docs.mjs
+
+# The benchmark report holds one row per PRD target, with a verdict the plan
+# allows and every cell filled. This runs in the quick mode too: it is a
+# second of work, and a report that has lost a row states less than it
+# measured.
+step "the benchmark report covers every PRD target"
+node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
 
 step "cargo fmt --all -- --check"
 cargo fmt --all -- --check
