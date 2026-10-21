@@ -1,0 +1,14 @@
+# The turns of the end-to-end voice phase.
+#
+# One turn per line. A `wav:` line names a recording that is fed through the
+# voice-activity detector and the recogniser as if it came from the
+# microphone; the path is relative to this file. Lines starting with # are
+# comments, and blank lines are ignored.
+#
+# The recording is a 220 Hz tone, not speech. It is loud enough for the fake
+# detector to call it speech, so the harness can measure the loop's timings
+# without a microphone and without a speech engine. The harness asks for the
+# number of turns it wants and this script is repeated to fill them.
+wav: tone-2s.wav
+wav: tone-2s.wav
+wav: tone-2s.wav
