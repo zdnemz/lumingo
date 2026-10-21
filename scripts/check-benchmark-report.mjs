@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Fails when the benchmark report does not cover every PRD target, or when a
-// number in its soak section has drifted from the result file it names.
+// number in its soak or end-to-end section has drifted from the result file
+// it names.
 //
 // What this script IS: a reader of `docs/BENCHMARK_REPORT.md`.
 //   1. It finds the closing `## PRD targets` table and checks that every PRD
@@ -22,15 +23,29 @@
 //      records — the PRD's ceiling of `1.2 GB`, where the file holds MB — is a
 //      threshold quoted from the PRD, which the report's own opening says it
 //      is, and not a reading of this run; it is skipped and counted.
+//   3. It holds the end-to-end section's numbers to the end-to-end result
+//      file, which it takes from the same header table and follows by the
+//      header table's own link to the section. Every row of the field and
+//      counter tables whose label names a key of that file — a top-level
+//      field, a key under `metrics`, a dotted path such as `engine.id` — must
+//      equal the key's value. The latency table is a table of distributions:
+//      a row whose label names a distribution — a key of the file whose value
+//      is an object — holds, in every column whose header names a key of that
+//      object, that key's value, so a cell holds the statistic its own column
+//      names, read out of the distribution itself. The statistic names are the
+//      distribution's own keys and the metric names are the file's own keys;
+//      none of them is written down here. Every distribution the file holds
+//      must be measured by the section, so a table that has lost a row or a
+//      column fails rather than comparing less.
 //
-// What this script is NOT: a check of the end-to-end section, or of the
-// closing table's numbers. Those are held to their result files by later
-// checks; this one reads the end-to-end result file only to prove it can be
-// read.
+// What this script is NOT: a check of the closing table's numbers. That table
+// quotes what was measured for each PRD target, and holding it to its result
+// files is a later task; this one reads the end-to-end result file to hold
+// the end-to-end section to it, not to hold the closing table.
 //
 // Exit codes:
-//   0  the table covers every target, every cell is filled, and the soak
-//      section's numbers are the ones its result file holds
+//   0  the table covers every target, every cell is filled, and the soak and
+//      end-to-end sections' numbers are the ones their result files hold
 //   1  violations found (one line per offender on stderr)
 //   2  the report or a result file could not be read, or the script was called
 //      without a path
@@ -269,6 +284,33 @@ function fileKeys(value, prefix = "") {
     return keys;
   }
   return [{ path: prefix, value }];
+}
+
+/** Every object of a result file, as the dotted path that names it. The
+ *  leaves above cannot find these: a distribution is an object, so it has no
+ *  leaf of its own. */
+function fileObjects(value, prefix = "") {
+  const objects = [];
+  if (value !== null && typeof value === "object" && !Array.isArray(value)) {
+    for (const [name, child] of Object.entries(value)) {
+      const path = prefix ? `${prefix}.${name}` : name;
+      objects.push({ path, value: child });
+      objects.push(...fileObjects(child, path));
+    }
+  }
+  return objects;
+}
+
+/** Whether a value is a distribution: an object whose every own value is a
+ *  number. The statistics a report may quote from it are its own keys, so
+ *  the rule for a distribution needs no list of statistic names written
+ *  down. The values must be its own: a container of distributions holds
+ *  objects, not statistics, and is not one. */
+function isDistribution(value) {
+  if (value === null || typeof value !== "object" || Array.isArray(value)) return false;
+  const entries = Object.entries(value);
+  return entries.length > 0
+    && entries.every(([, child]) => typeof child === "number" && Number.isFinite(child));
 }
 
 /** How a name in a report finds its key: the path as written, the top-level
@@ -511,6 +553,166 @@ function checkNumbers(body, file, fileLabel, reportPath) {
   return { violations, compared };
 }
 
+/** The violations an end-to-end section's numbers carry, and what it
+ *  compared.
+ *
+ *  The soak's own checker is left exactly as it was written, so this rule
+ *  stands beside it rather than inside it: the two share the comparison
+ *  helpers — the exact numeric comparison, the run-time rounding and
+ *  difference tolerance, the lookup of a name to a key — but a change to one
+ *  section's rules cannot reach the other's. What this adds is the
+ *  distribution table, whose rows name a distribution each and whose columns
+ *  name that distribution's own statistics.
+ */
+function checkEndToEndNumbers(body, file, fileLabel, reportPath) {
+  const violations = [];
+  const keys = fileKeys(file);
+  const lookup = makeLookup(keys);
+  const distributions = fileObjects(file).filter((entry) => isDistribution(entry.value));
+  const distributionLookup = makeLookup(distributions);
+  const numbers = keys.filter((key) => typeof key.value === "number" && Number.isFinite(key.value));
+  const compared = { rows: 0, distributionCells: 0, spans: 0, skippedRows: 0, skippedSpans: 0 };
+  const covered = new Set();
+  const tableLines = new Set();
+
+  /** Every inline number of a piece of text is a measurement of this run. */
+  function checkSpans(text, line) {
+    for (const span of spansOf(text)) {
+      const measurement = parseMeasurement(span);
+      if (measurement === null) continue;
+      const result = holds(measurement, numbers, lookup);
+      if (result.skip) {
+        compared.skippedSpans += 1;
+        continue;
+      }
+      compared.spans += 1;
+      if (!result.ok) {
+        violations.push(
+          `${reportPath}: line ${line}: "${span}" is not a value ${fileLabel} holds${result.value === undefined ? "" : ` (it holds ${formatValue(result.value)} for ${result.path})`}`,
+        );
+      }
+    }
+  }
+
+  // The tables: a row whose label names a key of the file must hold that key's
+  // value, and a label that names no key is not a measurement row. A table
+  // with more than two columns is a table of distributions: each of its rows
+  // names a distribution, and each of its columns names a statistic of that
+  // distribution.
+  for (const table of tablesOf(body)) {
+    const header = table.rows[0];
+    const labelValue = header.cells.length === 2
+      && table.rows.length > 1
+      && isSeparator(table.rows[1].text);
+    const separator = table.rows.findIndex((row, index) => index > 0 && isSeparator(row.text));
+    const rows = labelValue
+      ? table.rows.slice(2)
+      : table.rows.slice(separator === -1 ? 1 : separator + 1);
+    for (const row of rows) {
+      tableLines.add(row.line);
+      if (labelValue) {
+        if (row.cells.length !== 2) continue;
+        const label = row.cells[0];
+        const value = stripCode(row.cells[1]);
+        const named = labelNames(label)
+          .map((name) => ({ name, key: lookup(name) }))
+          .filter((entry) => entry.key !== null);
+        if (named.length === 0) {
+          compared.skippedRows += 1;
+          // The row is not a measurement row, but a number in its value cell is
+          // still a number the section quotes, so it is checked as a span.
+          checkSpans(row.cells[1], row.line);
+          continue;
+        }
+        compared.rows += 1;
+        for (const entry of named) covered.add(entry.key.path);
+        const values = new Set(named.map((entry) => JSON.stringify(entry.key.value)));
+        if (values.size > 1) {
+          violations.push(
+            `${reportPath}: line ${row.line}: the row "${label}" names keys with different values: ${named.map((entry) => `${entry.name} = ${formatValue(entry.key.value)}`).join(", ")}`,
+          );
+          continue;
+        }
+        const key = named[0].key;
+        if (!cellHolds(value, key.value)) {
+          violations.push(
+            `${reportPath}: line ${row.line}: the row "${label}" holds "${value}", but ${fileLabel} holds ${formatValue(key.value)} for ${key.path}`,
+          );
+        }
+        continue;
+      }
+      // A distribution row: the statistics it is compared against are the
+      // distribution's own keys, so none of them is written down here.
+      const label = row.cells[0];
+      const distribution = labelNames(label)
+        .map((name) => distributionLookup(name))
+        .find((entry) => entry !== null);
+      if (distribution === null) {
+        compared.skippedRows += 1;
+        continue;
+      }
+      compared.rows += 1;
+      const statistics = distribution.value;
+      for (let column = 1; column < row.cells.length; column += 1) {
+        const cell = row.cells[column];
+        if (cell === undefined) continue;
+        const name = stripCode(header.cells[column] ?? "");
+        const statistic = labelNames(name).find((key) => Object.hasOwn(statistics, key));
+        if (statistic === undefined) continue;
+        const path = `${distribution.path}.${statistic}`;
+        covered.add(path);
+        compared.distributionCells += 1;
+        const value = stripCode(cell);
+        if (!cellHolds(value, statistics[statistic])) {
+          violations.push(
+            `${reportPath}: line ${row.line}: the row "${label}" holds "${value}" in its "${name}" column, but ${fileLabel} holds ${formatValue(statistics[statistic])} for ${path}`,
+          );
+        }
+      }
+    }
+  }
+
+  // The prose: every inline number is a measurement of this run.
+  let fenced = false;
+  for (const entry of body) {
+    if (/^\s*(```|~~~)/.test(entry.text)) {
+      fenced = !fenced;
+      continue;
+    }
+    if (fenced || tableLines.has(entry.line)) continue;
+    checkSpans(entry.text, entry.line);
+  }
+
+  // Every distribution the file holds must be measured by the section: each of
+  // its statistics must be compared somewhere — as a row of its own, or as a
+  // column of a row that names the distribution. A distribution the section
+  // does not measure is one the section has dropped, and the check must fail
+  // rather than compare less.
+  for (const distribution of distributions) {
+    const statistics = Object.keys(distribution.value);
+    const missing = statistics.filter((name) => !covered.has(`${distribution.path}.${name}`));
+    if (missing.length === 0) continue;
+    if (missing.length === statistics.length) {
+      violations.push(
+        `${reportPath}: the end-to-end section does not measure the distribution ${distribution.path}`,
+      );
+      continue;
+    }
+    for (const name of missing) {
+      violations.push(
+        `${reportPath}: the end-to-end section does not measure ${distribution.path}.${name}`,
+      );
+    }
+  }
+
+  if (compared.rows + compared.distributionCells + compared.spans === 0) {
+    violations.push(
+      `${reportPath}: the end-to-end section was compared with nothing: no row names a key of ${fileLabel}, no distribution cell was compared and no number is quoted. The check would pass without reading a single value.`,
+    );
+  }
+  return { violations, compared };
+}
+
 function main() {
   const path = process.argv[2];
   if (!path) {
@@ -574,9 +776,27 @@ function main() {
     }
   }
 
+  const e2e = files.get("e2e");
+  let e2eCompared = { rows: 0, distributionCells: 0, spans: 0, skippedRows: 0, skippedSpans: 0 };
+  if (header !== null) {
+    if (e2e === undefined) {
+      violations.push(`${path}: the header table names no e2e suite`);
+    } else {
+      const entry = entries.find((candidate) => candidate.suite === "e2e");
+      const body = entry && entry.anchor ? linkedSection(lines, entry.anchor) : null;
+      if (body === null) {
+        violations.push(`${path}: the header table links to an e2e section that is not in the report`);
+      } else {
+        const numbers = checkEndToEndNumbers(body, e2e.data, e2e.label, path);
+        violations.push(...numbers.violations);
+        e2eCompared = numbers.compared;
+      }
+    }
+  }
+
   if (violations.length > 0) {
     console.log(
-      `Benchmark report check compared ${compared.rows} rows and ${compared.spans} spans with ${soak ? soak.label : "no result file"} (${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped).`,
+      `Benchmark report check compared ${compared.rows} rows and ${compared.spans} spans with ${soak ? soak.label : "no result file"} (${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped), and ${e2eCompared.rows} rows, ${e2eCompared.distributionCells} distribution cells and ${e2eCompared.spans} spans with ${e2e ? e2e.label : "no result file"} (${e2eCompared.skippedRows} rows and ${e2eCompared.skippedSpans} spans skipped).`,
     );
     console.error("The benchmark report must cover every PRD target and quote the numbers its result files hold. These do not:");
     for (const violation of violations) console.error(`  ${violation}`);
@@ -584,7 +804,7 @@ function main() {
     return;
   }
   console.log(
-    `Benchmark report check passed (${TARGETS.length} targets, every row filled; soak numbers: ${compared.rows} rows and ${compared.spans} spans held to ${soak.label}, ${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped).`,
+    `Benchmark report check passed (${TARGETS.length} targets, every row filled; soak numbers: ${compared.rows} rows and ${compared.spans} spans held to ${soak.label}, ${compared.skippedRows} rows and ${compared.skippedSpans} spans skipped; end-to-end numbers: ${e2eCompared.rows} rows, ${e2eCompared.distributionCells} distribution cells and ${e2eCompared.spans} spans held to ${e2e.label}, ${e2eCompared.skippedRows} rows and ${e2eCompared.skippedSpans} spans skipped).`,
   );
 }
 
