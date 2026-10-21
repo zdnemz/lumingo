@@ -66,7 +66,8 @@ enum Command {
         /// The scripted turns the session sends.
         #[arg(long, default_value = "benchmarks/fixtures/soak/turns.txt")]
         turns_file: PathBuf,
-        /// Where the run keeps its own `.env` and its own data folder.
+        /// Where the run keeps its own `.env` and its own data folder. The
+        /// default is `<var-tmp>/lumingo-soak/<run_id>`.
         #[arg(long)]
         work_dir: Option<PathBuf>,
     },
