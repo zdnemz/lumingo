@@ -34,6 +34,9 @@ const ROOT = fileURLToPath(new URL("../", import.meta.url));
 // document that names it names the hosts too.
 const MANIFEST_PATH = "models/manifest.toml";
 
+// The commit hook: the file that names the gate and runs it.
+const HOOK_PATH = ".husky/pre-commit";
+
 // The web app's router. A folder that holds a `page.tsx` is a screen, and
 // the folder's path under the router is that screen's route.
 const APP_ROUTER = "apps/web/src/app";
@@ -216,6 +219,15 @@ const CONDITIONAL_MARKER = /\b(?:once|until|when|after|if|unless|whenever)\b/i;
 const QUICK_GUARD = 'if [ "$quick" = 0 ]; then';
 const GUARD_CLOSE = "fi";
 
+// The gate's runtime banner: the block it opens when the quick mode runs. The
+// banner is what the gate says about itself while it runs.
+const QUICK_BANNER = 'if [ "$quick" = 1 ]; then';
+
+// The word the gate uses for the mode the hook asks for. The rule that holds
+// the gate's own description of itself needs it to tell a pointer at the gate
+// apart from a mention of the gate that is about something else.
+const QUICK_MODE = "quick";
+
 // A step of the gate: the line that names the step. The steps inside a guard
 // are indented, so the match tolerates leading whitespace.
 const STEP_LINE = /^\s*step\s+"/;
@@ -282,7 +294,7 @@ function deriveFacts() {
   const manifest = read(MANIFEST_PATH);
   const urlPolicy = read("crates/model-manager/src/manifest.rs");
   const ownerRelease = read("docs/OWNER_RELEASE.md");
-  const hook = read(".husky/pre-commit");
+  const hook = read(HOOK_PATH);
 
   // The data folder: the Windows branch of `data_dir_for` joins the folder
   // name to the per-user folder the environment names.
@@ -1040,6 +1052,110 @@ function checkGateCommands(path, text, derived) {
 }
 
 /**
+ * The header of a file: the comment block that opens it.
+ *
+ * A header is the run of lines that open with `#` at the top of the file — the
+ * lines a reader meets before the first command. A file that starts with a
+ * command has no header, and there is nothing to check then.
+ */
+function headerComment(text) {
+  const header = [];
+  for (const line of text.split(/\r?\n/)) {
+    if (!line.startsWith("#")) break;
+    header.push(line);
+  }
+  return header.join("\n");
+}
+
+/**
+ * The gate's runtime banner: the lines it prints before the quick mode runs.
+ *
+ * The banner is the block the quick guard opens, up to the `fi` that closes
+ * it. A gate script with no such block has no banner to check, and a check
+ * that cannot find the text it has to read is a broken check, so it throws
+ * rather than passing.
+ */
+function quickBanner(text, path) {
+  const lines = text.split(/\r?\n/);
+  const start = lines.indexOf(QUICK_BANNER);
+  if (start === -1) throw new Error(`${path} has no quick-mode banner`);
+  const end = lines.indexOf(GUARD_CLOSE, start + 1);
+  if (end === -1) throw new Error(`${path} has a quick-mode banner that is never closed`);
+  return lines.slice(start + 1, end).join("\n");
+}
+
+/**
+ * Whether a text points at the gate script as the place the quick mode's
+ * commands live.
+ *
+ * The pointer has to sit in the sentence that talks about the quick mode. The
+ * hook mentions the gate script for another reason — it says the gate is what
+ * CI runs — and that mention is not a pointer. A place that lists the checks
+ * in prose and mentions the gate elsewhere is stale, and the rule must not let
+ * it pass as a pointer.
+ */
+function pointsAtGate(text, derived) {
+  const mode = new RegExp(`\\b${QUICK_MODE}\\b`, "i");
+  return sentences(text).some(
+    (sentence) =>
+      occurrences(sentence, derived.verifyScript).includes(derived.verifyScript) && mode.test(sentence),
+  );
+}
+
+/**
+ * The gate commands the gate's own description of itself has to name.
+ *
+ * The repository describes its own gate in three places: the commit hook's
+ * header, the gate script's header, and the banner the gate prints when the
+ * quick mode runs. Each of them used to list the quick-mode checks in prose,
+ * and a prose list is a list nobody checks — a step added to the gate left
+ * every description of it stale and the gate green. So a place that lists the
+ * checks has to name the commands the quick mode runs, and the commands come
+ * from the gate script itself, through the same `deriveGateCommands` the seven
+ * documents are held to. A place that lists nothing has to point at the gate
+ * script instead, so it cannot go stale.
+ *
+ * The rule is positive — it asks for the command to be present — so it fires
+ * only when a description stops naming a command, never on a change of wording
+ * around it.
+ */
+function checkGateDescription(path, text, derived, region) {
+  const violations = [];
+  const named = derived.gateCommands.filter((command) => occurrences(text, command).includes(command));
+  if (named.length === 0 && pointsAtGate(text, derived)) return violations;
+  for (const command of derived.gateCommands) {
+    if (!named.includes(command)) {
+      violations.push(
+        `${path}: the ${region} does not name the gate command "${command}" that the quick mode of ${derived.verifyScript} runs`,
+      );
+    }
+  }
+  if (named.length === 0) {
+    violations.push(
+      `${path}: the ${region} names none of the quick mode's commands and does not point at ${derived.verifyScript}`,
+    );
+  }
+  return violations;
+}
+
+/**
+ * The places the gate describes itself, with the text each of them holds.
+ *
+ * The hook is read for the gate's name, the gate script for both of its
+ * regions, and the region of each is the block that carries the description:
+ * the comment that opens the file, and the banner the quick mode prints.
+ */
+function gateDescriptions(derived) {
+  const hook = read(HOOK_PATH);
+  const gate = read(derived.verifyScript);
+  return [
+    { path: HOOK_PATH, region: "header", text: headerComment(hook) },
+    { path: derived.verifyScript, region: "header", text: headerComment(gate) },
+    { path: derived.verifyScript, region: "banner", text: quickBanner(gate, derived.verifyScript) },
+  ];
+}
+
+/**
  * The provider allowlist a document states, and the scheme rule it misses.
  *
  * A document that names the allowlist's shape has to state the scheme rule
@@ -1184,6 +1300,11 @@ function main() {
     violations.push(...checkProviderScheme(path, text, derived));
     violations.push(...checkManifestState(path, text, derived));
     violations.push(...checkRoutes(path, text, derived));
+  }
+  for (const description of gateDescriptions(derived)) {
+    violations.push(
+      ...checkGateDescription(description.path, description.text, derived, description.region),
+    );
   }
   if (violations.length > 0) {
     console.error("The release documents must match the code. These do not:");
