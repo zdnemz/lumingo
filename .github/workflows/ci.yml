@@ -124,8 +124,9 @@ jobs:
         run: node scripts/check-docs.mjs
 
       # The benchmark report holds one row per PRD target, with a verdict the
-      # plan allows and every cell filled. The check reads the table's shape;
-      # it does not read the result files the numbers came from.
+      # plan allows and every cell filled, and the numbers its soak section
+      # quotes are held to the result file they were read from. The check reads
+      # the table's shape and the result files the report names.
       - name: The benchmark report covers every PRD target
         working-directory: ${{ github.workspace }}
         run: node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
