@@ -32,8 +32,10 @@ use crate::api::{
     FeedbackView, ServerEvent, SessionChannel, SessionKind, SessionLife, StartSessionRequest,
     TurnAccepted, TurnPhase,
 };
+use crate::core::AppCore;
 use crate::engines::PartStatus;
 use crate::error::{CoreError, CoreResult};
+use crate::hardware;
 use crate::voice::{
     AudioMode, EditEffect as VoiceEdit, Recording, Scenario, SystemLoopClock, TurnOutcome,
     VoiceConfig, VoiceError, VoiceEvent, VoiceHandle, VoiceLoop, VoiceParts,
@@ -377,20 +379,21 @@ async fn forward(
     mut events: tokio::sync::broadcast::Receiver<VoiceEvent>,
     handle: VoiceHandle,
     emit: Emitter,
+    core: Arc<AppCore>,
 ) {
     loop {
         match events.recv().await {
             Ok(VoiceEvent::Closed) | Err(RecvError::Closed) => return,
-            Ok(event) => on_event(&event, &handle, &emit),
+            Ok(event) => on_event(&event, &handle, &emit, &core).await,
             Err(RecvError::Lagged(_)) => {
                 // Events were lost: say where the loop is now.
-                on_event(&VoiceEvent::State(handle.phase()), &handle, &emit);
+                on_event(&VoiceEvent::State(handle.phase()), &handle, &emit, &core).await;
             }
         }
     }
 }
 
-fn on_event(event: &VoiceEvent, handle: &VoiceHandle, emit: &Emitter) {
+async fn on_event(event: &VoiceEvent, handle: &VoiceHandle, emit: &Emitter, core: &AppCore) {
     match event {
         VoiceEvent::State(phase) => {
             let (life, turn_state, fault) = phase_parts(*phase);
@@ -426,6 +429,9 @@ fn on_event(event: &VoiceEvent, handle: &VoiceHandle, emit: &Emitter) {
         }
         VoiceEvent::Latency(latency) => {
             let record = latency.record();
+            // The learner is told the measurement before anything is stored: a
+            // slow write must not hold the report back, and a write that fails
+            // must not take the report away.
             emit.latency(
                 latency.turn,
                 [
@@ -438,6 +444,24 @@ fn on_event(event: &VoiceEvent, handle: &VoiceHandle, emit: &Emitter) {
                 record.sum_ms,
                 record.complete,
             );
+            // The same numbers, stored for the diagnostics page. The hardware
+            // tag is the one measured at startup, so a row says what it was
+            // measured on.
+            let tag = hardware::profile_tag(&core.hardware);
+            if let Err(error) = core
+                .record_turn_latency(emit.id(), latency.turn, &record, tag)
+                .await
+            {
+                // A measurement is not worth a broken conversation over, so the
+                // failure is a warning. It names the turn and the tag, and
+                // never what the learner said.
+                tracing::warn!(
+                    %error,
+                    turn = latency.turn,
+                    profile_tag = tag,
+                    "the turn's latency could not be recorded"
+                );
+            }
         }
         VoiceEvent::TurnEnded { turn, outcome } => {
             emit.set_turns_completed(handle.turns_completed());
@@ -484,7 +508,12 @@ impl Run for VoiceRun {
     async fn begin(&self) {
         let receiver = lock(&self.events).take();
         if let Some(receiver) = receiver {
-            let forwarder = tokio::spawn(forward(receiver, self.handle.clone(), self.emit.clone()));
+            let forwarder = tokio::spawn(forward(
+                receiver,
+                self.handle.clone(),
+                self.emit.clone(),
+                Arc::clone(&self.env.core),
+            ));
             let ticker = tokio::spawn(level_ticker(
                 self.handle.clone(),
                 Arc::clone(&self.bus),
