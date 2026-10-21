@@ -12,8 +12,17 @@ use bench::e2e::{E2eMeasurement, build_result, default_work_dir};
 use bench::e2e_voice::{EngineInfo, TurnMeasurement, VoiceMeasurement};
 use bench::machine::MachineInfo;
 use bench::profile::Profile;
-use bench::result::{Metric, RunState};
+use bench::result::{BenchResult, Metric, RunState};
 use bench::stats::Distribution;
+
+/// The keys a metric carries in the written file.
+fn keys_of(result: &BenchResult, name: &str) -> Vec<String> {
+    let value = serde_json::to_value(&result.metrics[name]).expect("a metric");
+    let object = value.as_object().expect("a metric is an object");
+    let mut keys: Vec<String> = object.keys().cloned().collect();
+    keys.sort();
+    keys
+}
 
 /// A machine the guard does not mind.
 fn machine() -> MachineInfo {
@@ -154,7 +163,56 @@ fn the_result_file_carries_the_pinned_metric_keys() {
     assert_eq!(number("server_turn_failures"), 0.0);
 
     // The five distributions are the names the app records into
-    // `perf_samples`, and they always carry the percentiles the report reads.
+    // `perf_samples`. Two turns are too few for a tail percentile, so the
+    // repository's own rule gives them the small shape: the count, the
+    // minimum, the median and the maximum, and no percentile.
+    for name in [
+        "endpoint_ms",
+        "stt_ms",
+        "llm_first_sentence_ms",
+        "tts_first_ms",
+        "e2e_ms",
+    ] {
+        match result.metrics.get(name) {
+            Some(Metric::Distribution(Distribution::Small {
+                count,
+                min,
+                median,
+                max,
+            })) => {
+                assert_eq!(*count, 1);
+                assert!(min.is_finite() && median.is_finite() && max.is_finite());
+            }
+            other => panic!("{name} is not a small distribution: {other:?}"),
+        }
+        assert_eq!(keys_of(&result, name), ["count", "max", "median", "min"]);
+    }
+    // The end-to-end figure counts the complete turns only: the turn that went
+    // through no part is not in it.
+    match result.metrics.get("e2e_ms") {
+        Some(Metric::Distribution(distribution)) => assert_eq!(distribution.count(), 1),
+        other => panic!("e2e_ms is not a distribution: {other:?}"),
+    }
+    assert!(result.validate().is_ok());
+}
+
+#[test]
+fn a_run_with_a_hundred_samples_carries_its_percentiles() {
+    // The rule the other way round: at or above a hundred samples the
+    // percentiles are measured, not withheld.
+    let mut measurement = measurement();
+    measurement.voice.turns = (1_u64..=100).map(complete_turn).collect();
+    measurement.voice.complete_turns = 100;
+    measurement.voice.turn_failures = 0;
+    let result = build_result(
+        &measurement,
+        machine(),
+        "2026-10-21T09-15-00Z",
+        Profile::Dev,
+        "e2e-tone@1",
+    )
+    .expect("a valid result");
+
     for name in [
         "endpoint_ms",
         "stt_ms",
@@ -164,19 +222,21 @@ fn the_result_file_carries_the_pinned_metric_keys() {
     ] {
         match result.metrics.get(name) {
             Some(Metric::Distribution(Distribution::Percentiles {
-                count, p50, p95, ..
+                count,
+                p50,
+                p95,
+                p99,
+                ..
             })) => {
-                assert!(*count > 0, "{name} has no sample");
-                assert!(p50.is_finite() && p95.is_finite(), "{name} is not finite");
+                assert_eq!(*count, 100);
+                assert!(p50.is_finite() && p95.is_finite() && p99.is_finite());
             }
             other => panic!("{name} is not a distribution with percentiles: {other:?}"),
         }
-    }
-    // The end-to-end figure counts the complete turns only: the turn that went
-    // through no part is not in it.
-    match result.metrics.get("e2e_ms") {
-        Some(Metric::Distribution(distribution)) => assert_eq!(distribution.count(), 1),
-        other => panic!("e2e_ms is not a distribution: {other:?}"),
+        assert_eq!(
+            keys_of(&result, name),
+            ["count", "max", "min", "p50", "p95", "p99"]
+        );
     }
     assert!(result.validate().is_ok());
 }
