@@ -9,7 +9,7 @@
 
 use std::path::PathBuf;
 
-use bench::e2e_voice::{VoiceOptions, child_env, parse_result, voice_argv};
+use bench::e2e_voice::{VoiceOptions, check_exit, child_env, parse_result, voice_argv};
 use bench::stub_provider::{STUB_KEY, STUB_MODEL, stub_env};
 
 /// The result file of a run, as `tools/tutor-cli/src/results.rs` writes it.
@@ -222,4 +222,29 @@ fn a_result_file_without_a_summary_is_refused() {
     assert!(error.to_string().contains("summary"), "{error}");
     let broken = parse_result("{\"kind\":\"turn\"}").expect_err("a broken line is refused");
     assert!(broken.to_string().contains("line 1"), "{broken}");
+}
+
+#[test]
+fn a_result_file_without_a_turn_line_is_refused() {
+    // The summary line is written even for a run that recorded no turn, so the
+    // file is well formed and still says that nothing was measured.
+    let run_line = RESULT.lines().next().expect("a run line");
+    let summary_line = RESULT.lines().last().expect("a summary line");
+    let file = format!("{run_line}\n{summary_line}\n");
+    let error = parse_result(&file).expect_err("a run without a turn is refused");
+    assert!(error.to_string().contains("no turn"), "{error}");
+}
+
+#[test]
+fn a_child_that_failed_makes_the_phase_fail() {
+    // A child that ended cleanly is not a failure.
+    assert!(check_exit(0, "").is_ok());
+    // A child that failed is, whatever it left behind.
+    let error = check_exit(3, "provider unavailable").expect_err("a failed child is a failure");
+    assert!(error.to_string().contains("3"), "{error}");
+    assert!(error.to_string().contains("voice phase"), "{error}");
+    assert!(
+        error.to_string().contains("provider unavailable"),
+        "{error}"
+    );
 }

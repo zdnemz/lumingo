@@ -11,6 +11,9 @@
 //! variables, and it works in the run's own folder, so the owner's `.env` and
 //! `providers.toml` are never opened and the owner's per-user data folder is
 //! never touched.
+//!
+//! A phase that measured no turn, or whose child failed, is an error: there
+//! is no measurement to report.
 
 use std::ffi::OsString;
 use std::path::PathBuf;
@@ -137,6 +140,8 @@ pub enum VoiceError {
     Stub(#[from] HttpError),
     #[error("the result file of the voice phase is not in the expected shape: {0}")]
     Shape(String),
+    #[error("the voice phase failed: the voice loop ended with exit code {code}: {errors}")]
+    Child { code: i32, errors: String },
     #[error("the voice phase wrote no result file (exit code {code}): {errors}")]
     NoResult { code: i32, errors: String },
     #[error("the voice phase did not finish in {seconds} seconds: {errors}")]
@@ -206,7 +211,9 @@ pub fn child_env(inherited: &[(String, String)], stub: &[(String, String)]) -> C
 ///
 /// The file holds one run line, one line per turn and one summary line, in
 /// that order (`tools/tutor-cli/src/results.rs` writes it). A file that is
-/// not in that shape is refused rather than read half way.
+/// not in that shape is refused rather than read half way, and so is a file
+/// without a turn line: a run that measured no turn is a failure, not a
+/// measurement of zero.
 pub fn parse_result(text: &str) -> Result<VoiceMeasurement, VoiceError> {
     let mut measurement = VoiceMeasurement::default();
     let mut has_run = false;
@@ -249,6 +256,13 @@ pub fn parse_result(text: &str) -> Result<VoiceMeasurement, VoiceError> {
             "the result file has no summary line".to_owned(),
         ));
     }
+    // The summary line is written even for a run that recorded no turn, so a
+    // file without a turn line says that the run measured nothing.
+    if measurement.turns.is_empty() {
+        return Err(VoiceError::Shape(
+            "the result file has no turn line: the run measured no turn".to_owned(),
+        ));
+    }
     // The complete turns are the ones with all five parts; the run says the
     // same in its summary.
     measurement.complete_turns = measurement
@@ -262,6 +276,21 @@ pub fn parse_result(text: &str) -> Result<VoiceMeasurement, VoiceError> {
         .filter(|turn| turn.outcome != REPLIED)
         .count();
     Ok(measurement)
+}
+
+/// The end of the child: a child that failed makes the phase fail, even when
+/// it left a result file behind.
+///
+/// `tutor-cli` ends with `0` only when the run finished; every other code
+/// says that it did not.
+pub fn check_exit(code: i32, errors: &str) -> Result<(), VoiceError> {
+    if code == 0 {
+        return Ok(());
+    }
+    Err(VoiceError::Child {
+        code,
+        errors: errors.to_owned(),
+    })
 }
 
 /// Runs the voice phase: the child, the wait, the result file, the numbers.
@@ -319,9 +348,9 @@ pub fn run(options: &VoiceOptions) -> Result<VoiceMeasurement, VoiceError> {
         }
     };
     let code = status.code().unwrap_or(-1);
-    if code != 0 {
-        println!("e2e: the voice phase ended with code {code}");
-    }
+    // A child that failed is a failure of the phase, whether it left a result
+    // file behind or not.
+    check_exit(code, &errors)?;
 
     let text = std::fs::read_to_string(&options.out).map_err(|_| VoiceError::NoResult {
         code,
