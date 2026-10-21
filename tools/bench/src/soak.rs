@@ -698,7 +698,14 @@ fn start_server(
     repo: &Path,
     env: &[(String, String)],
 ) -> Result<ServerProcess, SoakError> {
-    let mut command = Command::new(&options.server_bin);
+    // The child works in its own folder, so a relative path to the server
+    // would be looked up there. It is made absolute first.
+    let binary = if options.server_bin.is_absolute() {
+        options.server_bin.clone()
+    } else {
+        repo.join(&options.server_bin)
+    };
+    let mut command = Command::new(&binary);
     command
         .arg("--port")
         .arg(free_port()?.to_string())
@@ -725,7 +732,7 @@ fn start_server(
     }
 
     let mut child = command.spawn().map_err(|source| SoakError::Io {
-        path: options.server_bin.clone(),
+        path: binary,
         source,
     })?;
 
@@ -771,26 +778,22 @@ fn start_server(
 }
 
 /// Takes the session cookie the way the web UI takes it: from the page.
+///
+/// The page answers 503 when the web UI was not built, and it still carries
+/// the cookie: no web build is needed to run the soak. The answer is the
+/// whole `name=value` pair, the way a browser sends it back.
 fn session_cookie(port: u16) -> Result<String, SoakError> {
     let response = call(port, "GET", "/", None, None)?;
-    if !(200..300).contains(&response.status) {
-        return Err(SoakError::Api {
-            what: "GET /".to_owned(),
-            status: response.status,
-            body: response.text().chars().take(500).collect(),
-        });
-    }
     let header = response
         .header("set-cookie")
         .ok_or_else(|| SoakError::Server("the page carries no session cookie".to_owned()))?;
     let pair = header.split(';').next().unwrap_or(header).trim();
-    let value = pair
-        .split_once('=')
-        .map(|(_, value)| value)
-        .ok_or_else(|| {
-            SoakError::Server("the session cookie is not a name and a value".to_owned())
-        })?;
-    Ok(value.to_owned())
+    if !pair.starts_with("tutor_session=") {
+        return Err(SoakError::Server(format!(
+            "the session cookie is not the one the server expects: {pair}"
+        )));
+    }
+    Ok(pair.to_owned())
 }
 
 /// Starts the text-chat session the soak drives.
