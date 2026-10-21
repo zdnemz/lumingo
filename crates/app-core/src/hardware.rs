@@ -145,8 +145,9 @@ mod tests {
 
     /// The harness's floor rule, as `tools/bench/src/profile.rs` states it. The
     /// app cannot import it — the bench crate does not depend on `app-core` —
-    /// so the numbers are pinned here and the integration gate compares the
-    /// two sources of truth by name.
+    /// so the numbers are pinned here and the repository's gate
+    /// (`scripts/check-bench-contract.mjs`) compares the two sources of truth
+    /// by name.
     const HARNESS_FLOOR_MAX_RAM_MB: u64 = 8704;
     const HARNESS_FLOOR_MAX_LOGICAL_PROCESSORS: u32 = 4;
 
