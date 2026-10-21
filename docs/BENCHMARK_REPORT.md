@@ -1,8 +1,10 @@
 # Benchmark report
 
-Two runs have been made. Every number in this report was read out of the
-result file named in the section it belongs to, and nothing here is an
-estimate, a target or a projection.
+Two runs have been made. Every measured number in this report was read out of
+the result file named in the section it belongs to, and no measured number is
+an estimate or a projection. The thresholds quoted in the prose and in the
+closing table's "What it says" column are the PRD's own targets, not
+measurements.
 
 | suite | section | result file it rests on |
 |---|---|---|
@@ -285,7 +287,8 @@ it would run and runs nothing. Each run writes its own result file,
   provider was a local stub, so NFR-P1 is not measured;
 - **the 8 GB floor** — the profile tag is `dev` and no FLOOR run exists;
 - **a 30-minute capture session** — the run made 100 scripted turns through a
-  fake audio backend, and it counted no playback underrun;
+  fake audio backend, and it has no playback-underrun counter, so it did not
+  measure underruns;
 - **the browser tab** — no browser took part in either phase;
 - **a real provider** — no key was spent, so nothing here says how a provider
   behaves under a real session.
@@ -309,7 +312,7 @@ definition of done for v1, in the order the PRD lists them.
 | NFR-P2 | The claim rule: the README may say "3 seconds on 8 GB machines" only if the simulated FLOOR p95 is at or under 2500 ms, or a real 8 GB device measures at or under 3000 ms. | Not measured. No FLOOR run exists and no real 8 GB device was measured, so the rule has no number to weigh. | open |
 | NFR-P3 | STT finalisation after end of speech: p95 at or under 700 ms on DEV and 1200 ms on FLOOR. | Not measured. The run's `stt_ms` p95 is 0.387 ms, but the recogniser was the `fake-stt` engine, so that is the fake's own turnaround, not a speech engine's finalisation time. | open |
 | NFR-P4 | First TTS audio for a first sentence of up to 15 words: p95 at or under 300 ms on DEV and 500 ms on FLOOR. | Not measured. The run's `tts_first_ms` p95 is 0.141 ms, but the synthesiser was the `fake-tts` engine, so that is the fake's own turnaround, not a speech engine's first audio. | open |
-| NFR-P5 | Audio: zero dropped capture frames and zero playback underruns in a 30-minute session. | Not measured. The run counted 0 dropped frames and 0 dropped utterances over its 100 scripted turns, but it fed a generated tone through a fake audio backend, so it is not the 30-minute capture session the target names, and it counted no playback underrun. | open |
+| NFR-P5 | Audio: zero dropped capture frames and zero playback underruns in a 30-minute session. | Not measured. The run counted 0 dropped frames and 0 dropped utterances over its 100 scripted turns, but it fed a generated tone through a fake audio backend, so it is not the 30-minute capture session the target names. It has no playback-underrun counter at all, so it did not measure underruns either. | open |
 | NFR-P6 | Memory on FLOOR during voice conversation: peak working set of the server process at or under 1.2 GB, and the UI tab at or under 300 MB. | Not measured. The soak's peak server working set was 169.734375 MB, but that run was a text-only session on the `dev` profile, not voice conversation on FLOOR, and it read no UI tab. | open |
 | NFR-P7 | Disk: release zip at or under 100 MB, default model set at or under 1 GB. | Not measured. Neither run built a release zip or a model set, and neither run measured the disk. | open |
 | NFR-P8 | Start of the program to "ready to talk": at or under 15 s on FLOOR with models already downloaded. | Not measured. Neither run timed the program's start to "ready to talk", and neither run had models on disk. | open |
