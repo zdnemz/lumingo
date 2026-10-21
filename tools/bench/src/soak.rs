@@ -271,7 +271,7 @@ pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
     println!("soak: work directory {}", work_dir.display());
     println!("soak: stub provider on {}", stub.base_url());
 
-    let mut server = start_server(options, &run_dir, &data_dir, &repo, &env)?;
+    let mut server = start_server(&options.server_bin, &run_dir, &data_dir, &repo, &env)?;
     let port = server.port()?;
     println!("soak: the server is running on port {port}");
 
@@ -387,8 +387,8 @@ pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
 
 /// The session as the server shows it.
 #[derive(Debug, Deserialize)]
-struct SessionView {
-    id: i64,
+pub(crate) struct SessionView {
+    pub(crate) id: i64,
     #[serde(default)]
     #[allow(dead_code)]
     life: String,
@@ -405,8 +405,8 @@ struct SessionView {
 
 /// The answer of a turn the server accepted.
 #[derive(Debug, Deserialize)]
-struct TurnAccepted {
-    turn: u64,
+pub(crate) struct TurnAccepted {
+    pub(crate) turn: u64,
 }
 
 /// The state of the program at one moment.
@@ -430,17 +430,17 @@ struct ActiveSession {
 
 /// How a turn ended.
 #[derive(Debug)]
-struct TurnOutcome {
+pub(crate) struct TurnOutcome {
     /// Whether the turn ran to the end.
-    completed: bool,
+    pub(crate) completed: bool,
     /// Why it did not, when it did not.
-    reason: Option<String>,
+    pub(crate) reason: Option<String>,
     /// How many turns had finished when this one ended.
-    turns_completed: u32,
+    pub(crate) turns_completed: u32,
 }
 
 /// The server the soak drives.
-struct ServerProcess {
+pub(crate) struct ServerProcess {
     child: Child,
     lines: mpsc::Receiver<String>,
     stderr: Arc<Mutex<Vec<String>>>,
@@ -450,7 +450,7 @@ struct ServerProcess {
 impl ServerProcess {
     /// The port the server really bound. The server walks to the next free
     /// port when the one it was given is taken, so its own line is the truth.
-    fn port(&mut self) -> Result<u16, SoakError> {
+    pub(crate) fn port(&mut self) -> Result<u16, SoakError> {
         if let Some(port) = self.port {
             return Ok(port);
         }
@@ -481,18 +481,18 @@ impl ServerProcess {
     }
 
     /// The pid of the server process: the one whose working set is measured.
-    fn pid(&self) -> u32 {
+    pub(crate) fn pid(&self) -> u32 {
         self.child.id()
     }
 
     /// The last lines the server wrote to its error stream.
-    fn last_errors(&self) -> String {
+    pub(crate) fn last_errors(&self) -> String {
         let lines = self.stderr.lock().unwrap_or_else(PoisonError::into_inner);
         lines.join(" | ")
     }
 
     /// Stops the server. It is stopped however the run ends.
-    fn stop(&mut self) {
+    pub(crate) fn stop(&mut self) {
         let _ = self.child.kill();
         let _ = self.child.wait();
     }
@@ -611,7 +611,7 @@ fn metric_number(result: &BenchResult, name: &str) -> Option<f64> {
 }
 
 /// The scripted turns, one per line, without the empty ones.
-fn read_turns(path: &Path) -> Result<Vec<String>, SoakError> {
+pub(crate) fn read_turns(path: &Path) -> Result<Vec<String>, SoakError> {
     let text = std::fs::read_to_string(path).map_err(|source| SoakError::Io {
         path: path.to_owned(),
         source,
@@ -642,7 +642,7 @@ fn read_turns(path: &Path) -> Result<Vec<String>, SoakError> {
 /// Writes the soak's own `.env`: the four provider settings of the stub.
 ///
 /// The owner's `.env` is never read, printed or copied.
-fn write_env(path: &Path, env: &[(String, String)]) -> Result<(), SoakError> {
+pub(crate) fn write_env(path: &Path, env: &[(String, String)]) -> Result<(), SoakError> {
     let mut text = String::new();
     for (name, value) in env {
         text.push_str(name);
@@ -657,7 +657,7 @@ fn write_env(path: &Path, env: &[(String, String)]) -> Result<(), SoakError> {
 }
 
 /// The version the server prints, or `unknown` when it prints none.
-fn server_version(bin: &Path) -> String {
+pub(crate) fn server_version(bin: &Path) -> String {
     let Ok(output) = Command::new(bin).arg("--version").output() else {
         return "unknown".to_owned();
     };
@@ -671,7 +671,7 @@ fn server_version(bin: &Path) -> String {
 
 /// A port that is free right now: the server may walk to the next one, so
 /// this is only the first try.
-fn free_port() -> Result<u16, SoakError> {
+pub(crate) fn free_port() -> Result<u16, SoakError> {
     let listener = TcpListener::bind(("127.0.0.1", 0))?;
     let port = listener.local_addr()?.port();
     drop(listener);
@@ -679,7 +679,7 @@ fn free_port() -> Result<u16, SoakError> {
 }
 
 /// The port the server says it bound.
-fn port_in_line(line: &str) -> Option<u16> {
+pub(crate) fn port_in_line(line: &str) -> Option<u16> {
     let address = line.trim().strip_prefix(ADDRESS_LINE)?;
     address
         .trim()
@@ -691,8 +691,11 @@ fn port_in_line(line: &str) -> Option<u16> {
 }
 
 /// Starts the server the soak drives.
-fn start_server(
-    options: &SoakOptions,
+///
+/// The binary is named, not the options of the soak, so another suite can
+/// drive a server of its own with the same helper.
+pub(crate) fn start_server(
+    server_bin: &Path,
     run_dir: &Path,
     data_dir: &Path,
     repo: &Path,
@@ -700,10 +703,10 @@ fn start_server(
 ) -> Result<ServerProcess, SoakError> {
     // The child works in its own folder, so a relative path to the server
     // would be looked up there. It is made absolute first.
-    let binary = if options.server_bin.is_absolute() {
-        options.server_bin.clone()
+    let binary = if server_bin.is_absolute() {
+        server_bin.to_owned()
     } else {
-        repo.join(&options.server_bin)
+        repo.join(server_bin)
     };
     let mut command = Command::new(&binary);
     command
@@ -782,7 +785,7 @@ fn start_server(
 /// The page answers 503 when the web UI was not built, and it still carries
 /// the cookie: no web build is needed to run the soak. The answer is the
 /// whole `name=value` pair, the way a browser sends it back.
-fn session_cookie(port: u16) -> Result<String, SoakError> {
+pub(crate) fn session_cookie(port: u16) -> Result<String, SoakError> {
     let response = call(port, "GET", "/", None, None)?;
     let header = response
         .header("set-cookie")
@@ -797,7 +800,7 @@ fn session_cookie(port: u16) -> Result<String, SoakError> {
 }
 
 /// Starts the text-chat session the soak drives.
-fn start_session(port: u16, cookie: &str) -> Result<SessionView, SoakError> {
+pub(crate) fn start_session(port: u16, cookie: &str) -> Result<SessionView, SoakError> {
     // The server cuts a topic it finds too long, and the run would ask about
     // something else than it says it does.
     if SOAK_TOPIC.chars().count() > MAX_TOPIC_CHARS {
@@ -818,7 +821,7 @@ fn start_session(port: u16, cookie: &str) -> Result<SessionView, SoakError> {
 }
 
 /// Brings a session that failed back to life.
-fn resume(port: u16, cookie: &str, session_id: i64) -> Result<(), SoakError> {
+pub(crate) fn resume(port: u16, cookie: &str, session_id: i64) -> Result<(), SoakError> {
     decode::<SessionView>(
         &call(
             port,
@@ -837,7 +840,7 @@ fn resume(port: u16, cookie: &str, session_id: i64) -> Result<(), SoakError> {
 /// The turn ends when the server has stored the reply: the turn number has
 /// moved on and the session is waiting again. A turn that ends without the
 /// count of finished turns moving is a turn that failed.
-fn wait_for_turn(
+pub(crate) fn wait_for_turn(
     port: u16,
     cookie: &str,
     expected: u64,
@@ -883,7 +886,7 @@ fn wait_for_turn(
 }
 
 /// One request to the server, with the headers its guard asks for.
-fn call(
+pub(crate) fn call(
     port: u16,
     method: &str,
     path: &str,
@@ -903,7 +906,7 @@ fn call(
 }
 
 /// Reads the answer of the server, or says what went wrong.
-fn decode<T: serde::de::DeserializeOwned>(
+pub(crate) fn decode<T: serde::de::DeserializeOwned>(
     response: &HttpResponse,
     what: &str,
 ) -> Result<T, SoakError> {
