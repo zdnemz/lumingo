@@ -8,11 +8,20 @@
 #
 #   sh scripts/verify.sh                      # everything, like CI
 #   LUMINGO_PRECOMMIT=quick sh scripts/verify.sh
-#       the path case check, the export-only check, the document check,
-#       the benchmark report check, the bench contract check, the format
-#       check, the license register check, lint and typecheck only. clippy,
-#       the tests, the build and the dependency license checks are skipped and
-#       CI may still fail.
+#
+# The quick mode runs exactly these commands:
+#   scripts/check-case-collisions.mjs
+#   scripts/check-export-only.mjs
+#   scripts/check-docs.mjs
+#   scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
+#   scripts/check-bench-contract.mjs
+#   cargo fmt --all -- --check
+#   scripts/check-license-register.mjs
+#   pnpm --dir apps/web lint
+#   pnpm --dir apps/web typecheck
+#
+# The full mode adds clippy, the tests, the build and the dependency license
+# checks; the quick mode skips them, so a quick commit can still fail CI.
 set -eu
 
 # Run from the repository root, whatever the caller's directory was. A clear
@@ -53,7 +62,7 @@ step() {
 }
 
 if [ "$quick" = 1 ]; then
-    printf 'pre-commit: LUMINGO_PRECOMMIT=quick — running the path case check, the export-only check, the document check, the benchmark report check, the bench contract check, the format check, the license register check, lint and typecheck.\n'
+    printf 'pre-commit: LUMINGO_PRECOMMIT=quick — running: scripts/check-case-collisions.mjs, scripts/check-export-only.mjs, scripts/check-docs.mjs, scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md, scripts/check-bench-contract.mjs, cargo fmt --all -- --check, scripts/check-license-register.mjs, pnpm --dir apps/web lint, pnpm --dir apps/web typecheck.\n'
     printf 'pre-commit: clippy, the tests, the build and the dependency license checks are skipped.\n'
 fi
 
