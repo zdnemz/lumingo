@@ -4,6 +4,11 @@
 //! number of logical processors this process may use. The floor is the minimum
 //! hardware of the product requirements (8 GB, 4 logical processors). Nothing
 //! here estimates speed; speed is measured by the benchmark harness.
+//!
+//! Two floors live here and they are not the same: the product minimum above
+//! says whether the machine is good enough to run the tutor, and the floor
+//! profile's caps say whether the machine is capped to the hardware the floor
+//! measurements were taken on.
 
 use crate::api::HardwareProfile;
 
@@ -13,6 +18,22 @@ pub const MINIMUM_RAM_BYTES: u64 = 8_000_000_000;
 
 /// The product floor for logical processors.
 pub const MINIMUM_LOGICAL_CORES: u32 = 4;
+
+/// The largest memory a machine may report and still count as the floor profile:
+/// 8704 MiB, which leaves room for what the operating system reserves.
+///
+/// This is the benchmark harness's rule (`tools/bench/src/profile.rs`), not the
+/// product's minimum above: the two answer different questions. The product
+/// minimum asks "is this machine good enough to run the tutor"; the floor rule
+/// asks "is this machine capped to the hardware the floor profile was
+/// measured on". The harness tags its results with it, so the app has to carry
+/// the same numbers or a row recorded here could be tagged differently from
+/// the run it came from.
+pub const FLOOR_MAX_RAM_BYTES: u64 = 9_126_805_504;
+
+/// The most logical processors a machine may report and still count as the
+/// floor profile. The harness's rule, as above.
+pub const FLOOR_MAX_LOGICAL_CORES: u32 = 4;
 
 /// Builds the profile from measured values. Separate from [`detect`] so the
 /// floor comparison can be tested without a machine.
@@ -46,6 +67,27 @@ pub fn detect() -> HardwareProfile {
         .ok()
         .and_then(|n| u32::try_from(n.get()).ok());
     assess(ram, cores)
+}
+
+/// The profile tag a measurement on this machine carries: `floor` or `dev`.
+///
+/// The tag follows the benchmark harness's floor rule: `floor` only when the
+/// machine reports at most [`FLOOR_MAX_RAM_BYTES`] of memory **and** at most
+/// [`FLOOR_MAX_LOGICAL_CORES`] logical processors; otherwise `dev`. A value the
+/// operating system did not report is not "at most" anything, so an unmeasured
+/// machine is tagged `dev` — the harness refuses a `floor` tag it cannot verify.
+pub fn profile_tag(profile: &HardwareProfile) -> &'static str {
+    let within_memory = profile
+        .ram_total_bytes
+        .is_some_and(|ram| ram <= FLOOR_MAX_RAM_BYTES);
+    let within_cores = profile
+        .logical_cores
+        .is_some_and(|cores| cores <= FLOOR_MAX_LOGICAL_CORES);
+    if within_memory && within_cores {
+        "floor"
+    } else {
+        "dev"
+    }
 }
 
 #[cfg(test)]
@@ -99,5 +141,85 @@ mod tests {
         assert!(profile.logical_cores.is_some_and(|n| n >= 1));
         assert!(profile.ram_total_bytes.is_some_and(|bytes| bytes > 0));
         assert_eq!(profile.minimum_ram_bytes, MINIMUM_RAM_BYTES);
+    }
+
+    /// The harness's floor rule, as `tools/bench/src/profile.rs` states it. The
+    /// app cannot import it — the bench crate does not depend on `app-core` —
+    /// so the numbers are pinned here and the integration gate compares the
+    /// two sources of truth by name.
+    const HARNESS_FLOOR_MAX_RAM_MB: u64 = 8704;
+    const HARNESS_FLOOR_MAX_LOGICAL_PROCESSORS: u32 = 4;
+
+    fn tag_of(ram_bytes: Option<u64>, logical_cores: Option<u32>) -> &'static str {
+        profile_tag(&assess(ram_bytes, logical_cores))
+    }
+
+    #[test]
+    fn the_floor_constants_are_the_harness_numbers() {
+        assert_eq!(FLOOR_MAX_RAM_BYTES, 9_126_805_504);
+        assert_eq!(FLOOR_MAX_RAM_BYTES, HARNESS_FLOOR_MAX_RAM_MB * 1024 * 1024);
+        assert_eq!(
+            FLOOR_MAX_LOGICAL_CORES,
+            HARNESS_FLOOR_MAX_LOGICAL_PROCESSORS
+        );
+        assert_eq!(FLOOR_MAX_LOGICAL_CORES, 4);
+    }
+
+    #[test]
+    fn the_floor_profile_is_not_the_product_minimum() {
+        // The two rules answer different questions, so they can disagree: a
+        // machine with 9 GiB of memory is good enough for the product but is
+        // not capped to the floor profile.
+        let nine_gibibytes = 9 * 1024 * 1024 * 1024;
+        let product_ok = assess(Some(nine_gibibytes), Some(FLOOR_MAX_LOGICAL_CORES));
+        assert_eq!(product_ok.meets_minimum, Some(true));
+        assert_eq!(profile_tag(&product_ok), "dev");
+        // The memory numbers are not the same number written twice.
+        assert_ne!(FLOOR_MAX_RAM_BYTES, MINIMUM_RAM_BYTES);
+        // The core counts happen to agree, but they come from different rules
+        // and neither constant is the other.
+        assert_eq!(MINIMUM_LOGICAL_CORES, FLOOR_MAX_LOGICAL_CORES);
+    }
+
+    #[test]
+    fn a_machine_at_the_floor_is_floor() {
+        assert_eq!(
+            tag_of(Some(FLOOR_MAX_RAM_BYTES), Some(FLOOR_MAX_LOGICAL_CORES)),
+            "floor"
+        );
+        // One MiB more memory, one more processor: either one is above the cap.
+        assert_eq!(
+            tag_of(
+                Some(FLOOR_MAX_RAM_BYTES + 1024 * 1024),
+                Some(FLOOR_MAX_LOGICAL_CORES)
+            ),
+            "dev"
+        );
+        assert_eq!(
+            tag_of(Some(FLOOR_MAX_RAM_BYTES), Some(FLOOR_MAX_LOGICAL_CORES + 1)),
+            "dev"
+        );
+    }
+
+    #[test]
+    fn a_machine_above_the_floor_is_dev() {
+        // 8705 MiB is one MiB over the cap.
+        let one_mib = 1024 * 1024;
+        assert_eq!(
+            tag_of(Some(8705 * one_mib), Some(FLOOR_MAX_LOGICAL_CORES)),
+            "dev"
+        );
+        assert_eq!(
+            tag_of(Some(FLOOR_MAX_RAM_BYTES + 1), Some(FLOOR_MAX_LOGICAL_CORES)),
+            "dev"
+        );
+        assert_eq!(tag_of(Some(24_000_000_000), Some(12)), "dev");
+    }
+
+    #[test]
+    fn an_unmeasured_machine_is_dev() {
+        assert_eq!(tag_of(None, Some(FLOOR_MAX_LOGICAL_CORES)), "dev");
+        assert_eq!(tag_of(Some(FLOOR_MAX_RAM_BYTES), None), "dev");
+        assert_eq!(tag_of(None, None), "dev");
     }
 }
