@@ -26,7 +26,7 @@ use crate::profile::{GuardError, Profile, check_profile};
 use crate::result::run_id as result_run_id;
 use crate::result::{BenchResult, EngineRecord, Metric, ResultError, RunState};
 use crate::soak::{self, SoakError};
-use crate::stats::summarize;
+use crate::stats::{Distribution, percentile_sorted};
 use crate::stub_provider::{StubProvider, stub_env};
 
 /// The suite the result file names.
@@ -387,9 +387,12 @@ fn drive_server(options: &E2eOptions, work_dir: &Path) -> Result<ServerPhase, E2
 /// over always holds at least one turn.
 fn drive_voice(options: &E2eOptions, work_dir: &Path) -> Result<VoiceMeasurement, E2eError> {
     let data_dir = work_dir.join("voice");
+    let repo = repository_root();
     let voice = VoiceOptions {
-        voice_bin: options.voice_bin.clone(),
-        script: options.script.clone(),
+        // The child works in the run's own folder, so a relative path would be
+        // looked up there instead of in the repository.
+        voice_bin: absolute(&options.voice_bin, &repo),
+        script: absolute(&options.script, &repo),
         turns: options.turns,
         data_dir: data_dir.clone(),
         out: data_dir.join("result.jsonl"),
@@ -399,6 +402,15 @@ fn drive_voice(options: &E2eOptions, work_dir: &Path) -> Result<VoiceMeasurement
         println!("e2e: the voice phase says: {warning}");
     }
     Ok(measurement)
+}
+
+/// A path of the run, made absolute against the repository.
+fn absolute(path: &Path, repo: &Path) -> PathBuf {
+    if path.is_absolute() {
+        path.to_owned()
+    } else {
+        repo.join(path)
+    }
 }
 
 /// The root of the repository the harness was built in.
@@ -438,10 +450,28 @@ fn parts(turns: &[TurnMeasurement], part: fn(&TurnMeasurement) -> Option<f64>) -
 
 /// The summary of one series of timings.
 ///
+/// The percentiles are always there, because the report reads `p50` and `p95`
+/// and the plan's gate looks for them. The count beside them says how many
+/// samples they rest on, so a reader of a short run sees that three samples
+/// are three samples.
+///
 /// A series with no value is a failure: a result file may not carry an empty
 /// distribution, and a run that measured nothing is not a measurement of zero.
 fn distribution(name: &str, values: Vec<f64>) -> Result<Metric, ResultError> {
-    summarize(&values)
-        .map(Metric::Distribution)
-        .ok_or_else(|| ResultError::Invalid(format!("the run measured no {name}")))
+    if values.is_empty() || values.iter().any(|value| !value.is_finite()) {
+        return Err(ResultError::Invalid(format!("the run measured no {name}")));
+    }
+    let mut sorted = values;
+    sorted.sort_by(f64::total_cmp);
+    let count = sorted.len();
+    let min = sorted.first().copied().unwrap_or_default();
+    let max = sorted.last().copied().unwrap_or_default();
+    Ok(Metric::Distribution(Distribution::Percentiles {
+        count,
+        min,
+        p50: percentile_sorted(&sorted, 50.0).unwrap_or(min),
+        p95: percentile_sorted(&sorted, 95.0).unwrap_or(max),
+        p99: percentile_sorted(&sorted, 99.0).unwrap_or(max),
+        max,
+    }))
 }
