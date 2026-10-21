@@ -1,6 +1,7 @@
 use std::path::PathBuf;
 
 use anyhow::{Context, Result, bail};
+use bench::e2e::{self, E2eOptions};
 use bench::machine::MachineInfo;
 use bench::profile::{Profile, check_profile};
 use bench::result::BenchResult;
@@ -70,6 +71,36 @@ enum Command {
         /// default is `<var-tmp>/lumingo-soak/<run_id>`.
         #[arg(long)]
         work_dir: Option<PathBuf>,
+    },
+    /// Drive the real server and the voice loop, and measure both.
+    #[command(name = "e2e")]
+    E2e {
+        /// The tag the result carries.
+        #[arg(long, value_enum, default_value = "dev")]
+        profile: ProfileArg,
+        /// Where the result file is written.
+        #[arg(long, default_value = "benchmarks/results")]
+        out: PathBuf,
+        /// The server the first phase drives.
+        #[arg(long, default_value = "target/release/tutor-server")]
+        server_bin: PathBuf,
+        /// The `tutor-cli` the second phase runs, built with `--features
+        /// test-support`.
+        #[arg(long, default_value = "target/release/tutor-cli")]
+        voice_bin: PathBuf,
+        /// The script of the voice phase.
+        #[arg(long, default_value = "benchmarks/fixtures/e2e/script.txt")]
+        script: PathBuf,
+        /// How many turns each phase makes.
+        #[arg(long, default_value_t = 100)]
+        turns: u32,
+        /// Where the run keeps its own folders. The default is
+        /// `<var-tmp>/lumingo-e2e/<run_id>`.
+        #[arg(long)]
+        work_dir: Option<PathBuf>,
+        /// The fixture set the result names.
+        #[arg(long, default_value = "e2e-tone@1")]
+        fixture_set: String,
     },
 }
 
@@ -147,6 +178,30 @@ fn main() -> Result<()> {
                 work_dir,
             };
             let outcome = soak::run(&options)?;
+            println!("wrote {}", outcome.result_path.display());
+            Ok(())
+        }
+        Command::E2e {
+            profile,
+            out,
+            server_bin,
+            voice_bin,
+            script,
+            turns,
+            work_dir,
+            fixture_set,
+        } => {
+            let options = E2eOptions {
+                profile: profile.into(),
+                out,
+                server_bin,
+                voice_bin,
+                script,
+                turns,
+                work_dir,
+                fixture_set,
+            };
+            let outcome = e2e::run(&options)?;
             println!("wrote {}", outcome.result_path.display());
             Ok(())
         }

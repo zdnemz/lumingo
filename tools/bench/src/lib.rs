@@ -3,6 +3,7 @@
 //! real engines are added as the engines exist.
 #![forbid(unsafe_code)]
 
+pub mod e2e;
 pub mod e2e_voice;
 pub mod http_client;
 pub mod machine;
