@@ -3,6 +3,7 @@
 //! real engines are added as the engines exist.
 #![forbid(unsafe_code)]
 
+pub mod http_client;
 pub mod machine;
 pub mod memory;
 pub mod profile;
