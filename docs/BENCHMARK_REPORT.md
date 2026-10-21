@@ -128,11 +128,11 @@ sh scripts/soak-run.sh [--minutes N] [--profile TAG] [--dry-run]
 `--minutes N` shortens the run; `--dry-run` prints the commands and runs
 nothing. `--profile TAG` says which profile the result is tagged with: `dev` by
 default, and `floor` for a run on a machine that is really capped to the floor
-profile — the harness refuses a `floor` tag on any other machine, so the tag
-is the caller's choice and the harness's decision. The work directory defaults
-to `/var/tmp/lumingo-soak/<run_id>` (the OS temporary directory on Windows),
-and it holds the server's `.env`, its data folder and `soak.log`. Each run
-writes its own result file: a `dev` run writes
+profile. The harness refuses a `floor` tag on any other machine, so the caller
+chooses the tag and the harness decides whether it is allowed. The work
+directory defaults to `/var/tmp/lumingo-soak/<run_id>` (the OS temporary
+directory on Windows), and it holds the server's `.env`, its data folder and
+`soak.log`. Each run writes its own result file: a `dev` run writes
 `benchmarks/results/soak-dev-warm-<run_id>.json` and a `floor` run writes
 `benchmarks/results/soak-floor-warm-<run_id>.json`, so two runs never overwrite
 each other.
@@ -285,9 +285,9 @@ The wrapper builds the release server and the release voice client, runs
 (the OS temporary directory on Windows). `--dry-run` prints the three commands
 it would run and runs nothing. `--profile TAG` says which profile the result
 is tagged with: `dev` by default, and `floor` for a run on a machine that is
-really capped to the floor profile — the harness refuses a `floor` tag on any
-other machine, so the tag is the caller's choice and the harness's decision.
-Each run writes its own result file: a `dev` run writes
+really capped to the floor profile. The harness refuses a `floor` tag on any
+other machine, so the caller chooses the tag and the harness decides whether
+it is allowed. Each run writes its own result file: a `dev` run writes
 `benchmarks/results/e2e-dev-warm-<run_id>.json` and a `floor` run writes
 `benchmarks/results/e2e-floor-warm-<run_id>.json`.
 
