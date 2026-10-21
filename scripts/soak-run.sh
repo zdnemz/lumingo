@@ -5,6 +5,7 @@
 #
 #   sh scripts/soak-run.sh                  # the acceptance run: 120 minutes
 #   sh scripts/soak-run.sh --minutes 10     # a shorter run
+#   sh scripts/soak-run.sh --profile floor  # a run on a capped machine
 #   sh scripts/soak-run.sh --dry-run        # print the commands, run nothing
 #
 # The steps, in order:
@@ -14,6 +15,11 @@
 #   3. cargo run -p bench --release -- soak --minutes N --out benchmarks/results
 #      --server-bin target/release/tutor-server ... , in the background, with
 #      the soak's own output in <work directory>/soak.log.
+#
+# --profile TAG says which profile the result is tagged with. The default is
+# dev; floor is for a machine that is really capped to the floor profile. The
+# script does not decide that: it passes the tag to the harness, and the
+# harness refuses a floor tag on a machine that is not capped.
 #
 # While the soak runs, this script prints one progress line a minute - the
 # elapsed minutes and the working set - so a restarted session can see how far
@@ -35,12 +41,14 @@
 set -eu
 
 usage() {
-    printf 'usage: sh scripts/soak-run.sh [--minutes N] [--dry-run]\n' >&2
+    printf 'usage: sh scripts/soak-run.sh [--minutes N] [--profile TAG] [--dry-run]\n' >&2
     printf '  --minutes N   the length of the soak, in minutes (default 120)\n' >&2
+    printf '  --profile TAG the profile the result is tagged with (default dev)\n' >&2
     printf '  --dry-run     print the commands that would run, one per line\n' >&2
 }
 
 minutes=120
+profile=dev
 dry_run=0
 
 while [ "$#" -gt 0 ]; do
@@ -56,6 +64,19 @@ while [ "$#" -gt 0 ]; do
             ;;
         --minutes=*)
             minutes="${1#--minutes=}"
+            shift
+            ;;
+        --profile)
+            if [ "$#" -lt 2 ]; then
+                printf 'soak-run: --profile needs a tag.\n' >&2
+                usage
+                exit 2
+            fi
+            profile="$2"
+            shift 2
+            ;;
+        --profile=*)
+            profile="${1#--profile=}"
             shift
             ;;
         --dry-run)
@@ -84,6 +105,33 @@ if [ "$minutes" -lt 1 ]; then
     printf 'soak-run: --minutes wants at least 1 minute, not: %s\n' "$minutes" >&2
     exit 2
 fi
+
+# The tags the bench command accepts, read from the harness's own profile
+# enum, so this script cannot drift from the command it calls. The variants
+# are the tags, spelled in lower case the way clap spells them.
+profile_file="$(dirname "$0")/../tools/bench/src/profile.rs"
+profile_tags=$(awk '
+    /^pub enum Profile \{/ { inside = 1; next }
+    inside && /^\}/ { inside = 0 }
+    inside && /^[[:space:]]+[A-Za-z][A-Za-z]*,[[:space:]]*$/ {
+        name = $0
+        gsub(/[^A-Za-z]/, "", name)
+        printf "%s%s", sep, tolower(name)
+        sep = ", "
+    }
+' "$profile_file" 2>/dev/null) || profile_tags=''
+if [ -z "$profile_tags" ]; then
+    printf 'soak-run: cannot read the profile tags the bench command accepts from %s.\n' "$profile_file" >&2
+    exit 2
+fi
+case ", $profile_tags," in
+    *", $profile,"*) ;;
+    *)
+        printf 'soak-run: --profile wants one of %s, not: %s\n' "$profile_tags" "$profile" >&2
+        usage
+        exit 2
+        ;;
+esac
 
 # The repository root, so the relative paths below mean the same thing
 # wherever the script was called from.
@@ -125,7 +173,7 @@ set -- soak \
     --minutes "$minutes" \
     --out benchmarks/results \
     --server-bin target/release/tutor-server \
-    --profile dev \
+    --profile "$profile" \
     --pace-seconds 10 \
     --turns-file benchmarks/fixtures/soak/turns.txt \
     --work-dir "$work_dir"
