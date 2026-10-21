@@ -1,0 +1,41 @@
+{
+  "suite": "soak",
+  "run_id": "2026-10-21T07-07-51Z",
+  "profile": "dev",
+  "machine": {
+    "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+    "logical_processors": 16,
+    "ram_mb": 7941,
+    "os": "Linux (Ubuntu 24.04)"
+  },
+  "engine": {
+    "id": "tutor-server",
+    "version": "0.0.0",
+    "model_sha256": null,
+    "quantization": null,
+    "threads": 16
+  },
+  "state": "warm",
+  "fixture_set": "soak-turns@1",
+  "samples": 1440,
+  "metrics": {
+    "rss_at_end_mb": 169.734375,
+    "rss_at_minute_10_mb": 165.73828125,
+    "rss_at_minute_120_mb": 169.2421875,
+    "rss_at_minute_30_mb": 166.0546875,
+    "rss_baseline_mb": 165.73828125,
+    "rss_peak_mb": 169.734375,
+    "rss_samples_mb": {
+      "count": 1440,
+      "min": 161.359375,
+      "p50": 166.65234375,
+      "p95": 166.7265625,
+      "p99": 166.74609375,
+      "max": 169.734375
+    },
+    "session_minutes": 120.02650251823334,
+    "turn_failures": 0.0,
+    "turns_completed": 707.0,
+    "working_set_growth_percent": 2.411086756699427
+  }
+}
