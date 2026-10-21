@@ -9,5 +9,6 @@ pub mod memory;
 pub mod profile;
 pub mod result;
 pub mod selftest;
+pub mod soak;
 pub mod stats;
 pub mod stub_provider;
