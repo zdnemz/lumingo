@@ -130,6 +130,14 @@ jobs:
         working-directory: ${{ github.workspace }}
         run: node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
 
+      # The benchmark harness and the app share the latency metric names and
+      # the floor rule, and the app cannot import the harness's copy of
+      # either. The check reads both sides and compares them with each other,
+      # so a drift in one of them fails here.
+      - name: The benchmark harness and the app agree on their contract
+        working-directory: ${{ github.workspace }}
+        run: node scripts/check-bench-contract.mjs
+
       - name: Static export builds
         run: pnpm build
 

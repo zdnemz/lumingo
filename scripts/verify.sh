@@ -9,9 +9,10 @@
 #   sh scripts/verify.sh                      # everything, like CI
 #   LUMINGO_PRECOMMIT=quick sh scripts/verify.sh
 #       the path case check, the export-only check, the document check,
-#       the benchmark report check, the format check, the license register
-#       check, lint and typecheck only. clippy, the tests, the build and the
-#       dependency license checks are skipped and CI may still fail.
+#       the benchmark report check, the bench contract check, the format
+#       check, the license register check, lint and typecheck only. clippy,
+#       the tests, the build and the dependency license checks are skipped and
+#       CI may still fail.
 set -eu
 
 # Run from the repository root, whatever the caller's directory was. A clear
@@ -52,7 +53,7 @@ step() {
 }
 
 if [ "$quick" = 1 ]; then
-    printf 'pre-commit: LUMINGO_PRECOMMIT=quick — running the path case check, the export-only check, the document check, the benchmark report check, the format check, the license register check, lint and typecheck.\n'
+    printf 'pre-commit: LUMINGO_PRECOMMIT=quick — running the path case check, the export-only check, the document check, the benchmark report check, the bench contract check, the format check, the license register check, lint and typecheck.\n'
     printf 'pre-commit: clippy, the tests, the build and the dependency license checks are skipped.\n'
 fi
 
@@ -81,6 +82,14 @@ node scripts/check-docs.mjs
 # measured.
 step "the benchmark report covers every PRD target"
 node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
+
+# The benchmark harness and the app share the latency metric names and the
+# floor rule, and the app cannot import the harness's copy of either. This
+# runs in the quick mode too: it reads five files and takes no time, and a
+# drift in one side would tag the rows and the report differently while every
+# other check stayed green.
+step "the benchmark harness and the app agree on their contract"
+node scripts/check-bench-contract.mjs
 
 step "cargo fmt --all -- --check"
 cargo fmt --all -- --check

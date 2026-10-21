@@ -62,6 +62,7 @@ node scripts/check-case-collisions.mjs
 node scripts/check-export-only.mjs
 node scripts/check-docs.mjs
 node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
+node scripts/check-bench-contract.mjs
 cargo fmt --all -- --check
 node scripts/check-license-register.mjs
 cargo clippy --workspace --all-targets -- -D warnings
@@ -82,10 +83,11 @@ line is the check that the generated TypeScript types match what is committed,
 and the `cargo deny check licenses` line runs only when `cargo deny` is
 installed.
 
-`LUMINGO_PRECOMMIT=quick` runs eight checks only:
+`LUMINGO_PRECOMMIT=quick` runs nine checks only:
 `scripts/check-case-collisions.mjs`, `scripts/check-export-only.mjs`,
 `scripts/check-docs.mjs`,
 `scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md`,
+`scripts/check-bench-contract.mjs`,
 `cargo fmt --all -- --check`, `scripts/check-license-register.mjs`,
 `pnpm --dir apps/web lint` and `pnpm --dir apps/web typecheck`. It is an
 iteration shortcut, not a way to skip CI, and CI still runs everything.
