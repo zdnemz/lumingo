@@ -123,6 +123,13 @@ jobs:
         working-directory: ${{ github.workspace }}
         run: node scripts/check-docs.mjs
 
+      # The benchmark report holds one row per PRD target, with a verdict the
+      # plan allows and every cell filled. The check reads the table's shape;
+      # it does not read the result files the numbers came from.
+      - name: The benchmark report covers every PRD target
+        working-directory: ${{ github.workspace }}
+        run: node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
+
       - name: Static export builds
         run: pnpm build
 
