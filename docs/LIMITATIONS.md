@@ -117,6 +117,40 @@ agreement, which is the most common error of the target learners, so what it
 reports is a weak alarm rather than a verdict. The measurements and the
 sentences they were taken on are in `docs/GRAMMAR_CHECK.md`.
 
+## The soak
+
+One soak run has been made. The `soak` command starts the real
+`tutor-server`, drives a scripted text-chat session against a local stub
+provider, reads the working set of the server process every five seconds,
+and writes one result file under `benchmarks/results/`. The numbers it
+measured are in that file. What follows is what the run covered and what it
+did not, because a limit that is not written down reads as a result.
+
+- **The session was text-only.** The build carries no speech engine and no
+  microphone — the `sherpa` and `cpal-backend` features are off by default —
+  and the machine has no audio device. The voice path's share of the working
+  set is therefore unmeasured. The speaking steps cannot be run from this
+  build at all, so the soak did not come near them.
+- **The provider was a local stub on loopback, not the owner's provider.**
+  The run talked to a minimal OpenAI-compatible stub bound to `127.0.0.1`,
+  with a throwaway key that is a constant in the source. No key was spent, no
+  traffic left the machine, and no real model took part. The turn traffic is
+  not a measurement of how a provider behaves under load.
+- **The run was on a Linux development machine, so it says nothing about the
+  8 GB floor.** The result file's profile tag is `dev`, and the harness
+  refuses to tag a run `floor` unless the machine really is capped to it.
+  PRD NFR-P6's ceiling of `1.2 GB` for the peak working set on FLOOR is a
+  different number from PRD NFR-R2's growth clause, and this run is evidence
+  for neither. This run makes no claim about an 8 GB machine.
+- **The browser tab's working set was not measured.** The benchmark plan has
+  the owner read the tab's memory from the browser's task manager and note it
+  in the report. That half is the owner's, and it is still outstanding.
+- **It was one run, on one day, on one machine.** A single run shows one
+  session. It is not a survey, and it says nothing about another day, another
+  machine, another workload or another session length.
+- **The measurement is the server's resident working set.** The driver's own
+  memory is not the measurement, and neither is the browser's.
+
 ## What would close the gap
 
 Each gap below has an owner and a thing that would close it. No dates: the
@@ -132,3 +166,4 @@ order is the owner's to set.
 | No model can be downloaded | The owner | Real manifest entries: a file path, a SHA-256 of a file the owner downloaded and checked by hand, a size, and a licence read at the source |
 | The default build has no microphone and no speech engine | The owner | A device day on a real 8 GB machine with the audio features enabled, and the network capture taken during a full session |
 | The program is unsigned | The owner | A signing step in the pipeline, and the decision of whether a release should carry one at all |
+| The browser tab's working set is unmeasured | The owner | The owner reads the UI tab's memory from the browser's task manager during a session, and notes it in the report |
