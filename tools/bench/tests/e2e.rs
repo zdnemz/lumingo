@@ -13,6 +13,7 @@ use bench::e2e_voice::{EngineInfo, TurnMeasurement, VoiceMeasurement};
 use bench::machine::MachineInfo;
 use bench::profile::Profile;
 use bench::result::{Metric, RunState};
+use bench::stats::Distribution;
 
 /// A machine the guard does not mind.
 fn machine() -> MachineInfo {
@@ -153,7 +154,7 @@ fn the_result_file_carries_the_pinned_metric_keys() {
     assert_eq!(number("server_turn_failures"), 0.0);
 
     // The five distributions are the names the app records into
-    // `perf_samples`.
+    // `perf_samples`, and they always carry the percentiles the report reads.
     for name in [
         "endpoint_ms",
         "stt_ms",
@@ -161,10 +162,15 @@ fn the_result_file_carries_the_pinned_metric_keys() {
         "tts_first_ms",
         "e2e_ms",
     ] {
-        assert!(
-            matches!(result.metrics.get(name), Some(Metric::Distribution(_))),
-            "{name} is not a distribution"
-        );
+        match result.metrics.get(name) {
+            Some(Metric::Distribution(Distribution::Percentiles {
+                count, p50, p95, ..
+            })) => {
+                assert!(*count > 0, "{name} has no sample");
+                assert!(p50.is_finite() && p95.is_finite(), "{name} is not finite");
+            }
+            other => panic!("{name} is not a distribution with percentiles: {other:?}"),
+        }
     }
     // The end-to-end figure counts the complete turns only: the turn that went
     // through no part is not in it.
