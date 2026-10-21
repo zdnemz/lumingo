@@ -26,7 +26,7 @@ use crate::profile::{GuardError, Profile, check_profile};
 use crate::result::run_id as result_run_id;
 use crate::result::{BenchResult, EngineRecord, Metric, ResultError, RunState};
 use crate::soak::{self, SoakError};
-use crate::stats::{Distribution, percentile_sorted};
+use crate::stats::summarize;
 use crate::stub_provider::{StubProvider, stub_env};
 
 /// The suite the result file names.
@@ -450,28 +450,16 @@ fn parts(turns: &[TurnMeasurement], part: fn(&TurnMeasurement) -> Option<f64>) -
 
 /// The summary of one series of timings.
 ///
-/// The percentiles are always there, because the report reads `p50` and `p95`
-/// and the plan's gate looks for them. The count beside them says how many
-/// samples they rest on, so a reader of a short run sees that three samples
-/// are three samples.
+/// The repository's own rule decides the shape: at or above a hundred samples
+/// a distribution carries its percentiles, and below that it carries the count,
+/// the minimum, the median and the maximum, because a tail percentile from a
+/// handful of samples would pretend to be a measured one.
 ///
-/// A series with no value is a failure: a result file may not carry an empty
-/// distribution, and a run that measured nothing is not a measurement of zero.
+/// A series with no usable value is a failure, not a zero: a result file may
+/// not carry an empty distribution, and a run that measured nothing is not a
+/// measurement of zero.
 fn distribution(name: &str, values: Vec<f64>) -> Result<Metric, ResultError> {
-    if values.is_empty() || values.iter().any(|value| !value.is_finite()) {
-        return Err(ResultError::Invalid(format!("the run measured no {name}")));
-    }
-    let mut sorted = values;
-    sorted.sort_by(f64::total_cmp);
-    let count = sorted.len();
-    let min = sorted.first().copied().unwrap_or_default();
-    let max = sorted.last().copied().unwrap_or_default();
-    Ok(Metric::Distribution(Distribution::Percentiles {
-        count,
-        min,
-        p50: percentile_sorted(&sorted, 50.0).unwrap_or(min),
-        p95: percentile_sorted(&sorted, 95.0).unwrap_or(max),
-        p99: percentile_sorted(&sorted, 99.0).unwrap_or(max),
-        max,
-    }))
+    summarize(&values)
+        .map(Metric::Distribution)
+        .ok_or_else(|| ResultError::Invalid(format!("the run measured no {name}")))
 }
