@@ -34,6 +34,7 @@ pub mod events;
 pub mod hardware;
 mod inspector;
 mod models;
+mod perf;
 mod progress;
 mod providers;
 mod rewards;
