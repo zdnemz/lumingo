@@ -5,7 +5,7 @@
 #
 #   sh scripts/e2e-run.sh                  # the standard run: 100 turns
 #   sh scripts/e2e-run.sh --turns 10       # a shorter run
-#   sh scripts/e2e-run.sh --profile floor  # a run on a capped machine
+#   sh scripts/e2e-run.sh --profile floor  # a floor run - the cap goes on the script
 #   sh scripts/e2e-run.sh --dry-run        # print the commands, run nothing
 #
 # The steps, in order:
@@ -17,9 +17,22 @@
 #      --profile TAG, with the run's own output in <work directory>/e2e.log.
 #
 # --profile TAG says which profile the result is tagged with. The default is
-# dev; floor is for a machine that is really capped to the floor profile. The
+# dev; floor is a claim about the parallelism the run actually had, not about
+# the size of the machine. The harness measures the logical processors this
+# process may use - the count the operating system gives the harness's own
+# process, with CPU affinity and job limits honoured - so a floor tag needs
+# the cap on the process that runs the harness. This script is what runs it,
+# and the harness inherits the cap the script is given, so the cap wraps the
+# script:
+#
+#   taskset -c 0-3 sh scripts/e2e-run.sh --profile floor
+#
+# `taskset -c 0-3` is a four-processor affinity cap. On a machine whose
+# memory already satisfies the floor rule, that is what reaches the floor: a
+# machine that merely has four cores is not capped, so an uncapped run there
+# still measures every processor it may use and is refused the tag. The
 # script does not decide that: it passes the tag to the harness, and the
-# harness refuses a floor tag on a machine that is not capped.
+# harness refuses a floor tag it cannot verify.
 #
 # The voice client is built with test-support, so it drives the crate's test
 # doubles rather than the real speech engines: that is what makes the run
