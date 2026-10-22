@@ -21,9 +21,10 @@
 # not about the size of the box it ran on. What the harness measures is
 # the logical processors this process may use: the count the operating system
 # hands the harness's own process, with CPU affinity and job limits honoured.
-# So the cap that earns the tag has to sit on the process that runs the
-# harness. This script is the thing that runs it, and the harness inherits
-# what the script is given, so the cap goes on this script:
+# So the cap that earns the tag has to sit on
+# the process that runs the harness. This script is the thing that runs it,
+# and the harness inherits what the script is given, so the cap goes on this
+# script:
 #
 #   taskset -c 0-3 sh scripts/soak-run.sh --profile floor
 #
