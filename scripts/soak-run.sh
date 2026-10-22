@@ -5,7 +5,7 @@
 #
 #   sh scripts/soak-run.sh                  # the acceptance run: 120 minutes
 #   sh scripts/soak-run.sh --minutes 10     # a shorter run
-#   sh scripts/soak-run.sh --profile floor  # a run on a capped machine
+#   sh scripts/soak-run.sh --profile floor  # a floor run - the cap goes on the script
 #   sh scripts/soak-run.sh --dry-run        # print the commands, run nothing
 #
 # The steps, in order:
@@ -17,9 +17,22 @@
 #      the soak's own output in <work directory>/soak.log.
 #
 # --profile TAG says which profile the result is tagged with. The default is
-# dev; floor is for a machine that is really capped to the floor profile. The
-# script does not decide that: it passes the tag to the harness, and the
-# harness refuses a floor tag on a machine that is not capped.
+# dev. A floor tag is a statement about the parallelism the soak really had,
+# not about the size of the box it ran on. The harness measures the logical
+# processors this process may use - the count the operating system hands the
+# harness's own process, with CPU affinity and job limits honoured - so the
+# cap that earns the tag has to sit on the process that runs the harness.
+# This script is the thing that runs it and the harness inherits what the
+# script is given, so the cap goes on this script:
+#
+#   taskset -c 0-3 sh scripts/soak-run.sh --profile floor
+#
+# `taskset -c 0-3` is a four-processor affinity cap. On a machine whose
+# memory already satisfies the floor rule it is the whole of what is needed:
+# a machine that merely has four cores is not capped, so an uncapped soak
+# still measures every processor it may use and the tag is refused. The
+# script hands the tag on and lets the harness judge the machine - the
+# harness refuses a floor tag it cannot verify.
 #
 # While the soak runs, this script prints one progress line a minute - the
 # elapsed minutes and the working set - so a restarted session can see how far
