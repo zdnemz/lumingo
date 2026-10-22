@@ -109,9 +109,14 @@ fn main() -> Result<()> {
         Command::Machine => {
             let machine = MachineInfo::detect();
             println!("{}", serde_json::to_string_pretty(&machine)?);
+            let count = machine.logical_processors;
+            let ram_mb = machine.ram_mb;
             match check_profile(Profile::Floor, &machine) {
-                Ok(()) => println!("This machine may be tagged `floor`."),
-                Err(error) => println!("{error}"),
+                Ok(()) => println!(
+                    "This machine may be tagged `floor`: it reports {count} logical processors \
+                     (the logical processors this run may use) and {ram_mb} MB of memory."
+                ),
+                Err(error) => println!("This machine may not be tagged `floor`: {error}"),
             }
             Ok(())
         }
