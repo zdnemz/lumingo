@@ -5,6 +5,20 @@
 //! hardware of the product requirements (8 GB, 4 logical processors). Nothing
 //! here estimates speed; speed is measured by the benchmark harness.
 //!
+//! ## What the processor count means
+//!
+//! The count is **the logical processors this process may use**: the
+//! parallelism this process actually has, not the CPUs the machine is built
+//! with. It is read with [`std::thread::available_parallelism`], the standard
+//! library's own reading, which honours processor affinity and, on Windows,
+//! job limits — so a process capped to simulate the floor profile reads the
+//! capped number. `sysinfo`'s CPU list is not read for this: it reports the
+//! processors the machine has and ignores the cap.
+//!
+//! The standard library owns this definition and the benchmark harness reads
+//! the same call (`tools/bench/src/machine.rs`), so the app's copy of the
+//! floor rule and the harness's copy mean the same thing.
+//!
 //! Two floors live here and they are not the same: the product minimum above
 //! says whether the machine is good enough to run the tutor, and the floor
 //! profile's caps say whether the machine is capped to the hardware the floor
@@ -55,6 +69,10 @@ pub fn assess(ram_total_bytes: Option<u64>, logical_cores: Option<u32>) -> Hardw
 
 /// Measures this machine. It reads operating-system counters and may touch the
 /// disk, so callers on the async runtime use `tokio::task::spawn_blocking`.
+///
+/// The processor count it reports is the logical processors this process may
+/// use; the module's documentation says what that means and why the count is
+/// read the way it is.
 pub fn detect() -> HardwareProfile {
     let mut system = sysinfo::System::new();
     system.refresh_memory();
