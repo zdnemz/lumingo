@@ -18,12 +18,12 @@
 #
 # --profile TAG says which profile the result is tagged with. The default is
 # dev; floor is a claim about the parallelism the run actually had, not about
-# the size of the machine. The harness measures the logical processors this
-# process may use - the count the operating system gives the harness's own
-# process, with CPU affinity and job limits honoured - so a floor tag needs
-# the cap on the process that runs the harness. This script is what runs it,
-# and the harness inherits the cap the script is given, so the cap wraps the
-# script:
+# the size of the machine. What the harness measures is
+# the logical processors this process may use: the count the operating system
+# gives the harness's own process, with CPU affinity and job limits honoured.
+# So a floor tag needs the cap on the process that runs the harness. This
+# script is what runs it, and the harness inherits the cap the script is
+# given, so the cap wraps the script:
 #
 #   taskset -c 0-3 sh scripts/e2e-run.sh --profile floor
 #
