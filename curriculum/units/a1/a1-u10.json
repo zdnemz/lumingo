@@ -1,0 +1,1148 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u10",
+  "level": "A1",
+  "sequence": 10,
+  "title": {
+    "en": "Welcome to our home",
+    "id": "Selamat datang di rumah kami"
+  },
+  "theme": "visiting_a_friend",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u09"
+  ],
+  "objectives": [
+    {
+      "id": "o1-welcome-guest",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can welcome a guest, introduce the people at home and show the guest where things are.",
+        "id": "Saya bisa menyambut tamu, memperkenalkan orang di rumah, dan menunjukkan letak barang yang diperlukan."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-home-tour",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can give a short tour of a home, room by room.",
+        "id": "Saya bisa mengajak orang berkeliling rumah dan menjelaskan ruangannya satu per satu."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-follow-tour",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand a friend who shows me around a home and names the people there.",
+        "id": "Saya bisa memahami teman yang mengajak saya berkeliling rumah dan menyebutkan siapa saja di sana."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-v-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'v' sound in 'very' and 'living room'.",
+        "id": "Saya bisa mengucapkan bunyi 'v' dalam 'very' dan 'living room'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-visit",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a very short story about a visit to a friend's home.",
+        "id": "Saya bisa membaca cerita sangat pendek tentang kunjungan ke rumah teman."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-thank-you-card",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a thank-you card and say what is nice about a friend's home.",
+        "id": "Saya bisa menulis kartu ucapan terima kasih dan menyebutkan apa yang bagus dari rumah teman."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-welcome",
+        "lemma": "welcome",
+        "pos": "interjection",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "selamat datang"
+        },
+        "example": "Welcome to our home, Nadia!"
+      },
+      {
+        "id": "v-guest",
+        "lemma": "guest",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tamu"
+        },
+        "example": "Gilang is our guest today."
+      },
+      {
+        "id": "v-come-in",
+        "lemma": "come in",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "masuk, silakan masuk"
+        },
+        "example": "Come in, please."
+      },
+      {
+        "id": "v-sit-down",
+        "lemma": "sit down",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "duduk, silakan duduk"
+        },
+        "example": "Please sit down."
+      },
+      {
+        "id": "v-please",
+        "lemma": "please",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "silakan, tolong (kata untuk berbicara dengan sopan)"
+        },
+        "example": "Tea? Yes, please!"
+      },
+      {
+        "id": "v-this-way",
+        "lemma": "this way",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lewat sini, ke arah sini"
+        },
+        "example": "This way, please."
+      },
+      {
+        "id": "v-here",
+        "lemma": "here",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sini, di sini"
+        },
+        "example": "Nadia! Your guest is here."
+      },
+      {
+        "id": "v-tea",
+        "lemma": "tea",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "teh"
+        },
+        "example": "Here's your tea, Gilang."
+      },
+      {
+        "id": "v-water",
+        "lemma": "water",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "air, air minum"
+        },
+        "example": "There's water on the table."
+      },
+      {
+        "id": "v-nice",
+        "lemma": "nice",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bagus, menyenangkan"
+        },
+        "example": "This is a very nice photo."
+      },
+      {
+        "id": "v-lovely",
+        "lemma": "lovely",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "indah, bagus sekali"
+        },
+        "example": "Your home is lovely."
+      },
+      {
+        "id": "v-upstairs",
+        "lemma": "upstairs",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di lantai atas"
+        },
+        "example": "The bathroom is upstairs."
+      },
+      {
+        "id": "v-downstairs",
+        "lemma": "downstairs",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di lantai bawah"
+        },
+        "example": "Our kitchen is downstairs."
+      },
+      {
+        "id": "v-evening",
+        "lemma": "evening",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "malam (sebelum waktu tidur), petang"
+        },
+        "example": "It is evening, and our street is quiet."
+      },
+      {
+        "id": "v-visit",
+        "lemma": "visit",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kunjungan"
+        },
+        "example": "Thank you for a lovely visit!"
+      },
+      {
+        "id": "v-card",
+        "lemma": "card",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kartu (misalnya kartu ucapan)"
+        },
+        "example": "This card is from Nadia."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-this-is",
+        "name": "This is + person or room",
+        "pattern": "This is my + person. This is our + room. Fixed phrases: Welcome to our home. Come in, please. Please sit down. This way, please. Here's your tea. Thank you for the tea. Thank you for a lovely visit.",
+        "note": {
+          "en": "Use 'This is' for a person and for a room. Learn the fixed phrases as whole sentences.",
+          "id": "Pakai 'This is' untuk memperkenalkan orang dan juga untuk menunjukkan ruangan. Hafalkan frasa-frasa tetapnya sebagai kalimat utuh."
+        }
+      },
+      {
+        "id": "g-possessive-our-their",
+        "name": "our and their",
+        "pattern": "our + noun. their + noun.",
+        "note": {
+          "en": "The people at home say 'our home'. A guest says 'their home' to another person.",
+          "id": "Tuan rumah berkata 'our home'. Saat tamu bercerita kepada orang lain, rumah itu menjadi 'their home'."
+        }
+      },
+      {
+        "id": "g-there-is-are",
+        "name": "there is and there are",
+        "pattern": "There is / There's + a/an + one thing. There is / There's + tea, water. There are + two or more things.",
+        "note": {
+          "en": "Use 'there is' for one thing, and for tea and water. Use 'there are' for two or more things.",
+          "id": "Pakai 'there is' untuk satu benda, dan juga untuk 'tea' dan 'water' (tanpa 'a'). Pakai 'there are' untuk benda yang lebih dari satu."
+        }
+      },
+      {
+        "id": "g-adjective-noun",
+        "name": "Adjective before a noun",
+        "pattern": "a lovely garden. two small bedrooms. Your home is lovely.",
+        "note": {
+          "en": "The word 'lovely' comes before the noun: say 'a lovely garden', not 'a garden lovely'.",
+          "id": "Kata sifat mendahului kata benda: 'kebun yang indah' menjadi 'a lovely garden', bukan 'a garden lovely'."
+        }
+      },
+      {
+        "id": "g-prepositions-place",
+        "name": "Saying where rooms and things are",
+        "pattern": "in the kitchen. on the table. next to the kitchen. behind the house. opposite the bathroom. The bathroom is upstairs. The kitchen is downstairs. Fixed phrases: at Puspita's home, at the door.",
+        "note": {
+          "en": "'Upstairs' and 'downstairs' are complete. Do not use 'in' or 'on' before them.",
+          "id": "'Upstairs' dan 'downstairs' sudah mengandung arti 'di', jadi jangan tambahkan 'in' atau 'on' di depannya."
+        }
+      }
+    ],
+    "functions": [
+      "welcoming_a_guest",
+      "showing_someone_around",
+      "thanking"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-v",
+        "focus": "The 'v' sound in 'very' and 'living room'",
+        "phonemes": [
+          "V"
+        ],
+        "examples": [
+          "very",
+          "living room",
+          "visit"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-host",
+      "kind": "explanation",
+      "text": {
+        "en": "You are at home, and a guest is at the door. Say 'Welcome to our home' and 'Come in, please'. Then say 'Please sit down'. To show a room, say 'This way, please'.",
+        "id": "Saat tamu datang, ucapkan 'Welcome to our home', lalu 'Come in, please'. Setelah itu, 'Please sit down'. Untuk mengantar tamu ke ruangan lain, ucapkan 'This way, please'. Ingat, setelah 'welcome' pakai 'to', bukan 'in'."
+      },
+      "examples": [
+        {
+          "en": "Welcome to our home! Come in, please.",
+          "id": "Selamat datang di rumah kami! Silakan masuk."
+        },
+        {
+          "en": "This way, please.",
+          "id": "Mari, lewat sini."
+        }
+      ]
+    },
+    {
+      "id": "pr-guest",
+      "kind": "explanation",
+      "text": {
+        "en": "You give tea to a guest: 'Here's your tea.' You are the guest: 'Thank you for the tea. Your home is lovely.'",
+        "id": "Saat memberikan teh kepada tamu, ucapkan 'Here's your tea'. Kalau kamu tamunya, ucapkan 'Thank you for the tea'. Kamu juga bisa memuji rumahnya dengan 'Your home is lovely'."
+      },
+      "examples": [
+        {
+          "en": "Here's your tea, Nadia.",
+          "id": "Ini tehnya, Nadia."
+        },
+        {
+          "en": "Thank you for the tea. Your home is lovely.",
+          "id": "Terima kasih untuk tehnya. Rumahmu bagus sekali."
+        }
+      ]
+    },
+    {
+      "id": "pr-yes-please",
+      "kind": "culture_note",
+      "text": {
+        "en": "In many English-speaking countries, a guest can say 'Yes, please' or 'No, thank you' to 'Tea?'. The two answers are polite. A person is in your way? Say 'Excuse me'.",
+        "id": "Di banyak negara berbahasa Inggris, tamu yang ditawari minuman boleh langsung menjawab 'Yes, please' atau 'No, thank you'. Keduanya sopan. Tambahkan 'please' juga pada 'Come in' dan 'Sit down'. Untuk 'permisi' saat lewat di depan orang, ucapkan 'Excuse me'."
+      },
+      "examples": [
+        {
+          "en": "Tea, Gilang? Yes, please.",
+          "id": "Mau teh, Gilang? Ya, mau."
+        },
+        {
+          "en": "Water? No, thank you.",
+          "id": "Mau air? Tidak, terima kasih."
+        }
+      ]
+    },
+    {
+      "id": "pr-tour",
+      "kind": "explanation",
+      "text": {
+        "en": "Show your home room by room. First, name the room. Then say what is in it, and where the next room is.",
+        "id": "Mulai dari nama ruangan: 'This is our ...'. Lalu sebutkan isinya: 'There's ...' atau 'There are ...'. Terakhir, sebutkan letak ruangan berikutnya. Ulangi untuk setiap ruangan."
+      },
+      "examples": [
+        {
+          "en": "This is our kitchen. There's a new fridge, and there are two old cupboards.",
+          "id": "Ini dapur kami. Ada kulkas baru dan dua lemari tua."
+        },
+        {
+          "en": "The bathroom is next to the kitchen.",
+          "id": "Kamar mandinya di sebelah dapur."
+        }
+      ]
+    },
+    {
+      "id": "pr-upstairs",
+      "kind": "tip",
+      "text": {
+        "en": "'Upstairs' and 'downstairs' are for a house with two floors. Say 'The bathroom is upstairs', not 'in upstairs'.",
+        "id": "'Di atas' punya dua arti. Untuk benda di atas meja, pakai 'on': 'on the table'. Untuk lantai atas, cukup 'upstairs', tanpa 'in' atau 'on'. Begitu juga 'downstairs' untuk lantai bawah."
+      },
+      "examples": [
+        {
+          "en": "Our bedrooms are upstairs.",
+          "id": "Kamar tidur kami di lantai atas."
+        }
+      ]
+    },
+    {
+      "id": "pr-v-sound",
+      "kind": "tip",
+      "text": {
+        "en": "For 'v' in 'very' and 'living room', put your top teeth on your bottom lip and use your voice: 'vvv'. 'F' has no voice. For 'p', your lips close.",
+        "id": "Untuk 'v' dalam 'very', sentuhkan gigi atas ke bibir bawah, lalu keluarkan suara sampai bibir bergetar: 'vvv'. Tanpa suara, bunyinya menjadi f. Kalau kedua bibir tertutup, bunyinya menjadi p."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-at-puspitas-home",
+      "title": "At Puspita's home",
+      "context": {
+        "en": "Nadia and Puspita are friends. Today Nadia is a guest at Puspita's home. Puspita is at the door.",
+        "id": "Nadia dan Puspita berteman. Hari ini Nadia bertamu ke rumah Puspita untuk pertama kalinya. Puspita membukakan pintu."
+      },
+      "turns": [
+        {
+          "speaker": "Puspita",
+          "text": "Good afternoon, Nadia! Welcome to our home. Come in, please."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Thank you! Are my shoes OK next to the door?"
+        },
+        {
+          "speaker": "Puspita",
+          "text": "Yes, that's fine. This way, please. This is my husband, Surya."
+        },
+        {
+          "speaker": "Surya",
+          "text": "Hello, Nadia! Nice to meet you. Please sit down."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Nice to meet you too. Your living room is lovely!"
+        },
+        {
+          "speaker": "Surya",
+          "text": "Thank you! Tea, Nadia?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Yes, please."
+        },
+        {
+          "speaker": "Surya",
+          "text": "Here's your tea."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Thank you. Excuse me, Puspita, where's the bathroom?"
+        },
+        {
+          "speaker": "Puspita",
+          "text": "It's upstairs, next to our bedroom. This way, please."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Oh! There's a beautiful garden behind your house."
+        },
+        {
+          "speaker": "Puspita",
+          "text": "That's Surya's garden. He's our farmer!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-offer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-follow-tour"
+      ],
+      "instructions": {
+        "en": "Listen. Puspita talks to her guest, Gilang. Choose a good answer from Gilang.",
+        "id": "Dengarkan. Puspita berbicara dengan tamunya, Gilang. Pilih jawaban yang tepat dari Gilang."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, Gilang! Come in, please. This is my husband, Surya. Water, Gilang?",
+      "stem": "Gilang: \"___\"",
+      "options": [
+        "Here's your water.",
+        "Welcome to our home!",
+        "Yes, please."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Puspita asks 'Water, Gilang?'. A guest says 'Yes, please.' The other two are for Puspita or Surya.",
+        "id": "Puspita menawarkan air, jadi tamunya menjawab 'Yes, please.' Dua kalimat lain diucapkan oleh tuan rumah."
+      }
+    },
+    {
+      "id": "a02-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-welcome-guest"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "guest",
+          "right": "tamu"
+        },
+        {
+          "left": "upstairs",
+          "right": "di lantai atas"
+        },
+        {
+          "left": "downstairs",
+          "right": "di lantai bawah"
+        },
+        {
+          "left": "water",
+          "right": "air"
+        },
+        {
+          "left": "tea",
+          "right": "teh"
+        },
+        {
+          "left": "visit",
+          "right": "kunjungan"
+        },
+        {
+          "left": "card",
+          "right": "kartu"
+        },
+        {
+          "left": "lovely",
+          "right": "indah"
+        }
+      ]
+    },
+    {
+      "id": "a03-match-phrases",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-welcome-guest"
+      ],
+      "instructions": {
+        "en": "When do you say this? Match.",
+        "id": "Kapan kalimat ini diucapkan? Pasangkan."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Come in, please.",
+          "right": "Tamumu masih di luar, di depan pintu."
+        },
+        {
+          "left": "Please sit down.",
+          "right": "Tamumu masih berdiri di dekat sofa."
+        },
+        {
+          "left": "This way, please.",
+          "right": "Kamu berjalan di depan, mengantar tamu ke dapur."
+        },
+        {
+          "left": "Here's your tea.",
+          "right": "Kamu memberikan minuman kepada tamu."
+        },
+        {
+          "left": "Your home is lovely.",
+          "right": "Kamu bertamu dan ingin memuji rumah temanmu."
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-host",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-welcome-guest"
+      ],
+      "instructions": {
+        "en": "Gilang is at Surya's door. Type 'to', 'in' or 'for'.",
+        "id": "Gilang ada di depan pintu rumah Surya. Ketik 'to', 'in', atau 'for'."
+      },
+      "scoring": "deterministic",
+      "text": "Surya: \"Hello, Gilang! Welcome ___ our home. Come ___, please.\"\nGilang: \"Thank you!\"\nSurya: \"Please sit down. Here's your tea.\"\nGilang: \"Oh, thank you ___ the tea!\"",
+      "answers": [
+        [
+          "to"
+        ],
+        [
+          "in"
+        ],
+        [
+          "for"
+        ]
+      ],
+      "explanation": {
+        "en": "Learn them as whole phrases: 'Welcome to', 'Come in', 'Thank you for'.",
+        "id": "Hafalkan sebagai frasa utuh: 'Welcome to', 'Come in', dan 'Thank you for'. 'Selamat datang di' menjadi 'Welcome to', bukan 'Welcome in'."
+      }
+    },
+    {
+      "id": "a05-gap-tour",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-home-tour"
+      ],
+      "instructions": {
+        "en": "Puspita shows Nadia the house. Type 'is' or 'are'.",
+        "id": "Puspita mengajak Nadia berkeliling rumah. Ketik 'is' atau 'are'."
+      },
+      "scoring": "deterministic",
+      "text": "Puspita: \"This is our kitchen. There ___ two big windows, and there ___ a door to the garden. Upstairs there ___ three bedrooms. And there ___ tea for you on the table.\"",
+      "answers": [
+        [
+          "are"
+        ],
+        [
+          "is"
+        ],
+        [
+          "are"
+        ],
+        [
+          "is"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'are' for two windows and three bedrooms. Use 'is' for one door, and for tea.",
+        "id": "Pakai 'are' untuk dua jendela dan tiga kamar tidur. Pakai 'is' untuk satu pintu. 'Tea' tidak dihitung satu per satu, jadi pakai 'is' juga."
+      }
+    },
+    {
+      "id": "a06-gap-our-their",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-welcome-guest"
+      ],
+      "instructions": {
+        "en": "Type 'our' or 'their'. Is it the speaker's home?",
+        "id": "Ketik 'our' atau 'their'. Perhatikan, apakah itu rumah si pembicara?"
+      },
+      "scoring": "deterministic",
+      "text": "Puspita and Surya: \"Hello, Nadia! This is ___ living room. Please sit down.\"\nNadia: \"Puspita and Surya are my friends. ___ home is lovely.\"",
+      "answers": [
+        [
+          "our"
+        ],
+        [
+          "Their"
+        ]
+      ],
+      "explanation": {
+        "en": "Puspita and Surya talk about their home, so they say 'our'. Nadia talks about the home of two friends, so she says 'their'.",
+        "id": "Puspita dan Surya berbicara tentang rumah sendiri, jadi 'our'. Nadia berbicara tentang rumah kedua temannya, jadi 'their'."
+      }
+    },
+    {
+      "id": "a07-reorder-bedrooms",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-home-tour"
+      ],
+      "instructions": {
+        "en": "Put the words in order.",
+        "id": "Susun kata-kata berikut menjadi kalimat."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "small",
+        "upstairs",
+        "Our",
+        "bedrooms",
+        "two",
+        "are"
+      ],
+      "answer": "Our two small bedrooms are upstairs",
+      "explanation": {
+        "en": "'Two' and 'small' come before 'bedrooms'. 'Upstairs' says where, so it comes at the end.",
+        "id": "'Two' dan 'small' diletakkan sebelum 'bedrooms'. 'Upstairs' menunjukkan letaknya, jadi ada di akhir kalimat."
+      }
+    },
+    {
+      "id": "a08-pairs-v",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "van",
+          "b": "fan",
+          "focus": "V and F"
+        },
+        {
+          "a": "very",
+          "b": "ferry",
+          "focus": "V and F"
+        },
+        {
+          "a": "vine",
+          "b": "fine",
+          "focus": "V and F"
+        },
+        {
+          "a": "vet",
+          "b": "pet",
+          "focus": "V and P"
+        },
+        {
+          "a": "vest",
+          "b": "pest",
+          "focus": "V and P"
+        }
+      ]
+    },
+    {
+      "id": "a09-read-aloud-v",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'v' in 'living', 'very', 'lovely' and 'visit'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi v dalam 'living', 'very', 'lovely', dan 'visit'."
+      },
+      "scoring": "pron",
+      "text": "Your living room is beautiful! It's big, and it's very clean. Thank you for a lovely visit!",
+      "focus_phonemes": [
+        "V"
+      ]
+    },
+    {
+      "id": "a10-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-welcome-guest",
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-at-puspitas-home"
+    },
+    {
+      "id": "a11-dictation-host",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-follow-tour"
+      ],
+      "instructions": {
+        "en": "Listen and write the two sentences.",
+        "id": "Dengarkan, lalu tulis kedua kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Your bedroom is upstairs. There's a towel on the bed.",
+      "accepted_answers": [
+        "Your bedroom is upstairs. There's a towel on the bed.",
+        "Your bedroom is upstairs. There is a towel on the bed."
+      ]
+    },
+    {
+      "id": "a12-speak-tour",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-home-tour"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A guest is at your door. Show the guest your home, or a home in a story. Start with a welcome. Name three rooms. Say what is in two of the rooms with 'There is' or 'There are'. Then say where one room is.",
+        "id": "Seorang tamu datang. Ajak dia berkeliling rumahmu, atau rumah karanganmu sendiri. Mulailah dengan ucapan selamat datang. Sebutkan tiga ruangan. Sebutkan isi dua ruangan dengan 'There is' atau 'There are', lalu sebutkan letak salah satu ruangan."
+      },
+      "content_points": [
+        "a welcome to the guest",
+        "three rooms",
+        "what is in two of the rooms, with 'there is' or 'there are'",
+        "where one room is"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Welcome. This living room. Sofa big. This kitchen. Bathroom there."
+        },
+        {
+          "band": "at",
+          "text": "Welcome to our home! This is the living room. There's a big sofa, and there are two lamps. This way, please. This is our kitchen. There's an old fridge next to the door. The bathroom is upstairs."
+        },
+        {
+          "band": "above",
+          "text": "Hello, and welcome to our home! Come in, please. This is our living room. It's small, but it's very clean. There are five family photos on the wall, and that's my grandmother's old clock. The kitchen is this way. There's a new fridge between two cupboards. Upstairs there are three bedrooms and a bathroom. My room is opposite my sister's room. And there's a lovely garden behind the house!"
+        }
+      ],
+      "min_words": 18,
+      "max_words": 90
+    },
+    {
+      "id": "a13-roleplay-host",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-welcome-guest",
+        "o3-follow-tour"
+      ],
+      "instructions": {
+        "en": "Gilang is your guest. Welcome Gilang to your home.",
+        "id": "Gilang bertamu ke rumahmu. Sambutlah dia."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It is evening. Gilang, your new neighbour, is at your door. One person from your family is at home, too. There is tea on the table. The bathroom is upstairs, next to your bedroom.",
+        "id": "Hari sudah malam. Gilang, tetangga barumu, ada di depan pintu. Salah satu anggota keluargamu juga ada di rumah. Di meja sudah ada teh. Kamar mandi ada di lantai atas, di sebelah kamar tidurmu."
+      },
+      "tutor_role": "Gilang, a friendly new neighbour and a polite guest, who speaks slowly and uses short sentences. Gilang waits at the door for a welcome, says 'Yes, please' to tea, asks 'Excuse me, where's the bathroom?' and says one nice thing about the home",
+      "learner_role": "Yourself, at home with one person from your family",
+      "goals": [
+        "Welcome Gilang at the door: 'Welcome to our home. Come in, please.'",
+        "Name the person at home: 'This is my brother.'",
+        "Say 'Please sit down'",
+        "Give Gilang the tea: 'Here's your tea.'",
+        "Say where the bathroom is: 'It's upstairs, next to my bedroom.'",
+        "Say goodbye: 'Good night, Gilang! See you!'"
+      ],
+      "target_grammar_ids": [
+        "g-this-is",
+        "g-prepositions-place",
+        "g-possessive-our-their"
+      ],
+      "target_vocab_ids": [
+        "v-welcome",
+        "v-come-in",
+        "v-sit-down",
+        "v-tea",
+        "v-upstairs"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-guest-note",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-visit"
+      ],
+      "instructions": {
+        "en": "Nadia is a guest for one night. Read the note in her bedroom. Then complete the sentence.",
+        "id": "Nadia menginap semalam. Bacalah catatan di kamar tidurnya. Lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "Welcome to our home, Nadia!\nThis is your room. The bathroom is between your room and our bedroom. The kitchen is downstairs. There is water for you in the fridge.\nGood night!\nPuspita and Surya",
+      "stem": "Nadia is in her bedroom. The water is ___.",
+      "options": [
+        "in her room",
+        "downstairs",
+        "in the bathroom"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The water is in the fridge. The fridge is in the kitchen, and the kitchen is downstairs.",
+        "id": "Airnya ada di kulkas, dan kulkas ada di dapur. Dapurnya di lantai bawah, jadi airnya juga di lantai bawah."
+      }
+    },
+    {
+      "id": "a15-read-set-story",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-visit"
+      ],
+      "instructions": {
+        "en": "Read the story. Then answer the questions.",
+        "id": "Bacalah cerita berikut. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THE QUIET GUEST\n\nIt is evening. Nadia and her husband, Gilang, are at Puspita's home. Nadia and Puspita are on the sofa, and there is tea on the table. But where is Gilang? He is not in the kitchen, and he is not in the garden.\n\nPuspita's husband, Surya, is upstairs. His baby daughter is in her bed. Next to the bed there is a big old chair, and Gilang is in it! He is a driver, and he is very tired today.\n\nSurya: \"Good night, baby. And good night, Gilang!\"",
+      "questions": [
+        {
+          "stem": "The two guests are ___.",
+          "options": [
+            "Puspita and Surya",
+            "Nadia and Puspita",
+            "Nadia and Gilang"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The story is at Puspita's home. Surya is her husband, so he is at home, too.",
+            "id": "Cerita ini terjadi di rumah Puspita. Surya adalah suaminya, jadi tamunya adalah Nadia dan Gilang."
+          }
+        },
+        {
+          "stem": "Puspita is ___.",
+          "options": [
+            "the baby's mother",
+            "Gilang's wife",
+            "a guest"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The baby is Surya's daughter, and Surya is Puspita's husband.",
+            "id": "Bayi itu anak Surya, dan Surya adalah suami Puspita. Istri Gilang adalah Nadia."
+          }
+        },
+        {
+          "stem": "Puspita: \"Gilang isn't in the living room. Where is he?\" Surya: \"___\"",
+          "options": [
+            "He's in the garden.",
+            "He's upstairs.",
+            "He's in the kitchen."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Surya and the baby are upstairs, and Gilang is in the chair next to the baby's bed.",
+            "id": "Surya dan bayinya ada di lantai atas. Gilang duduk di kursi di sebelah tempat tidur bayi itu, jadi dia juga di lantai atas."
+          }
+        },
+        {
+          "stem": "Nadia: \"Is my husband OK?\" Surya: \"___\"",
+          "options": [
+            "No, he isn't here today.",
+            "Yes, but he's very busy.",
+            "Yes, but he's very tired."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Gilang is at Puspita's home, and he isn't busy. He is very tired, so he is in the big chair.",
+            "id": "Gilang ada di rumah Puspita dan tidak sedang sibuk. Dia sangat lelah, jadi dia beristirahat di kursi besar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-flat",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-follow-tour"
+      ],
+      "instructions": {
+        "en": "Gilang and his wife, Nadia, are at home with their family. A guest is at the door. Listen, then answer the questions.",
+        "id": "Gilang dan istrinya, Nadia, sedang di rumah bersama keluarga mereka. Seorang tamu datang. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Puspita! Welcome to our flat! This is our living room. That's Nadia's mother on the sofa, next to our daughter. The bathroom is behind that door. The kitchen is this way. It's small, but it's very clean. Nadia! Your guest is here!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Who's on the sofa?",
+          "options": [
+            "Nadia and her mother",
+            "Nadia's mother and daughter",
+            "Gilang's mother and sister"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Gilang says 'Nadia's mother' and 'our daughter'. 'Our' is for Gilang and Nadia.",
+            "id": "Gilang menyebut 'Nadia's mother' dan 'our daughter'. 'Our' berarti anak Gilang dan Nadia."
+          }
+        },
+        {
+          "stem": "Gilang: \"Our ___ is small and clean.\"",
+          "options": [
+            "kitchen",
+            "living room",
+            "bathroom"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Gilang says 'the kitchen is this way', and then 'It's small'. 'It' is the kitchen.",
+            "id": "Gilang berkata 'the kitchen is this way', lalu 'It's small'. 'It' di sini berarti dapur."
+          }
+        },
+        {
+          "stem": "The guest is ___.",
+          "options": [
+            "Gilang",
+            "Nadia",
+            "Puspita"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Gilang says 'Welcome' to Puspita. Then he says to Nadia: 'Your guest is here!'",
+            "id": "Gilang menyambut Puspita dengan 'Welcome to our flat!'. Nadia tinggal di sana bersama Gilang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-card",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-thank-you-card"
+      ],
+      "instructions": {
+        "en": "Write a thank-you card. Write three or four short sentences.",
+        "id": "Tulislah kartu ucapan terima kasih. Tulis tiga atau empat kalimat pendek."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You are at home again after a visit to your friend Puspita. Write a card for her. Say hello, and say thank you for the tea. Then write two nice things about her home. Write your name at the end.",
+        "id": "Kamu baru saja berkunjung ke rumah temanmu, Puspita. Tulis kartu untuknya. Sapa dia dan ucapkan terima kasih untuk tehnya. Lalu tulis dua hal yang bagus dari rumahnya. Tulis namamu di akhir."
+      },
+      "content_points": [
+        "a greeting to Puspita",
+        "thank you for the tea",
+        "two nice things about Puspita's home",
+        "the writer's name"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "puspita thank you tea. home nice. garden"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Puspita! Thank you for the tea. Your home is lovely. Your living room is big, and there's a beautiful garden behind the house. Nadia"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Puspita! This card is from Nadia and Gilang. Thank you for the tea, and thank you for a lovely evening. Your home is beautiful, and your family is very kind. The old clock in your living room is very nice, and there are lovely photos on the wall. Our home is your home, too! See you! Nadia"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 70
+    },
+    {
+      "id": "a18-fix-upstairs",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-thank-you-card"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "The big bedroom is in upstairs.",
+      "accepted_answers": [
+        "The big bedroom is upstairs."
+      ],
+      "error_category": "preposition",
+      "explanation": {
+        "en": "'Upstairs' says where, so do not use 'in' before it.",
+        "id": "'Upstairs' sudah berarti 'di lantai atas', jadi 'in' tidak diperlukan."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-host",
+      "a05-gap-tour",
+      "a16-listen-set-flat",
+      "a15-read-set-story",
+      "a12-speak-tour",
+      "a17-write-card",
+      "a18-fix-upstairs"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-this-is",
+      "g-possessive-our-their",
+      "g-there-is-are",
+      "g-adjective-noun",
+      "g-prepositions-place"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-welcome"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-guest"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-come-in"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sit-down"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-this-way"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lovely"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-upstairs"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-downstairs"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-there-is-are"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-place"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-v"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
