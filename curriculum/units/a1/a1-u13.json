@@ -1,0 +1,1267 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u13",
+  "level": "A1",
+  "sequence": 13,
+  "title": {
+    "en": "Do you get up early?",
+    "id": "Kamu bangun pagi-pagi?"
+  },
+  "theme": "daily_routine",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u12"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-routine",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a friend yes or no questions about their day and answer questions about mine.",
+        "id": "Saya bisa mengajukan pertanyaan ya atau tidak tentang keseharian teman dan menjawab pertanyaan tentang keseharian saya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-my-day",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can tell someone about my normal day from morning to night.",
+        "id": "Saya bisa menceritakan hari biasa saya dari pagi sampai malam."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-day",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand what a person does in the morning and in the evening, and at what time.",
+        "id": "Saya bisa memahami apa yang dilakukan seseorang di pagi dan malam hari, dan jam berapa."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-i-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowels in 'dinner' and 'sleep'.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'dinner' dan 'sleep'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-interview",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short interview about someone's day.",
+        "id": "Saya bisa membaca wawancara singkat tentang keseharian seseorang."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-my-day",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short post about my working day or school day.",
+        "id": "Saya bisa menulis unggahan singkat tentang hari kerja atau hari sekolah saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-get-up",
+        "lemma": "get up",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bangun (dari tempat tidur)"
+        },
+        "example": "I get up at half past five."
+      },
+      {
+        "id": "v-have-a-shower",
+        "lemma": "have a shower",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mandi"
+        },
+        "example": "I have a shower in the morning."
+      },
+      {
+        "id": "v-get-dressed",
+        "lemma": "get dressed",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berpakaian"
+        },
+        "example": "I have a shower and get dressed."
+      },
+      {
+        "id": "v-have-breakfast",
+        "lemma": "have breakfast",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sarapan"
+        },
+        "example": "Do you have breakfast at home?"
+      },
+      {
+        "id": "v-have-lunch",
+        "lemma": "have lunch",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "makan siang"
+        },
+        "example": "I have lunch at twelve o'clock."
+      },
+      {
+        "id": "v-have-dinner",
+        "lemma": "have dinner",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "makan malam"
+        },
+        "example": "Do you have dinner at seven?"
+      },
+      {
+        "id": "v-go-to-work",
+        "lemma": "go to work",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berangkat kerja, pergi bekerja"
+        },
+        "example": "I go to work at quarter past eight."
+      },
+      {
+        "id": "v-go-to-school",
+        "lemma": "go to school",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berangkat ke sekolah, pergi ke sekolah"
+        },
+        "example": "I don't go to school on Sunday."
+      },
+      {
+        "id": "v-work",
+        "lemma": "work",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bekerja"
+        },
+        "example": "I work in a bank."
+      },
+      {
+        "id": "v-study",
+        "lemma": "study",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "belajar"
+        },
+        "example": "I study in the afternoon."
+      },
+      {
+        "id": "v-get-home",
+        "lemma": "get home",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sampai di rumah"
+        },
+        "example": "I get home at half past four."
+      },
+      {
+        "id": "v-cook",
+        "lemma": "cook",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "memasak"
+        },
+        "example": "Do you cook in the evening?"
+      },
+      {
+        "id": "v-watch-tv",
+        "lemma": "watch TV",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menonton TV"
+        },
+        "example": "I don't watch TV in the morning."
+      },
+      {
+        "id": "v-read",
+        "lemma": "read",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membaca"
+        },
+        "example": "I read in bed."
+      },
+      {
+        "id": "v-go-to-bed",
+        "lemma": "go to bed",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pergi tidur, naik ke tempat tidur"
+        },
+        "example": "I go to bed at ten o'clock."
+      },
+      {
+        "id": "v-sleep",
+        "lemma": "sleep",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tidur (dalam keadaan tidur)"
+        },
+        "example": "Do you sleep in the afternoon?"
+      },
+      {
+        "id": "v-early",
+        "lemma": "early",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pagi-pagi, lebih awal"
+        },
+        "example": "I get up early on Monday."
+      },
+      {
+        "id": "v-late",
+        "lemma": "late",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "larut malam, kesiangan"
+        },
+        "example": "I go to bed late on Saturday."
+      },
+      {
+        "id": "v-every-day",
+        "lemma": "every day",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "setiap hari"
+        },
+        "example": "I drink milk every day."
+      },
+      {
+        "id": "v-then",
+        "lemma": "then",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lalu, kemudian"
+        },
+        "example": "I have a shower. Then I have breakfast."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-simple-do-questions",
+        "name": "Do you ...?",
+        "pattern": "Do you + verb? Yes, I do. / No, I don't.",
+        "note": {
+          "en": "Put 'do' before 'you' to ask about an action. Answer with 'do' or 'don't'.",
+          "id": "Letakkan 'do' di depan 'you' untuk menanyakan kegiatan. Jawab dengan 'Yes, I do' atau 'No, I don't', bukan 'Yes, I am'."
+        }
+      },
+      {
+        "id": "g-present-simple-i-you",
+        "name": "I and you with actions",
+        "pattern": "I / You + verb: I get up at six. You work every day.",
+        "note": {
+          "en": "Put the action after 'I' or 'you'. Do not use 'am' or 'are' with it.",
+          "id": "Letakkan kata kerja langsung setelah 'I' atau 'you', tanpa 'am' atau 'are': 'I work', bukan 'I am work'."
+        }
+      },
+      {
+        "id": "g-present-simple-dont",
+        "name": "I don't",
+        "pattern": "I / You + don't + verb: I don't cook.",
+        "note": {
+          "en": "Put 'don't' before the action. Do not say 'I not cook'.",
+          "id": "Letakkan 'don't' di depan kata kerja: 'I don't cook', bukan 'I not cook'."
+        }
+      },
+      {
+        "id": "g-prepositions-time",
+        "name": "When: at, in, on and every day",
+        "pattern": "action + at + time. action + in the + morning / afternoon / evening. action + on + day. action + early / late / every day.",
+        "note": {
+          "en": "Say the action first, then the time. Do not use 'at', 'in' or 'on' before 'every day'.",
+          "id": "Sebutkan kegiatannya dulu, baru waktunya. 'Every day' tidak memerlukan 'at', 'in', atau 'on'."
+        }
+      }
+    ],
+    "functions": [
+      "describing_a_routine",
+      "asking_about_habits"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ih-iy",
+        "focus": "The short vowel in 'dinner' and the long vowel in 'sleep'",
+        "phonemes": [
+          "IH",
+          "IY"
+        ],
+        "examples": [
+          "dinner",
+          "six",
+          "sleep",
+          "read"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-morning",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn these phrases: get up, have a shower, get dressed, have breakfast. Say 'go to work' and 'go to school', with no 'the'.",
+        "id": "Satu kata bahasa Indonesia sering menjadi beberapa kata dalam bahasa Inggris: 'mandi' menjadi 'have a shower' dan 'sarapan' menjadi 'have breakfast'. Hafalkan sebagai satu frasa. 'Go to work' dan 'go to school' di sini tidak memakai 'the'."
+      },
+      "examples": [
+        {
+          "en": "I get up at five and have a shower.",
+          "id": "Saya bangun jam lima lalu mandi."
+        },
+        {
+          "en": "I get dressed, and then I have breakfast.",
+          "id": "Saya berpakaian, lalu sarapan."
+        },
+        {
+          "en": "I go to work at half past seven.",
+          "id": "Saya berangkat kerja jam setengah delapan."
+        }
+      ]
+    },
+    {
+      "id": "pr-evening",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'get home', with no 'to'. With a time, say 'go to bed', not 'sleep': I go to bed at ten. Then I sleep.",
+        "id": "'Get home' berarti sampai di rumah, tanpa 'to'. 'Saya tidur jam sepuluh' menjadi 'I go to bed at ten', karena maksudnya saat naik ke tempat tidur. 'Sleep' berarti dalam keadaan tidur."
+      },
+      "examples": [
+        {
+          "en": "I get home at five and cook dinner.",
+          "id": "Saya sampai di rumah jam lima lalu memasak makan malam."
+        },
+        {
+          "en": "I go to bed at half past nine.",
+          "id": "Saya tidur jam setengah sepuluh."
+        },
+        {
+          "en": "I sleep in the afternoon on Sunday.",
+          "id": "Saya tidur siang pada hari Minggu."
+        }
+      ]
+    },
+    {
+      "id": "pr-do-you",
+      "kind": "explanation",
+      "text": {
+        "en": "'You work' is not a question. Put 'do' first: Do you work? The other words are the same.",
+        "id": "Untuk bertanya tentang kegiatan, letakkan 'do' di depan 'you'. Fungsinya mirip 'apakah', tetapi jangan dihilangkan. Kata lainnya tetap sama."
+      },
+      "examples": [
+        {
+          "en": "Do you get up early?",
+          "id": "Apakah kamu bangun pagi-pagi?"
+        },
+        {
+          "en": "Do you have lunch at school?",
+          "id": "Apakah kamu makan siang di sekolah?"
+        }
+      ]
+    },
+    {
+      "id": "pr-short-answers",
+      "kind": "explanation",
+      "text": {
+        "en": "Answer with 'do' or 'don't': Yes, I do. No, I don't. Do not say 'Yes, I cook'. Then say one more thing.",
+        "id": "Kita sering menjawab dengan kata kerjanya: 'Kamu masak?' 'Masak.' Dalam bahasa Inggris, jawaban pendeknya memakai 'do' atau 'don't'. Lalu tambahkan satu kalimat agar lebih ramah."
+      },
+      "examples": [
+        {
+          "en": "Do you cook? Yes, I do. I cook every day.",
+          "id": "Kamu memasak? Ya. Saya memasak setiap hari."
+        },
+        {
+          "en": "Do you watch TV? No, I don't. I read.",
+          "id": "Kamu menonton TV? Tidak. Saya membaca."
+        }
+      ]
+    },
+    {
+      "id": "pr-do-or-are",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'do' with an action: Do you study? Use 'are' with a job, a place or a word like 'tired': Are you a student?",
+        "id": "'Apakah kamu ...?' punya dua bentuk. Pakai 'Do you ...?' dengan kegiatan, dan 'Are you ...?' dengan pekerjaan, tempat, atau sifat dan keadaan. Jangan mencampurnya: 'Are you study?' itu salah."
+      },
+      "examples": [
+        {
+          "en": "Are you tired? Yes, I am.",
+          "id": "Kamu lelah? Ya."
+        },
+        {
+          "en": "Do you work on Saturday? Yes, I do.",
+          "id": "Kamu bekerja hari Sabtu? Ya."
+        }
+      ]
+    },
+    {
+      "id": "pr-when",
+      "kind": "explanation",
+      "text": {
+        "en": "Say the action first, then the time: I work every day. 'I get up early': at five o'clock. 'I go to bed late': at twelve o'clock.",
+        "id": "Kita bisa berkata 'Saya setiap hari bekerja', tetapi dalam bahasa Inggris letakkan waktunya di akhir: 'I work every day'. Begitu juga 'early' (pagi-pagi, lebih awal) dan 'late' (larut malam atau kesiangan)."
+      },
+      "examples": [
+        {
+          "en": "I get up early every day.",
+          "id": "Saya bangun pagi-pagi setiap hari."
+        },
+        {
+          "en": "I go to bed late on Saturday.",
+          "id": "Saya tidur larut malam pada hari Sabtu."
+        }
+      ]
+    },
+    {
+      "id": "pr-polite-questions",
+      "kind": "culture_note",
+      "text": {
+        "en": "'Do you have a shower every day?' is not a good question for a new friend. Ask about work, food or TV.",
+        "id": "Di Indonesia, 'Sudah mandi?' bisa menjadi sapaan yang akrab. Dalam bahasa Inggris, pertanyaan tentang mandi bisa terasa terlalu pribadi bagi teman baru. Tanyakan saja pekerjaan, makanan, atau acara TV."
+      },
+      "examples": [
+        {
+          "en": "Do you have breakfast at home?",
+          "id": "Kamu sarapan di rumah?"
+        }
+      ]
+    },
+    {
+      "id": "pr-i-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "The sound in 'dinner' is short. The sound in 'sleep' is long. Say 'slip', then 'sleep'. They are two words.",
+        "id": "Bunyi i dalam 'dinner' pendek dan santai. Bunyi i dalam 'sleep' lebih panjang, dengan bibir ditarik seperti tersenyum. 'Slip' dan 'sleep' adalah dua kata yang berbeda."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-are-you-tired",
+      "title": "Are you tired?",
+      "context": {
+        "en": "It's Monday afternoon. Farah and Aldi are in their English class. Aldi is tired.",
+        "id": "Hari ini Senin sore. Farah dan Aldi ada di kelas bahasa Inggris. Aldi tampak lelah."
+      },
+      "turns": [
+        {
+          "speaker": "Farah",
+          "text": "Hi, Aldi! Are you tired?"
+        },
+        {
+          "speaker": "Aldi",
+          "text": "Yes, I am. I get up at four o'clock."
+        },
+        {
+          "speaker": "Farah",
+          "text": "Four o'clock? That's very early. Do you go to work early?"
+        },
+        {
+          "speaker": "Aldi",
+          "text": "Yes, I do. I'm a bus driver. Do you get up early?"
+        },
+        {
+          "speaker": "Farah",
+          "text": "No, I don't. I'm an artist, and I work at home."
+        },
+        {
+          "speaker": "Aldi",
+          "text": "Oh, that's nice! Do you work in the evening?"
+        },
+        {
+          "speaker": "Farah",
+          "text": "Yes, I do. Then I have dinner late, at nine o'clock."
+        },
+        {
+          "speaker": "Aldi",
+          "text": "Nine o'clock? I go to bed at nine!"
+        },
+        {
+          "speaker": "Farah",
+          "text": "And do you sleep in the afternoon?"
+        },
+        {
+          "speaker": "Aldi",
+          "text": "No, I don't. I get home, and then I study English."
+        },
+        {
+          "speaker": "Farah",
+          "text": "You're a very busy student, Aldi!"
+        },
+        {
+          "speaker": "Aldi",
+          "text": "Yes, and a very tired student!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-actions",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-day"
+      ],
+      "instructions": {
+        "en": "Match each action with its meaning.",
+        "id": "Pasangkan setiap kegiatan dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "get up",
+          "right": "bangun"
+        },
+        {
+          "left": "have a shower",
+          "right": "mandi"
+        },
+        {
+          "left": "get dressed",
+          "right": "berpakaian"
+        },
+        {
+          "left": "have breakfast",
+          "right": "sarapan"
+        },
+        {
+          "left": "go to work",
+          "right": "berangkat kerja"
+        },
+        {
+          "left": "get home",
+          "right": "sampai di rumah"
+        },
+        {
+          "left": "study",
+          "right": "belajar"
+        },
+        {
+          "left": "read",
+          "right": "membaca"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-ask-routine",
+        "o3-understand-day"
+      ],
+      "instructions": {
+        "en": "Listen to Farah's question. Choose a good answer.",
+        "id": "Farah bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Do you get home early?",
+      "stem": "You: \"___ I get home late, at nine o'clock.\"",
+      "options": [
+        "Yes, I do.",
+        "No, I don't.",
+        "No, I'm not."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "You get home late, so say 'No'. Answer 'Do you ...?' with 'don't', not 'I'm not'.",
+        "id": "Kamu baru sampai di rumah jam sembilan malam, jadi jawabannya 'No'. Pertanyaannya memakai 'Do you ...?', jadi jawab dengan 'don't', bukan 'I'm not'."
+      }
+    },
+    {
+      "id": "a03-match-situations",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-day"
+      ],
+      "instructions": {
+        "en": "What action is it? Match the words with the action.",
+        "id": "Kegiatan apa ini? Pasangkan kalimat dengan kegiatan yang cocok."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It's eleven o'clock at night. I'm tired.",
+          "right": "go to bed"
+        },
+        {
+          "left": "I'm in the bathroom. Here's my towel.",
+          "right": "have a shower"
+        },
+        {
+          "left": "It's seven in the morning. There's bread and an egg on the table.",
+          "right": "have breakfast"
+        },
+        {
+          "left": "It's one o'clock. I'm in a restaurant.",
+          "right": "have lunch"
+        },
+        {
+          "left": "Here are my English book and my notebook.",
+          "right": "study"
+        },
+        {
+          "left": "I'm in the kitchen. There's chicken, and there are vegetables.",
+          "right": "cook"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-do-are",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-routine"
+      ],
+      "instructions": {
+        "en": "In the questions, type 'Do' or 'Are'. In the answers, type 'do' or 'don't'.",
+        "id": "Dalam pertanyaan, ketik 'Do' atau 'Are'. Dalam jawaban, ketik 'do' atau 'don't'."
+      },
+      "scoring": "deterministic",
+      "text": "Meutia: \"___ you an artist?\"\nFarah: \"Yes, I am.\"\nMeutia: \"___ you work on Sunday?\"\nFarah: \"Yes, I ___. I work every day.\"\nMeutia: \"___ you tired in the evening?\"\nFarah: \"No, I'm not.\"\nMeutia: \"___ you get up early?\"\nFarah: \"No, I ___. I get up late.\"",
+      "answers": [
+        [
+          "Are"
+        ],
+        [
+          "Do"
+        ],
+        [
+          "do"
+        ],
+        [
+          "Are"
+        ],
+        [
+          "Do"
+        ],
+        [
+          "don't",
+          "do not"
+        ]
+      ],
+      "explanation": {
+        "en": "'Work' and 'get up' are actions, so use 'do'. 'An artist' and 'tired' are not actions, so use 'are'.",
+        "id": "'Work' dan 'get up' adalah kegiatan, jadi pakai 'do'. 'An artist' (pekerjaan) dan 'tired' (keadaan) memakai 'are'. Jawaban untuk 'Do you ...?' memakai 'do' atau 'don't'."
+      }
+    },
+    {
+      "id": "a05-gap-farahs-plan",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-day"
+      ],
+      "instructions": {
+        "en": "This is Farah's plan for the day. Complete her sentences in English. In the first three gaps, use 'get' or 'have'.",
+        "id": "Ini rencana harian Farah. Lengkapi kalimatnya dalam bahasa Inggris. Isi setiap bagian kosong dengan satu sampai tiga kata. Untuk tiga bagian pertama, pakai frasa dengan 'get' atau 'have'."
+      },
+      "scoring": "deterministic",
+      "text": "8.30 bangun\n8.45 mandi\n9.15 sarapan\n10.00 bekerja di rumah\n\nFarah: \"I ___ at half past eight. I ___ at quarter to nine, and I ___ at quarter past nine. Then, at ten o'clock, I ___ at home.\"",
+      "answers": [
+        [
+          "get up"
+        ],
+        [
+          "have a shower",
+          "have a bath"
+        ],
+        [
+          "have breakfast",
+          "have my breakfast"
+        ],
+        [
+          "work"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'get up', but use 'have' with 'a shower' and 'breakfast'. 8.45 is 'quarter to nine'.",
+        "id": "'Bangun' adalah 'get up', sedangkan 'mandi' dan 'sarapan' memakai 'have'. Cocokkan juga jamnya: 8.45 adalah 'quarter to nine'."
+      }
+    },
+    {
+      "id": "a06-gap-questions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-routine"
+      ],
+      "instructions": {
+        "en": "Read the answers. Type three words in each gap: 'do', 'you' and one of these: cook, read, work.",
+        "id": "Baca jawabannya. Ketik tiga kata di setiap bagian kosong: 'do', 'you', dan salah satu dari cook, read, atau work. Pakai setiap kata kerja satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Farah: \"___ in a hospital?\"\nYoga: \"Yes, I do. I'm a nurse.\"\nFarah: \"And ___ dinner for your family?\"\nYoga: \"No, I don't. I'm at work in the evening.\"\nFarah: \"___ books in the afternoon?\"\nYoga: \"Yes, I do. There are fifty books in my room!\"",
+      "answers": [
+        [
+          "Do you work"
+        ],
+        [
+          "do you cook"
+        ],
+        [
+          "Do you read"
+        ]
+      ],
+      "explanation": {
+        "en": "In a question, say 'do', then 'you', then the action.",
+        "id": "Urutannya selalu 'do', lalu 'you', lalu kata kerja. Jangan memakai 'are' dengan kata kerja ini."
+      }
+    },
+    {
+      "id": "a07-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-routine"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "early",
+        "you",
+        "Sunday",
+        "get",
+        "Do",
+        "on",
+        "up"
+      ],
+      "answer": "Do you get up early on Sunday",
+      "explanation": {
+        "en": "Say 'do', then 'you', then the action. Put the time words at the end.",
+        "id": "Mulai dengan 'do', lalu 'you', lalu kegiatannya. Keterangan waktu 'early' dan 'on Sunday' ada di akhir."
+      }
+    },
+    {
+      "id": "a08-gap-at-in-on",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-my-day"
+      ],
+      "instructions": {
+        "en": "Type 'at', 'in' or 'on'.",
+        "id": "Ketik 'at', 'in', atau 'on'."
+      },
+      "scoring": "deterministic",
+      "text": "Aldi: \"I go to work ___ quarter to five. I get home ___ the afternoon. I have an English class ___ Monday. I don't work ___ the evening.\"",
+      "answers": [
+        [
+          "at"
+        ],
+        [
+          "in"
+        ],
+        [
+          "on"
+        ],
+        [
+          "in"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'at' with a time, 'on' with a day, and 'in' with 'the afternoon' and 'the evening'.",
+        "id": "Pakai 'at' untuk jam, 'on' untuk hari, dan 'in' sebelum 'the afternoon' atau 'the evening'."
+      }
+    },
+    {
+      "id": "a09-pairs-i-sounds",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-i-sounds"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "slip",
+          "b": "sleep",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "fit",
+          "b": "feet",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "chip",
+          "b": "cheap",
+          "focus": "IH and IY"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-i-sounds",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-i-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say a short sound in 'dinner' and 'six', and a long sound in 'read' and 'sleep'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi pendek dalam 'dinner' dan 'six', dan bunyi panjang dalam 'read' dan 'sleep'."
+      },
+      "scoring": "pron",
+      "text": "I have dinner at six. Then I read in the kitchen. Do you read in the evening? Do you sleep in the afternoon?",
+      "focus_phonemes": [
+        "IH",
+        "IY"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-routine"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-are-you-tired"
+    },
+    {
+      "id": "a12-speak-my-day",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-my-day"
+      ],
+      "instructions": {
+        "en": "Speak for about twenty seconds.",
+        "id": "Berbicaralah selama kira-kira dua puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell Farah about your day: the morning, the afternoon and the evening. Say three or more actions. Say the time for two actions, such as 'at six o'clock'. Then say one thing you don't do: 'I don't ...'.",
+        "id": "Ceritakan hari biasamu kepada Farah, dari pagi sampai malam. Sebutkan sedikitnya tiga kegiatan, dan jam untuk dua di antaranya, misalnya 'at six o'clock'. Lalu sebutkan satu hal yang tidak kamu lakukan dengan 'I don't ...'."
+      },
+      "content_points": [
+        "three or more actions from the speaker's day, in order from morning to night",
+        "a time for two of the actions",
+        "one thing the speaker doesn't do, with I don't"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I get up five. Shower. Go work. Sleep ten."
+        },
+        {
+          "band": "at",
+          "text": "I get up at half past five and have a shower. Then I go to work. I get home in the afternoon. I go to bed at ten o'clock. I don't watch TV."
+        },
+        {
+          "band": "above",
+          "text": "I get up early every day, at quarter to five. I have a shower, get dressed and cook breakfast for my children. Then I go to work at half past six. I get home at four, and I cook dinner. In the evening, I read or study English, but I don't watch TV. I go to bed at ten o'clock."
+        }
+      ],
+      "min_words": 12,
+      "max_words": 70
+    },
+    {
+      "id": "a13-roleplay-yoga",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-routine",
+        "o2-my-day"
+      ],
+      "instructions": {
+        "en": "Talk with Yoga after your English class.",
+        "id": "Berbicaralah dengan Yoga setelah kelas bahasa Inggris."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Yoga is a new classmate. Ask about his day. Then answer his questions about your day.",
+        "id": "Yoga adalah teman sekelas yang baru. Tanyakan kesehariannya. Lalu jawab pertanyaannya tentang keseharianmu."
+      },
+      "tutor_role": "Yoga, a friendly man and a nurse. Speak slowly, in short sentences. Your day: 'I work in the evening. I get home at one at night. I go to bed at two. I get up late, at half past ten. I read in the afternoon. I don't cook.' Give one of these facts only as the answer to a question, always with 'I'. Ask one question at a time, only with 'Do you ...?' or 'Are you ...?', such as 'Do you get up early?' and 'Do you study in the evening?'. Never ask 'What time do you ...?'. Never use an action verb with 'he', 'she' or a name",
+      "learner_role": "Yourself, Yoga's classmate",
+      "goals": [
+        "Say hello and your name.",
+        "Ask about his morning: 'Do you get up early?'",
+        "Ask about his evening: 'Do you work in the evening?'",
+        "Ask one more question with 'Do you ...?'",
+        "Answer his questions: 'Yes, I do' or 'No, I don't'.",
+        "Say one thing you do and the time: 'I go to bed at ten o'clock.'"
+      ],
+      "target_grammar_ids": [
+        "g-present-simple-do-questions",
+        "g-present-simple-i-you",
+        "g-present-simple-dont",
+        "g-prepositions-time"
+      ],
+      "target_vocab_ids": [
+        "v-get-up",
+        "v-work",
+        "v-go-to-bed",
+        "v-early",
+        "v-late"
+      ],
+      "max_turns": 12,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-door-note",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-interview"
+      ],
+      "instructions": {
+        "en": "This note is on Yoga's door. Read it. Then answer the question.",
+        "id": "Catatan ini ada di pintu rumah Yoga. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "QUIET, PLEASE!\nHello, neighbours! I'm a nurse, and I work in the evening. I get home at 1.00, and then I go to bed at 2.00. I sleep in the morning.\nThank you!\nYoga",
+      "stem": "It's 9.00 in the morning. Where's Yoga?",
+      "options": [
+        "At work.",
+        "In the kitchen.",
+        "In bed."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Yoga is at work in the evening. In the morning, he is in bed.",
+        "id": "Yoga bekerja pada malam hari dan baru tidur jam 2.00. Jadi, jam 9.00 pagi dia masih di tempat tidur."
+      }
+    },
+    {
+      "id": "a15-read-set-interview",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-interview"
+      ],
+      "instructions": {
+        "en": "This is an interview: Farah's questions and Meutia's answers. Read it. Then answer the questions.",
+        "id": "Ini wawancara ('interview') singkat. Farah bertanya dan Meutia menjawab. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "MEUTIA, A FARMER FROM ACEH\n\nFarah: Do you get up early?\nMeutia: Yes, I do. I get up at 4.45 and go to work at 5.30.\n\nFarah: Do you have breakfast at home?\nMeutia: No, I don't. I have breakfast at work, at 8.00.\n\nFarah: Do you work every day?\nMeutia: No, I don't work on Friday.\n\nFarah: Do you watch TV in the evening?\nMeutia: No, I don't. I read, and then I study English.\n\nFarah: Do you go to bed early?\nMeutia: No, I don't. I go to bed at 11.30. But I sleep in the afternoon!",
+      "questions": [
+        {
+          "stem": "Which sentence is true for Meutia?",
+          "options": [
+            "\"I have breakfast, and then I go to work.\"",
+            "\"I go to work, and then I have breakfast.\"",
+            "\"I don't have breakfast.\""
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Meutia is at work at 8.00, and her breakfast is at 8.00 too.",
+            "id": "Meutia berangkat kerja jam 5.30 dan baru sarapan jam 8.00 di tempat kerja."
+          }
+        },
+        {
+          "stem": "It's Friday. Farah: \"Do you work today?\" Meutia: \"___\"",
+          "options": [
+            "No, I don't.",
+            "Yes, I do.",
+            "No, I'm not."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Friday isn't a working day for Meutia. Answer 'Do you ...?' with 'don't', not 'I'm not'.",
+            "id": "Meutia tidak bekerja pada hari Jumat. Pertanyaannya memakai 'Do you ...?', jadi jawabannya 'No, I don't'."
+          }
+        },
+        {
+          "stem": "Meutia: \"In the evening, I ___.\"",
+          "options": [
+            "read and watch TV",
+            "study and watch TV",
+            "read and study"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Her answer to the TV question is 'No, I don't. I read, and then I study English.'",
+            "id": "Pada malam hari Meutia membaca, lalu belajar bahasa Inggris. Dia tidak menonton TV."
+          }
+        },
+        {
+          "stem": "Meutia: \"I go to bed ___.\"",
+          "options": [
+            "early",
+            "at half past eleven",
+            "at half past twelve"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "11.30 is 'half past eleven'. That's late, not early.",
+            "id": "'Setengah dua belas' (11.30) adalah 'half past eleven', bukan 'half past twelve'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-aldi",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-day"
+      ],
+      "instructions": {
+        "en": "This is a voice message from Aldi to Farah. It's about his Sunday. Listen, then answer the questions.",
+        "id": "Aldi mengirim pesan suara kepada Farah tentang hari Minggunya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Farah! It's Aldi. It's Sunday, and I don't work today. On Sunday, I get up at half past six. Then I cook breakfast for my family. In the evening, I have dinner at my sister's house, at quarter to seven. Then I get home and read. I don't watch TV, and I go to bed early.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Aldi: \"On Sunday, I get up at ___.\"",
+          "options": [
+            "5.30",
+            "6.30",
+            "7.30"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "'Half past six' is 6.30. 5.30 is 'half past five'.",
+            "id": "'Half past six' adalah 6.30 (setengah tujuh). 'Setengah enam' adalah 'half past five'."
+          }
+        },
+        {
+          "stem": "Farah: \"Do you cook breakfast on Sunday?\" Aldi: \"___\"",
+          "options": [
+            "Yes, I am.",
+            "No, I don't.",
+            "Yes, I do."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Aldi is the cook on Sunday morning. The answer to 'Do you ...?' is 'Yes, I do'.",
+            "id": "Aldi memasak sarapan untuk keluarganya. Jawaban untuk 'Do you ...?' adalah 'Yes, I do', bukan 'Yes, I am'."
+          }
+        },
+        {
+          "stem": "It's seven o'clock on Sunday evening. Where's Aldi?",
+          "options": [
+            "At his sister's house.",
+            "At work.",
+            "At home, in bed."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Dinner is at quarter to seven at his sister's house. At seven o'clock, he is there.",
+            "id": "Makan malamnya jam 6.45 di rumah saudara perempuannya. Jadi, jam 7.00 Aldi masih di sana."
+          }
+        },
+        {
+          "stem": "Which sentence is true for Aldi on Sunday evening?",
+          "options": [
+            "\"I watch TV, and then I go to bed.\"",
+            "\"I read, and then I go to bed.\"",
+            "\"I go to bed late.\""
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Aldi: 'Then I get home and read. I don't watch TV, and I go to bed early.'",
+            "id": "Aldi sampai di rumah lalu membaca. Dia tidak menonton TV, dan dia tidur lebih awal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-my-day",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-my-day"
+      ],
+      "instructions": {
+        "en": "Write a short post for your English class.",
+        "id": "Tulislah unggahan ('post') singkat untuk grup kelas bahasa Inggrismu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Write a post for your classmates about your working day or school day. Say three or more things you do. Write the time for two things. Then write one thing you don't do: 'I don't ...'.",
+        "id": "Tulis unggahan untuk teman-teman sekelasmu tentang hari kerja atau hari sekolahmu. Sebutkan sedikitnya tiga kegiatan, dan jam untuk dua di antaranya. Lalu tulis satu hal yang tidak kamu lakukan dengan 'I don't ...'."
+      },
+      "content_points": [
+        "three or more actions from the writer's working day or school day",
+        "a time for two of the actions",
+        "one thing the writer doesn't do, with I don't"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "i get up 5. go school. home sleep"
+        },
+        {
+          "band": "at",
+          "text": "I get up at five o'clock and have breakfast. I go to school at half past six. In the evening, I study, and then I go to bed. I don't cook."
+        },
+        {
+          "band": "above",
+          "text": "Hi! I'm a shop assistant, and I get up early every day. I have a shower at quarter past five, and then I cook breakfast for my children. I go to work at half past seven. I don't have lunch at home. I get home at five o'clock, and I read in the evening. And you? Do you get up early too?"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 70
+    },
+    {
+      "id": "a18-fix-every-day",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-my-day"
+      ],
+      "instructions": {
+        "en": "The words are not in the right order. Write the sentence correctly.",
+        "id": "Urutan kata dalam kalimat ini salah. Tulis ulang dengan urutan yang benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I every day get up at five.",
+      "accepted_answers": [
+        "I get up at five every day.",
+        "Every day I get up at five.",
+        "Every day, I get up at five.",
+        "I get up every day at five."
+      ],
+      "error_category": "word_order",
+      "explanation": {
+        "en": "Do not put 'every day' between 'I' and the action. Put it at the end, or before 'I'.",
+        "id": "Kita bisa berkata 'Saya setiap hari bangun ...', tetapi 'every day' tidak berada di antara 'I' dan kata kerja. Letakkan di akhir kalimat, atau di awal sebelum 'I'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a06-gap-questions",
+      "a05-gap-farahs-plan",
+      "a16-listen-set-aldi",
+      "a15-read-set-interview",
+      "a12-speak-my-day",
+      "a17-write-my-day",
+      "a18-fix-every-day"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-present-simple-do-questions",
+      "g-present-simple-i-you",
+      "g-present-simple-dont",
+      "g-prepositions-time"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-get-up"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-have-a-shower"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-get-dressed"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-have-breakfast"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-get-home"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-go-to-bed"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-early"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-late"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-every-day"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-do-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-time"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ih-iy"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
