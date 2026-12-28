@@ -1,0 +1,1064 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u01",
+  "level": "A1",
+  "sequence": 1,
+  "title": {
+    "en": "Hello! Nice to meet you",
+    "id": "Halo! Senang bertemu denganmu"
+  },
+  "theme": "greetings_and_introductions",
+  "estimated_minutes": 60,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "id": "o1-greet",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can greet someone and say goodbye with simple words.",
+        "id": "Saya bisa menyapa seseorang dan berpamitan dengan kata-kata sederhana."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-introduce",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say my name and where I am from.",
+        "id": "Saya bisa menyebutkan nama dan asal saya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand simple greetings and questions about my name and my city when people speak slowly.",
+        "id": "Saya bisa memahami sapaan sederhana serta pertanyaan tentang nama dan kota saya jika orang berbicara pelan."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-th-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound in 'thank you'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' dalam 'thank you'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-intro",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a very short message in which people give their names and say where they are from.",
+        "id": "Saya bisa membaca pesan sangat singkat berisi nama dan asal orang."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-intro",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write two or three short sentences to introduce myself.",
+        "id": "Saya bisa menulis dua atau tiga kalimat pendek untuk memperkenalkan diri."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-hello",
+        "lemma": "hello",
+        "pos": "interjection",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "halo"
+        },
+        "example": "Hello! I'm Dewi."
+      },
+      {
+        "id": "v-hi",
+        "lemma": "hi",
+        "pos": "interjection",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hai"
+        },
+        "example": "Hi, Arif."
+      },
+      {
+        "id": "v-good-morning",
+        "lemma": "good morning",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "selamat pagi"
+        },
+        "example": "Good morning, Mrs. Lina."
+      },
+      {
+        "id": "v-good-afternoon",
+        "lemma": "good afternoon",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "selamat siang, selamat sore"
+        },
+        "example": "Good afternoon. How are you?"
+      },
+      {
+        "id": "v-good-evening",
+        "lemma": "good evening",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "selamat malam (saat bertemu)"
+        },
+        "example": "Good evening, Mr. Hadi."
+      },
+      {
+        "id": "v-good-night",
+        "lemma": "good night",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "selamat malam (saat berpamitan), selamat tidur"
+        },
+        "example": "Good night! See you tomorrow."
+      },
+      {
+        "id": "v-goodbye",
+        "lemma": "goodbye",
+        "pos": "interjection",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "selamat tinggal, sampai jumpa"
+        },
+        "example": "Goodbye, Mr. Hadi."
+      },
+      {
+        "id": "v-bye",
+        "lemma": "bye",
+        "pos": "interjection",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dah, dadah"
+        },
+        "example": "Bye, Dewi!"
+      },
+      {
+        "id": "v-see-you",
+        "lemma": "see you",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sampai jumpa"
+        },
+        "example": "See you in class!"
+      },
+      {
+        "id": "v-name",
+        "lemma": "name",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "nama"
+        },
+        "example": "My name is Arif."
+      },
+      {
+        "id": "v-from",
+        "lemma": "from",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dari"
+        },
+        "example": "I'm from Bandung."
+      },
+      {
+        "id": "v-nice-to-meet-you",
+        "lemma": "nice to meet you",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "senang bertemu denganmu"
+        },
+        "example": "Nice to meet you, Dewi."
+      },
+      {
+        "id": "v-thank-you",
+        "lemma": "thank you",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "terima kasih"
+        },
+        "example": "I'm fine, thank you."
+      },
+      {
+        "id": "v-fine",
+        "lemma": "fine",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "baik, baik-baik saja"
+        },
+        "example": "I'm fine."
+      },
+      {
+        "id": "v-too",
+        "lemma": "too",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "juga"
+        },
+        "example": "Nice to meet you too."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-be-i-am",
+        "name": "be: I am / I'm",
+        "pattern": "I am + name. I'm + name. My name is + name.",
+        "note": {
+          "en": "'Saya Rina' has no 'am', but English needs it. Say 'I am Rina' or 'I'm Rina', not 'I Rina'.",
+          "id": "Dalam bahasa Indonesia, 'Saya Rina' sudah lengkap. Dalam bahasa Inggris, setelah 'I' harus ada 'am': 'I am Rina' atau 'I'm Rina', bukan 'I Rina'."
+        }
+      },
+      {
+        "id": "g-be-from",
+        "name": "be + from",
+        "pattern": "I'm from + place.",
+        "note": {
+          "en": "Use 'from' before your city or country. Keep 'am': 'I'm from Bandung', not 'I from Bandung'.",
+          "id": "Pakai 'from' sebelum nama kota atau negara asalmu. Kata 'am' tetap diperlukan: 'I'm from Bandung', bukan 'I from Bandung'."
+        }
+      },
+      {
+        "id": "g-question-chunks",
+        "name": "Fixed questions: name and origin",
+        "pattern": "What's your name? Where are you from? How are you?",
+        "note": {
+          "en": "Learn these three questions as whole sentences for now.",
+          "id": "Hafalkan dulu tiga pertanyaan ini sebagai kalimat utuh. Cara menyusun pertanyaan akan kamu pelajari nanti."
+        }
+      }
+    ],
+    "functions": [
+      "greeting",
+      "introducing_oneself",
+      "saying_goodbye"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-th-voiceless",
+        "focus": "The voiceless 'th' sound, as in 'thank'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "thank",
+          "three",
+          "think"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-greetings-by-time",
+      "kind": "explanation",
+      "text": {
+        "en": "'Good morning': before 12:00. 'Good afternoon': from 12:00 to about 18:00. 'Good evening': after that. 'Hello' and 'Hi': any time.",
+        "id": "Ucapkan 'Good morning' sebelum pukul 12.00, 'Good afternoon' dari pukul 12.00 sampai sekitar pukul 18.00, dan 'Good evening' setelah itu. 'Hello' dan 'Hi' bisa kamu pakai kapan saja. 'Hi' terdengar lebih santai."
+      },
+      "examples": [
+        {
+          "en": "Good morning, Dewi!",
+          "id": "Selamat pagi, Dewi!"
+        },
+        {
+          "en": "Good afternoon, Mrs. Lina.",
+          "id": "Selamat siang, Bu Lina."
+        },
+        {
+          "en": "Good evening. I'm Arif.",
+          "id": "Selamat malam. Saya Arif."
+        }
+      ]
+    },
+    {
+      "id": "pr-i-am",
+      "kind": "explanation",
+      "text": {
+        "en": "'I'm' is short for 'I am'. Say your name with 'I'm' or 'My name is'. Say your city with 'I'm from'.",
+        "id": "'I'm' adalah bentuk singkat dari 'I am'. Untuk menyebutkan nama, kamu bisa memakai 'I'm Rina' atau 'My name is Rina'. Untuk menyebutkan asal, pakai 'I'm from' lalu nama kotamu."
+      },
+      "examples": [
+        {
+          "en": "I'm Dewi. I'm from Bandung.",
+          "id": "Saya Dewi. Saya dari Bandung."
+        },
+        {
+          "en": "My name is Arif.",
+          "id": "Nama saya Arif."
+        }
+      ]
+    },
+    {
+      "id": "pr-three-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn three questions and their answers. Say 'And you?' to ask the same question.",
+        "id": "Ada tiga pertanyaan yang sering muncul saat berkenalan. Setelah menjawab, kamu bisa bertanya balik dengan 'And you?', artinya 'Kalau kamu?'."
+      },
+      "examples": [
+        {
+          "en": "What's your name? I'm Arif.",
+          "id": "Siapa namamu? Saya Arif."
+        },
+        {
+          "en": "Where are you from? I'm from Makassar. And you?",
+          "id": "Kamu dari mana? Saya dari Makassar. Kalau kamu?"
+        },
+        {
+          "en": "How are you? I'm fine, thank you.",
+          "id": "Apa kabar? Baik, terima kasih."
+        }
+      ]
+    },
+    {
+      "id": "pr-nice-to-meet-you",
+      "kind": "tip",
+      "text": {
+        "en": "Say 'Nice to meet you' when you meet someone new. To answer, add 'too'.",
+        "id": "Ucapkan 'Nice to meet you' saat pertama kali berkenalan dengan seseorang. Untuk membalasnya, tambahkan 'too', artinya 'juga'."
+      },
+      "examples": [
+        {
+          "en": "Nice to meet you, Dewi.",
+          "id": "Senang bertemu denganmu, Dewi."
+        },
+        {
+          "en": "Nice to meet you too.",
+          "id": "Senang bertemu denganmu juga."
+        }
+      ]
+    },
+    {
+      "id": "pr-saying-goodbye",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'Goodbye' or 'Bye' when you leave. 'Bye' is for friends. 'See you' is friendly too.",
+        "id": "Saat berpamitan, ucapkan 'Goodbye' atau 'Bye'. 'Bye' lebih santai dan cocok untuk teman. Kalau kalian akan bertemu lagi, kamu bisa memakai 'See you'."
+      },
+      "examples": [
+        {
+          "en": "Goodbye, Mrs. Lina.",
+          "id": "Sampai jumpa, Bu Lina."
+        },
+        {
+          "en": "Bye! See you tomorrow.",
+          "id": "Dah! Sampai jumpa besok."
+        },
+        {
+          "en": "See you in class!",
+          "id": "Sampai jumpa di kelas!"
+        }
+      ]
+    },
+    {
+      "id": "pr-good-night",
+      "kind": "tip",
+      "text": {
+        "en": "At night, say 'Good evening' for hello. Say 'Good night' when you leave or go to bed.",
+        "id": "'Selamat malam' punya dua bentuk dalam bahasa Inggris. Saat bertemu seseorang, ucapkan 'Good evening'. Saat berpamitan atau sebelum tidur, ucapkan 'Good night'."
+      },
+      "examples": [
+        {
+          "en": "Good evening, Mr. Hadi.",
+          "id": "Selamat malam, Pak Hadi. (baru bertemu)"
+        },
+        {
+          "en": "Good night, Mr. Hadi.",
+          "id": "Selamat malam, Pak Hadi. (berpamitan)"
+        }
+      ]
+    },
+    {
+      "id": "pr-th-sound",
+      "kind": "tip",
+      "text": {
+        "en": "For 'th' in 'thank', put your tongue between your teeth and blow. Do not stop the air. 'Thank' is not 'tank'.",
+        "id": "Bunyi 'th' pada 'thank' tidak ada dalam bahasa Indonesia. Letakkan ujung lidah dengan ringan di antara gigi, lalu embuskan udara tanpa terputus. Kalau udaranya tertahan, 'thank' akan terdengar seperti 'tank'."
+      },
+      "examples": [
+        {
+          "en": "Thank you.",
+          "id": "Terima kasih."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-new-classmates",
+      "title": "New classmates",
+      "context": {
+        "en": "Two new students meet in the school cafe before an evening English class.",
+        "id": "Dua siswa baru bertemu di kantin tempat kursus sebelum kelas bahasa Inggris malam."
+      },
+      "turns": [
+        {
+          "speaker": "Dewi",
+          "text": "Good evening! How are you?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "I'm fine, thank you. And you?"
+        },
+        {
+          "speaker": "Dewi",
+          "text": "I'm fine too. I'm Dewi. What's your name?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "My name is Arif."
+        },
+        {
+          "speaker": "Dewi",
+          "text": "Nice to meet you, Arif."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Nice to meet you too. Where are you from?"
+        },
+        {
+          "speaker": "Dewi",
+          "text": "I'm from Bandung. And you?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "I'm from Makassar."
+        },
+        {
+          "speaker": "Dewi",
+          "text": "Oh, nice! See you in class, Arif."
+        },
+        {
+          "speaker": "Arif",
+          "text": "See you! Bye!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-question",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand"
+      ],
+      "instructions": {
+        "en": "Listen to Sinta. Choose the best answer.",
+        "id": "Dengarkan Sinta. Pilih jawaban yang paling tepat untuknya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning! I'm Sinta. What's your name?",
+      "stem": "You: \"___\"",
+      "options": [
+        "My name is Bayu.",
+        "I'm from Medan.",
+        "I'm fine, thank you."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Sinta asks 'What's your name?', so say your name, not your city.",
+        "id": "Sinta bertanya 'What's your name?', artinya 'Siapa namamu?'. Jadi, sebutkan nama, bukan kota asal."
+      }
+    },
+    {
+      "id": "a02-greeting-by-time",
+      "type": "mcq",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-greet"
+      ],
+      "instructions": {
+        "en": "You meet your new teacher at 20:00. Choose the best greeting.",
+        "id": "Kamu bertemu guru barumu pukul 20.00. Pilih sapaan yang paling tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "You: \"___ I'm Rina.\"",
+      "options": [
+        "Good morning.",
+        "Good evening.",
+        "Good night."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "You meet your teacher in the evening, so say 'Good evening'. 'Good night' is for leaving.",
+        "id": "Kamu baru bertemu gurumu pada malam hari, jadi ucapkan 'Good evening'. 'Good night' dipakai saat berpamitan atau sebelum tidur."
+      }
+    },
+    {
+      "id": "a03-gap-am",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-introduce"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap.",
+        "id": "Ketik satu kata di setiap bagian yang kosong."
+      },
+      "scoring": "deterministic",
+      "text": "Sinta: What's your name?\nBayu: Hello! I ___ Bayu.\nSinta: Where are you from?\nBayu: I'm ___ Makassar.",
+      "answers": [
+        [
+          "am"
+        ],
+        [
+          "from"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'am' after 'I': 'I am Bayu'. Use 'from' before your home city.",
+        "id": "Dalam bahasa Inggris, harus ada 'am' setelah 'I'. Untuk menyebutkan kota asal, pakai 'from', artinya 'dari'."
+      }
+    },
+    {
+      "id": "a04-reorder-name",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o3-understand"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata ini menjadi pertanyaan."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "name",
+        "What's",
+        "your"
+      ],
+      "answer": "What's your name",
+      "explanation": {
+        "en": "'Your' is before 'name'. In 'namamu', '-mu' is at the end.",
+        "id": "Kata 'your' ada di depan 'name', sedangkan '-mu' dalam 'namamu' ada di belakang."
+      }
+    },
+    {
+      "id": "a05-match-phrases",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-greet"
+      ],
+      "instructions": {
+        "en": "Match the English with the Indonesian.",
+        "id": "Pasangkan setiap ungkapan dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Good morning",
+          "right": "Selamat pagi"
+        },
+        {
+          "left": "Thank you",
+          "right": "Terima kasih"
+        },
+        {
+          "left": "See you",
+          "right": "Sampai jumpa"
+        },
+        {
+          "left": "Nice to meet you",
+          "right": "Senang bertemu denganmu"
+        },
+        {
+          "left": "How are you?",
+          "right": "Apa kabar?"
+        },
+        {
+          "left": "Where are you from?",
+          "right": "Kamu dari mana?"
+        }
+      ]
+    },
+    {
+      "id": "a06-dictation-from",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand"
+      ],
+      "instructions": {
+        "en": "Listen and type the question.",
+        "id": "Dengarkan, lalu ketik pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Where are you from?",
+      "accepted_answers": [
+        "Where are you from?"
+      ]
+    },
+    {
+      "id": "a07-read-aloud-thanks",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-sound"
+      ],
+      "instructions": {
+        "en": "Read aloud. Take care with 'th' in 'thank'.",
+        "id": "Bacalah dengan suara keras. Perhatikan bunyi 'th' pada 'thank'."
+      },
+      "scoring": "pron",
+      "text": "Thank you, Arif. Thank you, Dewi. See you tomorrow!",
+      "focus_phonemes": [
+        "TH"
+      ]
+    },
+    {
+      "id": "a08-pairs-th",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-sound"
+      ],
+      "instructions": {
+        "en": "Listen to the first sound. Which word do you hear?",
+        "id": "Dengarkan bunyi awalnya. Kata mana yang kamu dengar? Artinya belum perlu kamu hafalkan."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "thank",
+          "b": "tank",
+          "focus": "TH and T"
+        },
+        {
+          "a": "three",
+          "b": "tree",
+          "focus": "TH and T"
+        },
+        {
+          "a": "thin",
+          "b": "tin",
+          "focus": "TH and T"
+        }
+      ]
+    },
+    {
+      "id": "a09-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-greet",
+        "o4-th-sound"
+      ],
+      "instructions": {
+        "en": "Listen to each line. Then say it.",
+        "id": "Dengarkan setiap baris, lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-new-classmates"
+    },
+    {
+      "id": "a10-speak-introduce",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-introduce",
+        "o1-greet"
+      ],
+      "instructions": {
+        "en": "Speak for about ten seconds.",
+        "id": "Bicaralah selama kira-kira sepuluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "It is your first day in class. Say hello to the class. Say your name and your city.",
+        "id": "Ini hari pertamamu di kelas. Perkenalkan dirimu kepada teman-teman sekelas. Ucapkan sapaan, sebutkan namamu, lalu sebutkan kota asalmu."
+      },
+      "content_points": [
+        "a greeting",
+        "the speaker's name",
+        "where the speaker is from"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Maya. Semarang."
+        },
+        {
+          "band": "at",
+          "text": "Hello. My name is Maya. I'm from Semarang."
+        },
+        {
+          "band": "above",
+          "text": "Good morning, everyone! My name is Maya and I'm from Semarang, in Central Java. Nice to meet you!"
+        }
+      ],
+      "min_words": 5,
+      "max_words": 40
+    },
+    {
+      "id": "a11-roleplay-classmate",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-greet",
+        "o2-introduce",
+        "o3-understand"
+      ],
+      "instructions": {
+        "en": "Talk with your new classmate.",
+        "id": "Mengobrollah dengan teman sekelas barumu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It is your first day in an English class. A new classmate says hello to you.",
+        "id": "Ini hari pertamamu di kelas bahasa Inggris. Seorang teman sekelas baru menyapamu."
+      },
+      "tutor_role": "Rani, a friendly new classmate from Yogyakarta who speaks slowly, uses very short sentences and asks one simple question at a time",
+      "learner_role": "Yourself, a new student in the class",
+      "goals": [
+        "Greet your classmate",
+        "Say your name",
+        "Ask for the classmate's name",
+        "Say where you are from",
+        "Say goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-be-i-am",
+        "g-be-from",
+        "g-question-chunks"
+      ],
+      "target_vocab_ids": [
+        "v-hello",
+        "v-name",
+        "v-nice-to-meet-you",
+        "v-from",
+        "v-see-you"
+      ],
+      "max_turns": 8,
+      "mode": "fluency"
+    },
+    {
+      "id": "a12-write-introduce",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-intro"
+      ],
+      "instructions": {
+        "en": "Write two or three short sentences.",
+        "id": "Tulislah dua atau tiga kalimat pendek."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Write a message to a new classmate before the first class. Say hello. Write your name and your city.",
+        "id": "Kelas pertamamu dimulai besok. Tulis pesan singkat untuk berkenalan dengan seorang teman sekelas baru. Sapa dia, lalu sebutkan nama dan kota asalmu."
+      },
+      "content_points": [
+        "a greeting",
+        "the writer's name",
+        "where the writer is from"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "hello fajar palembang"
+        },
+        {
+          "band": "at",
+          "text": "Hello! I am Fajar. I am from Palembang."
+        },
+        {
+          "band": "above",
+          "text": "Hi! My name is Fajar and I'm from Palembang. Where are you from? Nice to meet you. See you in class tomorrow!"
+        }
+      ],
+      "min_words": 6,
+      "max_words": 40
+    },
+    {
+      "id": "a13-read-budi",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-intro"
+      ],
+      "instructions": {
+        "en": "Read the message. Who is it from?",
+        "id": "Bacalah pesan ini. Siapa yang menulisnya?"
+      },
+      "scoring": "deterministic",
+      "passage": "Good morning, Dewi! My name is Budi. I'm from Medan. Nice to meet you. See you in class!",
+      "stem": "Name: ___",
+      "options": [
+        "Dewi",
+        "Medan",
+        "Budi"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Budi writes 'My name is Budi'. Dewi gets the message, and Medan is a city.",
+        "id": "Penulisnya memperkenalkan diri dengan 'My name is Budi'. Dewi adalah orang yang disapa, sedangkan Medan adalah kota asal Budi."
+      }
+    },
+    {
+      "id": "a14-read-set-class-chat",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-intro"
+      ],
+      "instructions": {
+        "en": "Read the class chat. Then choose the best answers. New words: teacher, time, question, city.",
+        "id": "Bacalah obrolan grup kelas ini, lalu pilih jawaban yang tepat. 'Teacher' artinya 'guru', 'time' artinya 'waktu', 'question' artinya 'pertanyaan', dan 'city' artinya 'kota'."
+      },
+      "scoring": "deterministic",
+      "passage": "Class chat\n\nMrs. Lina (teacher): Good evening! My name is Lina. I'm from Jakarta. What's your name? Where are you from?\nSari: Hello, Mrs. Lina! I'm Sari. I'm from Surabaya. Nice to meet you!\nRudi: Hi! My name is Rudi. I'm from Surabaya too.\nSari: Nice to meet you, Rudi! How are you?\nRudi: I'm fine, thank you.\nMrs. Lina (teacher): Thank you, Sari and Rudi. See you in class tomorrow. Good night!",
+      "questions": [
+        {
+          "stem": "Time of the chat: ___",
+          "options": [
+            "09:00",
+            "14:00",
+            "20:00"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Mrs. Lina says 'Good evening' and 'Good night', so it is evening.",
+            "id": "Bu Lina menyapa dengan 'Good evening' dan berpamitan dengan 'Good night'. Keduanya dipakai pada malam hari."
+          }
+        },
+        {
+          "stem": "From Surabaya: ___",
+          "options": [
+            "Sari and Rudi",
+            "Sari and Mrs. Lina",
+            "Rudi and Mrs. Lina"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Sari is from Surabaya. Rudi says 'too', so he is from Surabaya as well.",
+            "id": "Sari berasal dari Surabaya. Rudi menulis 'I'm from Surabaya too', artinya dia juga dari Surabaya. Bu Lina berasal dari Jakarta."
+          }
+        },
+        {
+          "stem": "Two questions from Mrs. Lina: ___",
+          "options": [
+            "name and class",
+            "name and city",
+            "city and class"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "'What's your name?' asks for a name. 'Where are you from?' asks for a city.",
+            "id": "'What's your name?' menanyakan nama. 'Where are you from?' menanyakan asal, jadi jawabannya nama kota."
+          }
+        },
+        {
+          "stem": "\"See you in class tomorrow.\" = ___",
+          "options": [
+            "Sampai jumpa di kelas besok.",
+            "Senang bertemu denganmu di kelas.",
+            "Terima kasih sudah datang ke kelas."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "'See you' is for the next time you meet. 'Tomorrow' is the next day.",
+            "id": "'See you' diucapkan saat berpamitan kepada orang yang akan kita temui lagi, dan 'tomorrow' artinya 'besok'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-listen-set-putu",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand"
+      ],
+      "instructions": {
+        "en": "Listen to a message from a new classmate to Rini. Then choose the best answers. New words: message, classmate, answer.",
+        "id": "Dengarkan pesan suara dari seorang teman sekelas baru untuk Rini, lalu pilih jawaban yang tepat. 'Message' artinya 'pesan', 'classmate' artinya 'teman sekelas', dan 'answer' artinya 'jawaban'."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good afternoon, Rini! How are you? My name is Putu and I'm from Bali. Nice to meet you! Where are you from? See you in class tomorrow. Goodbye!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Time of the message: ___",
+          "options": [
+            "08:00",
+            "15:00",
+            "21:00"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The message starts with 'Good afternoon'. We say this from 12:00 to about 18:00.",
+            "id": "Pesan ini dibuka dengan 'Good afternoon', sapaan untuk pukul 12.00 sampai sekitar pukul 18.00."
+          }
+        },
+        {
+          "stem": "Name of the new classmate: ___",
+          "options": [
+            "Putu",
+            "Rini",
+            "Bali"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The speaker says 'My name is Putu'. Rini gets the message, and Bali is a place.",
+            "id": "Pembicara berkata 'My name is Putu'. Rini adalah orang yang disapa, sedangkan Bali adalah daerah asal Putu."
+          }
+        },
+        {
+          "stem": "A good answer from Rini: \"___\"",
+          "options": [
+            "I'm Putu. I'm from Bogor.",
+            "Good night. I'm from Bali.",
+            "I'm fine, thank you. I'm from Bogor."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The questions are 'How are you?' and 'Where are you from?'. This answer is right for both questions.",
+            "id": "Putu bertanya 'How are you?' dan 'Where are you from?'. Jadi, Rini perlu menjawab kabarnya dan kota asalnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-fix-missing-am",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-intro"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Ada satu kesalahan dalam kalimat ini. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I Yusuf.",
+      "accepted_answers": [
+        "I am Yusuf.",
+        "I'm Yusuf.",
+        "My name is Yusuf.",
+        "My name's Yusuf."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "'Saya Yusuf' is good Indonesian. In English, use 'am' after 'I'.",
+        "id": "'Saya Yusuf' sudah benar dalam bahasa Indonesia. Dalam bahasa Inggris, harus ada 'am' setelah 'I'."
+      }
+    },
+    {
+      "id": "a17-fix-missing-from",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-intro"
+      ],
+      "instructions": {
+        "en": "This is an answer to 'Where are you from?'. It has one mistake. Write it correctly.",
+        "id": "Kalimat ini menjawab pertanyaan 'Where are you from?', tetapi ada satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I am Bandung.",
+      "accepted_answers": [
+        "I am from Bandung.",
+        "I'm from Bandung.",
+        "I come from Bandung."
+      ],
+      "error_category": "missing_word",
+      "explanation": {
+        "en": "Bandung is your city, not your name. Use 'from' before it.",
+        "id": "Tanpa 'from', artinya menjadi 'Saya Bandung', seolah-olah itu namamu. Tambahkan 'from' sebelum nama kota asal."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a02-greeting-by-time",
+      "a03-gap-am",
+      "a15-listen-set-putu",
+      "a14-read-set-class-chat",
+      "a10-speak-introduce",
+      "a12-write-introduce",
+      "a16-fix-missing-am"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-be-i-am",
+      "g-be-from",
+      "g-question-chunks"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-good-evening"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-nice-to-meet-you"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-from"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-see-you"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-be-i-am"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-question-chunks"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th-voiceless"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Started from the example unit curriculum/examples/a1-u01.example.json and rewritten for the learner as 'kamu'. Level tags come from general knowledge and have not been checked against a word list."
+  }
+}
