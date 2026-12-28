@@ -1,0 +1,1215 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u07",
+  "level": "A1",
+  "sequence": 7,
+  "title": {
+    "en": "There are two bedrooms",
+    "id": "Kamar tidurnya ada dua"
+  },
+  "theme": "home",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u06"
+  ],
+  "objectives": [
+    {
+      "id": "o1-tell-react",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can tell a friend about my home and react to what they say about theirs.",
+        "id": "Saya bisa bercerita kepada teman tentang rumah saya dan menanggapi cerita tentang rumahnya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-describe-home",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe the rooms in my home and what is in them.",
+        "id": "Saya bisa menggambarkan ruangan di rumah saya dan apa saja isinya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-home",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand which rooms and furniture a person has when they describe a home.",
+        "id": "Saya bisa memahami ruangan dan perabot apa saja yang ada saat seseorang menggambarkan rumahnya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-final-d-g",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the last sound in 'bed' and 'big' clearly.",
+        "id": "Saya bisa mengucapkan bunyi terakhir dalam 'bed' dan 'big' dengan jelas."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-advert",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short advert for a house and find the number of rooms.",
+        "id": "Saya bisa membaca iklan rumah yang singkat dan menemukan jumlah ruangannya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-post",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short post about my home.",
+        "id": "Saya bisa menulis unggahan singkat tentang rumah saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-home",
+        "lemma": "home",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "rumah, tempat tinggal (bisa rumah, apartemen, atau kamar)"
+        },
+        "example": "My home is very quiet."
+      },
+      {
+        "id": "v-house",
+        "lemma": "house",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "rumah (bangunannya)"
+        },
+        "example": "This is our new house."
+      },
+      {
+        "id": "v-flat",
+        "lemma": "flat",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "apartemen"
+        },
+        "example": "There's one bathroom in our flat."
+      },
+      {
+        "id": "v-room",
+        "lemma": "room",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ruangan, kamar"
+        },
+        "example": "This is my room."
+      },
+      {
+        "id": "v-bedroom",
+        "lemma": "bedroom",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kamar tidur"
+        },
+        "example": "There are two small bedrooms."
+      },
+      {
+        "id": "v-bathroom",
+        "lemma": "bathroom",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kamar mandi"
+        },
+        "example": "Our bathroom is small."
+      },
+      {
+        "id": "v-kitchen",
+        "lemma": "kitchen",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dapur"
+        },
+        "example": "There's a new fridge in our kitchen."
+      },
+      {
+        "id": "v-living-room",
+        "lemma": "living room",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ruang keluarga, ruang tamu"
+        },
+        "example": "Their living room is very big."
+      },
+      {
+        "id": "v-garden",
+        "lemma": "garden",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "taman, kebun (di rumah)"
+        },
+        "example": "There's a small garden too."
+      },
+      {
+        "id": "v-bed",
+        "lemma": "bed",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tempat tidur"
+        },
+        "example": "There are two beds in my room."
+      },
+      {
+        "id": "v-sofa",
+        "lemma": "sofa",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sofa"
+        },
+        "example": "This sofa is very old."
+      },
+      {
+        "id": "v-lamp",
+        "lemma": "lamp",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lampu (misalnya lampu meja)"
+        },
+        "example": "There's a lamp on my table."
+      },
+      {
+        "id": "v-cupboard",
+        "lemma": "cupboard",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lemari (untuk menyimpan barang, misalnya di dapur)"
+        },
+        "example": "There are three cupboards in my kitchen."
+      },
+      {
+        "id": "v-fridge",
+        "lemma": "fridge",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kulkas"
+        },
+        "example": "Our fridge is old."
+      },
+      {
+        "id": "v-big",
+        "lemma": "big",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "besar"
+        },
+        "example": "It's a big room."
+      },
+      {
+        "id": "v-small",
+        "lemma": "small",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kecil"
+        },
+        "example": "There's a small table in my bedroom."
+      },
+      {
+        "id": "v-old",
+        "lemma": "old",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tua, lama"
+        },
+        "example": "It's an old house."
+      },
+      {
+        "id": "v-clean",
+        "lemma": "clean",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bersih"
+        },
+        "example": "Your kitchen is very clean!"
+      },
+      {
+        "id": "v-beautiful",
+        "lemma": "beautiful",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "indah, cantik"
+        },
+        "example": "That's a beautiful lamp!"
+      },
+      {
+        "id": "v-in-my-room",
+        "lemma": "in my room",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di kamar saya"
+        },
+        "example": "My books are in my room."
+      },
+      {
+        "id": "v-for",
+        "lemma": "for",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "untuk"
+        },
+        "example": "This lamp is for you."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-there-is-are",
+        "name": "there is, there are",
+        "pattern": "There is / There's + one thing. There are + two or more things. Phrases for a place: in my room, in our kitchen, in their flat, in my house.",
+        "note": {
+          "en": "Use 'There is' or 'There's' for one thing and 'There are' for two or more. Learn 'in my room' as a phrase.",
+          "id": "Pakai 'There is' atau 'There's' untuk satu benda dan 'There are' untuk lebih dari satu. Bahasa Indonesia cukup memakai 'ada'. Hafalkan 'in my room' sebagai frasa utuh."
+        }
+      },
+      {
+        "id": "g-adjective-noun",
+        "name": "Adjective before a noun",
+        "pattern": "a big kitchen. two small bedrooms. an old house.",
+        "note": {
+          "en": "Put 'big' or 'small' before the thing. Do not add -s to it: two big rooms.",
+          "id": "Letakkan kata sifat sebelum kata benda: 'dapur besar' menjadi 'a big kitchen'. Kata sifat tidak memakai -s: 'two big rooms'."
+        }
+      },
+      {
+        "id": "g-article-a-an",
+        "name": "a and an before an adjective",
+        "pattern": "a house, an old house. an umbrella, a big umbrella.",
+        "note": {
+          "en": "Look at the next word: a house, but an old house.",
+          "id": "Pilih 'a' atau 'an' menurut bunyi awal kata tepat setelahnya: 'a house', tetapi 'an old house'."
+        }
+      },
+      {
+        "id": "g-plural-s",
+        "name": "Plural nouns after there are",
+        "pattern": "There are two rooms. There are three big windows.",
+        "note": {
+          "en": "After 'There are', add -s to the thing: two rooms.",
+          "id": "Setelah 'There are', kata bendanya memakai -s: 'two rooms', bukan 'two room'."
+        }
+      },
+      {
+        "id": "g-possessive-our-their",
+        "name": "our and their with a home",
+        "pattern": "our + room. their + house.",
+        "note": {
+          "en": "Our home: my family and I. Their home: other people.",
+          "id": "'Our' berarti 'milik kami' atau 'milik kita', sedangkan 'their' berarti 'milik mereka'."
+        }
+      }
+    ],
+    "functions": [
+      "describing_a_home",
+      "saying_what_there_is"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-final-d-g",
+        "focus": "The last sounds D and G, as in 'bed' and 'big'",
+        "phonemes": [
+          "D",
+          "G"
+        ],
+        "examples": [
+          "bed",
+          "big",
+          "old",
+          "bag"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-there-is-are",
+      "kind": "explanation",
+      "text": {
+        "en": "One thing: There is a lamp. The short form is 'There's'. Two or more things: There are two lamps. In a list, look at the first thing.",
+        "id": "Kata 'ada' dipakai untuk satu benda dan juga untuk banyak benda. Bahasa Inggris membedakannya: 'There is' (singkatnya 'There's') untuk satu benda, 'There are' untuk lebih dari satu. Kalau menyebut beberapa benda, lihat benda yang pertama."
+      },
+      "examples": [
+        {
+          "en": "There's a sofa in our living room.",
+          "id": "Ada sofa di ruang keluarga kami."
+        },
+        {
+          "en": "There are three bedrooms in their house.",
+          "id": "Ada tiga kamar tidur di rumah mereka."
+        },
+        {
+          "en": "There's a bed and two chairs in my room.",
+          "id": "Ada satu tempat tidur dan dua kursi di kamar saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-adjective-noun",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'big', 'small' or 'old' before the thing: a big kitchen. Do not add -s to these words: two big rooms.",
+        "id": "Urutannya terbalik dari bahasa Indonesia: 'dapur besar' menjadi 'a big kitchen', bukan 'a kitchen big'. Akhiran -s hanya untuk bendanya: 'two big rooms', bukan 'two bigs rooms'."
+      },
+      "examples": [
+        {
+          "en": "It's a small room.",
+          "id": "Ini kamar yang kecil."
+        },
+        {
+          "en": "There are two clean bathrooms.",
+          "id": "Ada dua kamar mandi yang bersih."
+        }
+      ]
+    },
+    {
+      "id": "pr-an-old",
+      "kind": "explanation",
+      "text": {
+        "en": "Look at the word after 'a' or 'an'. We say 'a house', but 'an old house'.",
+        "id": "Lihat kata tepat setelah 'a' atau 'an'. 'House' memakai 'a', tetapi 'old' diawali bunyi vokal, jadi 'an old house'."
+      },
+      "examples": [
+        {
+          "en": "It's a sofa. It's an old sofa.",
+          "id": "Itu sofa. Itu sofa lama."
+        }
+      ]
+    },
+    {
+      "id": "pr-home-house-flat",
+      "kind": "tip",
+      "text": {
+        "en": "Your home is your place: a house, a flat or one room. A flat is a home in a big building. 'Flat' is a British word.",
+        "id": "Kata 'rumah' punya dua padanan. 'House' adalah bangunannya, sedangkan 'home' adalah tempat tinggalmu, termasuk apartemen atau kamar kos. 'Flat' adalah kata bahasa Inggris Britania untuk apartemen."
+      },
+      "examples": [
+        {
+          "en": "My home is a flat. It isn't a house.",
+          "id": "Tempat tinggal saya apartemen, bukan rumah."
+        }
+      ]
+    },
+    {
+      "id": "pr-in-my-room",
+      "kind": "tip",
+      "text": {
+        "en": "Learn these phrases: 'in my room', 'in our kitchen', 'in my house'. They come at the end.",
+        "id": "Hafalkan 'in my room' (di kamar saya), 'in our kitchen' (di dapur kami), dan 'in my house' (di rumah saya). Letakkan di akhir kalimat."
+      },
+      "examples": [
+        {
+          "en": "There's a small fridge in my room.",
+          "id": "Ada kulkas kecil di kamar saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-reactions",
+      "kind": "tip",
+      "text": {
+        "en": "Learn two answers: 'That's beautiful!' and 'It's very big!'. Use them when a friend talks about a home.",
+        "id": "Saat temanmu bercerita tentang rumahnya, tanggapi dengan 'That's beautiful!' (Indah sekali!) atau 'It's very big!' (Besar sekali!). Dengan begitu, dia tahu kamu menyimak."
+      },
+      "examples": [
+        {
+          "en": "There's a garden. Oh, that's beautiful!",
+          "id": "Ada taman. Wah, indah sekali!"
+        },
+        {
+          "en": "There are five bedrooms. It's very big!",
+          "id": "Ada lima kamar tidur. Besar sekali!"
+        }
+      ]
+    },
+    {
+      "id": "pr-final-d-g",
+      "kind": "tip",
+      "text": {
+        "en": "Say a clear 'd' at the end of 'bed' and a clear 'g' at the end of 'big'. Do not say 'bet' or 'bik'.",
+        "id": "Dalam bahasa Indonesia, d dan g di akhir kata sering terdengar seperti t dan k, misalnya 'abad' dan 'gudeg'. Dalam 'bed' dan 'big', ucapkan d dan g dengan jelas."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-new-flat",
+      "title": "My new flat",
+      "context": {
+        "en": "Reni and Dimas are friends. This is a phone call. Dimas is in a new flat.",
+        "id": "Reni menelepon temannya, Dimas, yang baru pindah ke sebuah apartemen."
+      },
+      "turns": [
+        {
+          "speaker": "Reni",
+          "text": "Hi, Dimas! How are you?"
+        },
+        {
+          "speaker": "Dimas",
+          "text": "I'm tired, but I'm fine. I'm in my new flat!"
+        },
+        {
+          "speaker": "Reni",
+          "text": "Oh! Is it big?"
+        },
+        {
+          "speaker": "Dimas",
+          "text": "No, it's small. There's one bedroom."
+        },
+        {
+          "speaker": "Reni",
+          "text": "And your kitchen?"
+        },
+        {
+          "speaker": "Dimas",
+          "text": "It's small too, but there's a new fridge."
+        },
+        {
+          "speaker": "Reni",
+          "text": "And is your living room small?"
+        },
+        {
+          "speaker": "Dimas",
+          "text": "No! There's an old sofa, and there are three big windows."
+        },
+        {
+          "speaker": "Reni",
+          "text": "Three windows? It's very big!"
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Yes, it is. And your home, Reni? Is it a flat too?"
+        },
+        {
+          "speaker": "Reni",
+          "text": "No, it's an old house. There are two bedrooms."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "For you and your sister?"
+        },
+        {
+          "speaker": "Reni",
+          "text": "Yes. And there's a small garden."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "A garden? That's beautiful!"
+        },
+        {
+          "speaker": "Reni",
+          "text": "Thank you! See you in class, Dimas."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-big-room",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-home"
+      ],
+      "instructions": {
+        "en": "Listen to Citra. Which room is big?",
+        "id": "Dengarkan Citra. Ruangan mana yang besar?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! I'm in our new house today. Our kitchen is small, but it's clean. And our living room is very big!",
+      "stem": "Citra: \"There's a big ___ in our house.\"",
+      "options": [
+        "kitchen",
+        "bedroom",
+        "living room"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Citra says 'our living room is very big'. The kitchen is small.",
+        "id": "Citra berkata 'our living room is very big'. Dapurnya kecil, dan kamar tidur tidak disebut."
+      }
+    },
+    {
+      "id": "a02-match-home",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-describe-home"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "kitchen",
+          "right": "dapur"
+        },
+        {
+          "left": "bathroom",
+          "right": "kamar mandi"
+        },
+        {
+          "left": "living room",
+          "right": "ruang keluarga"
+        },
+        {
+          "left": "garden",
+          "right": "taman"
+        },
+        {
+          "left": "cupboard",
+          "right": "lemari"
+        },
+        {
+          "left": "fridge",
+          "right": "kulkas"
+        },
+        {
+          "left": "clean",
+          "right": "bersih"
+        },
+        {
+          "left": "beautiful",
+          "right": "indah"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-is-are",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-home"
+      ],
+      "instructions": {
+        "en": "Type 'is' or 'are'.",
+        "id": "Ketik 'is' atau 'are'."
+      },
+      "scoring": "deterministic",
+      "text": "There ___ two beds in our room.\nThere ___ a lamp on my table.\nThere ___ one bathroom in my flat.\nThere ___ four chairs in their kitchen.",
+      "answers": [
+        [
+          "are"
+        ],
+        [
+          "is"
+        ],
+        [
+          "is"
+        ],
+        [
+          "are"
+        ]
+      ],
+      "explanation": {
+        "en": "'A lamp' and 'one bathroom' are one thing: 'is'. 'Two beds' and 'four chairs' are more: 'are'.",
+        "id": "'A lamp' dan 'one bathroom' hanya satu, jadi pakai 'is'. 'Two beds' dan 'four chairs' lebih dari satu, jadi pakai 'are'."
+      }
+    },
+    {
+      "id": "a04-choose-big-rooms",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-home"
+      ],
+      "instructions": {
+        "en": "Choose the correct words.",
+        "id": "Pilih kata-kata yang benar."
+      },
+      "scoring": "deterministic",
+      "stem": "There are ___ in our flat.",
+      "options": [
+        "two rooms big",
+        "two big rooms",
+        "two bigs rooms"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'Big' comes before 'rooms'. Only 'rooms' takes -s.",
+        "id": "'Big' diletakkan sebelum 'rooms', dan hanya 'rooms' yang memakai -s."
+      }
+    },
+    {
+      "id": "a05-gap-a-an",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-home"
+      ],
+      "instructions": {
+        "en": "Type 'a' or 'an'.",
+        "id": "Ketik 'a' atau 'an'."
+      },
+      "scoring": "deterministic",
+      "text": "Our home is ___ old house.\nThere's ___ beautiful garden.\nThere's ___ old fridge in our kitchen.\nThere's ___ small lamp in my bedroom.",
+      "answers": [
+        [
+          "an"
+        ],
+        [
+          "a"
+        ],
+        [
+          "an"
+        ],
+        [
+          "a"
+        ]
+      ],
+      "explanation": {
+        "en": "'Old' starts with a vowel sound, so use 'an'. Use 'a' before 'beautiful' and 'small'.",
+        "id": "'Old' diawali bunyi vokal, jadi pakai 'an'. Sebelum 'beautiful' dan 'small', pakai 'a'."
+      }
+    },
+    {
+      "id": "a06-reorder-bedrooms",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-home"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Do not make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat pernyataan, bukan pertanyaan."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "small",
+        "are",
+        "bedrooms",
+        "There",
+        "two"
+      ],
+      "answer": "There are two small bedrooms",
+      "explanation": {
+        "en": "First 'There are', then the number, then 'small', then the thing.",
+        "id": "Urutannya: 'There are', lalu angka, lalu kata sifat, lalu bendanya."
+      }
+    },
+    {
+      "id": "a07-choose-reaction",
+      "type": "mcq",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-tell-react"
+      ],
+      "instructions": {
+        "en": "Reni talks about a house. Choose a good answer.",
+        "id": "Reni bercerita tentang sebuah rumah. Pilih tanggapan yang tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Reni: \"There are six bedrooms and four bathrooms in their house.\" You: \"___\"",
+      "options": [
+        "It's very big!",
+        "It's very small!",
+        "Here you are!"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Six bedrooms and four bathrooms: that is a big house.",
+        "id": "Rumah dengan enam kamar tidur dan empat kamar mandi tentu besar, bukan kecil."
+      }
+    },
+    {
+      "id": "a08-pairs-d-g",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-final-d-g"
+      ],
+      "instructions": {
+        "en": "Listen to the last sound. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan bunyi terakhirnya. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "bed",
+          "b": "bet",
+          "focus": "D and T"
+        },
+        {
+          "a": "pick",
+          "b": "pig",
+          "focus": "K and G"
+        },
+        {
+          "a": "bat",
+          "b": "bad",
+          "focus": "T and D"
+        },
+        {
+          "a": "dog",
+          "b": "dock",
+          "focus": "G and K"
+        }
+      ]
+    },
+    {
+      "id": "a09-read-aloud-d-g",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-final-d-g"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say the last sound in 'big', 'bed', 'old' and 'bag'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi terakhir dalam 'big', 'bed', 'old', dan 'bag' dengan jelas."
+      },
+      "scoring": "pron",
+      "text": "My room is big. There's a small bed. My sofa is very old. Is this your bag?",
+      "focus_phonemes": [
+        "D",
+        "G"
+      ]
+    },
+    {
+      "id": "a10-shadow-new-flat",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-tell-react",
+        "o4-final-d-g"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-new-flat"
+    },
+    {
+      "id": "a11-speak-my-home",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-describe-home"
+      ],
+      "instructions": {
+        "en": "Speak for about twenty seconds.",
+        "id": "Berbicaralah selama kira-kira dua puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a new friend about your home. It is OK if the home is not real. Name two or more rooms, and two or more things in one room. Use 'There's' or 'There are' and a word such as 'big', 'small' or 'old'.",
+        "id": "Ceritakan rumahmu kepada teman baru. Rumahnya boleh sungguhan atau karangan. Sebutkan sedikitnya dua ruangan, dan sedikitnya dua benda di salah satu ruangan itu. Pakai 'There's' atau 'There are' serta kata seperti 'big', 'small', atau 'old'."
+      },
+      "content_points": [
+        "two or more rooms in the home",
+        "two or more things in one room",
+        "a sentence with 'There is' or 'There are'",
+        "an adjective such as big, small or old"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Home small. Two bedroom. Bed, lamp."
+        },
+        {
+          "band": "at",
+          "text": "My home is a small flat. There's one bedroom and a kitchen. There's a bed and an old lamp in my bedroom."
+        },
+        {
+          "band": "above",
+          "text": "Hello! My home is an old house, but it's very clean. There are three bedrooms and a big living room. My bedroom is small, but it's beautiful. There's a bed, a table and a new lamp in my room. There are two big windows too!"
+        }
+      ],
+      "min_words": 8,
+      "max_words": 50
+    },
+    {
+      "id": "a12-roleplay-homes",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-tell-react",
+        "o3-understand-home"
+      ],
+      "instructions": {
+        "en": "Talk with Citra about your home and Citra's home.",
+        "id": "Berbicaralah dengan Citra tentang rumahmu dan rumah Citra."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Citra are friends from your English class. This is a phone call. Citra is in a new house. Tell Citra about your home. It is OK if the home is not real.",
+        "id": "Kamu dan Citra berteman di kelas bahasa Inggris. Kalian sedang bertelepon. Citra baru pindah rumah. Ceritakan juga rumahmu. Rumahnya boleh sungguhan atau karangan."
+      },
+      "tutor_role": "Citra, a warm friend who speaks slowly and uses short sentences. Citra's new home is a house: three bedrooms, a small clean kitchen, a very big living room and a beautiful garden. Citra describes one room at a time and waits for a reaction. To ask about the learner's home, Citra uses questions such as 'Is your home a flat?' or 'Is your kitchen big?', never 'Is there' or 'Do you have'. Citra is happy to hear about every home, small, shared or big",
+      "learner_role": "Yourself, a friend from the same English class",
+      "goals": [
+        "Say what your home is: 'It's a small flat.'",
+        "Name one or more rooms: 'There are two bedrooms.'",
+        "Name a thing in your room: 'There's a lamp in my room.'",
+        "Ask about Citra's home: 'Is your kitchen big?'",
+        "Citra talks about a room or a garden. Say 'That's beautiful!' or 'It's very big!'",
+        "Say goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-there-is-are",
+        "g-adjective-noun",
+        "g-plural-s"
+      ],
+      "target_vocab_ids": [
+        "v-home",
+        "v-bedroom",
+        "v-kitchen",
+        "v-beautiful",
+        "v-big"
+      ],
+      "max_turns": 12,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-read-sofa",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-advert"
+      ],
+      "instructions": {
+        "en": "Read the message from Dimas. Then complete the sentence.",
+        "id": "Bacalah pesan dari Dimas. Lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Reni!\nThere are two sofas in my living room today! My new sofa is very big. My old sofa is small, but it's clean. My flat isn't big. My old sofa is for you!\nDimas",
+      "stem": "Reni's sofa from Dimas is ___.",
+      "options": [
+        "new and big",
+        "small and clean",
+        "big and old"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Dimas gives Reni his old sofa. It is small, but it is clean.",
+        "id": "Dimas memberikan sofa lamanya kepada Reni. Sofa itu kecil, tetapi bersih. Sofa yang baru dan besar tetap milik Dimas."
+      }
+    },
+    {
+      "id": "a14-read-set-advert",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-advert"
+      ],
+      "instructions": {
+        "en": "Read the advert for two homes. Then answer the questions.",
+        "id": "Bacalah iklan dua tempat tinggal berikut. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "TWO HOMES, ONE STREET\n\nHOME 1: A BIG HOUSE\nThere are four bedrooms and two bathrooms. It's an old house, but there's a new kitchen. There's a beautiful garden too.\n\nHOME 2: A SMALL FLAT\nThere's one bedroom and one bathroom. There's a small kitchen and a living room. There's a fridge, and there's a sofa too. This flat is new and very clean.\n\nOur street is quiet, and our neighbours are kind. Is this your new street?\n\nMy name is Hana, and my phone number is 555 0173.",
+      "questions": [
+        {
+          "stem": "Hana: \"There are ___ bathrooms in these two homes.\"",
+          "options": [
+            "two",
+            "three",
+            "four"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "There are two bathrooms in Home 1 and one bathroom in Home 2: three.",
+            "id": "Ada dua kamar mandi di Home 1 dan satu di Home 2, jadi semuanya tiga."
+          }
+        },
+        {
+          "stem": "Fajar: \"There's one bedroom for my parents, and there's one bedroom for my sisters. Our new home is ___.\"",
+          "options": [
+            "a big house",
+            "a small flat",
+            "a big flat"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Fajar's family is in two bedrooms or more. There is only one in the flat, so it is Home 1, the big house.",
+            "id": "Keluarga Fajar memakai sedikitnya dua kamar tidur. Apartemen di Home 2 hanya punya satu, jadi rumah barunya adalah Home 1."
+          }
+        },
+        {
+          "stem": "Hana: \"This flat isn't big, but there's ___.\"",
+          "options": [
+            "a beautiful garden",
+            "a cupboard and a lamp",
+            "a fridge and a sofa"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The flat is Home 2. There is a fridge and a sofa. The garden is in Home 1.",
+            "id": "Apartemen itu Home 2, dan di sana ada kulkas dan sofa. Taman hanya disebut di Home 1, sedangkan lemari dan lampu tidak disebut."
+          }
+        },
+        {
+          "stem": "Reni: \"Is your house new, Hana?\" Hana: \"___\"",
+          "options": [
+            "Yes, it is. It's very new.",
+            "No, it isn't, but there's a new kitchen.",
+            "No, it isn't. It's a flat."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The house is Home 1. It is old, but its kitchen is new.",
+            "id": "Yang ditanyakan adalah rumahnya, yaitu Home 1. Rumah itu tua, tetapi dapurnya baru."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-listen-set-fajar",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-home"
+      ],
+      "instructions": {
+        "en": "Fajar talks about a family home. Listen, then answer the questions.",
+        "id": "Fajar bercerita tentang rumah keluarganya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, I'm Fajar. This is my grandmother's house. It's an old house, but it's very clean. There are two bathrooms and three bedrooms. My room is small. There's a bed, a table and a lamp. There's a big sofa in our living room. And there's a beautiful garden!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Fajar: \"My grandmother's house isn't ___.\"",
+          "options": [
+            "clean",
+            "new",
+            "old"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Fajar says 'It's an old house', so it isn't new.",
+            "id": "Fajar berkata 'It's an old house', jadi rumah itu tidak baru. Rumah itu juga bersih."
+          }
+        },
+        {
+          "stem": "Fajar: \"There are ___ in this house.\"",
+          "options": [
+            "three bathrooms",
+            "two bedrooms",
+            "three bedrooms"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Fajar says 'two bathrooms and three bedrooms'.",
+            "id": "Di rumah itu ada dua kamar mandi dan tiga kamar tidur."
+          }
+        },
+        {
+          "stem": "Fajar: \"There's ___ in my room.\"",
+          "options": [
+            "a table",
+            "a sofa",
+            "a big window"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "In Fajar's room: a bed, a table and a lamp. The sofa isn't in Fajar's room.",
+            "id": "Di kamar Fajar ada tempat tidur, meja, dan lampu. Sofanya ada di ruang keluarga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-write-post",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-post"
+      ],
+      "instructions": {
+        "en": "Write a short post for your class page.",
+        "id": "Tulislah unggahan singkat untuk halaman kelasmu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your classmates are new, and they write about their homes. Write a post for them about your home. It is OK if the home is not real. Say what it is: a house, a flat or a room. Write two or more things about it with 'There's' or 'There are'. Use a word such as 'small', 'old' or 'clean'.",
+        "id": "Teman-teman sekelasmu masih baru, dan mereka saling bercerita tentang rumah masing-masing. Tulis unggahan untuk mereka tentang tempat tinggalmu, boleh sungguhan atau karangan. Sebutkan jenisnya: rumah, apartemen, atau kamar. Sebutkan sedikitnya dua hal yang ada di sana dengan 'There's' atau 'There are'. Pakai kata seperti 'small', 'old', atau 'clean'."
+      },
+      "content_points": [
+        "what the home is: a house, a flat or a room",
+        "two or more rooms or things, with 'There is' or 'There are'",
+        "an adjective such as small, old or clean"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "my home flat small. there two room and bed"
+        },
+        {
+          "band": "at",
+          "text": "This is my home. It's a small flat. There are two bedrooms and a clean kitchen. There's an old sofa in my living room."
+        },
+        {
+          "band": "above",
+          "text": "Hi, classmates! Our home is an old house in Malang. There are three small bedrooms, and my brother and I are in one room. There are two beds and a big cupboard in our room. Our kitchen is very clean, and there's a beautiful garden too. Is your home big?"
+        }
+      ],
+      "min_words": 8,
+      "max_words": 60
+    },
+    {
+      "id": "a17-fix-big-windows",
+      "type": "error_correction",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-home",
+        "o6-write-post"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "There are two bigs windows in my room.",
+      "accepted_answers": [
+        "There are two big windows in my room."
+      ],
+      "error_category": "plural_number",
+      "explanation": {
+        "en": "Only the thing takes -s: 'windows'. 'Big' has no -s.",
+        "id": "Hanya bendanya yang memakai -s, yaitu 'windows'. Kata sifat 'big' tidak berubah."
+      }
+    },
+    {
+      "id": "a18-fix-big-kitchen",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-post"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "There's a kitchen big in my flat.",
+      "accepted_answers": [
+        "There's a big kitchen in my flat.",
+        "There is a big kitchen in my flat."
+      ],
+      "error_category": "word_order",
+      "explanation": {
+        "en": "'Big' comes before 'kitchen': a big kitchen.",
+        "id": "Kata sifat diletakkan sebelum bendanya: 'dapur besar' menjadi 'a big kitchen'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-is-are",
+      "a06-reorder-bedrooms",
+      "a15-listen-set-fajar",
+      "a14-read-set-advert",
+      "a11-speak-my-home",
+      "a16-write-post",
+      "a18-fix-big-kitchen"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-there-is-are",
+      "g-adjective-noun",
+      "g-article-a-an",
+      "g-plural-s",
+      "g-possessive-our-their"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-home"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-flat"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bedroom"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-kitchen"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cupboard"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fridge"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-clean"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-beautiful"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-there-is-are"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-adjective-noun"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-d-g"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
