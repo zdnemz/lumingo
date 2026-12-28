@@ -91,8 +91,12 @@ Words at A1: a reading passage has 60 to 100, a listening set 25 to 60, and the
   target with nothing extra, `above` goes beyond it.
 - A writing task names a reader and a purpose. A roleplay gives the tutor a role
   and a way of speaking, and the learner goals that can be ticked off.
-- Text that is spoken uses letters, digits and `. , ? ! ' -` only. A dialogue line
-  at A1 has 12 words at most.
+- The app shows no pictures, so near and far, a place or an action must be clear
+  from the words.
+- Text that is spoken uses letters, digits and `. , ? ! ' -` only, and no short
+  titles: `content-cli` refuses "Mr." and "Dr." there because a voice reads them
+  badly. Write "Doctor Nanda", or keep the title for text that is read. A
+  dialogue line at A1 has 12 words at most.
 - An explanation says why, in one or two sentences.
 
 ## Provenance
