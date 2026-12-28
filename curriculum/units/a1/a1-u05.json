@@ -1,0 +1,1207 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u05",
+  "level": "A1",
+  "sequence": 5,
+  "title": {
+    "en": "What are these?",
+    "id": "Apa ini?"
+  },
+  "theme": "classroom_things",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u04"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-things",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask what things are and whose they are in the classroom.",
+        "id": "Saya bisa menanyakan nama benda di kelas dan milik siapa benda itu."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-name-things",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can name the things in my bag and on my table.",
+        "id": "Saya bisa menyebutkan benda-benda di tas dan di meja saya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-things",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand which things people talk about in class.",
+        "id": "Saya bisa memahami benda apa yang dibicarakan orang di kelas."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-z-ending",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the ending in words like 'pens' and 'bags'.",
+        "id": "Saya bisa mengucapkan akhiran dalam kata seperti 'pens' dan 'bags'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-notice",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short notice about lost things.",
+        "id": "Saya bisa membaca pengumuman singkat tentang barang yang tertinggal."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-message",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short message about things I have found.",
+        "id": "Saya bisa menulis pesan singkat tentang barang yang saya temukan."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-book",
+        "lemma": "book",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "buku"
+        },
+        "example": "This is my English book."
+      },
+      {
+        "id": "v-notebook",
+        "lemma": "notebook",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "buku catatan, buku tulis"
+        },
+        "example": "Is this your notebook?"
+      },
+      {
+        "id": "v-pen",
+        "lemma": "pen",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pulpen, pena"
+        },
+        "example": "These are my pens."
+      },
+      {
+        "id": "v-pencil",
+        "lemma": "pencil",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pensil"
+        },
+        "example": "My pencil is new."
+      },
+      {
+        "id": "v-bag",
+        "lemma": "bag",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tas"
+        },
+        "example": "That bag is very big."
+      },
+      {
+        "id": "v-box",
+        "lemma": "box",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kotak, kardus"
+        },
+        "example": "These boxes are very big."
+      },
+      {
+        "id": "v-bottle",
+        "lemma": "bottle",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "botol"
+        },
+        "example": "Is that your bottle, Galih?"
+      },
+      {
+        "id": "v-key",
+        "lemma": "key",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kunci"
+        },
+        "example": "Are those your keys?"
+      },
+      {
+        "id": "v-phone",
+        "lemma": "phone",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ponsel, HP"
+        },
+        "example": "Nisa, is this your phone?"
+      },
+      {
+        "id": "v-umbrella",
+        "lemma": "umbrella",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "payung"
+        },
+        "example": "It's an umbrella."
+      },
+      {
+        "id": "v-chair",
+        "lemma": "chair",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kursi"
+        },
+        "example": "Those chairs are new."
+      },
+      {
+        "id": "v-table",
+        "lemma": "table",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "meja"
+        },
+        "example": "Is this your table?"
+      },
+      {
+        "id": "v-door",
+        "lemma": "door",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pintu"
+        },
+        "example": "That door is very old."
+      },
+      {
+        "id": "v-window",
+        "lemma": "window",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jendela"
+        },
+        "example": "Those windows are very big."
+      },
+      {
+        "id": "v-board",
+        "lemma": "board",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "papan tulis"
+        },
+        "example": "That board is new."
+      },
+      {
+        "id": "v-thing",
+        "lemma": "thing",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "benda, barang"
+        },
+        "example": "Are these your things?"
+      },
+      {
+        "id": "v-we",
+        "lemma": "we",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kami, kita"
+        },
+        "example": "We're classmates."
+      },
+      {
+        "id": "v-they",
+        "lemma": "they",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mereka (juga dipakai untuk benda yang lebih dari satu)"
+        },
+        "example": "They're my pencils."
+      },
+      {
+        "id": "v-here-you-are",
+        "lemma": "here you are",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ini, silakan (saat memberikan sesuatu)"
+        },
+        "example": "Here you are, Nisa."
+      },
+      {
+        "id": "v-in-my-bag",
+        "lemma": "in my bag",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di dalam tas saya"
+        },
+        "example": "My phone is in my bag."
+      },
+      {
+        "id": "v-on-my-table",
+        "lemma": "on my table",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di atas meja saya"
+        },
+        "example": "Your keys are on my table."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-plural-s",
+        "name": "Plural nouns: -s and -es",
+        "pattern": "one book, two books. one box, two boxes.",
+        "note": {
+          "en": "For two or more things, add -s. Add -es after x, s, ch and sh. After a number, too: three books.",
+          "id": "Untuk dua benda atau lebih, tambahkan -s. Setelah x, s, ch, dan sh, tambahkan -es. Setelah angka pun begitu: 'tiga buku' menjadi 'three books'."
+        }
+      },
+      {
+        "id": "g-this-that-these-those",
+        "name": "this, that, these, those",
+        "pattern": "What's this? What's that? It's + a/an + thing. What are these? What are those? They're + things. this pen, that pen, these pens, those pens.",
+        "note": {
+          "en": "Near you: this (one), these (two or more). Far from you: that (one), those (two or more).",
+          "id": "Dekat denganmu: 'this' (satu) dan 'these' (lebih dari satu). Jauh darimu: 'that' (satu) dan 'those' (lebih dari satu). Bahasa Indonesia cukup memakai 'ini' dan 'itu'."
+        }
+      },
+      {
+        "id": "g-be-we-they",
+        "name": "be: we are, they are",
+        "pattern": "We are / We're + ... They are / They're + ... They are not / They aren't + ...",
+        "note": {
+          "en": "Use 'are' with 'we' and 'they'. 'They' is for people and for things.",
+          "id": "Pakai 'are' setelah 'we' dan 'they'. 'They' bisa dipakai untuk orang dan juga untuk benda yang lebih dari satu."
+        }
+      },
+      {
+        "id": "g-article-a-an",
+        "name": "a and an with things",
+        "pattern": "a + book. an + umbrella. No a/an: books, umbrellas.",
+        "note": {
+          "en": "Use 'a' or 'an' for one thing. Do not use it for two or more things.",
+          "id": "Pakai 'a' atau 'an' hanya untuk satu benda. Untuk lebih dari satu benda, tanpa 'a' atau 'an': 'They're pens', bukan 'They're a pens'."
+        }
+      },
+      {
+        "id": "g-be-questions",
+        "name": "be questions with things",
+        "pattern": "Is this your + thing? Yes, it is. No, it isn't. Are these your + things? Yes, they are. No, they aren't.",
+        "note": {
+          "en": "Put 'is' or 'are' first. Answer with 'it' for one thing and 'they' for two or more.",
+          "id": "Letakkan 'is' atau 'are' di depan. Jawab dengan 'it' untuk satu benda dan 'they' untuk benda yang lebih dari satu."
+        }
+      }
+    ],
+    "functions": [
+      "naming_things",
+      "asking_about_things"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-final-z",
+        "focus": "The 'z' sound at the end of 'pens' and 'bags'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "pens",
+          "bags",
+          "keys"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-plural",
+      "kind": "explanation",
+      "text": {
+        "en": "One book, two books. For two or more things, add -s. After x, s, ch and sh, add -es: one box, two boxes.",
+        "id": "Dalam 'tiga buku', kata 'buku' tidak berubah. Dalam bahasa Inggris, tambahkan -s: 'three books'. 'Buku-buku' juga cukup 'books', tanpa diulang. Setelah x, s, ch, dan sh, tambahkan -es: 'two boxes'."
+      },
+      "examples": [
+        {
+          "en": "one pencil, five pencils",
+          "id": "satu pensil, lima pensil"
+        },
+        {
+          "en": "one box, three boxes",
+          "id": "satu kotak, tiga kotak"
+        }
+      ]
+    },
+    {
+      "id": "pr-this-these",
+      "kind": "explanation",
+      "text": {
+        "en": "One thing near you: this pen. Two or more: these pens. One thing far from you: that pen. Two or more: those pens.",
+        "id": "'Ini' punya dua bentuk: 'this' untuk satu benda dan 'these' untuk lebih dari satu. 'Itu' juga: 'that' untuk satu benda dan 'those' untuk lebih dari satu. Jadi, pikirkan dulu: dekat atau jauh? Satu atau lebih?"
+      },
+      "examples": [
+        {
+          "en": "This is my bottle.",
+          "id": "Ini botol saya."
+        },
+        {
+          "en": "These boxes are very big.",
+          "id": "Kotak-kotak ini sangat besar."
+        },
+        {
+          "en": "That chair is very old.",
+          "id": "Kursi itu sudah sangat tua."
+        },
+        {
+          "en": "Those are my books.",
+          "id": "Itu buku-buku saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-what-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "One thing: What's this? It's a pen. Two or more things: What are these? They're pens. Say 'an' before a, e, i, o and u sounds: an umbrella.",
+        "id": "Untuk satu benda, tanyakan 'What's this?' atau 'What's that?' Jawabannya 'It's a ...'. Untuk lebih dari satu benda, tanyakan 'What are these?' atau 'What are those?' Jawabannya 'They're ...', tanpa 'a'. Sebelum bunyi vokal, 'a' menjadi 'an': 'an umbrella'."
+      },
+      "examples": [
+        {
+          "en": "What's that? It's an umbrella.",
+          "id": "Apa itu? Itu payung."
+        },
+        {
+          "en": "What are these? They're notebooks.",
+          "id": "Apa ini? Ini buku-buku catatan."
+        }
+      ]
+    },
+    {
+      "id": "pr-your-things",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask about one thing: Is this your pen? Yes, it is. Ask about two or more things: Are these your keys? No, they aren't.",
+        "id": "Untuk menanyakan pemilik benda, pakai 'Is this your ...?' untuk satu benda dan 'Are these your ...?' untuk lebih dari satu. Jawab dengan 'it' atau 'they', bukan 'this' atau 'these'."
+      },
+      "examples": [
+        {
+          "en": "Is that your umbrella? Yes, it is.",
+          "id": "Apakah itu payungmu? Ya, betul."
+        },
+        {
+          "en": "Are those your books? No, they aren't.",
+          "id": "Apakah itu buku-bukumu? Bukan."
+        }
+      ]
+    },
+    {
+      "id": "pr-we-they",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'we are' and 'they are'. The short forms are 'we're' and 'they're'. 'They' is for people and for things.",
+        "id": "'We' berarti 'kita' dan juga 'kami'; bahasa Inggris tidak membedakannya. 'They' berarti 'mereka', tetapi dipakai juga untuk benda yang lebih dari satu. Setelah 'we' dan 'they' selalu pakai 'are'."
+      },
+      "examples": [
+        {
+          "en": "We're students.",
+          "id": "Kami siswa."
+        },
+        {
+          "en": "They're my classmates.",
+          "id": "Mereka teman sekelas saya."
+        },
+        {
+          "en": "They're my pens.",
+          "id": "Itu pulpen-pulpen saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-fixed-phrases",
+      "kind": "tip",
+      "text": {
+        "en": "Learn these three phrases: 'Here you are', 'in my bag', 'on my table'. Say 'Here you are' when you give a thing to a person.",
+        "id": "Hafalkan tiga frasa ini secara utuh. 'Here you are' diucapkan saat memberikan sesuatu kepada orang lain, seperti 'Ini, silakan'. Kata 'di' bisa menjadi 'in' atau 'on': 'in my bag' untuk benda di dalam tas, 'on my table' untuk benda di atas meja."
+      },
+      "examples": [
+        {
+          "en": "Here you are, Tari.",
+          "id": "Ini, silakan, Tari."
+        },
+        {
+          "en": "My notebook is on my table.",
+          "id": "Buku catatan saya ada di atas meja saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-z-sound",
+      "kind": "tip",
+      "text": {
+        "en": "The end of 'pens', 'bags' and 'keys' is a 'z' sound: 'zzz'. The end of 'books' is an 's' sound: 'sss'.",
+        "id": "'Pens', 'bags', dan 'keys' ditulis dengan s, tetapi akhirannya berbunyi z. Coba pegang lehermu: saat mengucapkan 'zzz', leher bergetar; saat 'sss', tidak. Akhiran 'books' tetap berbunyi s."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-box-of-things",
+      "title": "A box of things",
+      "context": {
+        "en": "Mr. Samuel is a teacher. After class, a big box is on his table. 'Excuse me, sir' is a polite way to start.",
+        "id": "Mr. Samuel adalah seorang guru. Seusai pelajaran, di mejanya ada kotak besar berisi barang-barang yang tertinggal. 'Excuse me, sir' berarti 'Permisi, Pak'."
+      },
+      "turns": [
+        {
+          "speaker": "Nisa",
+          "text": "Excuse me, sir. What's that?"
+        },
+        {
+          "speaker": "Mr. Samuel",
+          "text": "It's a box of things from this class."
+        },
+        {
+          "speaker": "Nisa",
+          "text": "Oh! That's my umbrella!"
+        },
+        {
+          "speaker": "Mr. Samuel",
+          "text": "Here you are, Nisa."
+        },
+        {
+          "speaker": "Nisa",
+          "text": "Thank you! Galih, are those your keys?"
+        },
+        {
+          "speaker": "Galih",
+          "text": "No, they aren't. My keys are in my bag."
+        },
+        {
+          "speaker": "Mr. Samuel",
+          "text": "And is this your phone, Galih?"
+        },
+        {
+          "speaker": "Galih",
+          "text": "Yes, it is! Thank you very much."
+        },
+        {
+          "speaker": "Mr. Samuel",
+          "text": "OK. And these two notebooks?"
+        },
+        {
+          "speaker": "Nisa",
+          "text": "Rizal! Tari! Are these your notebooks?"
+        },
+        {
+          "speaker": "Tari",
+          "text": "Yes, they are! We're very sorry, sir."
+        },
+        {
+          "speaker": "Mr. Samuel",
+          "text": "That's OK, Tari. Here you are."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-bottle",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-things"
+      ],
+      "instructions": {
+        "en": "Listen. What does Galih ask about?",
+        "id": "Dengarkan. Benda apa yang ditanyakan Galih?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Nisa! Your pen is on my table. And is this your bottle?",
+      "stem": "Galih: \"Is this your ___?\"",
+      "options": [
+        "pen",
+        "bottle",
+        "table"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "He asks 'Is this your bottle?'. He knows about the pen: it is on his table.",
+        "id": "Galih bertanya 'Is this your bottle?'. Soal pulpen, dia sudah tahu itu milik Nisa."
+      }
+    },
+    {
+      "id": "a02-match-things",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-name-things"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "umbrella",
+          "right": "payung"
+        },
+        {
+          "left": "key",
+          "right": "kunci"
+        },
+        {
+          "left": "bottle",
+          "right": "botol"
+        },
+        {
+          "left": "window",
+          "right": "jendela"
+        },
+        {
+          "left": "door",
+          "right": "pintu"
+        },
+        {
+          "left": "chair",
+          "right": "kursi"
+        },
+        {
+          "left": "board",
+          "right": "papan tulis"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-plural",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-name-things"
+      ],
+      "instructions": {
+        "en": "Write the word for two or more things.",
+        "id": "Tulis bentuk kata itu untuk benda yang lebih dari satu."
+      },
+      "scoring": "deterministic",
+      "text": "one book, three ___\none box, two ___",
+      "answers": [
+        [
+          "books"
+        ],
+        [
+          "boxes"
+        ]
+      ],
+      "explanation": {
+        "en": "Add -s: books. After x, add -es: boxes.",
+        "id": "Tambahkan -s: 'books'. Setelah x, tambahkan -es: 'boxes'."
+      }
+    },
+    {
+      "id": "a04-gap-near-far",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-things"
+      ],
+      "instructions": {
+        "en": "Type 'this', 'that', 'these' or 'those'. A pen and three keys are in your hand. A bag and two boxes are by the door, far from you.",
+        "id": "Ketik 'this', 'that', 'these', atau 'those'. Sebuah pulpen dan tiga kunci ada di tanganmu. Sebuah tas dan dua kotak ada di dekat pintu, jauh darimu."
+      },
+      "scoring": "deterministic",
+      "text": "You: \"Nisa, are ___ your keys?\"\nYou: \"Is ___ your bag?\"\nYou: \"Is ___ your pen?\"\nYou: \"And what are ___?\" Nisa: \"They're boxes of books.\"",
+      "answers": [
+        [
+          "these"
+        ],
+        [
+          "that"
+        ],
+        [
+          "this"
+        ],
+        [
+          "those"
+        ]
+      ],
+      "explanation": {
+        "en": "The pen and the keys are near you: 'this' for one, 'these' for two or more. The bag and the boxes are far: 'that' for one, 'those' for two or more.",
+        "id": "Benda di tanganmu dekat, jadi pakai 'this' untuk satu pulpen dan 'these' untuk tiga kunci. Benda di dekat pintu jauh, jadi pakai 'that' untuk satu tas dan 'those' untuk dua kotak."
+      }
+    },
+    {
+      "id": "a05-match-this-those",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-things"
+      ],
+      "instructions": {
+        "en": "Match the English words with the Indonesian words.",
+        "id": "Pasangkan frasa bahasa Inggris dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "this pencil",
+          "right": "pensil ini"
+        },
+        {
+          "left": "these pencils",
+          "right": "pensil-pensil ini"
+        },
+        {
+          "left": "that pencil",
+          "right": "pensil itu"
+        },
+        {
+          "left": "those pencils",
+          "right": "pensil-pensil itu"
+        }
+      ]
+    },
+    {
+      "id": "a06-gap-we-they",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-things"
+      ],
+      "instructions": {
+        "en": "Type 'We' or 'They'.",
+        "id": "Ketik 'We' atau 'They'."
+      },
+      "scoring": "deterministic",
+      "text": "Rizal and I are classmates. ___ are from Palu.\nNisa and Galih are my friends. ___ are from Solo.",
+      "answers": [
+        [
+          "We"
+        ],
+        [
+          "They"
+        ]
+      ],
+      "explanation": {
+        "en": "'Rizal and I' is 'we'. 'Nisa and Galih' is 'they': no 'I' here.",
+        "id": "Ada 'I', jadi pakai 'We'. 'Nisa and Galih' tanpa 'I', jadi pakai 'They'."
+      }
+    },
+    {
+      "id": "a07-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-things"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "your",
+        "those",
+        "things",
+        "Are"
+      ],
+      "answer": "Are those your things",
+      "explanation": {
+        "en": "In a question, 'are' comes first: Are + those + your things?",
+        "id": "Dalam kalimat tanya, 'are' ada di depan: Are + those + your things."
+      }
+    },
+    {
+      "id": "a08-pairs-z-s",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-ending"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "eyes",
+          "b": "ice",
+          "focus": "Z and S"
+        },
+        {
+          "a": "peas",
+          "b": "peace",
+          "focus": "Z and S"
+        },
+        {
+          "a": "plays",
+          "b": "place",
+          "focus": "Z and S"
+        },
+        {
+          "a": "buzz",
+          "b": "bus",
+          "focus": "Z and S"
+        }
+      ]
+    },
+    {
+      "id": "a09-read-aloud-z",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-ending"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'z' at the end of 'pens', 'bags' and 'keys'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi z di akhir 'pens', 'bags', dan 'keys'."
+      },
+      "scoring": "pron",
+      "text": "These are my pens. Those are my bags. Are these your keys?",
+      "focus_phonemes": [
+        "Z"
+      ]
+    },
+    {
+      "id": "a10-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-things",
+        "o4-z-ending"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-box-of-things"
+    },
+    {
+      "id": "a11-speak-my-things",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-name-things"
+      ],
+      "instructions": {
+        "en": "Speak for about twenty seconds.",
+        "id": "Berbicaralah selama kira-kira dua puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Show your things to a new classmate. Name two or more things in your bag and one or more things on your table. Use one or more words with -s, such as 'books'.",
+        "id": "Tunjukkan barang-barangmu kepada teman sekelas yang baru. Sebutkan sedikitnya dua benda di tasmu dan satu benda di mejamu. Pakai sedikitnya satu kata dengan akhiran -s, misalnya 'books'."
+      },
+      "content_points": [
+        "two or more things in the speaker's bag",
+        "one or more things on the speaker's table",
+        "a plural with -s or -es"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Bag. Two book. Phone, table."
+        },
+        {
+          "band": "at",
+          "text": "This is my bag. These are my books, and this is my bottle. My phone is on my table."
+        },
+        {
+          "band": "above",
+          "text": "Hello! This is my bag, and these are my things. These are my keys, and this is my umbrella. My phone and three pencils are on my table. My pencils are old, but my phone is new!"
+        }
+      ],
+      "min_words": 8,
+      "max_words": 50
+    },
+    {
+      "id": "a12-roleplay-box",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-things",
+        "o3-understand-things"
+      ],
+      "instructions": {
+        "en": "Talk with Galih about the things in the box.",
+        "id": "Berbicaralah dengan Galih tentang barang-barang di dalam kotak."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Galih are in class after the lesson. You see a box of things: an umbrella, a notebook and three keys. The umbrella is your umbrella. A second box is by the door, far from you.",
+        "id": "Kamu dan Galih masih di kelas seusai pelajaran. Kalian melihat sebuah kotak berisi payung, buku catatan, dan tiga kunci. Payung itu milikmu. Di dekat pintu, jauh dari kalian, ada satu kotak lagi."
+      },
+      "tutor_role": "Galih, a cheerful classmate who speaks slowly, uses short sentences and asks what the things are. The three keys are Galih's, the notebook is not. The second box, by the door, is full of English books",
+      "learner_role": "Yourself, a student in the same class",
+      "goals": [
+        "Ask about the box far from you: 'What's that?'",
+        "Ask Galih about the three keys: 'Are these your keys?'",
+        "Say that it is your umbrella",
+        "Give Galih the keys and say 'Here you are'",
+        "Say goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-this-that-these-those",
+        "g-be-questions",
+        "g-plural-s"
+      ],
+      "target_vocab_ids": [
+        "v-umbrella",
+        "v-notebook",
+        "v-key",
+        "v-here-you-are"
+      ],
+      "max_turns": 10,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-notice"
+      ],
+      "instructions": {
+        "en": "Read the message to Galih. Choose a good answer from Galih.",
+        "id": "Bacalah pesan untuk Galih. Pilih balasan yang tepat dari Galih."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Galih!\nTwo books are in my bag, but they aren't my books. Are they your books?\nNisa",
+      "stem": "Galih: \"___ Thank you, Nisa!\"",
+      "options": [
+        "Yes, they are.",
+        "Yes, it is.",
+        "Yes, I am."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Nisa asks about two books: 'Are they your books?' The short answer is 'Yes, they are.'",
+        "id": "Nisa menanyakan dua buku dengan 'Are they ...?', jadi jawaban pendeknya 'Yes, they are.'"
+      }
+    },
+    {
+      "id": "a14-read-set-notice",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-notice"
+      ],
+      "instructions": {
+        "en": "Read the notice. Then answer the questions.",
+        "id": "Bacalah pengumuman berikut. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "ARE THESE YOUR THINGS?\n\nGood afternoon, students! I'm Mr. Samuel, your English teacher. These things are on my table today:\n\n- an umbrella (new)\n- two notebooks\n- three pens and a pencil\n- a bottle (very big)\n- five keys\n\nThey aren't my things. Is this your umbrella? Are these your keys? My phone number is 555 0146.\n\nThank you very much!\nMr. Samuel",
+      "questions": [
+        {
+          "stem": "This notice is for ___.",
+          "options": [
+            "teachers",
+            "students",
+            "neighbours"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Mr. Samuel writes 'Good afternoon, students!'.",
+            "id": "Mr. Samuel menyapa 'Good afternoon, students!', jadi pengumuman ini untuk para siswa."
+          }
+        },
+        {
+          "stem": "Galih: \"Mr. Samuel, my five ___ are on your table!\"",
+          "options": [
+            "keys",
+            "pens",
+            "books"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Five keys are on his table. The list has only three pens and no books.",
+            "id": "Di meja Mr. Samuel ada lima kunci. Pulpennya hanya tiga, dan tidak ada 'books' di daftar itu."
+          }
+        },
+        {
+          "stem": "Tari: \"My umbrella is very old. Is it on your table?\" Mr. Samuel: \"___\"",
+          "options": [
+            "Yes, it is.",
+            "Yes, they are.",
+            "No, it isn't."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The umbrella on his table is new, so it is not her umbrella.",
+            "id": "Payung di meja Mr. Samuel masih baru, sedangkan payung Tari sudah lama. Jadi, itu bukan payung Tari."
+          }
+        },
+        {
+          "stem": "Nisa: \"My two notebooks are on your table, sir!\" Mr. Samuel: \"___\"",
+          "options": [
+            "No, they're my notebooks.",
+            "Yes. Here you are, Nisa.",
+            "Yes, it's a new notebook."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Two notebooks are on his table, and they aren't his things. So he gives them to Nisa: 'Here you are.'",
+            "id": "Di meja Mr. Samuel ada dua buku catatan, dan itu bukan miliknya. Jadi, dia memberikannya kepada Nisa sambil berkata 'Here you are'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-listen-set-rizal",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-things"
+      ],
+      "instructions": {
+        "en": "Rizal shows his bag to the class. Listen, then answer the questions.",
+        "id": "Rizal menunjukkan isi tasnya di depan kelas. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello! I'm Rizal, and this is my bag. These are my books. They're very new. This is my bottle, and these are my three pens. But what's this? It's an umbrella! Tari, is this your umbrella?",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Rizal: \"My ___ are very new.\"",
+          "options": [
+            "pens",
+            "books",
+            "keys"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Rizal says 'These are my books. They're very new.'",
+            "id": "Rizal berkata 'These are my books. They're very new.' Kata 'they' di sini berarti buku-bukunya."
+          }
+        },
+        {
+          "stem": "Rizal: \"In my bag: ___.\"",
+          "options": [
+            "three pens",
+            "a pen",
+            "three pencils"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Rizal says 'these are my three pens'.",
+            "id": "Rizal berkata 'these are my three pens', jadi pulpennya ada tiga."
+          }
+        },
+        {
+          "stem": "Rizal: \"It isn't my ___.\"",
+          "options": [
+            "bottle",
+            "bag",
+            "umbrella"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He asks Tari 'Is this your umbrella?'. It is not his umbrella.",
+            "id": "Rizal heran melihat payung itu, lalu bertanya kepada Tari 'Is this your umbrella?'. Jadi, payung itu bukan miliknya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-write-message",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-message"
+      ],
+      "instructions": {
+        "en": "Write a short message to Tari.",
+        "id": "Tulislah pesan singkat untuk Tari."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "After class, three keys and an umbrella are on your table. They aren't your things. Write to your classmate Tari. Say hello, name the things, and ask if they are her things.",
+        "id": "Seusai pelajaran, ada tiga kunci dan sebuah payung di mejamu. Barang-barang itu bukan milikmu. Tulis pesan kepada Tari, teman sekelasmu. Sapa dia, sebutkan barangnya, lalu tanyakan apakah barang itu miliknya."
+      },
+      "content_points": [
+        "a greeting to Tari",
+        "the things: three keys and an umbrella",
+        "a question to ask if they are her things"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "tari this key you? umbrella"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Tari! Three keys and an umbrella are on my table. Are these your things?"
+        },
+        {
+          "band": "above",
+          "text": "Good evening, Tari! This is Rizal from your English class. Three keys and a very big umbrella are on my table, but they aren't my things. Are they your keys? And is it your umbrella? See you in class!"
+        }
+      ],
+      "min_words": 8,
+      "max_words": 50
+    },
+    {
+      "id": "a17-fix-plural",
+      "type": "error_correction",
+      "skill": "grammar",
+      "objective_ids": [
+        "o6-write-message",
+        "o2-name-things"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My three book are in my bag.",
+      "accepted_answers": [
+        "My three books are in my bag."
+      ],
+      "error_category": "plural_number",
+      "explanation": {
+        "en": "Three is more than one, so add -s: three books.",
+        "id": "Setelah 'three', kata benda memakai -s: 'three books'. Ini berbeda dari 'tiga buku'."
+      }
+    },
+    {
+      "id": "a18-fix-an",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-message"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "It's a umbrella.",
+      "accepted_answers": [
+        "It's an umbrella.",
+        "It is an umbrella."
+      ],
+      "error_category": "article",
+      "explanation": {
+        "en": "'Umbrella' starts with a vowel sound, so use 'an'.",
+        "id": "'Umbrella' diawali bunyi vokal, jadi pakai 'an', bukan 'a'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-plural",
+      "a04-gap-near-far",
+      "a15-listen-set-rizal",
+      "a14-read-set-notice",
+      "a11-speak-my-things",
+      "a16-write-message",
+      "a18-fix-an"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-plural-s",
+      "g-this-that-these-those",
+      "g-be-we-they",
+      "g-article-a-an",
+      "g-be-questions"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-notebook"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-umbrella"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-key"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-thing"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-they"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-here-you-are"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-plural-s"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-this-that-these-those"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-z"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
