@@ -1,0 +1,1211 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u08",
+  "level": "A1",
+  "sequence": 8,
+  "title": {
+    "en": "Where are my keys?",
+    "id": "Kunci saya di mana, ya?"
+  },
+  "theme": "things_at_home",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u07"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-where",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask where something is and help another person find it.",
+        "id": "Saya bisa menanyakan letak suatu benda dan membantu orang lain menemukannya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-say-where",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say where five or six things are in a room.",
+        "id": "Saya bisa menyebutkan letak lima atau enam benda di sebuah ruangan."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-follow-search",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can follow a short talk between two people who look for something at home.",
+        "id": "Saya bisa mengikuti percakapan pendek dua orang yang mencari barang di rumah."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-bag-bed",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowels in 'bag' and 'bed'.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'bag' dan 'bed'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-note",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a note on the fridge that says where things are.",
+        "id": "Saya bisa membaca catatan di kulkas tentang letak barang-barang."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-list",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a list of my things and where they are.",
+        "id": "Saya bisa menulis daftar barang saya beserta letaknya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-where",
+        "lemma": "where",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di mana"
+        },
+        "example": "Where's my phone?"
+      },
+      {
+        "id": "v-in",
+        "lemma": "in",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di, di dalam"
+        },
+        "example": "Your towel is in the bathroom."
+      },
+      {
+        "id": "v-on",
+        "lemma": "on",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di, di atas (menempel pada permukaan)"
+        },
+        "example": "My books are on the table."
+      },
+      {
+        "id": "v-under",
+        "lemma": "under",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di bawah"
+        },
+        "example": "The box is under my bed."
+      },
+      {
+        "id": "v-next-to",
+        "lemma": "next to",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di samping, di sebelah"
+        },
+        "example": "The lamp is next to the sofa."
+      },
+      {
+        "id": "v-behind",
+        "lemma": "behind",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di belakang"
+        },
+        "example": "There's a small garden behind our house."
+      },
+      {
+        "id": "v-between",
+        "lemma": "between",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di antara"
+        },
+        "example": "The table is between the two beds."
+      },
+      {
+        "id": "v-the",
+        "lemma": "the",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "penanda benda yang sudah jelas yang mana"
+        },
+        "example": "There's a bag on my chair. The bag is new."
+      },
+      {
+        "id": "v-wallet",
+        "lemma": "wallet",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dompet"
+        },
+        "example": "My wallet is very old."
+      },
+      {
+        "id": "v-glasses",
+        "lemma": "glasses",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kacamata"
+        },
+        "example": "Are these your glasses, Joko?"
+      },
+      {
+        "id": "v-watch",
+        "lemma": "watch",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jam tangan"
+        },
+        "example": "Your watch is on the sofa."
+      },
+      {
+        "id": "v-shoe",
+        "lemma": "shoe",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sepatu (sepasang sepatu: shoes)"
+        },
+        "example": "Are those your shoes?"
+      },
+      {
+        "id": "v-shelf",
+        "lemma": "shelf",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "rak"
+        },
+        "example": "The clock is on the shelf."
+      },
+      {
+        "id": "v-floor",
+        "lemma": "floor",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lantai"
+        },
+        "example": "Your phone is on the floor!"
+      },
+      {
+        "id": "v-wall",
+        "lemma": "wall",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dinding, tembok"
+        },
+        "example": "There are two photos on the wall."
+      },
+      {
+        "id": "v-clock",
+        "lemma": "clock",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jam dinding, jam meja"
+        },
+        "example": "That clock is very big."
+      },
+      {
+        "id": "v-towel",
+        "lemma": "towel",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "handuk"
+        },
+        "example": "There's a clean towel on the chair."
+      },
+      {
+        "id": "v-here-they-are",
+        "lemma": "here they are",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ini dia (saat benda yang lebih dari satu ketemu)"
+        },
+        "example": "My keys! Here they are!"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-prepositions-place",
+        "name": "Words for position: in, on, under, next to, behind, between",
+        "pattern": "thing + is/are + in / on / under / next to / behind + the/my + place. between + the bed + and + the wall.",
+        "note": {
+          "en": "'Di' is 'in' for a bag, a box or a room. It is 'on' for a table, a shelf, the floor or a wall.",
+          "id": "'Di' menjadi 'in' untuk tas, kotak, atau ruangan ('di dalam'). 'Di' menjadi 'on' untuk meja, rak, lantai, atau dinding (menempel pada permukaan)."
+        }
+      },
+      {
+        "id": "g-article-the",
+        "name": "the: we know which thing",
+        "pattern": "First: There's a bag on my chair. Then: The bag is new. the + one or more things: the key, the keys.",
+        "note": {
+          "en": "Use 'a' for one thing, new in the talk. Use 'the' when you and the other person know which thing.",
+          "id": "Pakai 'a' untuk satu benda yang baru disebut. Pakai 'the' kalau kamu dan lawan bicaramu sudah tahu benda yang mana."
+        }
+      },
+      {
+        "id": "g-be-questions",
+        "name": "Where is, Where are, and yes/no questions",
+        "pattern": "Where is / Where's + my/the + thing? Where are + my/the + things? Is it / Are they + in, on, under ...? Yes, it is. No, they aren't.",
+        "note": {
+          "en": "Put 'where' first, then 'is' or 'are': 'Where are my keys?', not 'My keys where?'.",
+          "id": "Letakkan 'where' di depan, lalu 'is' atau 'are': 'Where are my keys?', bukan 'My keys where?'."
+        }
+      },
+      {
+        "id": "g-possessive-my-your",
+        "name": "my and your with things at home",
+        "pattern": "my + thing. your + thing. No 'the' with my or your.",
+        "note": {
+          "en": "Say 'my keys' or 'the keys', not 'the my keys'.",
+          "id": "Katakan 'my keys' atau 'the keys', bukan 'the my keys'."
+        }
+      }
+    ],
+    "functions": [
+      "asking_where_things_are",
+      "saying_where_things_are"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ae-eh",
+        "focus": "The open sound in 'bag' and the sound in 'bed'",
+        "phonemes": [
+          "AE",
+          "EH"
+        ],
+        "examples": [
+          "bag",
+          "bed",
+          "lamp",
+          "shelf"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-where",
+      "kind": "explanation",
+      "text": {
+        "en": "One thing: Where is my phone? Two or more things: Where are my keys? 'Where' comes first. The short form of 'where is' is 'where's'.",
+        "id": "Untuk satu benda, tanyakan 'Where is ...?' atau 'Where's ...?' Untuk lebih dari satu benda, 'Where are ...?' Susunannya berbeda dari 'Kunci saya di mana?': 'where' ada di depan, lalu 'is' atau 'are'."
+      },
+      "examples": [
+        {
+          "en": "Where's your bag? It's on the sofa.",
+          "id": "Tasmu di mana? Di sofa."
+        },
+        {
+          "en": "Where are my books? They're on the table.",
+          "id": "Buku-buku saya di mana? Di meja."
+        }
+      ]
+    },
+    {
+      "id": "pr-in-on",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'in' for a bag, a box or a room. Use 'on' for a table, a shelf, a chair, the floor or a wall.",
+        "id": "Kata 'di' bisa menjadi 'in' atau 'on'. Kalau artinya 'di dalam', pakai 'in'. Kalau bendanya menempel pada permukaan, seperti meja, lantai, atau dinding, pakai 'on'."
+      },
+      "examples": [
+        {
+          "en": "The keys are in the box.",
+          "id": "Kuncinya di dalam kotak."
+        },
+        {
+          "en": "The keys are on the box.",
+          "id": "Kuncinya di atas kotak."
+        },
+        {
+          "en": "There's a clock on the wall.",
+          "id": "Ada jam di dinding."
+        }
+      ]
+    },
+    {
+      "id": "pr-under-between",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'under the bed', not 'in under the bed'. After 'between', name two things: between the bed and the wall.",
+        "id": "'Di bawah' cukup 'under', tanpa 'in' atau 'on'. Begitu juga 'next to' (di samping), 'behind' (di belakang), dan 'between' (di antara). Setelah 'between', sebutkan dua benda dengan 'and'."
+      },
+      "examples": [
+        {
+          "en": "My shoes are under the bed.",
+          "id": "Sepatu saya di bawah tempat tidur."
+        },
+        {
+          "en": "The fridge is next to the cupboard.",
+          "id": "Kulkasnya di samping lemari."
+        },
+        {
+          "en": "The box is behind the door.",
+          "id": "Kotaknya di belakang pintu."
+        },
+        {
+          "en": "The lamp is between the sofa and the wall.",
+          "id": "Lampunya di antara sofa dan dinding."
+        }
+      ]
+    },
+    {
+      "id": "pr-the",
+      "kind": "explanation",
+      "text": {
+        "en": "'There's a bag on my chair.' The bag is new in the talk, so say 'a'. 'The bag is very big.' Now you and your friend know which bag, so say 'the'. At home, say 'the kitchen' and 'the floor': you both know which one.",
+        "id": "Pakai 'a' saat satu benda baru disebut. Pakai 'the' kalau kalian berdua sudah tahu benda yang mana. Di rumah, 'the kitchen' dan 'the floor' bisa langsung dipakai karena sudah jelas yang mana. Bahasa Indonesia tidak punya kata seperti ini. Kadang '-nya' atau 'itu' terasa mirip ('Tasnya besar'), tetapi tidak selalu."
+      },
+      "examples": [
+        {
+          "en": "There's a towel on the floor. Is the towel clean?",
+          "id": "Ada handuk di lantai. Handuknya bersih?"
+        },
+        {
+          "en": "Where's the fridge? It's in the kitchen.",
+          "id": "Kulkasnya di mana? Di dapur."
+        }
+      ]
+    },
+    {
+      "id": "pr-the-keys",
+      "kind": "tip",
+      "text": {
+        "en": "'The' is good for one thing and for two or more: the key, the keys. Do not use 'the' with 'my' or 'your'.",
+        "id": "'The' bisa dipakai untuk satu benda dan juga untuk lebih dari satu: 'the key', 'the keys'. Jangan gabungkan 'the' dengan 'my' atau 'your'."
+      },
+      "examples": [
+        {
+          "en": "The keys are on the table.",
+          "id": "Kuncinya di meja."
+        },
+        {
+          "en": "My keys are on the table.",
+          "id": "Kunci saya di meja."
+        }
+      ]
+    },
+    {
+      "id": "pr-is-it-in",
+      "kind": "explanation",
+      "text": {
+        "en": "Help a person: Is it in your bag? Are they on the shelf? Answer: Yes, it is. No, they aren't. Say 'Here they are!' when you see your keys.",
+        "id": "Untuk membantu mencari, tanyakan satu tempat: 'Is it ...?' untuk satu benda, 'Are they ...?' untuk lebih dari satu. Saat kuncinya ketemu, katakan 'Here they are!', artinya 'Ini dia!'"
+      },
+      "examples": [
+        {
+          "en": "Are your keys in your bag? No, they aren't.",
+          "id": "Apakah kuncimu di dalam tas? Tidak."
+        },
+        {
+          "en": "Is my towel on the chair? Yes, it is.",
+          "id": "Apakah handuk saya di kursi? Ya."
+        }
+      ]
+    },
+    {
+      "id": "pr-glasses",
+      "kind": "tip",
+      "text": {
+        "en": "Use 'are' and 'they' with 'glasses'. Say 'They're my glasses', not 'It's my glasses'.",
+        "id": "Kacamata itu satu benda, tetapi 'glasses' selalu jamak. Pakai 'are' dan 'they'."
+      },
+      "examples": [
+        {
+          "en": "Where are my glasses? They're on the shelf.",
+          "id": "Kacamata saya di mana? Di rak."
+        }
+      ]
+    },
+    {
+      "id": "pr-bag-bed",
+      "kind": "tip",
+      "text": {
+        "en": "Say 'bed'. Now open your mouth more and say 'bag'. The two sounds are different.",
+        "id": "Bunyi 'bed' mirip e dalam 'bebek'. Untuk 'bag', buka mulut lebih lebar dan turunkan rahang."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-where-are-my-keys",
+      "title": "Where are my keys?",
+      "context": {
+        "en": "Wulan and Andi are sister and brother. It's morning, and Wulan is very busy.",
+        "id": "Wulan dan Andi adalah kakak beradik. Hari masih pagi, dan Wulan sangat sibuk."
+      },
+      "turns": [
+        {
+          "speaker": "Wulan",
+          "text": "Andi, where are my keys?"
+        },
+        {
+          "speaker": "Andi",
+          "text": "Are they in your bag?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "No, they aren't. My wallet is here, but my keys aren't."
+        },
+        {
+          "speaker": "Andi",
+          "text": "Are they on the shelf, next to the lamp?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "No, that's my watch."
+        },
+        {
+          "speaker": "Andi",
+          "text": "There's a towel on the sofa. Is it your towel?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Yes. Oh! My keys are under the towel. Here they are!"
+        },
+        {
+          "speaker": "Andi",
+          "text": "And where are your shoes?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "My shoes? Next to the door. Oh! No, they aren't."
+        },
+        {
+          "speaker": "Andi",
+          "text": "They're behind the sofa, Wulan."
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Thank you, Andi! Bye!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-watch",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-follow-search"
+      ],
+      "instructions": {
+        "en": "Listen to Ningsih. Where is the watch?",
+        "id": "Dengarkan Ningsih. Di mana jam tangannya?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "Andi, your watch isn't on the table. It's on the floor, under your chair.",
+      "stem": "Andi's watch is ___.",
+      "options": [
+        "on his chair",
+        "on the table",
+        "under his chair"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Ningsih says 'under your chair'. The watch isn't on the table.",
+        "id": "Ningsih berkata 'under your chair', jadi jam tangannya di bawah kursi. Kata 'isn't' menunjukkan jam itu tidak ada di meja."
+      }
+    },
+    {
+      "id": "a02-match-things",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-say-where"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "wallet",
+          "right": "dompet"
+        },
+        {
+          "left": "glasses",
+          "right": "kacamata"
+        },
+        {
+          "left": "watch",
+          "right": "jam tangan"
+        },
+        {
+          "left": "clock",
+          "right": "jam dinding"
+        },
+        {
+          "left": "shoe",
+          "right": "sepatu"
+        },
+        {
+          "left": "shelf",
+          "right": "rak"
+        },
+        {
+          "left": "floor",
+          "right": "lantai"
+        },
+        {
+          "left": "towel",
+          "right": "handuk"
+        }
+      ]
+    },
+    {
+      "id": "a03-match-position",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-say-where"
+      ],
+      "instructions": {
+        "en": "Match the English words with the Indonesian words.",
+        "id": "Pasangkan frasa bahasa Inggris dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "in the box",
+          "right": "di dalam kotak"
+        },
+        {
+          "left": "on the box",
+          "right": "di atas kotak"
+        },
+        {
+          "left": "under the box",
+          "right": "di bawah kotak"
+        },
+        {
+          "left": "behind the box",
+          "right": "di belakang kotak"
+        },
+        {
+          "left": "next to the box",
+          "right": "di samping kotak"
+        },
+        {
+          "left": "between the boxes",
+          "right": "di antara kotak-kotak itu"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-in-on",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-say-where"
+      ],
+      "instructions": {
+        "en": "Type 'in' or 'on'. In Indonesian, all four are 'di'.",
+        "id": "Ketik 'in' atau 'on'. Dalam bahasa Indonesia, keempatnya bisa memakai 'di'."
+      },
+      "scoring": "deterministic",
+      "text": "There's a big clock ___ the wall.\nThere are two beds ___ our bedroom.\nYour towel is ___ the floor!\nThe fridge is ___ the kitchen.",
+      "answers": [
+        [
+          "on"
+        ],
+        [
+          "in"
+        ],
+        [
+          "on"
+        ],
+        [
+          "in"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'on' for a wall or a floor. Use 'in' for a room.",
+        "id": "Pakai 'on' untuk permukaan, seperti dinding dan lantai. Pakai 'in' untuk ruangan."
+      }
+    },
+    {
+      "id": "a05-gap-position",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-say-where"
+      ],
+      "instructions": {
+        "en": "Type 'under', 'next to' or 'between'. Use each one time.",
+        "id": "Ketik 'under', 'next to', atau 'between'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "The bag is on the box. The box is ___ the bag.\nThe table is between the sofa and the door. The sofa is ___ the table.\nThe bed isn't next to the door, and it isn't next to the window. It's ___ the door and the window.",
+      "answers": [
+        [
+          "under"
+        ],
+        [
+          "next to"
+        ],
+        [
+          "between"
+        ]
+      ],
+      "explanation": {
+        "en": "The bag is on the box, so the box is under the bag. Say 'between' with two things: the door and the window. In the second gap there is only one thing, the table, so say 'next to'.",
+        "id": "Tas ada di atas kotak, jadi kotaknya 'under'. 'Between' perlu dua benda: 'the door and the window'. Setelah isian kedua hanya ada satu benda, yaitu meja, jadi pakai 'next to'."
+      }
+    },
+    {
+      "id": "a06-gap-a-the",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-where"
+      ],
+      "instructions": {
+        "en": "Joko is at work. Ningsih is at home and phones him. Type 'a' or 'the'.",
+        "id": "Joko sedang di tempat kerja. Ningsih meneleponnya dari rumah. Ketik 'a' atau 'the'."
+      },
+      "scoring": "deterministic",
+      "text": "Ningsih: \"Joko, there's ___ bag next to our door. It isn't our bag!\"\nJoko: \"Is ___ bag big?\"\nNingsih: \"Yes, it is. There are five English books in it.\"\nJoko: \"Oh, ___ books are from my friend!\"",
+      "answers": [
+        [
+          "a"
+        ],
+        [
+          "the"
+        ],
+        [
+          "the"
+        ]
+      ],
+      "explanation": {
+        "en": "The bag is new to Joko, so Ningsih says 'a bag'. Then they know which bag and which books: 'the bag', 'the books'.",
+        "id": "Joko belum tahu tentang tas itu, jadi Ningsih mulai dengan 'a bag'. Setelah itu keduanya tahu tas dan buku yang mana, jadi pakai 'the bag' dan 'the books'."
+      }
+    },
+    {
+      "id": "a07-choose-the-glasses",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-say-where"
+      ],
+      "instructions": {
+        "en": "Choose the right words.",
+        "id": "Pilih kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Wulan: \"Andi, there's a box on my bed, and there are glasses in the box. ___ very old!\"",
+      "options": [
+        "The glasses are",
+        "The glasses is",
+        "A glasses are",
+        "The my glasses are"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "You know which glasses: the glasses in the box. Say 'are' with 'glasses', not 'is'.",
+        "id": "Kacamatanya sudah disebut, jadi pakai 'the'. 'Glasses' selalu jamak, jadi pakai 'are', bukan 'is', dan tanpa 'a'."
+      }
+    },
+    {
+      "id": "a08-reorder-where",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-where"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "glasses",
+        "are",
+        "new",
+        "Where",
+        "your"
+      ],
+      "answer": "Where are your new glasses",
+      "explanation": {
+        "en": "'Where' comes first, then 'are': Where + are + your new glasses?",
+        "id": "'Where' ada di depan, lalu 'are'. 'New' diletakkan sebelum 'glasses'."
+      }
+    },
+    {
+      "id": "a09-pairs-ae-eh",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-bag-bed"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "bad",
+          "b": "bed",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "man",
+          "b": "men",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "pan",
+          "b": "pen",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sad",
+          "b": "said",
+          "focus": "AE and EH"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-bag-bed",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-bag-bed"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Open your mouth more for 'bag' and 'lamp'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Buka mulut lebih lebar untuk 'bag' dan 'lamp'."
+      },
+      "scoring": "pron",
+      "text": "The bag is next to the bed. There are ten pens in the bag. The lamp is on the shelf.",
+      "focus_phonemes": [
+        "AE",
+        "EH"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-where",
+        "o3-follow-search",
+        "o4-bag-bed"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-where-are-my-keys"
+    },
+    {
+      "id": "a12-speak-my-room",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-say-where"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A friend is on the phone and asks about your room. Say where five or six things are. Use three or more different position words, such as 'on', 'under' and 'next to'. Use 'the' one or more times.",
+        "id": "Seorang teman menelepon dan bertanya tentang kamarmu. Sebutkan letak lima atau enam benda. Pakai sedikitnya tiga kata posisi yang berbeda, misalnya 'on', 'under', dan 'next to'. Pakai 'the' sedikitnya satu kali."
+      },
+      "content_points": [
+        "the place of five or six things in the room",
+        "three or more different position words",
+        "'the' one or more times"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My room. Bed. Lamp in table. Shoes under bed."
+        },
+        {
+          "band": "at",
+          "text": "This is my room. My bed is next to the window. My lamp is on the table. My books are on the shelf. My bag is on the chair, and my shoes are under the bed."
+        },
+        {
+          "band": "above",
+          "text": "Hi! My room is small, but it's very clean. The bed is between the window and the cupboard. There's a table next to the bed, and there's an old lamp on the table. My English books are on the shelf, behind the clock. My shoes aren't on the floor. They're in a box under the bed!"
+        }
+      ],
+      "min_words": 15,
+      "max_words": 65
+    },
+    {
+      "id": "a13-roleplay-glasses",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-where",
+        "o3-follow-search"
+      ],
+      "instructions": {
+        "en": "Talk with Andi. Ask about your glasses and help him with his wallet.",
+        "id": "Berbicaralah dengan Andi. Tanyakan kacamatamu dan bantu dia mencari dompetnya."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and your friend Andi are in his living room. Your glasses aren't in your bag. Andi's wallet isn't in his bag, but you know the place: on the floor, behind the sofa.",
+        "id": "Kamu dan temanmu, Andi, ada di ruang tamu rumahnya. Kacamatamu tidak ada di dalam tasmu. Dompet Andi juga tidak ada di dalam tasnya, tetapi kamu tahu letaknya: di lantai, di belakang sofa."
+      },
+      "tutor_role": "Andi, a relaxed friend who speaks slowly and uses short sentences. The learner's glasses are on the shelf, between the clock and the lamp. Andi first answers one question about another place with 'No, they aren't', then says where the glasses are. After that he asks 'Where's my wallet?' and guesses a wrong place, such as 'Is it under the table?'",
+      "learner_role": "Yourself, a friend in Andi's home",
+      "goals": [
+        "Ask about your glasses: 'Where are my glasses?'",
+        "Ask about one place: 'Are they on the table?'",
+        "Say 'Here they are!' and thank Andi",
+        "Help Andi: 'Your wallet is behind the sofa.'"
+      ],
+      "target_grammar_ids": [
+        "g-be-questions",
+        "g-prepositions-place",
+        "g-article-the",
+        "g-possessive-my-your"
+      ],
+      "target_vocab_ids": [
+        "v-where",
+        "v-glasses",
+        "v-wallet",
+        "v-behind",
+        "v-here-they-are"
+      ],
+      "max_turns": 10,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-note"
+      ],
+      "instructions": {
+        "en": "Read the message. Where is the wallet?",
+        "id": "Bacalah pesan berikut. Di mana dompetnya?"
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Joko!\nYour wallet is in my old bag. The bag is in the kitchen, under the table. There's a box on the table, but it's Andi's box.\nNingsih",
+      "stem": "Joko's wallet is ___.",
+      "options": [
+        "on the table",
+        "under the table",
+        "in Andi's box"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The wallet is in the bag, and the bag is under the table. So the wallet is under the table too.",
+        "id": "Dompetnya di dalam tas, dan tas itu di bawah meja. Jadi, dompetnya juga ada di bawah meja."
+      }
+    },
+    {
+      "id": "a15-read-set-fridge",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-note"
+      ],
+      "instructions": {
+        "en": "Read the note on the fridge. Then answer the questions.",
+        "id": "Bacalah catatan di kulkas berikut. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Good morning, Andi, Wulan and Joko!\n\nI'm at work today. Here are your things:\n\nAndi: Your glasses are in the bathroom, on the shelf. Your books are on the floor, under your bed!\n\nWulan: There's a big box next to the sofa. Your new shoes are in the box. Your watch is on the small table, between the two lamps.\n\nJoko: Your keys are in my old bag. Sorry! The bag is in the cupboard, behind the towels.\n\nSee you!\nNingsih",
+      "questions": [
+        {
+          "stem": "Wulan's shoes are next to the ___.",
+          "options": [
+            "lamps",
+            "fridge",
+            "sofa"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The shoes are in the box, and the box is next to the sofa.",
+            "id": "Sepatunya di dalam kotak, dan kotak itu di samping sofa."
+          }
+        },
+        {
+          "stem": "Andi's books are in ___.",
+          "options": [
+            "his bedroom",
+            "the bathroom",
+            "the living room"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The books are under his bed, so they are in his bedroom. His glasses are in the bathroom.",
+            "id": "Buku-bukunya di bawah tempat tidur Andi, jadi ada di kamar tidurnya. Yang ada di kamar mandi adalah kacamatanya."
+          }
+        },
+        {
+          "stem": "Joko: \"Are my keys in the box?\" Andi: \"No, they aren't. They're in ___.\"",
+          "options": [
+            "your bag",
+            "the cupboard",
+            "the fridge"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The keys are in Ningsih's bag, and the bag is in the cupboard.",
+            "id": "Kuncinya di dalam tas Ningsih, bukan tas Joko. Tas itu ada di dalam lemari."
+          }
+        },
+        {
+          "stem": "Wulan's watch is ___.",
+          "options": [
+            "under a lamp",
+            "in a box",
+            "next to a lamp"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The watch is between two lamps, so there is a lamp next to it.",
+            "id": "Jam tangannya di antara dua lampu. Jadi, di sampingnya ada lampu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-phone",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-follow-search"
+      ],
+      "instructions": {
+        "en": "Joko is at home, and his glasses aren't in his bag. He is on the phone with Ningsih. You hear only Joko. Listen, then answer the questions.",
+        "id": "Joko di rumah, dan kacamatanya tidak ada di dalam tas. Dia menelepon Ningsih. Kamu hanya mendengar suara Joko. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Ningsih! Where are my glasses? In the kitchen, on the table? No, they aren't. There's a watch on the table, but it's your watch. In the bedroom? OK, I'm in the bedroom. There's a big bag on the bed. And there's a towel behind the bag. Oh! My glasses are under the towel. Here they are! Thank you, Ningsih!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "There's a watch in the kitchen. It's ___.",
+          "options": [
+            "Andi's watch",
+            "Ningsih's watch",
+            "Joko's watch"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Joko says to Ningsih 'it's your watch'.",
+            "id": "Joko berkata kepada Ningsih 'it's your watch', jadi itu jam Ningsih."
+          }
+        },
+        {
+          "stem": "Joko's glasses are in the ___.",
+          "options": [
+            "bedroom",
+            "kitchen",
+            "bathroom"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The bag and the towel are on the bed. The glasses are there too.",
+            "id": "Tas dan handuknya ada di tempat tidur, dan kacamatanya juga di sana. Di dapur, kacamatanya tidak ada."
+          }
+        },
+        {
+          "stem": "The glasses are ___.",
+          "options": [
+            "in the bag",
+            "on the towel",
+            "under the towel"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Joko says 'My glasses are under the towel.' The towel is behind the bag.",
+            "id": "Joko berkata 'My glasses are under the towel.' Tasnya hanya ada di depan handuk itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-list",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-list"
+      ],
+      "instructions": {
+        "en": "Write a list for Andi.",
+        "id": "Tulislah daftar untuk Andi."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Andi is in your room this week, but you are not at home. Write him a list. Say hello, name four or more things, and say where they are. Use two or more different position words.",
+        "id": "Minggu ini temanmu, Andi, menginap di kamarmu, tetapi kamu tidak di rumah. Tulis daftar untuknya. Sapa dia, sebutkan sedikitnya empat benda beserta letaknya, dan pakai sedikitnya dua kata posisi yang berbeda."
+      },
+      "content_points": [
+        "a greeting to Andi",
+        "four or more things",
+        "where each thing is",
+        "two or more different position words"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "andi towel in cupboard. key in table. lamp bed"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Andi!\n- The towels are in the cupboard.\n- The lamp is next to the bed.\n- The keys are on the table.\n- The clock is on the wall."
+        },
+        {
+          "band": "above",
+          "text": "Good morning, Andi! Here are the things in my room:\n- There are two clean towels in the cupboard, behind the door.\n- My English books are on the shelf, between the clock and the lamp.\n- There's a small box under the bed. The keys are in the box.\n- My phone number is on the table.\nSee you!"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 65
+    },
+    {
+      "id": "a18-fix-in-on",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-list"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My books are in the floor.",
+      "accepted_answers": [
+        "My books are on the floor."
+      ],
+      "error_category": "preposition",
+      "explanation": {
+        "en": "The floor is under the books, so say 'on the floor'.",
+        "id": "Lantai adalah permukaan, jadi 'di lantai' menjadi 'on the floor'. 'In' berarti 'di dalam'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-in-on",
+      "a06-gap-a-the",
+      "a16-listen-set-phone",
+      "a15-read-set-fridge",
+      "a12-speak-my-room",
+      "a17-write-list",
+      "a18-fix-in-on"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-prepositions-place",
+      "g-article-the",
+      "g-be-questions",
+      "g-possessive-my-your"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-where"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-under"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-next-to"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-behind"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-between"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-glasses"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-shelf"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-here-they-are"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-place"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-article-the"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ae-eh"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
