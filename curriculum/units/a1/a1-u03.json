@@ -1,0 +1,1134 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u03",
+  "level": "A1",
+  "sequence": 3,
+  "title": {
+    "en": "I'm a nurse",
+    "id": "Saya perawat"
+  },
+  "theme": "jobs",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u02"
+  ],
+  "objectives": [
+    {
+      "id": "o1-say-job",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can say what I do and correct someone politely.",
+        "id": "Saya bisa menyebutkan pekerjaan saya dan mengoreksi orang dengan sopan."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-others-jobs",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say what job two or three people do.",
+        "id": "Saya bisa menyebutkan pekerjaan dua atau tiga orang."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-jobs",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand people's jobs in a short, slow talk.",
+        "id": "Saya bisa memahami pekerjaan orang dalam percakapan pendek yang pelan."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-final-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the last sound in words like 'cook' and 'job'.",
+        "id": "Saya bisa mengucapkan bunyi terakhir dalam kata seperti 'cook' dan 'job'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-notes",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read short notes about people and their jobs.",
+        "id": "Saya bisa membaca catatan singkat tentang orang dan pekerjaannya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-jobs",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write short sentences about my job and another person's job.",
+        "id": "Saya bisa menulis kalimat pendek tentang pekerjaan saya dan pekerjaan orang lain."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-job",
+        "lemma": "job",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pekerjaan"
+        },
+        "example": "What's your job?"
+      },
+      {
+        "id": "v-nurse",
+        "lemma": "nurse",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "perawat"
+        },
+        "example": "Hendra is a nurse."
+      },
+      {
+        "id": "v-doctor",
+        "lemma": "doctor",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dokter"
+        },
+        "example": "My neighbour is a doctor."
+      },
+      {
+        "id": "v-driver",
+        "lemma": "driver",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sopir, pengemudi"
+        },
+        "example": "He's a driver, and he's very busy."
+      },
+      {
+        "id": "v-cook",
+        "lemma": "cook",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "juru masak"
+        },
+        "example": "Agus is a cook."
+      },
+      {
+        "id": "v-farmer",
+        "lemma": "farmer",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "petani"
+        },
+        "example": "I'm a farmer from Kupang."
+      },
+      {
+        "id": "v-engineer",
+        "lemma": "engineer",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "insinyur"
+        },
+        "example": "Ratna is an engineer."
+      },
+      {
+        "id": "v-artist",
+        "lemma": "artist",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "seniman (bukan artis dalam arti selebritas)"
+        },
+        "example": "Fitri is an artist."
+      },
+      {
+        "id": "v-police-officer",
+        "lemma": "police officer",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "polisi"
+        },
+        "example": "She's a police officer."
+      },
+      {
+        "id": "v-shop-assistant",
+        "lemma": "shop assistant",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penjaga toko, pramuniaga"
+        },
+        "example": "My friend is a shop assistant."
+      },
+      {
+        "id": "v-office-worker",
+        "lemma": "office worker",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pegawai kantor"
+        },
+        "example": "I'm an office worker."
+      },
+      {
+        "id": "v-not",
+        "lemma": "not",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bukan, tidak"
+        },
+        "example": "I'm not a doctor."
+      },
+      {
+        "id": "v-but",
+        "lemma": "but",
+        "pos": "conjunction",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tetapi, tapi"
+        },
+        "example": "He's new, but he isn't quiet."
+      },
+      {
+        "id": "v-busy",
+        "lemma": "busy",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sibuk"
+        },
+        "example": "Dr. Nanda is very busy."
+      },
+      {
+        "id": "v-tired",
+        "lemma": "tired",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lelah, capek"
+        },
+        "example": "I'm very tired today."
+      },
+      {
+        "id": "v-at-work",
+        "lemma": "at work",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di tempat kerja, sedang bekerja"
+        },
+        "example": "Fitri isn't at work today."
+      },
+      {
+        "id": "v-today",
+        "lemma": "today",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hari ini"
+        },
+        "example": "I'm not busy today."
+      },
+      {
+        "id": "v-sorry",
+        "lemma": "sorry",
+        "pos": "interjection",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "maaf"
+        },
+        "example": "Sorry, I'm not a teacher."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-article-a-an",
+        "name": "a / an with jobs",
+        "pattern": "a + job: a nurse. an + job that starts with a vowel sound: an artist. Fixed question: What's your job?",
+        "note": {
+          "en": "Use 'a' or 'an' before one person's job. Say 'I'm a nurse', not 'I'm nurse'. Learn 'What's your job?' as a whole sentence for now.",
+          "id": "Pakai 'a' atau 'an' sebelum pekerjaan satu orang. Katakan 'I'm a nurse', bukan 'I'm nurse'. Hafalkan dulu 'What's your job?' sebagai satu kalimat utuh."
+        }
+      },
+      {
+        "id": "g-be-negative",
+        "name": "be negative: I'm not, he isn't, she isn't",
+        "pattern": "I am not / I'm not. He is not / He isn't. She is not / She isn't.",
+        "note": {
+          "en": "Put 'not' after 'am' or 'is'. 'Isn't' is the short form of 'is not'. 'He's not' and 'She's not' are correct too. 'Am not' has only one short form: 'I'm not'.",
+          "id": "Letakkan 'not' setelah 'am' atau 'is'. 'Isn't' adalah bentuk singkat dari 'is not'. 'He's not' dan 'She's not' juga benar. Untuk 'am not', bentuk singkatnya hanya 'I'm not'."
+        }
+      },
+      {
+        "id": "g-be-he-she-it",
+        "name": "be: he is, she is, it is",
+        "pattern": "He is / He's + a/an + job. She is / She's + a/an + job. It is / It's + a + noun.",
+        "note": {
+          "en": "Use 'he' for a man and 'she' for a woman. The word for the job is the same: 'He's a nurse', 'She's a nurse'.",
+          "id": "Pakai 'he' untuk laki-laki dan 'she' untuk perempuan. Kata pekerjaannya tetap sama: 'He's a nurse', 'She's a nurse'."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_jobs",
+      "correcting_information"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-final-k-b-t",
+        "focus": "The last sounds K, B and T, as in 'cook', 'job' and 'artist'",
+        "phonemes": [
+          "K",
+          "B",
+          "T"
+        ],
+        "examples": [
+          "cook",
+          "job",
+          "artist"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-a-with-jobs",
+      "kind": "explanation",
+      "text": {
+        "en": "In Indonesian you say 'Saya perawat'. In English you need two more words, 'am' and 'a': 'I am a nurse'. With 'he' and 'she', use 'is' and 'a': 'She is a farmer'.",
+        "id": "Dalam bahasa Indonesia kita cukup berkata 'Saya perawat'. Dalam bahasa Inggris perlu dua kata lagi, yaitu 'am' dan 'a': 'I am a nurse'. Untuk 'he' dan 'she', pakai 'is' dan 'a': 'She is a farmer'."
+      },
+      "examples": [
+        {
+          "en": "I'm a nurse.",
+          "id": "Saya perawat."
+        },
+        {
+          "en": "He's a cook.",
+          "id": "Dia juru masak."
+        },
+        {
+          "en": "She's a farmer.",
+          "id": "Dia petani."
+        }
+      ]
+    },
+    {
+      "id": "pr-an-vowel-sound",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'an' when the next word starts with a vowel sound (a, e, i, o, u): 'an artist', 'an engineer', 'an office worker'. Use 'a' before the other sounds. Look at the word right after it: 'an engineer', but 'a new engineer'.",
+        "id": "Pakai 'an' jika kata berikutnya diawali bunyi vokal (a, e, i, o, u): 'an artist', 'an engineer', 'an office worker'. Pakai 'a' sebelum bunyi lain. Perhatikan kata yang langsung mengikutinya: 'an engineer', tetapi 'a new engineer'."
+      },
+      "examples": [
+        {
+          "en": "Fitri is an artist.",
+          "id": "Fitri seniman."
+        },
+        {
+          "en": "My neighbour is an office worker.",
+          "id": "Tetangga saya pegawai kantor."
+        },
+        {
+          "en": "Ratna is a new engineer.",
+          "id": "Ratna insinyur baru."
+        }
+      ]
+    },
+    {
+      "id": "pr-not",
+      "kind": "explanation",
+      "text": {
+        "en": "'Bukan' and 'tidak' are both 'not' here. Keep 'am' or 'is', then add 'not': 'I'm not a doctor', 'She is not busy'. 'Isn't' is the short form of 'is not'.",
+        "id": "'Bukan' dan 'tidak' di sini sama-sama menjadi 'not'. 'Am' atau 'is' tetap dipakai, lalu tambahkan 'not': 'I'm not a doctor', 'She is not busy'. 'Isn't' adalah bentuk singkat dari 'is not'."
+      },
+      "examples": [
+        {
+          "en": "I'm not a driver.",
+          "id": "Saya bukan sopir."
+        },
+        {
+          "en": "He isn't an engineer.",
+          "id": "Dia bukan insinyur."
+        },
+        {
+          "en": "She isn't tired.",
+          "id": "Dia tidak lelah."
+        }
+      ]
+    },
+    {
+      "id": "pr-polite-correction",
+      "kind": "tip",
+      "text": {
+        "en": "Someone thinks you have a different job? Say 'Sorry' first. Then say what is not right, and say your real job: 'Sorry, I'm not a teacher. I'm a nurse.'",
+        "id": "Ada orang yang salah mengira pekerjaanmu? Awali dengan 'Sorry'. Lalu sebutkan apa yang keliru, kemudian pekerjaanmu yang sebenarnya: 'Sorry, I'm not a teacher. I'm a nurse.'"
+      }
+    },
+    {
+      "id": "pr-hello-doctor",
+      "kind": "culture_note",
+      "text": {
+        "en": "When you talk to a doctor, you can say 'Doctor' like a name, with no 'a': 'Good morning, Doctor.' Before a name, we write 'Dr.' and say 'Doctor': 'Dr. Nanda'. When you talk about the job, use 'a': 'She's a doctor.'",
+        "id": "Saat berbicara dengan dokter, kamu bisa memanggilnya 'Doctor' seperti nama, tanpa 'a': 'Good morning, Doctor.' Sebelum nama, tulisannya 'Dr.' dan dibaca 'Doctor': 'Dr. Nanda'. Saat menyebut pekerjaannya, pakai 'a': 'She's a doctor.'"
+      }
+    },
+    {
+      "id": "pr-final-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "Say the last sound in 'cook', 'job' and 'artist'. In Indonesian, the 'k' in 'bapak' is often very quiet, and the 'b' in 'sebab' sounds like 'p'. In English, people need to hear the 'k' in 'cook'. The 'b' in 'job' is not a 'p': keep your voice on. Do not forget the 't' in 'artist'.",
+        "id": "Ucapkan bunyi terakhir pada 'cook', 'job', dan 'artist'. Dalam bahasa Indonesia, 'k' pada 'bapak' sering tertelan, dan 'b' pada 'sebab' terdengar seperti 'p'. Dalam bahasa Inggris, 'k' pada 'cook' harus terdengar. 'B' pada 'job' bukan 'p': pita suara tetap bergetar. Jangan lupakan 't' pada 'artist'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-health-post",
+      "title": "Sorry, I'm not a doctor",
+      "context": {
+        "en": "Ratna and Agus are in the waiting room of a village health post. Ratna sees Hendra and thinks he is a doctor.",
+        "id": "Ratna dan Agus berada di ruang tunggu pos kesehatan desa. Ratna melihat Hendra dan mengira dia dokter."
+      },
+      "turns": [
+        {
+          "speaker": "Ratna",
+          "text": "Good morning, Doctor."
+        },
+        {
+          "speaker": "Hendra",
+          "text": "Good morning! Sorry, I'm not a doctor. I'm a nurse."
+        },
+        {
+          "speaker": "Ratna",
+          "text": "Oh, sorry! My name is Ratna."
+        },
+        {
+          "speaker": "Hendra",
+          "text": "I'm Hendra. Nice to meet you."
+        },
+        {
+          "speaker": "Ratna",
+          "text": "Nice to meet you too, Hendra."
+        },
+        {
+          "speaker": "Hendra",
+          "text": "This is Doctor Nanda. She's new, and she's very busy."
+        },
+        {
+          "speaker": "Dr. Nanda",
+          "text": "Hendra, I'm not busy today! Hello, Ratna. What's your job?"
+        },
+        {
+          "speaker": "Ratna",
+          "text": "I'm an engineer. And this is my friend, Agus."
+        },
+        {
+          "speaker": "Agus",
+          "text": "Hi! I'm not an engineer. I'm a cook."
+        },
+        {
+          "speaker": "Ratna",
+          "text": "He isn't at work today."
+        },
+        {
+          "speaker": "Dr. Nanda",
+          "text": "Oh! How are you, Agus?"
+        },
+        {
+          "speaker": "Agus",
+          "text": "I'm fine, Doctor, but I'm very tired."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-wayan-job",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-jobs"
+      ],
+      "instructions": {
+        "en": "Listen. What is Wayan's job?",
+        "id": "Dengarkan. Apa pekerjaan Wayan?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! I'm Wayan. I'm not a driver. I'm a farmer.",
+      "stem": "Wayan: \"I'm ___.\"",
+      "options": [
+        "a driver",
+        "a farmer",
+        "a cook"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Wayan says 'I'm not a driver'. Then he gives the right job: a farmer.",
+        "id": "Wayan berkata 'I'm not a driver', jadi dia bukan sopir. Setelah itu dia menyebutkan pekerjaannya: a farmer."
+      }
+    },
+    {
+      "id": "a02-match-jobs",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-say-job",
+        "o2-others-jobs"
+      ],
+      "instructions": {
+        "en": "Match each job with its meaning.",
+        "id": "Pasangkan setiap pekerjaan dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "nurse",
+          "right": "perawat"
+        },
+        {
+          "left": "farmer",
+          "right": "petani"
+        },
+        {
+          "left": "driver",
+          "right": "sopir"
+        },
+        {
+          "left": "cook",
+          "right": "juru masak"
+        },
+        {
+          "left": "engineer",
+          "right": "insinyur"
+        },
+        {
+          "left": "police officer",
+          "right": "polisi"
+        }
+      ]
+    },
+    {
+      "id": "a03-choose-shop-assistant",
+      "type": "mcq",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-others-jobs"
+      ],
+      "instructions": {
+        "en": "Choose the English for the Indonesian words.",
+        "id": "Pilih bahasa Inggris untuk kata dalam tanda kurung."
+      },
+      "scoring": "deterministic",
+      "stem": "My friend is ___. (penjaga toko)",
+      "options": [
+        "an office worker",
+        "a police officer",
+        "a shop assistant"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'Shop' is 'toko'. An 'office worker' is a 'pegawai kantor'.",
+        "id": "'Shop' artinya 'toko', jadi penjaga toko adalah 'shop assistant'. 'Office worker' artinya pegawai kantor."
+      }
+    },
+    {
+      "id": "a04-gap-a-an",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-others-jobs"
+      ],
+      "instructions": {
+        "en": "Type 'a' or 'an'.",
+        "id": "Ketik 'a' atau 'an'."
+      },
+      "scoring": "deterministic",
+      "text": "Ratna is ___ engineer, and Hendra is ___ nurse.",
+      "answers": [
+        [
+          "an"
+        ],
+        [
+          "a"
+        ]
+      ],
+      "explanation": {
+        "en": "'Engineer' starts with a vowel sound, so use 'an'. 'Nurse' does not, so use 'a'.",
+        "id": "'Engineer' diawali bunyi vokal, jadi pakai 'an'. 'Nurse' tidak diawali bunyi vokal, jadi pakai 'a'."
+      }
+    },
+    {
+      "id": "a05-gap-not",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-say-job",
+        "o2-others-jobs"
+      ],
+      "instructions": {
+        "en": "Complete the negative sentences. Type the missing words.",
+        "id": "Lengkapi kalimat negatifnya. Ketik kata yang hilang."
+      },
+      "scoring": "deterministic",
+      "text": "Sorry, I'm ___ a driver. I'm a cook. Fitri ___ a cook. She's an artist.",
+      "answers": [
+        [
+          "not"
+        ],
+        [
+          "isn't",
+          "is not",
+          "'s not"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'I'm', add 'not'. After 'Fitri', use 'isn't' or 'is not'.",
+        "id": "Setelah 'I'm', tambahkan 'not'. Setelah 'Fitri', pakai 'isn't' atau 'is not'."
+      }
+    },
+    {
+      "id": "a06-reorder-office-worker",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-others-jobs"
+      ],
+      "instructions": {
+        "en": "Put the words in order.",
+        "id": "Susun kata-kata berikut menjadi kalimat."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "worker",
+        "not",
+        "She",
+        "an",
+        "is",
+        "office"
+      ],
+      "answer": "She is not an office worker",
+      "explanation": {
+        "en": "The order is: She + is + not + an + job.",
+        "id": "Urutannya: She + is + not + an + pekerjaan."
+      }
+    },
+    {
+      "id": "a07-dictation-police",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-jobs"
+      ],
+      "instructions": {
+        "en": "Listen and type the sentence.",
+        "id": "Dengarkan lalu ketik kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "He isn't a police officer.",
+      "accepted_answers": [
+        "He isn't a police officer.",
+        "He is not a police officer."
+      ]
+    },
+    {
+      "id": "a08-read-aloud-final",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-final-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say the last sound in 'artist', 'cook' and 'job'.",
+        "id": "Bacalah dengan suara keras. Ucapkan bunyi terakhir pada 'artist', 'cook', dan 'job'."
+      },
+      "scoring": "pron",
+      "text": "I'm not an artist. I'm a cook. It's a new job.",
+      "focus_phonemes": [
+        "K",
+        "B",
+        "T"
+      ]
+    },
+    {
+      "id": "a09-pairs-final",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-final-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to the last sound. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan bunyi terakhirnya. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "cab",
+          "b": "cap",
+          "focus": "B and P"
+        },
+        {
+          "a": "back",
+          "b": "bag",
+          "focus": "K and G"
+        },
+        {
+          "a": "seat",
+          "b": "see",
+          "focus": "T and no T"
+        },
+        {
+          "a": "work",
+          "b": "word",
+          "focus": "K and D"
+        }
+      ]
+    },
+    {
+      "id": "a10-shadow-health-post",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-say-job",
+        "o4-final-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-health-post"
+    },
+    {
+      "id": "a11-speak-two-people",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-others-jobs"
+      ],
+      "instructions": {
+        "en": "Speak for about fifteen seconds.",
+        "id": "Berbicaralah selama kira-kira lima belas detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Talk about two or three people. Say who they are and say their jobs.",
+        "id": "Ceritakan tentang dua atau tiga orang yang kamu kenal. Sebutkan siapa mereka dan apa pekerjaannya."
+      },
+      "content_points": [
+        "who the first person is",
+        "the first person's job, with a or an",
+        "who the second person is",
+        "the second person's job, with a or an"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Ratna engineer. Agus cook."
+        },
+        {
+          "band": "at",
+          "text": "This is Ratna. She's an engineer. This is Agus. He's a cook."
+        },
+        {
+          "band": "above",
+          "text": "This is my friend Ratna. She's an engineer, and she's very busy. Agus is my neighbour. He isn't an engineer. He's a cook from Pontianak, but he isn't at work today."
+        }
+      ],
+      "min_words": 8,
+      "max_words": 50
+    },
+    {
+      "id": "a12-roleplay-wrong-job",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-say-job",
+        "o2-others-jobs",
+        "o3-understand-jobs"
+      ],
+      "instructions": {
+        "en": "Talk with Wulan in your English class.",
+        "id": "Berbicaralah dengan Wulan di kelas bahasa Inggrismu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You are in your English class with a friend. Wulan is new. She thinks you are a nurse and says 'Good morning, Nurse!' You are not a nurse.",
+        "id": "Kamu berada di kelas bahasa Inggris bersama seorang teman. Wulan baru bergabung di kelas itu. Dia mengira kamu perawat dan menyapa 'Good morning, Nurse!' Padahal kamu bukan perawat."
+      },
+      "tutor_role": "Wulan, a kind police officer who is new in the class. She opens with 'Good morning, Nurse!', says sorry when the learner corrects her, speaks slowly, uses very short sentences and asks only 'What's your name?', 'What's your job?' and, about the learner's friend, 'Who's this?'",
+      "learner_role": "Yourself, with your own job or any job from this unit except nurse",
+      "goals": [
+        "Greet Wulan",
+        "Say politely that you are not a nurse",
+        "Say your job",
+        "Ask 'What's your job?'",
+        "Say your friend's job",
+        "Say goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-article-a-an",
+        "g-be-negative",
+        "g-be-he-she-it"
+      ],
+      "target_vocab_ids": [
+        "v-sorry",
+        "v-not",
+        "v-job",
+        "v-nurse",
+        "v-police-officer"
+      ],
+      "max_turns": 8,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-write-to-fitri",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-jobs"
+      ],
+      "instructions": {
+        "en": "Write three or four short sentences.",
+        "id": "Tulislah tiga atau empat kalimat pendek."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You and a friend are new in an English class. Fitri needs a name list. Write her a message. Say your name and your job. Then give your friend's name and job.",
+        "id": "Kamu dan seorang temanmu baru bergabung di kelas bahasa Inggris. Fitri sedang menyusun daftar pesertanya. Tulis pesan untuk Fitri. Sebutkan nama dan pekerjaanmu, lalu nama dan pekerjaan temanmu."
+      },
+      "content_points": [
+        "the writer's name",
+        "the writer's job, with a or an",
+        "a friend's name",
+        "the friend's job, with a or an"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "hello fitri i wayan farmer. agus cook"
+        },
+        {
+          "band": "at",
+          "text": "Hello, Fitri. My name is Wayan. I'm a farmer. My friend is Agus. He's a cook."
+        },
+        {
+          "band": "above",
+          "text": "Hi, Fitri! My name is Wayan and I'm a farmer from Kupang. My friend Agus isn't a farmer. He's a cook, and he's very funny. See you!"
+        }
+      ],
+      "min_words": 8,
+      "max_words": 45
+    },
+    {
+      "id": "a14-read-staff-note",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-notes"
+      ],
+      "instructions": {
+        "en": "Read the note at the health post and answer.",
+        "id": "Bacalah catatan untuk Hendra di pos kesehatan, lalu jawab."
+      },
+      "scoring": "deterministic",
+      "passage": "Good morning, Hendra! I'm not at work today. I'm very tired. Dr. Nanda is at work, and she isn't busy. Thank you! Yuni",
+      "stem": "At work today: ___",
+      "options": [
+        "Dr. Nanda",
+        "Yuni",
+        "Yuni and Dr. Nanda"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Yuni writes 'I'm not at work today', but Dr. Nanda is at work.",
+        "id": "Yuni menulis 'I'm not at work today', jadi dia tidak masuk kerja. Dr. Nanda masuk kerja."
+      }
+    },
+    {
+      "id": "a15-read-set-class-post",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-notes"
+      ],
+      "instructions": {
+        "en": "Read Fitri's post for the English class. Then answer the questions.",
+        "id": "Bacalah tulisan Fitri di grup kelas bahasa Inggrisnya. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "MY ENGLISH CLASS\n\nHello! I'm Fitri. I'm an artist from Pontianak.\n\nRatna is an engineer. She's very busy, but she's kind.\n\nAgus is a cook. He's new. Nice to meet you, Agus!\n\nWayan is my neighbour. He isn't an artist. He's a farmer, and he's very funny.\n\nHendra is quiet. He's a nurse, not a doctor.\n\nDr. Nanda is new too. She isn't at work today. She's tired.\n\nSee you!\nFitri",
+      "questions": [
+        {
+          "stem": "___ is a farmer.",
+          "options": [
+            "Ratna",
+            "Agus",
+            "Wayan"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Wayan is Fitri's neighbour. Fitri writes 'He's a farmer'.",
+            "id": "Tentang Wayan, tetangganya, Fitri menulis 'He's a farmer'."
+          }
+        },
+        {
+          "stem": "Fitri is ___.",
+          "options": [
+            "an engineer",
+            "an artist",
+            "a cook"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Fitri writes 'I'm an artist'. The engineer is Ratna.",
+            "id": "Fitri menulis 'I'm an artist'. Yang insinyur adalah Ratna."
+          }
+        },
+        {
+          "stem": "Ratna is ___.",
+          "options": [
+            "kind and busy",
+            "funny and new",
+            "quiet and tired"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Fitri writes 'She's very busy, but she's kind'.",
+            "id": "Fitri menulis 'She's very busy, but she's kind'."
+          }
+        },
+        {
+          "stem": "Hendra is ___.",
+          "options": [
+            "a doctor, not a nurse",
+            "a nurse, not a doctor",
+            "a doctor and a nurse"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "'Not a doctor' tells you that the doctor is another person.",
+            "id": "'Not a doctor' berarti Hendra bukan dokter. Dia perawat."
+          }
+        },
+        {
+          "stem": "Not at work today: ___",
+          "options": [
+            "Hendra",
+            "Agus",
+            "Dr. Nanda"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Fitri writes 'She isn't at work today' about Dr. Nanda.",
+            "id": "Tentang Dr. Nanda, Fitri menulis 'She isn't at work today'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-agus",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-jobs"
+      ],
+      "instructions": {
+        "en": "Listen to Agus. Then answer the questions.",
+        "id": "Dengarkan Agus. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good afternoon! I'm Agus. I'm a cook, and I'm very busy today. My neighbour is busy too, but she isn't a cook. She's a police officer. My friend is a driver, but he isn't at work today. He's very tired. And you? What's your job?",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Agus: \"My neighbour is ___.\"",
+          "options": [
+            "a police officer",
+            "a cook",
+            "an office worker"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Agus says 'she isn't a cook'. Then he says 'She's a police officer'.",
+            "id": "Agus berkata 'she isn't a cook', lalu 'She's a police officer'."
+          }
+        },
+        {
+          "stem": "Agus: \"My friend is ___.\"",
+          "options": [
+            "a farmer",
+            "a driver",
+            "a cook"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The friend is a driver. The cook is Agus.",
+            "id": "Temannya sopir. Yang juru masak adalah Agus sendiri."
+          }
+        },
+        {
+          "stem": "Agus: \"Today I'm very ___.\"",
+          "options": [
+            "tired",
+            "quiet",
+            "busy"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Agus is busy. His friend is tired.",
+            "id": "Agus sibuk. Yang lelah adalah temannya."
+          }
+        },
+        {
+          "stem": "Agus: \"___ isn't at work today.\"",
+          "options": [
+            "My neighbour",
+            "My friend",
+            "My classmate"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Agus says 'he isn't at work today' about his friend, the driver.",
+            "id": "Agus berkata 'he isn't at work today' tentang temannya yang sopir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-fix-missing-a",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-jobs"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My neighbour is driver.",
+      "accepted_answers": [
+        "My neighbour is a driver.",
+        "My neighbor is a driver.",
+        "My neighbour's a driver.",
+        "My neighbor's a driver."
+      ],
+      "error_category": "article",
+      "explanation": {
+        "en": "English needs 'a' before a job: a driver.",
+        "id": "Bahasa Inggris membutuhkan 'a' sebelum nama pekerjaan: a driver."
+      }
+    },
+    {
+      "id": "a18-fix-missing-is",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-jobs"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "He not an engineer.",
+      "accepted_answers": [
+        "He is not an engineer.",
+        "He isn't an engineer.",
+        "He's not an engineer."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "Keep 'is' before 'not': He is not an engineer.",
+        "id": "'Is' tetap harus ada sebelum 'not': He is not an engineer."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-a-an",
+      "a05-gap-not",
+      "a16-listen-set-agus",
+      "a15-read-set-class-post",
+      "a11-speak-two-people",
+      "a13-write-to-fitri",
+      "a17-fix-missing-a"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-article-a-an",
+      "g-be-negative",
+      "g-be-he-she-it"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-engineer"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-shop-assistant"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-office-worker"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-at-work"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-but"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-article-a-an"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-be-negative"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-k-b-t"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge and have not been checked against a word list."
+  }
+}
