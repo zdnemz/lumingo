@@ -1,0 +1,1266 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u15",
+  "level": "A1",
+  "sequence": 15,
+  "title": {
+    "en": "A busy week",
+    "id": "Minggu yang sibuk"
+  },
+  "theme": "my_week",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u14"
+  ],
+  "objectives": [
+    {
+      "id": "o1-find-free-day",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can compare my week with a friend's week and find a free day for both of us.",
+        "id": "Saya bisa membandingkan jadwal seminggu saya dengan jadwal teman dan menemukan hari kosong bagi kami berdua."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-our-weeks",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say what I do on different days and what a person close to me does.",
+        "id": "Saya bisa menceritakan kegiatan saya dan kegiatan orang terdekat pada hari yang berbeda."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-match-days",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can match days with activities when a person talks about their week.",
+        "id": "Saya bisa mencocokkan hari dengan kegiatan saat seseorang bercerita tentang minggunya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-z-th-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'z' sound in 'busy' and 'Tuesday', and the 'th' sound in 'Thursday'.",
+        "id": "Saya bisa mengucapkan bunyi 'z' dalam 'busy' dan 'Tuesday', serta bunyi 'th' dalam 'Thursday'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-planner",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a page from a weekly planner and see when a person is free.",
+        "id": "Saya bisa membaca satu halaman agenda mingguan dan mengetahui kapan seseorang punya waktu luang."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-email",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short email to a friend about my week.",
+        "id": "Saya bisa menulis email singkat kepada teman tentang minggu saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-week",
+        "lemma": "week",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "minggu (tujuh hari)"
+        },
+        "example": "There are seven days in a week."
+      },
+      {
+        "id": "v-weekend",
+        "lemma": "weekend",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "akhir pekan"
+        },
+        "example": "I'm at home at the weekend."
+      },
+      {
+        "id": "v-busy-week",
+        "lemma": "busy week",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "minggu yang sibuk"
+        },
+        "example": "My sister has a busy week."
+      },
+      {
+        "id": "v-free",
+        "lemma": "free",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "punya waktu luang, kosong (jadwalnya)"
+        },
+        "example": "Are you free on Sunday?"
+      },
+      {
+        "id": "v-both",
+        "lemma": "both",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "keduanya, sama-sama"
+        },
+        "example": "We're both busy on Monday."
+      },
+      {
+        "id": "v-play-football",
+        "lemma": "play football",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bermain sepak bola"
+        },
+        "example": "My son plays football every Saturday."
+      },
+      {
+        "id": "v-go-shopping",
+        "lemma": "go shopping",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berbelanja"
+        },
+        "example": "We go shopping on Sunday."
+      },
+      {
+        "id": "v-meet-friends",
+        "lemma": "meet friends",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bertemu teman-teman"
+        },
+        "example": "I meet friends at the cafe."
+      },
+      {
+        "id": "v-wash-clothes",
+        "lemma": "wash clothes",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mencuci pakaian"
+        },
+        "example": "My husband washes clothes on Friday."
+      },
+      {
+        "id": "v-clean-the-house",
+        "lemma": "clean the house",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membersihkan rumah"
+        },
+        "example": "I clean the house on Saturday."
+      },
+      {
+        "id": "v-go-to-the-gym",
+        "lemma": "go to the gym",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pergi ke gym, pergi ke pusat kebugaran"
+        },
+        "example": "Melani goes to the gym on Monday."
+      },
+      {
+        "id": "v-call",
+        "lemma": "call",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menelepon"
+        },
+        "example": "I call my grandmother every day."
+      },
+      {
+        "id": "v-homework",
+        "lemma": "homework",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "PR (tugas dari guru)"
+        },
+        "example": "My daughter has homework today."
+      },
+      {
+        "id": "v-practise",
+        "lemma": "practise",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berlatih"
+        },
+        "example": "I practise English every evening."
+      },
+      {
+        "id": "v-message",
+        "lemma": "message",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pesan"
+        },
+        "example": "There's a message from Dedi on my phone."
+      },
+      {
+        "id": "v-planner",
+        "lemma": "planner",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "buku agenda"
+        },
+        "example": "My planner is on the table."
+      },
+      {
+        "id": "v-see-you-on",
+        "lemma": "See you on ...",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Sampai jumpa hari ..."
+        },
+        "example": "Bye, Reza! See you on Thursday!"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-simple-i-you",
+        "name": "I, you, we + verb",
+        "pattern": "I / you / we / they + verb: I go shopping. We both work. I / we + don't + verb: I don't work on Sunday.",
+        "note": {
+          "en": "With 'I', 'you', 'we' and 'they', do not add -s.",
+          "id": "Dengan 'I', 'you', 'we', dan 'they', kata kerjanya tidak berubah."
+        }
+      },
+      {
+        "id": "g-present-simple-he-she",
+        "name": "He, she + verb with -s",
+        "pattern": "he / she / name + verb + -s: plays, cleans, meets, calls. -es: goes, washes.",
+        "note": {
+          "en": "For one other person, add -s or -es: she plays, he washes.",
+          "id": "Untuk satu orang selain 'I' dan 'you', tambahkan -s atau -es: 'she plays', 'he washes'."
+        }
+      },
+      {
+        "id": "g-present-simple-do-questions",
+        "name": "Do you ...? and Are you free ...?",
+        "pattern": "Do you + verb + on + day? Yes, I do. / No, I don't. With 'free': Are you free on + day? Yes, I am. / No, I'm not. Fixed phrase: How about Sunday?",
+        "note": {
+          "en": "Say 'Do you work?', but 'Are you free?'. 'Free' is not a verb.",
+          "id": "Pakai 'Do you' dengan kata kerja seperti 'work'. 'Free' adalah kata sifat, jadi pertanyaannya 'Are you free?'."
+        }
+      },
+      {
+        "id": "g-present-simple-doesnt",
+        "name": "He, she + doesn't",
+        "pattern": "he / she / name + doesn't + verb: He doesn't work on Saturday.",
+        "note": {
+          "en": "No -s after 'doesn't': he doesn't work.",
+          "id": "Setelah 'doesn't', kata kerjanya kembali tanpa -s."
+        }
+      },
+      {
+        "id": "g-prepositions-time",
+        "name": "on, at, in, from ... to ...",
+        "pattern": "on + day: on Saturday, on Saturday morning. at + time. in the morning / afternoon / evening. from Monday to Friday, from 8.00 to 4.00. free from 2.00. Fixed phrases: at night, at the weekend.",
+        "note": {
+          "en": "Use 'on' for a day and 'at' for a time. Learn 'at the weekend' as one phrase.",
+          "id": "Pakai 'on' untuk hari dan 'at' untuk jam. Hafalkan 'at the weekend' sebagai frasa utuh."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_a_week",
+      "finding_a_free_day"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-z-busy",
+        "focus": "The 'z' sound in 'busy' and 'Tuesday', not 's'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "busy",
+          "Tuesday",
+          "Wednesday"
+        ]
+      },
+      {
+        "id": "p-th-thursday",
+        "focus": "The 'th' sound in 'Thursday', not 't'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "Thursday",
+          "both"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-week",
+      "kind": "explanation",
+      "text": {
+        "en": "A week is seven days. The weekend is two days: Saturday and Sunday. Say 'at the weekend'.",
+        "id": "Hati-hati dengan kata 'minggu'. 'Week' berarti minggu (tujuh hari), 'Sunday' berarti hari Minggu, dan 'weekend' berarti akhir pekan."
+      },
+      "examples": [
+        {
+          "en": "I have a busy week.",
+          "id": "Minggu ini saya sibuk."
+        },
+        {
+          "en": "My brother works on Sunday.",
+          "id": "Kakak saya bekerja pada hari Minggu."
+        },
+        {
+          "en": "We meet friends at the weekend.",
+          "id": "Kami bertemu teman-teman pada akhir pekan."
+        }
+      ]
+    },
+    {
+      "id": "pr-activities",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn the whole phrase. No 'the': go shopping, play football. With 'the': go to the gym, clean the house. Homework is from a teacher.",
+        "id": "Hafalkan setiap kegiatan sebagai frasa utuh, karena ada yang memakai 'the' dan ada yang tidak. 'Homework' berarti PR dari guru, bukan pekerjaan di rumah seperti mencuci."
+      },
+      "examples": [
+        {
+          "en": "I wash clothes, and then I go shopping.",
+          "id": "Saya mencuci pakaian, lalu berbelanja."
+        },
+        {
+          "en": "My son has English homework.",
+          "id": "Anak saya punya PR bahasa Inggris."
+        }
+      ]
+    },
+    {
+      "id": "pr-i-and-she",
+      "kind": "explanation",
+      "text": {
+        "en": "I play, she plays. I go, he goes. I wash, she washes. With 'not': I don't work, he doesn't work.",
+        "id": "Saat bercerita tentang dirimu, kata kerjanya tanpa -s. Untuk satu orang lain, tambahkan -s atau -es. Setelah 'doesn't', -s itu hilang lagi: 'doesn't work'."
+      },
+      "examples": [
+        {
+          "en": "I clean the house, and my brother washes clothes.",
+          "id": "Saya membersihkan rumah, dan adik saya mencuci pakaian."
+        },
+        {
+          "en": "My mother doesn't work on Friday.",
+          "id": "Ibu saya tidak bekerja pada hari Jumat."
+        }
+      ]
+    },
+    {
+      "id": "pr-on-at-in",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'on' for a day, 'at' for a time, and 'in' for 'the morning'. 'From Monday to Friday' is five days.",
+        "id": "Kita cukup berkata 'Senin saya kerja', tetapi bahasa Inggris memerlukan 'on' sebelum hari, 'at' sebelum jam, dan 'in' sebelum 'the morning'."
+      },
+      "examples": [
+        {
+          "en": "I go to the gym on Tuesday.",
+          "id": "Saya pergi ke gym pada hari Selasa."
+        },
+        {
+          "en": "I call my parents at seven o'clock in the evening.",
+          "id": "Saya menelepon orang tua saya jam tujuh malam."
+        },
+        {
+          "en": "My wife works from Monday to Thursday.",
+          "id": "Istri saya bekerja dari Senin sampai Kamis."
+        }
+      ]
+    },
+    {
+      "id": "pr-free-both",
+      "kind": "explanation",
+      "text": {
+        "en": "'I'm free' is 'I'm not busy'. 'Both' is for two people. Say 'We're both free' and 'We both work'.",
+        "id": "'Free' di sini berarti punya waktu luang, bukan gratis. Letakkan 'both' setelah 'are', tetapi sebelum kata kerja seperti 'work'."
+      },
+      "examples": [
+        {
+          "en": "We're both free on Friday.",
+          "id": "Kita berdua punya waktu luang pada hari Jumat."
+        },
+        {
+          "en": "We both work on Monday.",
+          "id": "Kita berdua bekerja pada hari Senin."
+        }
+      ]
+    },
+    {
+      "id": "pr-find-a-day",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask: 'Are you free on Friday?' or 'Do you work on Friday?' For a new day, say 'How about Sunday?' At the end, say 'See you on Sunday!'",
+        "id": "Tanyakan 'Are you free ...?', bukan 'Do you free ...?', karena 'free' bukan kata kerja. Untuk mengusulkan hari lain, ucapkan 'How about Sunday?' (Bagaimana kalau hari Minggu?)."
+      },
+      "examples": [
+        {
+          "en": "Are you free on Wednesday? No, I'm not.",
+          "id": "Kamu ada waktu hari Rabu? Tidak."
+        },
+        {
+          "en": "Do you work on Saturday? No, I don't.",
+          "id": "Kamu bekerja hari Sabtu? Tidak."
+        }
+      ]
+    },
+    {
+      "id": "pr-planner",
+      "kind": "tip",
+      "text": {
+        "en": "A planner has short notes: 'Tuesday: gym, 6.30'. In an email, write a full sentence: 'On Tuesday I go to the gym at half past six.'",
+        "id": "Catatan di buku agenda cukup singkat. Dalam email atau percakapan, ubah catatan itu menjadi kalimat lengkap. Ingat, 'half past six' berarti setengah tujuh. 'Free from 2.00' berarti kosong mulai jam dua."
+      },
+      "examples": [
+        {
+          "en": "On Friday I have lunch with Dedi at twelve o'clock.",
+          "id": "Hari Jumat saya makan siang dengan Dedi jam dua belas."
+        }
+      ]
+    },
+    {
+      "id": "pr-z-th-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "The 's' in 'busy', 'Tuesday' and 'Thursday' is a 'z' sound. Use your voice: 'zzz'. For 'th' in 'Thursday' and 'both', put your tongue between your teeth.",
+        "id": "Huruf s dalam 'busy', 'Tuesday', dan 'Thursday' dibaca z, seperti pada 'zaman'. Untuk 'th' dalam 'Thursday' dan 'both', letakkan ujung lidah di antara gigi, lalu embuskan udara. Jangan menggantinya dengan t."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-homework-day",
+      "title": "A day for homework",
+      "context": {
+        "en": "Kartika and Reza are classmates. They have English homework. They look for a day when they are both free.",
+        "id": "Kartika dan Reza teman sekelas. Mereka punya PR bahasa Inggris dan mencari hari ketika keduanya punya waktu luang."
+      },
+      "turns": [
+        {
+          "speaker": "Kartika",
+          "text": "Hi, Reza! We have English homework. Are you free on Thursday?"
+        },
+        {
+          "speaker": "Reza",
+          "text": "No, I'm not. I go to the gym on Thursday."
+        },
+        {
+          "speaker": "Kartika",
+          "text": "Do you work on Friday?"
+        },
+        {
+          "speaker": "Reza",
+          "text": "Yes, I do. I work from Monday to Friday."
+        },
+        {
+          "speaker": "Kartika",
+          "text": "OK. How about Saturday?"
+        },
+        {
+          "speaker": "Reza",
+          "text": "In the morning I wash clothes and clean the house."
+        },
+        {
+          "speaker": "Kartika",
+          "text": "And in the afternoon?"
+        },
+        {
+          "speaker": "Reza",
+          "text": "I play football with my brother. He doesn't work on Saturday."
+        },
+        {
+          "speaker": "Kartika",
+          "text": "Oh, you have a busy week! And Sunday?"
+        },
+        {
+          "speaker": "Reza",
+          "text": "My wife works on Sunday, but I'm free. And you?"
+        },
+        {
+          "speaker": "Kartika",
+          "text": "My mother and I go shopping, but we get home at eleven."
+        },
+        {
+          "speaker": "Reza",
+          "text": "Good! We're both free in the afternoon."
+        },
+        {
+          "speaker": "Kartika",
+          "text": "Yes, we are. See you on Sunday at two o'clock!"
+        },
+        {
+          "speaker": "Reza",
+          "text": "See you on Sunday, Kartika!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-activities",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-our-weeks"
+      ],
+      "instructions": {
+        "en": "Match each activity with its meaning.",
+        "id": "Pasangkan setiap kegiatan dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "go shopping",
+          "right": "berbelanja"
+        },
+        {
+          "left": "play football",
+          "right": "bermain sepak bola"
+        },
+        {
+          "left": "wash clothes",
+          "right": "mencuci pakaian"
+        },
+        {
+          "left": "clean the house",
+          "right": "membersihkan rumah"
+        },
+        {
+          "left": "meet friends",
+          "right": "bertemu teman-teman"
+        },
+        {
+          "left": "go to the gym",
+          "right": "pergi ke gym"
+        },
+        {
+          "left": "call",
+          "right": "menelepon"
+        },
+        {
+          "left": "practise",
+          "right": "berlatih"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-find-free-day",
+        "o3-match-days"
+      ],
+      "instructions": {
+        "en": "Dedi asks you a question. Listen and choose a good answer.",
+        "id": "Dedi bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! It's Dedi. I'm free on Saturday afternoon. Do you work on Saturday?",
+      "stem": "You: \"___ See you on Saturday!\"",
+      "options": [
+        "Yes, I am. I'm free too.",
+        "No, he doesn't. He's free.",
+        "No, I don't. I'm free too."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Dedi asks 'Do you work ...?', so answer with 'I do' or 'I don't'.",
+        "id": "Pertanyaannya 'Do you work ...?', jadi jawabannya memakai 'I do' atau 'I don't'. 'Yes, I am' adalah jawaban untuk 'Are you ...?'."
+      }
+    },
+    {
+      "id": "a03-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-planner"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It's seven days, from Monday to Sunday.",
+          "right": "week"
+        },
+        {
+          "left": "It's two days, Saturday and Sunday.",
+          "right": "weekend"
+        },
+        {
+          "left": "It's a notebook with days and times in it.",
+          "right": "planner"
+        },
+        {
+          "left": "It's on your phone, and it's from a friend.",
+          "right": "message"
+        },
+        {
+          "left": "It's from your teacher, and you do it at home.",
+          "right": "homework"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-activities",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-our-weeks"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'go', 'meet', 'play' or 'wash'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'go', 'meet', 'play', atau 'wash'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "On Friday I ___ clothes.\nOn Saturday I ___ friends at the cafe.\nOn Sunday I ___ football in the park, and then I ___ shopping.",
+      "answers": [
+        [
+          "wash"
+        ],
+        [
+          "meet"
+        ],
+        [
+          "play"
+        ],
+        [
+          "go"
+        ]
+      ],
+      "explanation": {
+        "en": "Learn the whole phrases: wash clothes, meet friends, play football, go shopping.",
+        "id": "Hafalkan frasa utuhnya: 'wash clothes', 'meet friends', 'play football', dan 'go shopping'. 'Berbelanja' memakai 'go', bukan 'play' atau 'do'."
+      }
+    },
+    {
+      "id": "a05-gap-verb-s",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-our-weeks"
+      ],
+      "instructions": {
+        "en": "Dedi talks about the weekend. Type the verb in brackets. Add -s or -es where you need it.",
+        "id": "Dedi bercerita tentang akhir pekan. Ketik kata kerja dalam kurung. Tambahkan -s atau -es jika perlu."
+      },
+      "scoring": "deterministic",
+      "text": "Dedi: \"On Saturday I ___ (wash) clothes, and my wife ___ (clean) the house. On Sunday she ___ (go) to the gym, and I ___ (call) my parents.\"",
+      "answers": [
+        [
+          "wash"
+        ],
+        [
+          "cleans"
+        ],
+        [
+          "goes"
+        ],
+        [
+          "call"
+        ]
+      ],
+      "explanation": {
+        "en": "With 'I', do not add -s. With 'my wife' and 'she', add -s or -es: cleans, goes.",
+        "id": "Dengan 'I', kata kerjanya tanpa akhiran. 'My wife' dan 'she' adalah satu orang lain, jadi pakai -s atau -es: 'cleans', 'goes'."
+      }
+    },
+    {
+      "id": "a06-gap-do-dont-doesnt",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-find-free-day",
+        "o2-our-weeks"
+      ],
+      "instructions": {
+        "en": "Type 'do', 'don't' or 'doesn't'.",
+        "id": "Ketik 'do', 'don't', atau 'doesn't'."
+      },
+      "scoring": "deterministic",
+      "text": "Dedi: \"Do you work on Friday?\"\nKartika: \"Yes, I ___. I work from Monday to Friday.\"\nDedi: \"Do you work on Saturday?\"\nKartika: \"No, I ___. I'm at home.\"\nDedi: \"And your husband?\"\nKartika: \"He works on Saturday, but he ___ work on Monday.\"",
+      "answers": [
+        [
+          "do"
+        ],
+        [
+          "don't",
+          "do not"
+        ],
+        [
+          "doesn't",
+          "does not"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'Yes, I do' and 'No, I don't'. With 'he', use 'doesn't'. After 'but', Monday is different.",
+        "id": "Untuk 'I', jawabannya 'Yes, I do' atau 'No, I don't'. Untuk 'he', pakai 'doesn't'. Kata 'but' menunjukkan bahwa hari Senin berbeda."
+      }
+    },
+    {
+      "id": "a07-gap-time-words",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-our-weeks",
+        "o6-write-email"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'at', 'from', 'in', 'on' or 'to'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'at', 'from', 'in', 'on', atau 'to'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Reza's brother: \"I work ___ Monday ___ Thursday. I start ___ eight o'clock ___ the morning. ___ Friday I go shopping.\"",
+      "answers": [
+        [
+          "from"
+        ],
+        [
+          "to"
+        ],
+        [
+          "at"
+        ],
+        [
+          "in"
+        ],
+        [
+          "On"
+        ]
+      ],
+      "explanation": {
+        "en": "Four days, one after the other: from Monday to Thursday. A time: at. A day: on. Say 'in the morning'.",
+        "id": "Dari Senin sampai Kamis: 'from Monday to Thursday'. Sebelum jam pakai 'at', sebelum hari pakai 'on', dan sebelum 'the morning' pakai 'in'."
+      }
+    },
+    {
+      "id": "a08-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-find-free-day"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "shopping",
+        "the",
+        "you",
+        "at",
+        "Do",
+        "weekend",
+        "go"
+      ],
+      "answer": "Do you go shopping at the weekend",
+      "explanation": {
+        "en": "Start with 'Do you', then the verb. The time is at the end.",
+        "id": "Mulai dengan 'Do you', lalu kata kerjanya. Keterangan waktu 'at the weekend' ada di akhir."
+      }
+    },
+    {
+      "id": "a09-pairs-z-th",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-th-sounds"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "zoo",
+          "b": "Sue",
+          "focus": "Z and S"
+        },
+        {
+          "a": "prize",
+          "b": "price",
+          "focus": "Z and S"
+        },
+        {
+          "a": "lazy",
+          "b": "lacy",
+          "focus": "Z and S"
+        },
+        {
+          "a": "thought",
+          "b": "taught",
+          "focus": "TH and T"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-days",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-th-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'z' in 'busy', 'Tuesday' and 'Thursday', and 'th' in 'Thursday' and 'both'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi z dalam 'busy', 'Tuesday', dan 'Thursday', serta bunyi 'th' dalam 'Thursday' dan 'both'."
+      },
+      "scoring": "pron",
+      "text": "I'm busy on Tuesday, and my sister is busy on Thursday. We're both free on Friday.",
+      "focus_phonemes": [
+        "Z",
+        "TH"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-find-free-day",
+        "o4-z-th-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-homework-day"
+    },
+    {
+      "id": "a12-speak-my-week",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-our-weeks"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a new classmate about your week. Say one thing you do on each of two different days. Then say one thing a person in your family does, such as 'My sister works on Saturday'. At the end, say when you're free.",
+        "id": "Ceritakan minggumu kepada teman sekelas yang baru. Sebutkan satu kegiatan pada masing-masing dari dua hari yang berbeda. Lalu sebutkan satu kegiatan anggota keluargamu, misalnya 'My sister works on Saturday'. Terakhir, sebutkan kapan kamu punya waktu luang."
+      },
+      "content_points": [
+        "what the speaker does on two different days, with 'on' and the day",
+        "one thing a person in the family does, with -s or -es on the verb",
+        "when the speaker is free"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Monday work. Saturday football. My sister work Sunday."
+        },
+        {
+          "band": "at",
+          "text": "I work from Monday to Friday. On Tuesday I go to the gym, and on Saturday I wash clothes. My brother plays football on Saturday. I'm free on Sunday."
+        },
+        {
+          "band": "above",
+          "text": "I have a very busy week. I work in an office from Monday to Friday, and on Wednesday I have an English class at seven o'clock in the evening. On Saturday I clean the house, and then I meet friends at a cafe. My husband is a nurse, and he works at night. He doesn't work at the weekend. We're both free on Sunday, and we have lunch with my parents."
+        }
+      ],
+      "min_words": 12,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-find-a-day",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-find-free-day"
+      ],
+      "instructions": {
+        "en": "Talk with Dedi and find a free day.",
+        "id": "Berbicaralah dengan Dedi dan temukan hari yang kosong."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Dedi are classmates in an English class. Your homework this week is for two people. Tell Dedi about your week, ask about his week, and find a day when you're both free.",
+        "id": "Kamu dan Dedi sekelas di kelas bahasa Inggris. Kalian punya PR yang dikerjakan berdua. Ceritakan minggumu, tanyakan minggu Dedi, lalu temukan hari ketika kalian berdua punya waktu luang."
+      },
+      "tutor_role": "Dedi, a friendly classmate who speaks slowly and uses short sentences. He works from Monday to Friday. On Saturday he washes clothes in the morning, and he is free in the afternoon. On Sunday he calls his parents in the morning, and he is free in the afternoon. He is at home every evening at seven o'clock. Dedi talks about a day only when the learner asks about it. He asks the learner one question at a time: 'Do you work on Saturday?' and 'Are you free on Sunday?' If the learner is busy at the weekend, he says 'How about Wednesday evening?' When a day is good for both, he says the day and the time again and then 'See you on ...'",
+      "learner_role": "Yourself, with your own week",
+      "goals": [
+        "Ask about a day: 'Are you free on Monday?'",
+        "Ask about work: 'Do you work on Saturday?'",
+        "Say two things you do this week: 'On Monday I go to the gym.'",
+        "Say a new day: 'How about Sunday?'",
+        "Find a day: 'We're both free on Sunday.'",
+        "Say goodbye with the day: 'See you on Sunday!'"
+      ],
+      "target_grammar_ids": [
+        "g-present-simple-do-questions",
+        "g-present-simple-i-you",
+        "g-prepositions-time"
+      ],
+      "target_vocab_ids": [
+        "v-free",
+        "v-both",
+        "v-homework",
+        "v-see-you-on"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-two-weeks",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-planner",
+        "o1-find-free-day"
+      ],
+      "instructions": {
+        "en": "Read Kartika's message and the page from Stefan's planner. Then complete Stefan's answer.",
+        "id": "Bacalah pesan Kartika dan satu halaman agenda Stefan. Lalu lengkapi jawaban Stefan."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Stefan! How about dinner at our flat this week? On Monday and Tuesday I have a class in the evening. On Wednesday, Thursday and Friday evening I'm at home.\nKartika\n\nSTEFAN'S EVENINGS\nMonday: free\nTuesday: free\nWednesday: meeting, 6.30\nThursday: free\nFriday: gym, 7.00",
+      "stem": "Stefan: \"Thank you, Kartika! We're both free on ___.\"",
+      "options": [
+        "Monday",
+        "Thursday",
+        "Friday"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Stefan is free on Monday, Tuesday and Thursday. Kartika has a class on Monday and Tuesday, so Thursday is good for both.",
+        "id": "Stefan kosong pada hari Senin, Selasa, dan Kamis. Kartika ada kelas pada hari Senin dan Selasa. Jadi, hanya hari Kamis yang cocok untuk keduanya."
+      }
+    },
+    {
+      "id": "a15-read-set-planner",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-planner"
+      ],
+      "instructions": {
+        "en": "This is a page from Melani's planner. Read it. Then answer the questions.",
+        "id": "Ini satu halaman dari buku agenda Melani. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "MELANI'S PLANNER: A BUSY WEEK!\n\nMonday: Work, 8.00 to 4.00. Gym, 5.30.\nTuesday: Work, 8.00 to 4.00. Dinner with my parents, 7.00.\nWednesday: English class, 9.00 to 11.00. Lunch with my sister, 12.30.\nThursday: Morning: wash clothes and clean the house. Free from 2.00.\nFriday: Work, 8.00 to 4.00. English homework!\nSaturday: Work, 8.00 to 4.00. Meet friends at the cafe, 7.30.\nSunday: Go shopping, 9.00. Free from 1.00.",
+      "questions": [
+        {
+          "stem": "Melani works ___ days this week.",
+          "options": [
+            "four",
+            "five",
+            "six"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She works on Monday, Tuesday, Friday and Saturday. That is four days.",
+            "id": "Melani bekerja pada hari Senin, Selasa, Jumat, dan Sabtu, jadi empat hari. Pada hari Rabu dan Kamis tidak ada catatan 'work'."
+          }
+        },
+        {
+          "stem": "Stefan: \"Are you free on Wednesday at ten o'clock?\" Melani: \"___\"",
+          "options": [
+            "Yes, I am. I'm at home.",
+            "No, I'm not. I work on Wednesday.",
+            "No, I'm not. I have a class."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Her English class is from nine to eleven, so she isn't free at ten.",
+            "id": "Kelas bahasa Inggrisnya dari jam sembilan sampai jam sebelas, jadi jam sepuluh dia masih di kelas."
+          }
+        },
+        {
+          "stem": "It's ten o'clock on Thursday. Melani is ___.",
+          "options": [
+            "at work",
+            "at home",
+            "at the gym"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "On Thursday she cleans the house in the morning, so she is at home.",
+            "id": "Pada Kamis pagi dia mencuci pakaian dan membersihkan rumah, jadi dia ada di rumah."
+          }
+        },
+        {
+          "stem": "Dedi works from Monday to Friday, 8.00 to 5.00. Dedi and Melani are both free at three o'clock on ___.",
+          "options": [
+            "Sunday",
+            "Thursday",
+            "Saturday"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "At three o'clock Melani is free on Thursday and Sunday, but Dedi works on Thursday. So Sunday is good for both.",
+            "id": "Jam tiga siang Melani kosong pada hari Kamis dan Minggu. Hari Kamis Dedi bekerja, jadi hanya hari Minggu yang cocok untuk keduanya."
+          }
+        },
+        {
+          "stem": "On Thursday Melani ___.",
+          "options": [
+            "meets friends",
+            "doesn't work",
+            "doesn't clean the house"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "There is no work in her planner on Thursday, so she doesn't work. She cleans the house in the morning.",
+            "id": "Pada hari Kamis tidak ada catatan 'work', jadi 'she doesn't work'. Setelah 'doesn't', kata kerjanya tanpa -s."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-stefan",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-match-days"
+      ],
+      "instructions": {
+        "en": "This is a voice message from Stefan to Dedi. Listen, then answer the questions.",
+        "id": "Ini pesan suara dari Stefan untuk Dedi. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Dedi! It's Stefan. My week is very busy. I work from Monday to Thursday. On Friday I wash clothes and cook for my family. On Saturday my wife works, and I play football with our son. On Sunday we both clean the house in the morning, but we're free from one o'clock. Are you free on Sunday too?",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "On Friday Stefan ___.",
+          "options": [
+            "goes to work",
+            "plays football",
+            "washes clothes"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He works from Monday to Thursday. On Friday he washes clothes and cooks.",
+            "id": "Stefan bekerja dari Senin sampai Kamis. Hari Jumat dia mencuci pakaian dan memasak."
+          }
+        },
+        {
+          "stem": "On Saturday Stefan's wife ___.",
+          "options": [
+            "plays football",
+            "works",
+            "cleans the house"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Stefan plays football with their son on Saturday, but his wife works.",
+            "id": "Hari Sabtu Stefan bermain sepak bola dengan anaknya, sedangkan istrinya bekerja."
+          }
+        },
+        {
+          "stem": "Stefan: \"I'm free on Sunday ___.\"",
+          "options": [
+            "in the afternoon",
+            "at ten o'clock",
+            "in the morning"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He cleans the house in the morning. He is free from one o'clock, and that is in the afternoon.",
+            "id": "Pagi hari dia membersihkan rumah. Dia baru kosong mulai jam satu, dan jam satu siang termasuk 'afternoon'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-email",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-email"
+      ],
+      "instructions": {
+        "en": "Write a short email to Kartika.",
+        "id": "Tulislah email singkat untuk Kartika."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Kartika is free for lunch every day this week. Write a short email to Kartika about your week and find a day for lunch. Say hello. Write one thing you do on each of two different days. Write one thing a person in your family does. Then say when you're free, and end with 'See you on ...' and your name.",
+        "id": "Temanmu, Kartika, bisa makan siang bersamamu hari apa saja minggu ini. Tulis email singkat untuknya tentang minggumu dan cari hari untuk makan siang. Sapa dia. Tulis satu kegiatanmu pada masing-masing dari dua hari yang berbeda, dan satu kegiatan anggota keluargamu. Lalu tulis kapan kamu punya waktu luang. Tutup dengan 'See you on ...' dan namamu."
+      },
+      "content_points": [
+        "a greeting to Kartika",
+        "what the writer does on two different days",
+        "one thing a person in the family does",
+        "when the writer is free",
+        "'See you on' and a day, with a name at the end"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "kartika i work monday. saturday clean house. my brother work. sunday free"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Kartika! I work from Monday to Friday. On Saturday I wash clothes, and my brother cleans the house. I'm free on Sunday. How about lunch? See you on Sunday! Rina"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Kartika! How are you? My week is very busy. I work from Monday to Thursday, and on Tuesday I go to the gym at half past five. On Friday I have an English class in the morning. My wife doesn't work on Saturday, and we both clean the house. But Sunday is a quiet day, and I'm free from eleven o'clock. How about lunch at the new cafe near the park? See you on Sunday! Bima"
+        }
+      ],
+      "min_words": 15,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-wash",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-email",
+        "o2-our-weeks"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Melani wash clothes on Thursday.",
+      "accepted_answers": [
+        "Melani washes clothes on Thursday."
+      ],
+      "error_category": "subject_verb_agreement",
+      "explanation": {
+        "en": "Melani is one person, so add -es: 'washes'. It is the same with 'she'.",
+        "id": "Melani satu orang ('she'), jadi pakai 'washes'. Dalam bahasa Indonesia, 'mencuci' tidak berubah."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-verb-s",
+      "a06-gap-do-dont-doesnt",
+      "a16-listen-set-stefan",
+      "a15-read-set-planner",
+      "a12-speak-my-week",
+      "a17-write-email",
+      "a18-fix-wash"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-present-simple-i-you",
+      "g-present-simple-he-she",
+      "g-present-simple-do-questions",
+      "g-present-simple-doesnt",
+      "g-prepositions-time"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-weekend"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-free"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-both"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-go-shopping"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-wash-clothes"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-meet-friends"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-homework"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-practise"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-see-you-on"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-he-she"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-doesnt"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-z-busy"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th-thursday"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
