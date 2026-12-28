@@ -152,7 +152,8 @@ fn an_unknown_kind_exits_with_two() {
 
 #[test]
 fn an_empty_unit_folder_passes_and_says_nothing_was_validated() {
-    let output = content_cli(&["validate", "curriculum/units"]);
+    let dir = scratch_dir("cli_empty_units");
+    let output = content_cli(&["validate", &path_str(&dir)]);
     assert_eq!(output.status.code(), Some(0));
     assert!(
         stdout(&output).contains("nothing was validated"),
