@@ -55,6 +55,8 @@ cargo run -p content-cli -- validate curriculum/units --curriculum-root curricul
   ones from A2 upward. Vary gender, age, region and work. No stereotypes, no real
   people, brands or parties.
 - At A1 and A2, nothing distressing or divisive.
+- A phone number is `555 01` and two digits, and an email address ends in
+  `example.com`, so that neither can belong to a person.
 
 ## Parts of a unit, A1 to B1
 
