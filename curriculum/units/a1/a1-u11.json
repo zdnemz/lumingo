@@ -1,0 +1,1281 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u11",
+  "level": "A1",
+  "sequence": 11,
+  "title": {
+    "en": "I don't drink coffee",
+    "id": "Saya tidak minum kopi"
+  },
+  "theme": "food_and_drink",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u10"
+  ],
+  "objectives": [
+    {
+      "id": "o1-talk-food",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can talk with a friend about food we like and don't like.",
+        "id": "Saya bisa mengobrol dengan teman tentang makanan yang kami suka dan tidak suka."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-my-meals",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say what I eat and drink for breakfast, lunch and dinner.",
+        "id": "Saya bisa menyebutkan apa yang saya makan dan minum saat sarapan, makan siang, dan makan malam."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-food",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand what people like to eat and drink in a short talk.",
+        "id": "Saya bisa memahami makanan dan minuman kesukaan orang dalam percakapan pendek."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-good-food-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowels in 'good' and 'food'.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'good' dan 'food'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-breakfast",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read short posts in which people write about their breakfast.",
+        "id": "Saya bisa membaca unggahan singkat orang-orang tentang sarapan mereka."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-food-survey",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can fill in a short food survey with sentences about what I eat and don't eat.",
+        "id": "Saya bisa mengisi survei makanan singkat dengan kalimat tentang apa yang saya makan dan tidak makan."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-food",
+        "lemma": "food",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "makanan"
+        },
+        "example": "The food here is very nice."
+      },
+      {
+        "id": "v-eat",
+        "lemma": "eat",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "makan"
+        },
+        "example": "I eat lunch at work."
+      },
+      {
+        "id": "v-drink-verb",
+        "lemma": "drink",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "minum"
+        },
+        "example": "I drink water with my lunch."
+      },
+      {
+        "id": "v-drink-noun",
+        "lemma": "drink",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "minuman"
+        },
+        "example": "Your drink is on the table."
+      },
+      {
+        "id": "v-like",
+        "lemma": "like",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "suka, menyukai"
+        },
+        "example": "I like this cafe."
+      },
+      {
+        "id": "v-breakfast",
+        "lemma": "breakfast",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sarapan"
+        },
+        "example": "I drink juice for breakfast."
+      },
+      {
+        "id": "v-lunch",
+        "lemma": "lunch",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "makan siang"
+        },
+        "example": "Your lunch is in the fridge."
+      },
+      {
+        "id": "v-dinner",
+        "lemma": "dinner",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "makan malam"
+        },
+        "example": "Dinner is on the table!"
+      },
+      {
+        "id": "v-rice",
+        "lemma": "rice",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "nasi"
+        },
+        "example": "I don't eat rice for breakfast."
+      },
+      {
+        "id": "v-noodles",
+        "lemma": "noodles",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mi"
+        },
+        "example": "I eat noodles for lunch."
+      },
+      {
+        "id": "v-bread",
+        "lemma": "bread",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "roti"
+        },
+        "example": "This bread is old."
+      },
+      {
+        "id": "v-egg",
+        "lemma": "egg",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "telur"
+        },
+        "example": "There are two eggs in the box."
+      },
+      {
+        "id": "v-chicken",
+        "lemma": "chicken",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ayam, daging ayam"
+        },
+        "example": "I like chicken with rice."
+      },
+      {
+        "id": "v-fish",
+        "lemma": "fish",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ikan (makanan)"
+        },
+        "example": "I don't eat fish."
+      },
+      {
+        "id": "v-vegetable",
+        "lemma": "vegetable",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sayur, sayuran"
+        },
+        "example": "I like the vegetables from your garden."
+      },
+      {
+        "id": "v-fruit",
+        "lemma": "fruit",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "buah, buah-buahan"
+        },
+        "example": "There's fruit in the kitchen."
+      },
+      {
+        "id": "v-banana",
+        "lemma": "banana",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pisang"
+        },
+        "example": "I eat a banana with my breakfast."
+      },
+      {
+        "id": "v-coffee",
+        "lemma": "coffee",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kopi"
+        },
+        "example": "I drink coffee at work."
+      },
+      {
+        "id": "v-milk",
+        "lemma": "milk",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "susu"
+        },
+        "example": "I don't like milk."
+      },
+      {
+        "id": "v-juice",
+        "lemma": "juice",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jus, sari buah"
+        },
+        "example": "This juice is very good."
+      },
+      {
+        "id": "v-sugar",
+        "lemma": "sugar",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "gula"
+        },
+        "example": "I don't drink tea with sugar."
+      },
+      {
+        "id": "v-with",
+        "lemma": "with",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dengan, pakai"
+        },
+        "example": "I drink coffee with milk."
+      },
+      {
+        "id": "v-what-about-you",
+        "lemma": "what about you?",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kalau kamu?"
+        },
+        "example": "I like fish. What about you?"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-simple-i-you",
+        "name": "I like, you like",
+        "pattern": "I / You + like / eat / drink + food or drink. We and they: the same. Fixed phrases: for breakfast, for lunch, for dinner. And you? What about you? What about fish? With sugar, no sugar.",
+        "note": {
+          "en": "After 'I' or 'you', say 'like', 'eat' or 'drink'. Do not add 'am' or 'are': 'I like fish', not 'I am like fish'.",
+          "id": "Setelah 'I' atau 'you', langsung pakai 'like', 'eat', atau 'drink', tanpa 'am' atau 'are': 'I like fish', bukan 'I am like fish'."
+        }
+      },
+      {
+        "id": "g-present-simple-dont",
+        "name": "I don't like, you don't like",
+        "pattern": "I / You + don't + like / eat / drink + food or drink. don't = do not.",
+        "note": {
+          "en": "Put 'don't' before 'like', 'eat' or 'drink'. With 'busy' or a job, say 'I'm not'.",
+          "id": "Letakkan 'don't' sebelum kata kerja: 'I don't eat fish'. Untuk kata sifat atau pekerjaan, tetap pakai 'I'm not': 'I'm not busy'."
+        }
+      },
+      {
+        "id": "g-plural-s",
+        "name": "eggs and bananas, but rice and milk",
+        "pattern": "an egg, two eggs, a banana, bananas. No 'a' and no -s: rice, bread, milk, sugar, water. I like + eggs / rice.",
+        "note": {
+          "en": "Use -s for eggs and bananas: 'I like eggs'. Do not use 'a' or -s with rice, bread or milk.",
+          "id": "Untuk kesukaan secara umum, pakai -s pada benda yang bisa dihitung: 'I like eggs'. 'Rice', 'bread', dan 'milk' tidak memakai 'a' atau -s."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_food",
+      "expressing_likes_and_dislikes"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-uh-uw",
+        "focus": "The short sound in 'good' and the long sound in 'food'",
+        "phonemes": [
+          "UH",
+          "UW"
+        ],
+        "examples": [
+          "good",
+          "sugar",
+          "food",
+          "juice"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-i-like",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'I' or 'you', say 'like', 'eat' or 'drink'. Do not use 'am' or 'are' here: say 'I like fish', not 'I am like fish'. It is the same with 'we' and 'they'.",
+        "id": "Susunannya sama dengan bahasa Indonesia: 'Saya suka ikan' menjadi 'I like fish'. Jangan tambahkan 'am' atau 'are' sebelum 'like', 'eat', atau 'drink'. Untuk 'we' dan 'they', bentuknya juga sama."
+      },
+      "examples": [
+        {
+          "en": "I like noodles.",
+          "id": "Saya suka mi."
+        },
+        {
+          "en": "You like my coffee!",
+          "id": "Kamu suka kopi buatan saya!"
+        }
+      ]
+    },
+    {
+      "id": "pr-dont",
+      "kind": "explanation",
+      "text": {
+        "en": "To say no, put 'don't' before 'like', 'eat' or 'drink'. 'Don't' is the short form of 'do not'.",
+        "id": "Untuk 'tidak', letakkan 'don't' sebelum 'like', 'eat', atau 'drink'. 'Don't' adalah singkatan dari 'do not'. Jangan hanya memakai 'no' atau 'not'."
+      },
+      "examples": [
+        {
+          "en": "I don't eat chicken.",
+          "id": "Saya tidak makan ayam."
+        },
+        {
+          "en": "I don't like juice, but I like fruit.",
+          "id": "Saya tidak suka jus, tetapi saya suka buah."
+        }
+      ]
+    },
+    {
+      "id": "pr-not-or-dont",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I'm not' with a job or a word like 'busy'. Say 'I don't' with 'like', 'eat' and 'drink'. Do not say 'I'm not eat'.",
+        "id": "Kata 'tidak' dan 'bukan' bisa menjadi 'I'm not' atau 'I don't'. Sebelum pekerjaan atau kata sifat seperti 'busy', pakai 'I'm not'. Sebelum kata kerja seperti 'eat', pakai 'I don't'. Keduanya jangan digabung."
+      },
+      "examples": [
+        {
+          "en": "I'm not tired.",
+          "id": "Saya tidak lelah."
+        },
+        {
+          "en": "I don't eat eggs.",
+          "id": "Saya tidak makan telur."
+        }
+      ]
+    },
+    {
+      "id": "pr-eggs-rice",
+      "kind": "explanation",
+      "text": {
+        "en": "One egg, two eggs: use 'an' or -s. For rice, bread, milk, chicken and fish, do not use 'a' or -s. Say 'I like eggs', but 'I like rice'. Say 'vegetables' with -s, but 'fruit' with no -s.",
+        "id": "Telur dan pisang bisa dihitung: 'an egg', 'two bananas'. Kalau kamu suka telur secara umum, katakan 'I like eggs'. Nasi, roti, susu, ayam, dan ikan sebagai makanan tidak memakai 'a' atau -s. 'Noodles' dan 'vegetables' memakai -s, sedangkan 'fruit' biasanya tidak."
+      },
+      "examples": [
+        {
+          "en": "I eat rice with an egg.",
+          "id": "Saya makan nasi dengan telur."
+        },
+        {
+          "en": "I like bananas.",
+          "id": "Saya suka pisang."
+        }
+      ]
+    },
+    {
+      "id": "pr-meals",
+      "kind": "explanation",
+      "text": {
+        "en": "Good morning: breakfast. Good afternoon: lunch. Good evening: dinner. Say 'for breakfast', 'for lunch' and 'for dinner'.",
+        "id": "'Breakfast' berarti sarapan, 'lunch' makan siang, dan 'dinner' makan malam. Hafalkan 'for breakfast' (untuk sarapan, saat sarapan) sebagai satu frasa, tanpa 'a' atau 'the'."
+      },
+      "examples": [
+        {
+          "en": "I eat bread for breakfast.",
+          "id": "Saya makan roti untuk sarapan."
+        },
+        {
+          "en": "I don't eat breakfast, but I drink milk.",
+          "id": "Saya tidak sarapan, tetapi saya minum susu."
+        }
+      ]
+    },
+    {
+      "id": "pr-what-about-you",
+      "kind": "tip",
+      "text": {
+        "en": "Say what you like. Then ask 'And you?' or 'What about you?'. You can ask about a food, too: 'What about fish?'",
+        "id": "Ceritakan dulu kesukaanmu, lalu tanyakan balik dengan 'And you?' atau 'What about you?' (Kalau kamu?). Untuk menanyakan makanan lain, pakai 'What about fish?' (Kalau ikan?)."
+      },
+      "examples": [
+        {
+          "en": "I like tea. What about you?",
+          "id": "Saya suka teh. Kalau kamu?"
+        },
+        {
+          "en": "I like tea too.",
+          "id": "Saya juga suka teh."
+        }
+      ]
+    },
+    {
+      "id": "pr-no-thank-you",
+      "kind": "culture_note",
+      "text": {
+        "en": "Your friend says 'Coffee?', but you don't drink coffee. Say 'No, thank you' first. Then say 'I don't drink coffee.'",
+        "id": "Di banyak negara berbahasa Inggris, tamu boleh menolak minuman dengan terus terang. Ucapkan 'No, thank you' dulu, lalu sebutkan alasannya dengan singkat. Itu tetap sopan."
+      },
+      "examples": [
+        {
+          "en": "Milk? No, thank you. I don't drink milk.",
+          "id": "Mau susu? Tidak, terima kasih. Saya tidak minum susu."
+        }
+      ]
+    },
+    {
+      "id": "pr-good-food",
+      "kind": "tip",
+      "text": {
+        "en": "The sound in 'good' is short: good, cook, sugar. The sound in 'food' is long: food, juice, noodles. Make your lips round for 'food'.",
+        "id": "Sama-sama ditulis 'oo', tetapi bunyinya berbeda. Pada 'good', bunyinya pendek dan bibir santai. Pada 'food', bunyinya panjang, seperti u dalam 'susu' yang ditahan, dan bibir membulat."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-lunch-at-work",
+      "title": "Lunch at work",
+      "context": {
+        "en": "Dina is new at work. Rangga is at a table with his lunch.",
+        "id": "Dina baru mulai bekerja di sini. Saat makan siang, Rangga sudah duduk di meja dengan kotak bekalnya."
+      },
+      "turns": [
+        {
+          "speaker": "Rangga",
+          "text": "Hi, Dina! Please sit down. What's in your lunch box?"
+        },
+        {
+          "speaker": "Dina",
+          "text": "Rice, chicken and vegetables. And you?"
+        },
+        {
+          "speaker": "Rangga",
+          "text": "Noodles with an egg. I like noodles!"
+        },
+        {
+          "speaker": "Dina",
+          "text": "I like noodles too. What about fish?"
+        },
+        {
+          "speaker": "Rangga",
+          "text": "Sorry, I don't eat fish. But I like chicken."
+        },
+        {
+          "speaker": "Dina",
+          "text": "There's a nice chicken restaurant near here, next to the bank."
+        },
+        {
+          "speaker": "Rangga",
+          "text": "Oh, good! Coffee, Dina?"
+        },
+        {
+          "speaker": "Dina",
+          "text": "No, thank you. I don't drink coffee."
+        },
+        {
+          "speaker": "Rangga",
+          "text": "What about tea?"
+        },
+        {
+          "speaker": "Dina",
+          "text": "Yes, please. With milk, but no sugar."
+        },
+        {
+          "speaker": "Rangga",
+          "text": "Here you are. And this banana is for you too."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Thank you, Rangga! I like my new job!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-food",
+        "o1-talk-food"
+      ],
+      "instructions": {
+        "en": "You and Tiara like the same food. Listen to Tiara and choose your answer.",
+        "id": "Kamu dan Tiara menyukai makanan yang sama. Dengarkan Tiara, lalu pilih jawabanmu."
+      },
+      "scoring": "deterministic",
+      "audio_text": "I like rice, but I don't like bread. What about you?",
+      "stem": "You: \"___\"",
+      "options": [
+        "I'm fine, thank you.",
+        "I like bread too.",
+        "I like rice too."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Tiara says 'I like rice'. You like the same food, so say 'I like rice too'.",
+        "id": "Tiara suka nasi, tetapi tidak suka roti. Kesukaan kalian sama, jadi jawabannya 'I like rice too'."
+      }
+    },
+    {
+      "id": "a02-match-food",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-meals"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "rice",
+          "right": "nasi"
+        },
+        {
+          "left": "noodles",
+          "right": "mi"
+        },
+        {
+          "left": "bread",
+          "right": "roti"
+        },
+        {
+          "left": "egg",
+          "right": "telur"
+        },
+        {
+          "left": "chicken",
+          "right": "ayam"
+        },
+        {
+          "left": "fish",
+          "right": "ikan"
+        },
+        {
+          "left": "vegetable",
+          "right": "sayur"
+        },
+        {
+          "left": "milk",
+          "right": "susu"
+        }
+      ]
+    },
+    {
+      "id": "a03-match-clues",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-meals",
+        "o5-read-breakfast"
+      ],
+      "instructions": {
+        "en": "Match the sentence with the word.",
+        "id": "Pasangkan kalimat dengan kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Good morning! Here's your bread and your egg.",
+          "right": "breakfast"
+        },
+        {
+          "left": "Good afternoon! Here's your rice and chicken.",
+          "right": "lunch"
+        },
+        {
+          "left": "Good evening! Here's your fish and rice.",
+          "right": "dinner"
+        },
+        {
+          "left": "It's a drink. There's fruit in it.",
+          "right": "juice"
+        },
+        {
+          "left": "It's a fruit.",
+          "right": "banana"
+        },
+        {
+          "left": "It isn't a drink. I like it in my tea.",
+          "right": "sugar"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-not-dont",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-talk-food"
+      ],
+      "instructions": {
+        "en": "These sentences are from Rangga. Type 'I'm not' or 'I don't'.",
+        "id": "Rangga bercerita tentang dirinya. Ketik 'I'm not' atau 'I don't'."
+      },
+      "scoring": "deterministic",
+      "text": "Rangga: \"___ a cook, but I like good food.\"\nRangga: \"___ eat fish.\"\nRangga: \"___ busy today.\"\nRangga: \"___ like tea with milk.\"",
+      "answers": [
+        [
+          "I'm not",
+          "I am not"
+        ],
+        [
+          "I don't",
+          "I do not"
+        ],
+        [
+          "I'm not",
+          "I am not"
+        ],
+        [
+          "I don't",
+          "I do not"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'I'm not' with 'a cook' and 'busy'. Use 'I don't' with 'eat' and 'like'.",
+        "id": "Pekerjaan dan kata sifat memakai 'I'm not'. Kata kerja seperti 'eat' dan 'like' memakai 'I don't'."
+      }
+    },
+    {
+      "id": "a05-gap-eat-drink",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-talk-food",
+        "o2-my-meals"
+      ],
+      "instructions": {
+        "en": "Read Wahyu's list. Then type 'eat', 'don't eat', 'drink' or 'don't drink'.",
+        "id": "Bacalah daftar Wahyu. Lalu ketik 'eat', 'don't eat', 'drink', atau 'don't drink'."
+      },
+      "scoring": "deterministic",
+      "text": "Rice: yes\nChicken: no\nCoffee: no\nTea: yes\n\nWahyu: \"I ___ rice, but I ___ chicken. I ___ coffee, but I ___ tea.\"",
+      "answers": [
+        [
+          "eat"
+        ],
+        [
+          "don't eat",
+          "do not eat"
+        ],
+        [
+          "don't drink",
+          "do not drink"
+        ],
+        [
+          "drink"
+        ]
+      ],
+      "explanation": {
+        "en": "Rice and chicken are food, so use 'eat'. Coffee and tea are drinks, so use 'drink'. For 'no', add 'don't'.",
+        "id": "Nasi dan ayam adalah makanan, jadi pakai 'eat'. Kopi dan teh adalah minuman, jadi pakai 'drink'. Kalau di daftar tertulis 'no', tambahkan 'don't'."
+      }
+    },
+    {
+      "id": "a06-gap-egg-eggs",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-my-meals"
+      ],
+      "instructions": {
+        "en": "Look at the word in brackets. Type it with or without -s.",
+        "id": "Perhatikan kata dalam kurung. Ketik kata itu dengan atau tanpa akhiran -s."
+      },
+      "scoring": "deterministic",
+      "text": "There are three ___ (egg) in the fridge.\nI eat ___ (rice) for lunch.\nI like ___ (banana). They're very nice with bread!\nI drink tea with ___ (milk).",
+      "answers": [
+        [
+          "eggs"
+        ],
+        [
+          "rice"
+        ],
+        [
+          "bananas"
+        ],
+        [
+          "milk"
+        ]
+      ],
+      "explanation": {
+        "en": "Use -s for three eggs, and for bananas: 'they' is two or more. Do not use -s with 'rice' or 'milk'.",
+        "id": "'Three' dan 'they' menunjukkan jamak, jadi 'eggs' dan 'bananas'. Kesukaan secara umum memang memakai -s: 'I like bananas'. 'Rice' dan 'milk' tidak memakai -s."
+      }
+    },
+    {
+      "id": "a07-reorder-sugar",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-talk-food"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a sentence about your tea.",
+        "id": "Susun kata-kata berikut menjadi kalimat tentang tehmu."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "sugar",
+        "my",
+        "don't",
+        "tea",
+        "I",
+        "in",
+        "like"
+      ],
+      "answer": "I don't like sugar in my tea",
+      "explanation": {
+        "en": "'Don't' comes before 'like': I + don't + like.",
+        "id": "'Don't' ada sebelum 'like', seperti 'tidak' sebelum 'suka'."
+      }
+    },
+    {
+      "id": "a08-choose-no-coffee",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-talk-food"
+      ],
+      "instructions": {
+        "en": "Rangga has coffee for Wahyu. Choose the right answer from Wahyu.",
+        "id": "Rangga menawarkan kopi kepada Wahyu. Pilih jawaban Wahyu yang benar."
+      },
+      "scoring": "deterministic",
+      "stem": "Rangga: \"Coffee, Wahyu?\"\nWahyu: \"No, thank you. ___\"",
+      "options": [
+        "I don't drink coffee.",
+        "I'm not drink coffee.",
+        "I not drink coffee."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Use 'don't' before 'drink'. Do not use 'am' with 'drink' here.",
+        "id": "'Tidak minum' menjadi 'don't drink'. 'Not' atau 'I'm not' tidak bisa langsung diikuti 'drink'."
+      }
+    },
+    {
+      "id": "a09-pairs-uh-uw",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-good-food-sound"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "full",
+          "b": "fool",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "pull",
+          "b": "pool",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "look",
+          "b": "Luke",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "could",
+          "b": "cooed",
+          "focus": "UH and UW"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-good-food",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-good-food-sound"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. 'Good' and 'sugar' are short. 'Food', 'noodles', 'fruit' and 'juice' are long.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Bunyi vokal pertama 'good' dan 'sugar' pendek. Bunyi vokal pertama 'food', 'noodles', 'fruit', dan 'juice' panjang."
+      },
+      "scoring": "pron",
+      "text": "The food here is good. I like the noodles and the fruit. But there's sugar in this juice!",
+      "focus_phonemes": [
+        "UH",
+        "UW"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-talk-food",
+        "o4-good-food-sound"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-lunch-at-work"
+    },
+    {
+      "id": "a12-speak-my-meals",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-my-meals"
+      ],
+      "instructions": {
+        "en": "Speak for about twenty seconds.",
+        "id": "Berbicaralah selama kira-kira dua puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a new classmate about your food. Say what you eat or drink for breakfast, for lunch and for dinner. No breakfast? Say 'I don't eat breakfast'. Then say one thing you don't eat or don't drink.",
+        "id": "Ceritakan makananmu kepada teman sekelas yang baru. Sebutkan apa yang kamu makan atau minum untuk sarapan, makan siang, dan makan malam. Kalau kamu tidak sarapan, katakan 'I don't eat breakfast'. Lalu sebutkan satu hal yang tidak kamu makan atau tidak kamu minum."
+      },
+      "content_points": [
+        "food or drink for breakfast, or 'I don't eat breakfast'",
+        "food or drink for lunch",
+        "food or drink for dinner",
+        "one thing with 'I don't eat' or 'I don't drink'"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Breakfast bread. Lunch rice, chicken. Dinner noodle. I no coffee."
+        },
+        {
+          "band": "at",
+          "text": "I eat bread for breakfast, and I drink tea. I eat rice with vegetables for lunch. For dinner, I eat noodles. I don't drink coffee."
+        },
+        {
+          "band": "above",
+          "text": "I don't eat rice for breakfast. I eat two eggs and a banana, and I drink coffee with milk. For lunch, I eat rice, fish and vegetables in a small restaurant near my school. The food is very nice! For dinner, I eat noodles or chicken at home with my family. I like fruit too, but I don't drink juice with sugar."
+        }
+      ],
+      "min_words": 12,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-cafe",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-talk-food",
+        "o3-understand-food"
+      ],
+      "instructions": {
+        "en": "Talk with Dina about food.",
+        "id": "Mengobrollah dengan Dina tentang makanan."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Dina are friends. You are in a cafe for lunch. Dina talks about her food and drinks and asks about you.",
+        "id": "Kamu dan Dina berteman. Kalian sedang makan siang di sebuah kafe. Dina bercerita tentang makanan dan minuman kesukaannya, lalu bertanya tentang kesukaanmu."
+      },
+      "tutor_role": "Dina, a cheerful friend who speaks slowly and uses short sentences. Dina likes noodles, fish and fruit, eats noodles for breakfast, drinks tea with milk and doesn't drink coffee. Dina says one thing about herself at a time, always with 'I', and then asks only 'And you?', 'What about you?' or 'What about' and one food or drink. Dina never uses 'Do you' questions, does not order food, and gives no advice about food",
+      "learner_role": "Yourself, Dina's friend",
+      "goals": [
+        "Say one food you like: 'I like noodles.'",
+        "Say one food you don't eat or don't like: 'I don't eat fish.'",
+        "Say one drink you drink and one you don't drink: 'I drink tea, but I don't drink coffee.'",
+        "Say what you eat for breakfast: 'I eat bread for breakfast.'",
+        "Ask Dina: 'What about you?'"
+      ],
+      "target_grammar_ids": [
+        "g-present-simple-i-you",
+        "g-present-simple-dont",
+        "g-plural-s"
+      ],
+      "target_vocab_ids": [
+        "v-like",
+        "v-eat",
+        "v-drink-verb",
+        "v-breakfast",
+        "v-what-about-you"
+      ],
+      "max_turns": 12,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-breakfast"
+      ],
+      "instructions": {
+        "en": "Wahyu is Dina's guest for dinner. Read his message. Then choose.",
+        "id": "Wahyu akan makan malam di rumah Dina. Bacalah pesannya, lalu pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Dina!\nThank you for the card! Here's my food list for dinner. I like rice, vegetables and fish, but I don't eat chicken, and I don't like eggs. Coffee? No, thank you!\nSee you this evening!\nWahyu",
+      "stem": "Which dinner is good for Wahyu?",
+      "options": [
+        "Noodles with an egg, and tea",
+        "Rice with fish, and tea",
+        "Rice with vegetables, and coffee"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Wahyu says 'I like rice, vegetables and fish'. He says no to eggs and to coffee.",
+        "id": "Wahyu suka nasi dan ikan. Dia tidak suka telur dan menolak kopi, jadi dua pilihan lain tidak cocok."
+      }
+    },
+    {
+      "id": "a15-read-set-posts",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-breakfast"
+      ],
+      "instructions": {
+        "en": "Four people write about their breakfast. Read their posts. Then answer the questions.",
+        "id": "Empat orang menulis tentang sarapan mereka. Bacalah unggahan ('posts') mereka, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "GOOD MORNING! WHAT'S FOR BREAKFAST?\n\nRangga: Coffee and two bananas! I don't eat rice for breakfast, but I like it for dinner.\n\nPuspita: Here's my breakfast: rice, an egg and vegetables. I drink tea too, with sugar.\n\nWahyu: I'm a farmer, and I'm very tired! I eat rice and fish for breakfast, and I drink tea. No sugar in my tea!\n\nDina: I don't eat breakfast at home. I eat noodles in a small cafe next to the bus stop, and I drink juice. The food is very good!",
+      "questions": [
+        {
+          "stem": "\"I eat rice for breakfast.\" This is true for ___.",
+          "options": [
+            "Rangga and Dina",
+            "Rangga and Wahyu",
+            "Puspita and Wahyu"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Puspita and Wahyu eat rice for breakfast. Rangga says 'I don't eat rice for breakfast'.",
+            "id": "Puspita dan Wahyu makan nasi untuk sarapan. Rangga juga menyebut nasi, tetapi untuk makan malam."
+          }
+        },
+        {
+          "stem": "\"Here's your tea, with no sugar.\" This tea is for ___.",
+          "options": [
+            "Wahyu",
+            "Puspita",
+            "Rangga"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Wahyu says 'No sugar in my tea!' Puspita's tea is with sugar, and Rangga's drink is coffee.",
+            "id": "Wahyu minum teh tanpa gula. Teh Puspita memakai gula, dan Rangga minum kopi."
+          }
+        },
+        {
+          "stem": "Which sentence is true for Rangga?",
+          "options": [
+            "\"I don't like rice.\"",
+            "\"I eat fruit for breakfast.\"",
+            "\"I don't drink coffee.\""
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Bananas are fruit. Rangga says no to rice for breakfast, but not for dinner.",
+            "id": "Pisang termasuk buah. Rangga juga suka nasi, tetapi untuk makan malam, dan dia minum kopi."
+          }
+        },
+        {
+          "stem": "Where's Dina for breakfast? She's ___.",
+          "options": [
+            "near a bus stop",
+            "at home",
+            "at a friend's house"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Dina's breakfast is in a cafe, and the cafe is next to the bus stop.",
+            "id": "Dina sarapan di kafe, dan kafe itu di sebelah halte bus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-tiara",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-food"
+      ],
+      "instructions": {
+        "en": "Tiara talks about her food and drinks. Listen, then answer the questions.",
+        "id": "Tiara bercerita tentang makanan dan minumannya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello! I'm Tiara, and I like good food. I eat rice and vegetables for lunch, and I like eggs too. But I don't eat fish, and I don't eat chicken. For dinner, I eat noodles and fruit. And my drinks? I don't like coffee or milk. I drink tea with sugar.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Which lunch is good for Tiara?",
+          "options": [
+            "Rice with chicken",
+            "Rice with an egg",
+            "Noodles with fish"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Tiara says 'I like eggs too'. She says no to fish and chicken.",
+            "id": "Tiara suka telur, tetapi tidak makan ikan dan ayam."
+          }
+        },
+        {
+          "stem": "\"Here's your dinner, Tiara!\" Tiara's dinner is ___.",
+          "options": [
+            "noodles and a banana",
+            "rice and vegetables",
+            "bread and an egg"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Tiara says 'For dinner, I eat noodles and fruit'. A banana is a fruit.",
+            "id": "Untuk makan malam, Tiara makan mi dan buah. Pisang termasuk buah. Nasi dan sayur adalah makan siangnya."
+          }
+        },
+        {
+          "stem": "Which sentence is true for Tiara?",
+          "options": [
+            "\"I like milk in my tea.\"",
+            "\"I don't drink tea.\"",
+            "\"I like sugar in my tea.\""
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Tiara says 'I drink tea with sugar'. She says no to milk.",
+            "id": "Tiara minum teh dengan gula. Dia tidak suka susu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-survey",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-food-survey"
+      ],
+      "instructions": {
+        "en": "Write your answers for a food survey. Write four or more short sentences.",
+        "id": "Isilah survei makanan ('food survey'). Tulis empat kalimat pendek atau lebih."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tiara is the cook in your school cafe. This is her food survey for the students. Write one or two sentences for each number.\n1. Breakfast: what you eat, or 'I don't eat breakfast'\n2. Food: two things you like\n3. Food: one thing you don't eat or don't like\n4. Drinks: one 'I drink ...' and one 'I don't drink ...'",
+        "id": "Tiara adalah juru masak di kafe sekolahmu. Dia membuat survei ini supaya tahu makanan yang cocok untuk para siswa. Tulis satu atau dua kalimat untuk setiap nomor.\n1. Sarapan: apa yang kamu makan, atau 'I don't eat breakfast'\n2. Dua makanan yang kamu suka\n3. Satu makanan yang tidak kamu makan atau tidak kamu suka\n4. Minuman: satu kalimat 'I drink ...' dan satu kalimat 'I don't drink ...'"
+      },
+      "content_points": [
+        "what the writer eats for breakfast, or 'I don't eat breakfast'",
+        "two kinds of food with 'I like'",
+        "one food with 'I don't eat' or 'I don't like'",
+        "one drink with 'I drink' and one with 'I don't drink'"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "breakfast egg. like chicken and noodle. fish no. tea"
+        },
+        {
+          "band": "at",
+          "text": "I eat bread for breakfast. I like chicken and noodles. I don't eat fish. I drink tea, but I don't drink coffee."
+        },
+        {
+          "band": "above",
+          "text": "I don't eat breakfast at home, but I eat a banana at school. I like your noodles very much, and I like rice with vegetables too. I don't eat chicken, but I like fish and eggs. I drink water with my lunch. I like coffee with milk, but I don't drink tea. Thank you, Tiara! The food in your cafe is very good."
+        }
+      ],
+      "min_words": 14,
+      "max_words": 75
+    },
+    {
+      "id": "a18-fix-not-like",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-food-survey"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I not like this juice.",
+      "accepted_answers": [
+        "I don't like this juice.",
+        "I do not like this juice."
+      ],
+      "error_category": "negation",
+      "explanation": {
+        "en": "Before 'like', say 'don't', not only 'not'.",
+        "id": "'Tidak suka' menjadi 'don't like' atau 'do not like'. 'Not' saja belum cukup."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-not-dont",
+      "a05-gap-eat-drink",
+      "a06-gap-egg-eggs",
+      "a16-listen-set-tiara",
+      "a15-read-set-posts",
+      "a12-speak-my-meals",
+      "a17-write-survey",
+      "a18-fix-not-like"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-present-simple-i-you",
+      "g-present-simple-dont",
+      "g-plural-s"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-eat"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-drink-verb"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-like"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-breakfast"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lunch"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-dinner"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-rice"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bread"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-egg"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-vegetable"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fruit"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-what-about-you"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-i-you"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-dont"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-plural-s"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-uh-uw"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
