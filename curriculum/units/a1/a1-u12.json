@@ -1,0 +1,1269 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u12",
+  "level": "A1",
+  "sequence": 12,
+  "title": {
+    "en": "What time is it?",
+    "id": "Jam berapa sekarang?"
+  },
+  "theme": "telling_the_time",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u11"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-time",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask for the time and tell another person the time.",
+        "id": "Saya bisa menanyakan jam dan memberi tahu orang lain jam berapa sekarang."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-days-and-times",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say the days and times of my classes, my work and other things I do every week.",
+        "id": "Saya bisa menyebutkan hari dan jam kelas, kerja, dan kegiatan mingguan saya yang lain."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-announcement",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can catch the day and the time in a short announcement.",
+        "id": "Saya bisa menangkap hari dan jam dalam pengumuman singkat."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-th-and-v",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say 'three' and 'thirty' with the 'th' sound, and 'five' and 'seven' with the 'v' sound.",
+        "id": "Saya bisa mengucapkan 'three' dan 'thirty' dengan bunyi 'th', serta 'five' dan 'seven' dengan bunyi 'v'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-timetable",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can find the day and the time of a class in a timetable.",
+        "id": "Saya bisa menemukan hari dan jam sebuah kelas dalam jadwal."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-when",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to tell a friend when a class or meeting is.",
+        "id": "Saya bisa menulis pesan untuk memberi tahu teman kapan sebuah kelas atau pertemuan diadakan."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-time",
+        "lemma": "time",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jam, waktu"
+        },
+        "example": "What time is it?"
+      },
+      {
+        "id": "v-now",
+        "lemma": "now",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sekarang"
+        },
+        "example": "It's nine o'clock now."
+      },
+      {
+        "id": "v-oclock",
+        "lemma": "o'clock",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tepat (dipakai setelah angka jam)"
+        },
+        "example": "The class is at five o'clock."
+      },
+      {
+        "id": "v-half-past",
+        "lemma": "half past",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lewat tiga puluh menit ('half past two' = setengah tiga)"
+        },
+        "example": "It's half past two."
+      },
+      {
+        "id": "v-quarter-past",
+        "lemma": "quarter past",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lewat seperempat, lewat lima belas menit"
+        },
+        "example": "It's quarter past eight."
+      },
+      {
+        "id": "v-quarter-to",
+        "lemma": "quarter to",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kurang seperempat, kurang lima belas menit"
+        },
+        "example": "The meeting is at quarter to three."
+      },
+      {
+        "id": "v-day",
+        "lemma": "day",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hari"
+        },
+        "example": "What day is it today?"
+      },
+      {
+        "id": "v-monday",
+        "lemma": "Monday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Senin"
+        },
+        "example": "It's Monday today."
+      },
+      {
+        "id": "v-tuesday",
+        "lemma": "Tuesday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Selasa"
+        },
+        "example": "Is your class on Tuesday?"
+      },
+      {
+        "id": "v-wednesday",
+        "lemma": "Wednesday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Rabu"
+        },
+        "example": "The meeting is on Wednesday."
+      },
+      {
+        "id": "v-thursday",
+        "lemma": "Thursday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Kamis"
+        },
+        "example": "I'm at work on Thursday."
+      },
+      {
+        "id": "v-friday",
+        "lemma": "Friday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Jumat"
+        },
+        "example": "We have a guest on Friday."
+      },
+      {
+        "id": "v-saturday",
+        "lemma": "Saturday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Sabtu"
+        },
+        "example": "My parents are at home on Saturday."
+      },
+      {
+        "id": "v-sunday",
+        "lemma": "Sunday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Minggu"
+        },
+        "example": "There aren't any classes on Sunday."
+      },
+      {
+        "id": "v-morning",
+        "lemma": "morning",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pagi (sampai jam 12 siang)"
+        },
+        "example": "I drink tea in the morning."
+      },
+      {
+        "id": "v-afternoon",
+        "lemma": "afternoon",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "siang, sore (setelah jam 12 siang)"
+        },
+        "example": "I'm at home in the afternoon."
+      },
+      {
+        "id": "v-night",
+        "lemma": "night",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "malam (saat orang biasanya tidur)"
+        },
+        "example": "Our street is quiet at night."
+      },
+      {
+        "id": "v-class",
+        "lemma": "class",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kelas, pelajaran"
+        },
+        "example": "My class is on Monday."
+      },
+      {
+        "id": "v-meeting",
+        "lemma": "meeting",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "rapat, pertemuan"
+        },
+        "example": "Is the meeting in this room?"
+      },
+      {
+        "id": "v-have",
+        "lemma": "have",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ada, punya (kelas atau rapat)"
+        },
+        "example": "I have a meeting on Tuesday."
+      },
+      {
+        "id": "v-when",
+        "lemma": "when",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kapan"
+        },
+        "example": "When is your English class?"
+      },
+      {
+        "id": "v-timetable",
+        "lemma": "timetable",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jadwal"
+        },
+        "example": "The timetable is on the wall."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-it-time-weather",
+        "name": "It's + time or day",
+        "pattern": "What time is it? It's + time. What day is it today? It's + day. The time: seven o'clock, quarter past seven, half past seven (or seven thirty), quarter to eight.",
+        "note": {
+          "en": "Start with 'It's' for the time and the day: It's seven o'clock. It's Monday.",
+          "id": "Untuk menyebut jam dan hari, mulailah dengan 'It's'. 'Jam tujuh' menjadi 'It's seven o'clock'."
+        }
+      },
+      {
+        "id": "g-prepositions-time",
+        "name": "at, on and in for time",
+        "pattern": "at + time: at seven o'clock. on + day: on Monday, on Monday morning. in the morning, in the afternoon, in the evening. at night.",
+        "note": {
+          "en": "Use 'at' with a time and 'on' with a day. Learn 'in the morning' and 'at night' as phrases.",
+          "id": "Pakai 'at' untuk jam dan 'on' untuk hari. Hafalkan 'in the morning' dan 'at night' sebagai frasa utuh."
+        }
+      },
+      {
+        "id": "g-be-questions",
+        "name": "Questions about a class or a meeting",
+        "pattern": "Is the + class/meeting + at/on ...? Yes, it is. / No, it isn't. What time is the + class/meeting? When is the + class/meeting?",
+        "note": {
+          "en": "Put 'is' before 'the class' in a question.",
+          "id": "Dalam pertanyaan, letakkan 'is' sebelum 'the class' atau 'the meeting'."
+        }
+      }
+    ],
+    "functions": [
+      "asking_for_the_time",
+      "telling_the_time"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-th",
+        "focus": "The 'th' sound in 'three' and 'thirty', not 't'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "three",
+          "thirty",
+          "Thursday"
+        ]
+      },
+      {
+        "id": "p-v",
+        "focus": "The 'v' sound in 'five' and 'seven', not 'f' or 'p'",
+        "phonemes": [
+          "V"
+        ],
+        "examples": [
+          "five",
+          "seven",
+          "evening"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-what-time",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask: What time is it? Answer with 'It's': It's seven o'clock. Use 'o'clock' for 7.00, not for 7.15 or 7.30.",
+        "id": "Untuk bertanya jam berapa sekarang, katakan 'What time is it?' Jawabannya dimulai dengan 'It's', bukan langsung angkanya. 'O'clock' hanya dipakai untuk jam yang tepat, seperti 7.00."
+      },
+      "examples": [
+        {
+          "en": "What time is it now? It's nine o'clock.",
+          "id": "Jam berapa sekarang? Jam sembilan."
+        }
+      ]
+    },
+    {
+      "id": "pr-half-past",
+      "kind": "explanation",
+      "text": {
+        "en": "7.30 is 'half past seven'. It's 7.00 and thirty minutes, so say 'seven', not 'eight'. 'Seven thirty' is good too.",
+        "id": "'Half past seven' berarti 'setengah delapan', bukan 'setengah tujuh'. Bahasa Inggris menyebut jam yang sudah lewat, bahasa Indonesia menyebut jam berikutnya. Boleh juga 'seven thirty'."
+      },
+      "examples": [
+        {
+          "en": "It's half past seven.",
+          "id": "Sekarang setengah delapan."
+        },
+        {
+          "en": "The class is at half past three.",
+          "id": "Kelasnya jam setengah empat."
+        }
+      ]
+    },
+    {
+      "id": "pr-quarter",
+      "kind": "explanation",
+      "text": {
+        "en": "A quarter is fifteen minutes. 7.15 is after seven: 'quarter past seven'. 7.45 is before eight: 'quarter to eight'.",
+        "id": "'Quarter' berarti seperempat jam. 'Past' berarti lewat dan 'to' berarti kurang. Jadi, 7.15 adalah 'quarter past seven' dan 7.45 adalah 'quarter to eight', sama seperti 'jam delapan kurang seperempat'."
+      },
+      "examples": [
+        {
+          "en": "It's quarter past ten.",
+          "id": "Sekarang jam sepuluh lewat seperempat."
+        },
+        {
+          "en": "It's quarter to one.",
+          "id": "Sekarang jam satu kurang seperempat."
+        }
+      ]
+    },
+    {
+      "id": "pr-days",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask: What day is it today? Answer: It's Monday. Write 'Monday', not 'monday'.",
+        "id": "Untuk hari, pertanyaannya 'What day is it today?' dan jawabannya juga memakai 'It's'. Nama hari selalu ditulis dengan huruf besar di awal."
+      },
+      "examples": [
+        {
+          "en": "What day is it today? It's Thursday.",
+          "id": "Hari ini hari apa? Hari Kamis."
+        }
+      ]
+    },
+    {
+      "id": "pr-at-on",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'at' with a time: at six o'clock, at half past six. Use 'on' with a day: on Friday.",
+        "id": "Bahasa Indonesia memakai 'pada' untuk jam dan hari, atau tidak memakai apa-apa. Bahasa Inggris membedakannya: 'at' untuk jam, 'on' untuk hari."
+      },
+      "examples": [
+        {
+          "en": "The meeting is at quarter past two.",
+          "id": "Rapatnya jam dua lewat seperempat."
+        },
+        {
+          "en": "My class is on Saturday at ten o'clock.",
+          "id": "Kelas saya hari Sabtu jam sepuluh."
+        }
+      ]
+    },
+    {
+      "id": "pr-parts-of-day",
+      "kind": "explanation",
+      "text": {
+        "en": "Morning is before 12.00. Afternoon is after 12.00. Then it's evening, and then it's night. Say 'in the morning', 'in the afternoon', 'in the evening', but 'at night'.",
+        "id": "'Morning' berlangsung sampai jam 12 siang, jadi jam 11 siang masih 'morning'. 'Afternoon' mencakup siang dan sore, sampai kira-kira jam 6. 'Evening' kira-kira jam 6 sampai jam 9 malam, dan setelah itu 'night'. Pakai 'in the' untuk tiga yang pertama, tetapi 'at night'. Dengan nama hari, pakai 'on': 'on Monday morning'."
+      },
+      "examples": [
+        {
+          "en": "I'm at work in the afternoon.",
+          "id": "Saya bekerja pada siang dan sore hari."
+        },
+        {
+          "en": "The park is very quiet at night.",
+          "id": "Taman itu sangat sepi pada malam hari."
+        }
+      ]
+    },
+    {
+      "id": "pr-have-a-class",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I have a class' or 'We have a meeting'. To ask, say 'What time is the class?' or 'When is the meeting?'.",
+        "id": "'Saya ada kelas' menjadi 'I have a class', dan 'Kami ada rapat' menjadi 'We have a meeting'. Untuk bertanya, pakai 'What time is ...?' (jam berapa) atau 'When is ...?' (kapan)."
+      },
+      "examples": [
+        {
+          "en": "I have a class on Wednesday evening.",
+          "id": "Saya ada kelas hari Rabu malam."
+        },
+        {
+          "en": "When is the meeting? It's on Tuesday.",
+          "id": "Kapan rapatnya? Hari Selasa."
+        }
+      ]
+    },
+    {
+      "id": "pr-th-v",
+      "kind": "tip",
+      "text": {
+        "en": "For 'th' in 'three', put your tongue between your teeth. For 'v' in 'five', put your top teeth on your lip and use your voice.",
+        "id": "Untuk 'th' dalam 'three' dan 'thirty', letakkan ujung lidah di antara gigi, jangan ucapkan t. Untuk 'v' dalam 'five' dan 'seven', sentuhkan gigi atas ke bibir bawah dan getarkan suara, jangan ucapkan f atau p."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-before-class",
+      "title": "Before the English class",
+      "context": {
+        "en": "It is Monday evening. Ilham is new in the English class. He is at the classroom door with Sekar.",
+        "id": "Hari ini Senin malam. Ilham murid baru di kelas bahasa Inggris. Dia bertemu Sekar di depan pintu kelas."
+      },
+      "turns": [
+        {
+          "speaker": "Ilham",
+          "text": "Excuse me. What time is it, please?"
+        },
+        {
+          "speaker": "Sekar",
+          "text": "It's half past six."
+        },
+        {
+          "speaker": "Ilham",
+          "text": "Thank you. Is the English class at seven o'clock?"
+        },
+        {
+          "speaker": "Sekar",
+          "text": "Yes, it is. Are you new?"
+        },
+        {
+          "speaker": "Ilham",
+          "text": "Yes, I am. I'm Ilham."
+        },
+        {
+          "speaker": "Sekar",
+          "text": "Hi, Ilham! I'm Sekar. Nice to meet you."
+        },
+        {
+          "speaker": "Ilham",
+          "text": "Nice to meet you too. Is there a class on Thursday?"
+        },
+        {
+          "speaker": "Sekar",
+          "text": "Yes, there is. But on Thursday it's at quarter past seven."
+        },
+        {
+          "speaker": "Ilham",
+          "text": "I have a meeting on Thursday, but it's in the afternoon."
+        },
+        {
+          "speaker": "Sekar",
+          "text": "Good! Coffee, Ilham? There's a cafe downstairs."
+        },
+        {
+          "speaker": "Ilham",
+          "text": "Yes, please. I like coffee!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-days",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-timetable"
+      ],
+      "instructions": {
+        "en": "Match each day with its meaning.",
+        "id": "Pasangkan setiap hari dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Monday",
+          "right": "Senin"
+        },
+        {
+          "left": "Tuesday",
+          "right": "Selasa"
+        },
+        {
+          "left": "Wednesday",
+          "right": "Rabu"
+        },
+        {
+          "left": "Thursday",
+          "right": "Kamis"
+        },
+        {
+          "left": "Friday",
+          "right": "Jumat"
+        },
+        {
+          "left": "Saturday",
+          "right": "Sabtu"
+        },
+        {
+          "left": "Sunday",
+          "right": "Minggu"
+        }
+      ]
+    },
+    {
+      "id": "a02-match-times",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-time"
+      ],
+      "instructions": {
+        "en": "Match the Indonesian times with the English times.",
+        "id": "Pasangkan jam dalam bahasa Indonesia dengan bahasa Inggrisnya. Hati-hati dengan kata 'setengah'."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "jam tujuh",
+          "right": "seven o'clock"
+        },
+        {
+          "left": "setengah tujuh",
+          "right": "half past six"
+        },
+        {
+          "left": "setengah delapan",
+          "right": "half past seven"
+        },
+        {
+          "left": "jam tujuh lewat seperempat",
+          "right": "quarter past seven"
+        },
+        {
+          "left": "jam tujuh kurang seperempat",
+          "right": "quarter to seven"
+        },
+        {
+          "left": "jam delapan kurang seperempat",
+          "right": "quarter to eight"
+        }
+      ]
+    },
+    {
+      "id": "a03-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-ask-time"
+      ],
+      "instructions": {
+        "en": "Ilham asks you a question. Listen and choose a good answer.",
+        "id": "Ilham bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! What time is it now, please?",
+      "stem": "You: \"___\"",
+      "options": [
+        "At half past two.",
+        "It's Friday.",
+        "It's half past two."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "He asks for the time now, so say 'It's' and the time. 'At' is for the time of a class or a meeting.",
+        "id": "Ilham menanyakan jam sekarang, jadi jawab dengan 'It's' dan jamnya. 'At' dipakai untuk menyebut jam sebuah acara, seperti kelas atau rapat."
+      }
+    },
+    {
+      "id": "a04-gap-day-time",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-time"
+      ],
+      "instructions": {
+        "en": "Type 'day', 'time' or 'it's'.",
+        "id": "Ketik 'day', 'time', atau 'it's'."
+      },
+      "scoring": "deterministic",
+      "text": "Ilham: \"What ___ is it today?\"\nSekar: \"___ Wednesday.\"\nIlham: \"And what ___ is it now?\"\nSekar: \"___ quarter past ten.\"",
+      "answers": [
+        [
+          "day"
+        ],
+        [
+          "It's",
+          "It is"
+        ],
+        [
+          "time"
+        ],
+        [
+          "It's",
+          "It is"
+        ]
+      ],
+      "explanation": {
+        "en": "Wednesday is a day, and quarter past ten is a time. Both answers start with 'It's'.",
+        "id": "Jawaban 'Wednesday' menunjukkan bahwa yang ditanyakan hari, dan 'quarter past ten' menunjukkan jam. Keduanya dimulai dengan 'It's'."
+      }
+    },
+    {
+      "id": "a05-gap-clock",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-time"
+      ],
+      "instructions": {
+        "en": "Look at the times. Complete the sentences with 'half past', 'quarter past', 'quarter to' or 'o'clock'.",
+        "id": "Perhatikan jamnya. Lengkapi kalimatnya dengan 'half past', 'quarter past', 'quarter to', atau 'o'clock'."
+      },
+      "scoring": "deterministic",
+      "text": "9.30 = It's ___ nine.\n4.15 = It's ___ four.\n5.45 = It's ___ six.\n8.00 = It's eight ___.",
+      "answers": [
+        [
+          "half past"
+        ],
+        [
+          "quarter past",
+          "a quarter past"
+        ],
+        [
+          "quarter to",
+          "a quarter to"
+        ],
+        [
+          "o'clock"
+        ]
+      ],
+      "explanation": {
+        "en": "9.30 is after nine, so it's 'half past nine'. 5.45 is before six, so it's 'quarter to six'.",
+        "id": "9.30 sudah lewat dari jam sembilan, jadi 'half past nine', walaupun kita menyebutnya 'setengah sepuluh'. 5.45 belum sampai jam enam, jadi 'quarter to six'."
+      }
+    },
+    {
+      "id": "a06-gap-at-on-in",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-days-and-times",
+        "o6-write-when"
+      ],
+      "instructions": {
+        "en": "Bagas writes to Sekar. Type 'at', 'on' or 'in'.",
+        "id": "Bagas menulis pesan untuk Sekar. Ketik 'at', 'on', atau 'in'."
+      },
+      "scoring": "deterministic",
+      "text": "Hi, Sekar!\nI'm in Tokyo now. I have an English class ___ Tuesday. It's ___ nine o'clock ___ the morning. We have a meeting ___ Friday afternoon. Tokyo is beautiful ___ night!\nBagas",
+      "answers": [
+        [
+          "on"
+        ],
+        [
+          "at"
+        ],
+        [
+          "in"
+        ],
+        [
+          "on"
+        ],
+        [
+          "at"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'on' with a day, and with 'Friday afternoon' too. Use 'at' with a time. Learn 'in the morning' and 'at night'.",
+        "id": "Pakai 'on' untuk hari, juga untuk 'Friday afternoon' karena ada nama harinya. Pakai 'at' untuk jam. 'In the morning' dan 'at night' dihafalkan sebagai frasa."
+      }
+    },
+    {
+      "id": "a07-gap-parts-of-day",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-days-and-times"
+      ],
+      "instructions": {
+        "en": "Type 'morning', 'afternoon', 'evening' or 'night'.",
+        "id": "Ketik 'morning', 'afternoon', 'evening', atau 'night'. Perhatikan jamnya."
+      },
+      "scoring": "deterministic",
+      "text": "jam 11 siang = eleven o'clock in the ___\njam 1 siang = one o'clock in the ___\njam 4 sore = four o'clock in the ___\njam 7 malam = seven o'clock in the ___\njam 11 malam = eleven o'clock at ___",
+      "answers": [
+        [
+          "morning"
+        ],
+        [
+          "afternoon"
+        ],
+        [
+          "afternoon"
+        ],
+        [
+          "evening"
+        ],
+        [
+          "night"
+        ]
+      ],
+      "explanation": {
+        "en": "Morning is before 12.00. One o'clock and four o'clock are both in the afternoon. After 'at', say 'night'.",
+        "id": "Jam 11 siang belum lewat jam 12, jadi masih 'morning'. Jam 1 siang dan jam 4 sore sama-sama 'afternoon'. Jam 7 malam adalah 'evening', dan setelah 'at' dipakai 'night'."
+      }
+    },
+    {
+      "id": "a08-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-time"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "past",
+        "half",
+        "class",
+        "at",
+        "Is",
+        "nine",
+        "the"
+      ],
+      "answer": "Is the class at half past nine",
+      "explanation": {
+        "en": "In a question, 'is' comes before 'the class'. 'At' comes before the time.",
+        "id": "Dalam pertanyaan, 'is' ada sebelum 'the class'. 'At' ada sebelum jam, dan 'half past' ada sebelum angkanya."
+      }
+    },
+    {
+      "id": "a09-pairs-th-v",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-and-v"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "thick",
+          "b": "tick",
+          "focus": "TH and T"
+        },
+        {
+          "a": "theme",
+          "b": "team",
+          "focus": "TH and T"
+        },
+        {
+          "a": "view",
+          "b": "few",
+          "focus": "V and F"
+        },
+        {
+          "a": "vast",
+          "b": "fast",
+          "focus": "V and F"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-times",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-and-v"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'th' in 'three' and 'thirty', and 'v' in 'five' and 'seven'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'th' dalam 'three' dan 'thirty', serta bunyi v dalam 'five' dan 'seven'."
+      },
+      "scoring": "pron",
+      "text": "It's three thirty now. My class is at five o'clock, and my meeting is at seven.",
+      "focus_phonemes": [
+        "TH",
+        "V"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-time"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-before-class"
+    },
+    {
+      "id": "a12-speak-days-times",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-days-and-times"
+      ],
+      "instructions": {
+        "en": "Speak for about twenty seconds.",
+        "id": "Berbicaralah selama kira-kira dua puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell Sekar about three things, such as a class, a meeting or your work. Say the day of each thing with 'on'. Say the time of two things with 'at'. It is OK if they are not real.",
+        "id": "Ceritakan tiga kegiatan kepada Sekar, misalnya kelas, rapat, atau kerja. Sebutkan hari setiap kegiatan dengan 'on' dan jam untuk dua kegiatan dengan 'at'. Kegiatannya boleh karanganmu sendiri."
+      },
+      "content_points": [
+        "three things, such as a class, a meeting or work",
+        "the day of each thing, with 'on'",
+        "the time of two things, with 'at'"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Monday class. Seven. Friday meeting, nine."
+        },
+        {
+          "band": "at",
+          "text": "I have an English class on Monday at seven o'clock. I have a meeting on Wednesday at half past nine. I'm at work on Friday."
+        },
+        {
+          "band": "above",
+          "text": "My English class is on Tuesday and Thursday at quarter past six in the evening. I'm at work on Monday, Wednesday and Friday, and we have a meeting on Monday at half past eight. On Saturday I'm at home in the morning, but in the afternoon I'm at my grandmother's house."
+        }
+      ],
+      "min_words": 12,
+      "max_words": 60
+    },
+    {
+      "id": "a13-roleplay-tokyo",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-time",
+        "o2-days-and-times"
+      ],
+      "instructions": {
+        "en": "Talk with Bagas on the phone.",
+        "id": "Berbicaralah dengan Bagas lewat telepon."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Your friend Bagas is a student in Tokyo. You are in Bandung. This is a phone call. In Bandung it is 6.30 in the evening. It is not 6.30 in Tokyo. Ask Bagas for the time in Tokyo. Then talk about your classes.",
+        "id": "Temanmu, Bagas, kuliah di Tokyo, dan kamu ada di Bandung. Kalian sedang bertelepon. Di Bandung sekarang jam 6.30 malam, tetapi jam di Tokyo berbeda. Tanyakan jam berapa di sana, lalu mengobrollah tentang kelas kalian."
+      },
+      "tutor_role": "Bagas, a friendly student in Tokyo who speaks slowly and uses short sentences. In Tokyo it is half past eight in the evening. He has a new English class on Thursday at quarter to ten in the morning. Bagas gives this information only when the learner asks. He asks one question at a time: 'What time is it in Bandung?', 'When is your class?' and 'Is it in the evening?' He says times in words, never uses am or pm, and never asks a question with 'do' or 'does'.",
+      "learner_role": "Yourself, at home in Bandung",
+      "goals": [
+        "Say hello: 'Good evening, Bagas!'",
+        "Ask for the time in Tokyo: 'What time is it in Tokyo?'",
+        "Say the time in Bandung: 'It's half past six.'",
+        "Ask about his class: 'When is your class?'",
+        "Say the day and time of your class or meeting: 'I have a class on Monday at seven o'clock.'",
+        "Say goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-it-time-weather",
+        "g-prepositions-time",
+        "g-be-questions"
+      ],
+      "target_vocab_ids": [
+        "v-time",
+        "v-half-past",
+        "v-class",
+        "v-have",
+        "v-when"
+      ],
+      "max_turns": 12,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-timetable"
+      ],
+      "instructions": {
+        "en": "Read Sekar's message to Ilham. Then complete Ilham's sentence.",
+        "id": "Bacalah pesan Sekar untuk Ilham. Lalu lengkapi kalimat Ilham."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Ilham!\nOur class isn't on Thursday. It's on Friday at half past six, in room two. And there's tea and coffee in the cafe downstairs at quarter past six.\nSee you in class!\nSekar",
+      "stem": "Ilham: \"On Friday my class is at ___.\"",
+      "options": [
+        "5.30",
+        "6.15",
+        "6.30"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Half past six is 6.30. The tea and coffee are there at 6.15, before the class.",
+        "id": "'Half past six' adalah 6.30, yaitu setengah tujuh, bukan 5.30. Jam 6.15 adalah waktu untuk teh dan kopi sebelum kelas."
+      }
+    },
+    {
+      "id": "a15-read-set-timetable",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-timetable"
+      ],
+      "instructions": {
+        "en": "This is a timetable for English classes. Read it. Then answer the questions.",
+        "id": "Ini jadwal ('timetable') kelas bahasa Inggris. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "ENGLISH CLASSES IN MALANG: TIMETABLE\n\nClass 1: for new students\nMonday and Wednesday, 9.30 in the morning\nTeacher: Retno\n\nClass 2: for office workers\nTuesday and Thursday, 6.45 in the evening\nTeacher: Hadi\n\nClass 3: for children\nSaturday, 10.15 in the morning\nTeacher: Retno\n\nClasses 1 and 2 are in room four, upstairs. Class 3 is in the big room, next to the garden. There aren't any classes on Friday or Sunday.\n\nOur phone number is 555 0142.",
+      "questions": [
+        {
+          "stem": "You are an office worker. Your class is at ___.",
+          "options": [
+            "quarter to six",
+            "quarter past six",
+            "quarter to seven"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Class 2 is for office workers. It's at 6.45, and that is quarter to seven.",
+            "id": "Kelas untuk pekerja kantor adalah Class 2, jam 6.45. Itu jam tujuh kurang seperempat, jadi 'quarter to seven'."
+          }
+        },
+        {
+          "stem": "Retno: \"I have a class ___.\"",
+          "options": [
+            "on Thursday evening",
+            "on Saturday morning",
+            "on Wednesday afternoon"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Retno is the teacher in Class 1 and Class 3. Class 3 is on Saturday morning.",
+            "id": "Retno mengajar Class 1 dan Class 3. Class 3 ada pada Sabtu pagi. Kelasnya pada hari Rabu juga pagi, bukan siang."
+          }
+        },
+        {
+          "stem": "It's ten o'clock on Wednesday morning. There's a class in room four. It's for ___.",
+          "options": [
+            "new students",
+            "office workers",
+            "children"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The Wednesday class is Class 1. It's at 9.30 in the morning, and it's for new students.",
+            "id": "Kelas pada Rabu pagi adalah Class 1. Kelas itu mulai jam 9.30 dan ditujukan untuk murid baru."
+          }
+        },
+        {
+          "stem": "Sekar's son is eight years old. \"Is my class on Sunday?\"",
+          "options": [
+            "Yes, it is.",
+            "No, it isn't. It's on Saturday.",
+            "No, it isn't. It's on Thursday."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He is a child, so his class is Class 3. It's on Saturday.",
+            "id": "Anak Sekar berumur delapan tahun, jadi kelasnya Class 3, yaitu hari Sabtu. Hari Minggu tidak ada kelas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-teacher",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-announcement"
+      ],
+      "instructions": {
+        "en": "Lilis is an English teacher. This is her announcement for her students. Listen, then answer the questions.",
+        "id": "Lilis guru bahasa Inggris. Ini pengumuman ('announcement') untuk murid-muridnya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, students! This is Lilis, your English teacher. Our class is on Wednesday, not on Tuesday. It's at half past four in the afternoon, in room six. And on Friday we have a guest from Bali. He's a cook! The class on Friday is at quarter to three. Thank you!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "A student: \"I have a class on ___.\"",
+          "options": [
+            "Wednesday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Lilis says the class is on Wednesday, not on Tuesday.",
+            "id": "Lilis berkata bahwa kelasnya hari Rabu, bukan Selasa."
+          }
+        },
+        {
+          "stem": "The class in room six is at ___.",
+          "options": [
+            "3.30",
+            "4.15",
+            "4.30"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The class is at half past four, and that is 4.30.",
+            "id": "Kelasnya 'at half past four', yaitu 4.30 atau setengah lima, bukan setengah empat."
+          }
+        },
+        {
+          "stem": "The guest is a cook. He is in class ___.",
+          "options": [
+            "on Friday at 3.15",
+            "on Friday at 2.45",
+            "on Wednesday at 2.45"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The guest is there on Friday, and the class on Friday is at quarter to three. That is 2.45.",
+            "id": "Tamunya datang hari Jumat, dan kelas hari Jumat 'at quarter to three', yaitu jam tiga kurang seperempat atau 2.45."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-message",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-when"
+      ],
+      "instructions": {
+        "en": "Write a short message to Ilham.",
+        "id": "Tulislah pesan singkat untuk Ilham."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Ilham is new in your class or at your work. Write him a message about a class or a meeting. Say hello. Write the day with 'on' and the time with 'at'. Write the time in words. Then say where it is.",
+        "id": "Temanmu, Ilham, baru bergabung di kelas atau tempat kerjamu. Tulis pesan untuk memberi tahu dia tentang sebuah kelas atau rapat. Sapa dia, lalu tulis harinya dengan 'on' dan jamnya dengan 'at'. Tulis jamnya dengan kata, bukan angka. Setelah itu, sebutkan tempatnya."
+      },
+      "content_points": [
+        "a greeting to Ilham",
+        "a class or a meeting and its day, with 'on'",
+        "the time in words, with 'at'",
+        "where the class or the meeting is"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "ilham class monday. seven. room two"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Ilham! Our English class is on Tuesday at half past six in the evening. It's in room two. See you!"
+        },
+        {
+          "band": "above",
+          "text": "Good morning, Ilham! Welcome! We have a meeting on Thursday at quarter past nine in the morning. It's upstairs, in the big room next to the kitchen. We have a meeting on Friday too, but it's at two o'clock in the afternoon. There's coffee on the table for you. See you!"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 60
+    },
+    {
+      "id": "a18-fix-at",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-when"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I have a meeting on two o'clock.",
+      "accepted_answers": [
+        "I have a meeting at two o'clock.",
+        "I have a meeting at 2 o'clock."
+      ],
+      "error_category": "preposition",
+      "explanation": {
+        "en": "'Two o'clock' is a time, so use 'at'. 'On' is for days.",
+        "id": "'Two o'clock' adalah jam, jadi pakai 'at'. 'On' dipakai untuk hari, seperti 'on Monday'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-clock",
+      "a06-gap-at-on-in",
+      "a16-listen-set-teacher",
+      "a15-read-set-timetable",
+      "a12-speak-days-times",
+      "a17-write-message",
+      "a18-fix-at"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-it-time-weather",
+      "g-prepositions-time",
+      "g-be-questions"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-half-past"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-quarter-past"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-quarter-to"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-oclock"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-tuesday"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-wednesday"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-thursday"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-afternoon"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-have"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-when"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-it-time-weather"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-time"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-v"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
