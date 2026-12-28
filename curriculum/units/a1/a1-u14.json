@@ -1,0 +1,1238 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u14",
+  "level": "A1",
+  "sequence": 14,
+  "title": {
+    "en": "My sister works at night",
+    "id": "Kakak saya bekerja malam hari"
+  },
+  "theme": "working_hours",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u13"
+  ],
+  "objectives": [
+    {
+      "id": "o1-compare-days",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can tell a friend about the working day of someone I know and compare it with my own.",
+        "id": "Saya bisa bercerita kepada teman tentang hari kerja orang yang saya kenal dan membandingkannya dengan hari kerja saya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-family-day",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe what a person in my family does every day and what they don't do.",
+        "id": "Saya bisa menceritakan apa yang dilakukan dan tidak dilakukan seorang anggota keluarga saya setiap hari."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-hours",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand when a person starts and finishes work when someone talks about them.",
+        "id": "Saya bisa memahami jam mulai dan selesai kerja seseorang saat orang lain menceritakannya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-verb-endings",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the endings in 'works' and 'starts', and in 'goes' and 'comes'.",
+        "id": "Saya bisa mengucapkan akhiran dalam 'works' dan 'starts', serta dalam 'goes' dan 'comes'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-night-work",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short article about people who work at night.",
+        "id": "Saya bisa membaca artikel singkat tentang orang-orang yang bekerja malam hari."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-profile",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short profile of a person I know and their working day.",
+        "id": "Saya bisa menulis profil singkat tentang orang yang saya kenal dan hari kerjanya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-start",
+        "lemma": "start",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mulai"
+        },
+        "example": "I start work at eight in the morning."
+      },
+      {
+        "id": "v-finish",
+        "lemma": "finish",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "selesai"
+        },
+        "example": "My mother finishes work at four."
+      },
+      {
+        "id": "v-from-to",
+        "lemma": "from ... to ...",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dari ... sampai ..."
+        },
+        "example": "I work from Monday to Friday."
+      },
+      {
+        "id": "v-office",
+        "lemma": "office",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kantor"
+        },
+        "example": "My sister works in an office."
+      },
+      {
+        "id": "v-factory",
+        "lemma": "factory",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pabrik"
+        },
+        "example": "The shoe factory is near the bus stop."
+      },
+      {
+        "id": "v-hotel",
+        "lemma": "hotel",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hotel"
+        },
+        "example": "There are thirty rooms in this hotel."
+      },
+      {
+        "id": "v-bakery",
+        "lemma": "bakery",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "toko roti, tempat pembuatan roti"
+        },
+        "example": "The bread from this bakery is lovely."
+      },
+      {
+        "id": "v-make",
+        "lemma": "make",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membuat"
+        },
+        "example": "My grandmother makes noodles."
+      },
+      {
+        "id": "v-sell",
+        "lemma": "sell",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menjual"
+        },
+        "example": "My neighbour sells fish in the market."
+      },
+      {
+        "id": "v-help",
+        "lemma": "help",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membantu"
+        },
+        "example": "I help my father in the shop."
+      },
+      {
+        "id": "v-clean-verb",
+        "lemma": "clean",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membersihkan"
+        },
+        "example": "He cleans the rooms every day."
+      },
+      {
+        "id": "v-drive",
+        "lemma": "drive",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menyetir, mengemudikan"
+        },
+        "example": "My friend's father drives a bus."
+      },
+      {
+        "id": "v-come-home",
+        "lemma": "come home",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pulang, pulang ke rumah"
+        },
+        "example": "My son comes home at three."
+      },
+      {
+        "id": "v-customer",
+        "lemma": "customer",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pelanggan, pembeli"
+        },
+        "example": "There are ten customers in the shop."
+      },
+      {
+        "id": "v-uniform",
+        "lemma": "uniform",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "seragam"
+        },
+        "example": "My brother has a new uniform."
+      },
+      {
+        "id": "v-break",
+        "lemma": "break",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "waktu istirahat"
+        },
+        "example": "We have a break at twelve."
+      },
+      {
+        "id": "v-at-night",
+        "lemma": "at night",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di malam hari, pada malam hari"
+        },
+        "example": "The factory is quiet at night."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-simple-he-she",
+        "name": "he, she, it + verb with -s",
+        "pattern": "I / you / we / they + work. he / she / it / one person + works. After -sh and -ch: finishes, watches. Also: goes, studies, has.",
+        "note": {
+          "en": "With he, she, it or one other person, add -s to the verb: 'she works', not 'she work'.",
+          "id": "Setelah he, she, it, atau satu orang lain, kata kerja memakai -s: 'she works'. Dalam bahasa Indonesia, 'bekerja' selalu sama untuk siapa pun."
+        }
+      },
+      {
+        "id": "g-present-simple-doesnt",
+        "name": "he, she, it + doesn't + verb",
+        "pattern": "he / she / it / one person + doesn't (does not) + verb without -s: She doesn't work on Sunday.",
+        "note": {
+          "en": "Use 'doesn't' with he, she or it. The verb after it has no -s: 'doesn't work'.",
+          "id": "Untuk he, she, it, pakai 'doesn't', bukan 'don't'. Kata kerja sesudahnya tanpa -s: 'doesn't work', bukan 'doesn't works'."
+        }
+      },
+      {
+        "id": "g-possessive-s",
+        "name": "Possessive 's with family and work",
+        "pattern": "person + 's + noun: my sister's job, Gita's bakery. No ' before the -s of a verb: my sister works.",
+        "note": {
+          "en": "Write 's after a person: 'my sister's job'. The verb 'works' has -s only.",
+          "id": "Untuk milik atau hubungan, pakai 's: 'my sister's job' (pekerjaan kakak saya). Pada kata kerja, -s ditulis tanpa tanda petik: 'my sister works'."
+        }
+      },
+      {
+        "id": "g-prepositions-time",
+        "name": "from ... to ..., at, on, in with working hours",
+        "pattern": "from + time + to + time: from eight to four. at + time. on + day. at night, but in the morning / in the afternoon / in the evening.",
+        "note": {
+          "en": "Say 'from eight to four'. Say 'at night', but 'in the morning' and 'in the evening'.",
+          "id": "'Dari jam 8 sampai jam 4' menjadi 'from eight to four'. Hafalkan 'at night'. Bagian hari yang lain memakai 'in the'."
+        }
+      }
+    ],
+    "functions": [
+      "describing_other_peoples_routines",
+      "comparing_routines"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-final-ks-ts",
+        "focus": "The last sounds in 'works' and 'starts'",
+        "phonemes": [
+          "K",
+          "T",
+          "S"
+        ],
+        "examples": [
+          "works",
+          "makes",
+          "starts"
+        ]
+      },
+      {
+        "id": "p-verb-z",
+        "focus": "The 'z' sound at the end of 'goes' and 'comes'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "goes",
+          "comes",
+          "cleans"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-she-works",
+      "kind": "explanation",
+      "text": {
+        "en": "I work, you work, we work, they work. But: he works, she works, my sister works. Add -s after 'he', 'she', 'it' or one other person.",
+        "id": "Dalam bahasa Indonesia, 'saya bekerja' dan 'dia bekerja' memakai kata kerja yang sama. Karena itu, 'she work' mungkin terdengar wajar, padahal salah. Untuk he, she, it, atau satu orang lain, tambahkan -s."
+      },
+      "examples": [
+        {
+          "en": "I work in an office. My sister works in a bakery.",
+          "id": "Saya bekerja di kantor. Kakak saya bekerja di toko roti."
+        },
+        {
+          "en": "Arman helps the guests in a hotel.",
+          "id": "Arman membantu para tamu di hotel."
+        }
+      ]
+    },
+    {
+      "id": "pr-spelling",
+      "kind": "explanation",
+      "text": {
+        "en": "Some verbs change more: go, goes. Finish, finishes. Watch, watches. Study, studies. Have, has.",
+        "id": "'Finish' dan 'watch' ditambah -es karena berakhiran -sh dan -ch. Hafalkan juga: 'go' menjadi 'goes', 'study' menjadi 'studies', dan 'have' menjadi 'has', bukan 'haves'."
+      },
+      "examples": [
+        {
+          "en": "He finishes work at five and watches TV.",
+          "id": "Dia selesai bekerja jam lima dan menonton TV."
+        },
+        {
+          "en": "She has a break at twelve.",
+          "id": "Dia istirahat jam dua belas."
+        }
+      ]
+    },
+    {
+      "id": "pr-doesnt",
+      "kind": "explanation",
+      "text": {
+        "en": "I don't work on Sunday. She doesn't work on Sunday. After 'doesn't', the verb has no -s. Do not say 'doesn't works'.",
+        "id": "Untuk 'tidak', pakai 'don't' dengan I dan 'doesn't' dengan he atau she. Akhiran -s cukup muncul sekali, yaitu dalam 'doesn't'. Jadi, 'she doesn't work', bukan 'she doesn't works'."
+      },
+      "examples": [
+        {
+          "en": "My father doesn't drive.",
+          "id": "Ayah saya tidak menyetir."
+        },
+        {
+          "en": "Gita makes bread, but she doesn't sell it.",
+          "id": "Gita membuat roti, tetapi tidak menjualnya."
+        }
+      ]
+    },
+    {
+      "id": "pr-hours",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'start work' and 'finish work'. Use 'from' and 'to' for the hours. Say 'at night', but 'in the morning'.",
+        "id": "Untuk jam kerja, pakai 'from ... to ...'. 'Night' kira-kira mulai jam sembilan malam, sedangkan 'evening' mulai sekitar jam enam. Katakan 'at night', bukan 'in the night'."
+      },
+      "examples": [
+        {
+          "en": "He works from ten at night to six in the morning.",
+          "id": "Dia bekerja dari jam sepuluh malam sampai jam enam pagi."
+        },
+        {
+          "en": "She starts work at nine.",
+          "id": "Dia mulai bekerja jam sembilan."
+        }
+      ]
+    },
+    {
+      "id": "pr-come-home",
+      "kind": "tip",
+      "text": {
+        "en": "Say 'come home', with no 'to'. But say 'go to work' and 'go to bed'.",
+        "id": "'Pulang ke rumah' cukup menjadi 'come home', tanpa 'to'. Sebaliknya, 'go to work' dan 'go to bed' tetap memakai 'to'."
+      },
+      "examples": [
+        {
+          "en": "My wife comes home at five.",
+          "id": "Istri saya pulang jam lima."
+        }
+      ]
+    },
+    {
+      "id": "pr-two-people",
+      "kind": "explanation",
+      "text": {
+        "en": "Talk about your day and another person's day with 'but' and 'too'. Look at the verb after each person.",
+        "id": "Untuk membandingkan harimu dengan hari orang lain, pakai 'but' (tetapi) dan 'too' (juga). Perhatikan kata kerjanya: tanpa -s setelah I, dengan -s setelah he atau she."
+      },
+      "examples": [
+        {
+          "en": "I start at eight, but my brother starts at ten.",
+          "id": "Saya mulai jam delapan, tetapi adik saya mulai jam sepuluh."
+        },
+        {
+          "en": "My mother works on Saturday, and I work on Saturday too.",
+          "id": "Ibu saya bekerja hari Sabtu, dan saya juga."
+        }
+      ]
+    },
+    {
+      "id": "pr-three-s",
+      "kind": "tip",
+      "text": {
+        "en": "My sister's job: the job of my sister. My sister works: a verb, so there is no ' before the -s.",
+        "id": "Bedakan dua -s ini. Dalam 'my sister's job', 's menunjukkan milik atau hubungan. Dalam 'my sister works', -s adalah bagian dari kata kerja, jadi ditulis tanpa tanda petik."
+      },
+      "examples": [
+        {
+          "en": "Gita's job is in a bakery. She works at night.",
+          "id": "Pekerjaan Gita di toko roti. Dia bekerja malam hari."
+        }
+      ]
+    },
+    {
+      "id": "pr-ending-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "Say 's' at the end of 'works' and 'starts'. Say 'z' at the end of 'goes' and 'comes'. Say the last sound every time.",
+        "id": "Dalam 'works' dan 'starts', akhirannya berbunyi s. Ucapkan dua bunyi terakhirnya: 'ks' dan 'ts'. Dalam 'goes' dan 'comes', akhirannya berbunyi z: lehermu terasa bergetar. Jangan hilangkan akhirannya."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-gita-is-in-bed",
+      "title": "She's in bed",
+      "context": {
+        "en": "It's Saturday, ten o'clock in the morning. Iwan visits Vina. Gita is Vina's sister.",
+        "id": "Hari Sabtu, jam sepuluh pagi. Iwan berkunjung ke rumah Vina. Gita adalah kakak Vina."
+      },
+      "turns": [
+        {
+          "speaker": "Iwan",
+          "text": "Is your sister at home, Vina?"
+        },
+        {
+          "speaker": "Vina",
+          "text": "Yes, but she's in bed. She works at night."
+        },
+        {
+          "speaker": "Iwan",
+          "text": "Oh! Is she a nurse?"
+        },
+        {
+          "speaker": "Vina",
+          "text": "No, she isn't. She works in a bakery. She makes bread."
+        },
+        {
+          "speaker": "Iwan",
+          "text": "And then she sells the bread?"
+        },
+        {
+          "speaker": "Vina",
+          "text": "No, she doesn't sell bread. She comes home at seven."
+        },
+        {
+          "speaker": "Iwan",
+          "text": "At seven? I start work at seven!"
+        },
+        {
+          "speaker": "Vina",
+          "text": "She has breakfast, and then she goes to bed."
+        },
+        {
+          "speaker": "Iwan",
+          "text": "My brother works at night too. He cleans offices."
+        },
+        {
+          "speaker": "Vina",
+          "text": "And you? Do you finish early?"
+        },
+        {
+          "speaker": "Iwan",
+          "text": "Yes, I do. I finish at three."
+        },
+        {
+          "speaker": "Vina",
+          "text": "Here's your tea, Iwan. This bread is from Gita's bakery."
+        },
+        {
+          "speaker": "Iwan",
+          "text": "Thank you! It's lovely."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-wife",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-hours"
+      ],
+      "instructions": {
+        "en": "Arman talks about his wife. Listen, then complete his sentence.",
+        "id": "Arman bercerita tentang istrinya. Dengarkan, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, I'm Arman. My wife works in a school. She starts work at seven and finishes at two. She doesn't work on Saturday.",
+      "stem": "Arman: \"My wife ___.\"",
+      "options": [
+        "works every day",
+        "comes home in the afternoon",
+        "works in the evening"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "She finishes work at two, so she comes home in the afternoon. She doesn't work on Saturday, so she doesn't work every day.",
+        "id": "Dia selesai bekerja jam dua, jadi dia pulang di waktu 'afternoon'. Dia juga tidak bekerja hari Sabtu, jadi 'every day' salah."
+      }
+    },
+    {
+      "id": "a02-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-night-work"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "office",
+          "right": "kantor"
+        },
+        {
+          "left": "factory",
+          "right": "pabrik"
+        },
+        {
+          "left": "bakery",
+          "right": "toko roti"
+        },
+        {
+          "left": "customer",
+          "right": "pelanggan"
+        },
+        {
+          "left": "uniform",
+          "right": "seragam"
+        },
+        {
+          "left": "break",
+          "right": "waktu istirahat"
+        },
+        {
+          "left": "sell",
+          "right": "menjual"
+        },
+        {
+          "left": "drive",
+          "right": "menyetir"
+        }
+      ]
+    },
+    {
+      "id": "a03-match-jobs",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-family-day",
+        "o5-read-night-work"
+      ],
+      "instructions": {
+        "en": "What's his or her job? Match the sentence with the job.",
+        "id": "Apa pekerjaannya? Pasangkan kalimat dengan pekerjaannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "She helps the doctors in a hospital.",
+          "right": "nurse"
+        },
+        {
+          "left": "He drives a bus from six to two.",
+          "right": "driver"
+        },
+        {
+          "left": "She sells shoes and helps the customers.",
+          "right": "shop assistant"
+        },
+        {
+          "left": "He makes lunch and dinner in a hotel.",
+          "right": "cook"
+        },
+        {
+          "left": "She has five classes every day and helps her students.",
+          "right": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-i-she",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-compare-days",
+        "o2-family-day"
+      ],
+      "instructions": {
+        "en": "Vina talks about her day and Gita's day. Type the verb in brackets. Add -s or -es where you need it.",
+        "id": "Vina bercerita tentang harinya dan hari Gita. Ketik kata kerja dalam kurung. Tambahkan -s atau -es jika perlu."
+      },
+      "scoring": "deterministic",
+      "text": "Vina: \"I ___ (work) in an office, but my sister ___ (work) in a bakery. She ___ (start) at ten at night and ___ (finish) at six in the morning. I ___ (go) to bed at ten at night, but Gita ___ (go) to bed at eight in the morning!\"",
+      "answers": [
+        [
+          "work"
+        ],
+        [
+          "works"
+        ],
+        [
+          "starts"
+        ],
+        [
+          "finishes"
+        ],
+        [
+          "go"
+        ],
+        [
+          "goes"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'I', the verb has no -s. After 'my sister', 'she' and 'Gita', add -s or -es.",
+        "id": "Setelah 'I', kata kerja tidak berubah. Setelah 'my sister', 'she', dan 'Gita', tambahkan -s. 'Finish' dan 'go' memakai -es."
+      }
+    },
+    {
+      "id": "a05-gap-iwans-list",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-family-day"
+      ],
+      "instructions": {
+        "en": "Read the list about Iwan. Then type the verb in brackets. For 'yes', type the verb with -s, such as 'works'. For 'no', use 'doesn't', such as 'doesn't work'.",
+        "id": "Bacalah daftar tentang Iwan. Lalu ketik kata kerja dalam kurung. Untuk 'yes', pakai bentuk seperti 'works'. Untuk 'no', pakai bentuk seperti 'doesn't work'."
+      },
+      "scoring": "deterministic",
+      "text": "IWAN\nMake shoes: yes\nHave a uniform: yes\nDrive to work: no\nStudy in the evening: yes\nWatch TV: no\n\nIwan ___ (make) shoes in a factory.\nHe ___ (have) a uniform.\nHe ___ (drive) to work.\nHe ___ (study) in the evening.\nHe ___ (watch) TV.",
+      "answers": [
+        [
+          "makes"
+        ],
+        [
+          "has"
+        ],
+        [
+          "doesn't drive",
+          "does not drive"
+        ],
+        [
+          "studies"
+        ],
+        [
+          "doesn't watch",
+          "does not watch"
+        ]
+      ],
+      "explanation": {
+        "en": "For 'yes', use the verb with -s: 'makes', 'has', 'studies'. For 'no', use 'doesn't' and the verb without -s.",
+        "id": "Untuk 'yes', pakai bentuk dengan -s: 'makes', 'has', 'studies'. Untuk 'no', pakai 'doesn't' dan kata kerja tanpa -s: 'doesn't drive', 'doesn't watch'."
+      }
+    },
+    {
+      "id": "a06-gap-two-s",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-compare-days"
+      ],
+      "instructions": {
+        "en": "Type the word in brackets with 's or with -s.",
+        "id": "Ketik kata dalam kurung dengan 's (milik atau hubungan) atau dengan -s (kata kerja)."
+      },
+      "scoring": "deterministic",
+      "text": "Iwan: \"Vina is my neighbour. ___ (Vina) sister ___ (make) bread at night. My ___ (brother) job is at night too. He ___ (clean) offices.\"",
+      "answers": [
+        [
+          "Vina's"
+        ],
+        [
+          "makes"
+        ],
+        [
+          "brother's"
+        ],
+        [
+          "cleans"
+        ]
+      ],
+      "explanation": {
+        "en": "'Sister' and 'job' come after a person with 's. 'Make' and 'clean' are verbs, so they take -s without '.",
+        "id": "'Vina's sister' dan 'my brother's job' menunjukkan hubungan, jadi pakai 's. 'Makes' dan 'cleans' adalah kata kerja, jadi -s ditulis tanpa tanda petik."
+      }
+    },
+    {
+      "id": "a07-reorder-doesnt",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-family-day"
+      ],
+      "instructions": {
+        "en": "Put the words in order.",
+        "id": "Susun kata-kata berikut menjadi kalimat."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "home",
+        "doesn't",
+        "early",
+        "brother",
+        "Her",
+        "come"
+      ],
+      "answer": "Her brother doesn't come home early",
+      "explanation": {
+        "en": "The person comes first, then 'doesn't' and the verb. 'Early' is at the end.",
+        "id": "Orangnya disebut dulu, lalu 'doesn't' dan kata kerja tanpa -s. 'Come home' tidak dipisah, dan 'early' ada di akhir."
+      }
+    },
+    {
+      "id": "a08-gap-hours",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-compare-days",
+        "o3-understand-hours"
+      ],
+      "instructions": {
+        "en": "Type 'from', 'to', 'at', 'in' or 'on'.",
+        "id": "Ketik 'from', 'to', 'at', 'in', atau 'on'."
+      },
+      "scoring": "deterministic",
+      "text": "Vina: \"My father drives a bus. He works ___ six ___ two. He comes home ___ three. He doesn't work ___ Sunday, and he doesn't work ___ night.\"",
+      "answers": [
+        [
+          "from"
+        ],
+        [
+          "to"
+        ],
+        [
+          "at"
+        ],
+        [
+          "on"
+        ],
+        [
+          "at"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'from ... to ...' for the hours, 'at' with a time and 'on' with a day. Say 'at night'.",
+        "id": "Pakai 'from ... to ...' untuk jam kerja, 'at' sebelum jam, dan 'on' sebelum hari. 'At night' adalah frasa tetap."
+      }
+    },
+    {
+      "id": "a09-pairs-endings",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-verb-endings"
+      ],
+      "instructions": {
+        "en": "Listen to the last sound. Which word do you hear?",
+        "id": "Dengarkan bunyi terakhirnya. Kata mana yang kamu dengar?"
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "works",
+          "b": "work",
+          "focus": "KS and K"
+        },
+        {
+          "a": "starts",
+          "b": "start",
+          "focus": "TS and T"
+        },
+        {
+          "a": "goes",
+          "b": "go",
+          "focus": "Z at the end"
+        },
+        {
+          "a": "comes",
+          "b": "come",
+          "focus": "Z at the end"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-endings",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-verb-endings"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say the last sound in 'works', 'starts', 'comes' and 'goes'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi terakhir dalam 'works', 'starts', 'comes', dan 'goes'."
+      },
+      "scoring": "pron",
+      "text": "My father works in a factory. He starts early and finishes at three. Then he comes home and helps my mother. He goes to bed at nine.",
+      "focus_phonemes": [
+        "S",
+        "Z"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-compare-days",
+        "o4-verb-endings"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-gita-is-in-bed"
+    },
+    {
+      "id": "a12-speak-family",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-family-day"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a new classmate about the day of one person in your family. The person works, studies or is at home. Say who it is. Say two or more things the person does every day, with one or more times. Then say one thing the person doesn't do: 'He doesn't ...' or 'She doesn't ...'.",
+        "id": "Ceritakan hari seorang anggota keluargamu kepada teman sekelas yang baru. Orang itu boleh bekerja, bersekolah, atau di rumah saja. Sebutkan siapa orangnya dan sedikitnya dua hal yang dia lakukan setiap hari. Sertakan sedikitnya satu jam. Lalu sebutkan satu hal yang tidak dia lakukan dengan 'He doesn't ...' atau 'She doesn't ...'."
+      },
+      "content_points": [
+        "who the person is",
+        "two or more things the person does every day, with -s on the verb",
+        "one or more times",
+        "one thing the person doesn't do, with doesn't"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My father driver. He work morning. He not work Sunday."
+        },
+        {
+          "band": "at",
+          "text": "My father works in a hospital. He starts work at nine and finishes at five. Then he comes home and cooks dinner. He doesn't work on Sunday."
+        },
+        {
+          "band": "above",
+          "text": "My grandmother is seventy years old, but she works every day. She gets up at four and makes noodles. She sells the noodles near a school from six to ten, and my brother helps too. Then she comes home, has lunch and sleeps. In the evening she watches TV, but she doesn't go to bed late. I get up at six, but my grandmother gets up at four!"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-iwan",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-compare-days",
+        "o3-understand-hours"
+      ],
+      "instructions": {
+        "en": "Talk with Iwan about work.",
+        "id": "Berbicaralah dengan Iwan tentang pekerjaan."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Iwan have tea at your house. He talks about his day and his brother's day. Tell Iwan about the working day of a person you know, and about your day.",
+        "id": "Kamu dan Iwan minum teh di rumahmu. Iwan bercerita tentang harinya dan hari kakaknya. Ceritakan hari kerja orang yang kamu kenal, lalu bandingkan dengan harimu sendiri."
+      },
+      "tutor_role": "Iwan, a friendly neighbour who speaks slowly and uses short sentences. He works in a shoe factory from seven in the morning to three in the afternoon. His brother cleans offices from nine at night to five in the morning and doesn't work on Sunday. Iwan starts with one or two sentences about his brother, then says 'And your family?' or 'And your friend?'. He asks one question at a time, only with 'Is he ...?', 'Is she ...?' or 'Do you ...?', such as 'Is she at work now?' and 'Do you work at night?'. To hear about hours or days, he does not ask: he says a sentence about his brother and gives the turn back with the person the learner talks about, such as 'My brother starts at nine. And your sister?' or 'My brother doesn't work on Sunday. And your father?'. To hear about the learner's own day he says 'I start at seven. And you?'. He never asks questions with 'does', 'what time' or 'where', and never asks about money. He is happy to hear about study or work at home too",
+      "learner_role": "Yourself, at home with a neighbour",
+      "goals": [
+        "Say where a person works: 'My sister works in an office.'",
+        "Say the hours: 'She works from eight to four.'",
+        "Say one thing the person doesn't do: 'She doesn't work on Sunday.'",
+        "Talk about the person and you: 'She starts at eight, but I start at seven.'",
+        "Say goodbye: 'See you, Iwan!'"
+      ],
+      "target_grammar_ids": [
+        "g-present-simple-he-she",
+        "g-present-simple-doesnt",
+        "g-prepositions-time"
+      ],
+      "target_vocab_ids": [
+        "v-start",
+        "v-finish",
+        "v-from-to",
+        "v-office",
+        "v-at-night"
+      ],
+      "max_turns": 12,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-night-work"
+      ],
+      "instructions": {
+        "en": "Read Vina's message to Iwan. Then answer the question.",
+        "id": "Bacalah pesan Vina untuk Iwan. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Iwan!\nMy sister's bakery is opposite the bus stop. Gita makes the bread, but she doesn't sell it. Her friend helps the customers from seven to three. Gita works from ten at night to six in the morning, and then she comes home.\nSee you!\nVina",
+      "stem": "It's ten o'clock in the morning. Iwan visits the bakery. Who's at work in the bakery?",
+      "options": [
+        "Gita",
+        "Vina",
+        "Gita's friend"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Gita's friend helps the customers from seven to three. Gita starts at ten at night, not at ten in the morning.",
+        "id": "Teman Gita melayani pelanggan dari jam tujuh pagi sampai jam tiga. Gita mulai jam sepuluh malam, bukan jam sepuluh pagi."
+      }
+    },
+    {
+      "id": "a15-read-set-article",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-night-work"
+      ],
+      "instructions": {
+        "en": "Read this short article about two people and their jobs. Then answer the questions.",
+        "id": "Bacalah artikel singkat tentang dua orang dan pekerjaan mereka. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THEY WORK AT NIGHT\n\nIt's ten o'clock at night. You go to bed, but Arman and Gita start work.\n\nArman works in a hotel. He has a uniform, and he helps the guests. He finishes at six and has breakfast at home with his children. Then they go to school, and Arman sleeps from eight to two.\n\nGita works in a bakery. She makes bread, and in the morning two shop assistants sell it. Gita comes home at seven. She doesn't drink coffee at night. \"I like my job,\" she says. \"The bakery is very quiet at night.\"",
+      "questions": [
+        {
+          "stem": "It's nine o'clock in the morning. Arman is ___.",
+          "options": [
+            "in bed",
+            "at work",
+            "at school"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Arman sleeps from eight to two, so at nine he is in bed.",
+            "id": "Arman tidur dari jam delapan sampai jam dua. Jadi, jam sembilan pagi dia ada di tempat tidur."
+          }
+        },
+        {
+          "stem": "Arman's children ___.",
+          "options": [
+            "work in a hotel",
+            "go to school at night",
+            "have breakfast with their father"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Arman has breakfast at home with his children. Then the children go to school.",
+            "id": "Arman sarapan di rumah bersama anak-anaknya. Setelah itu, anak-anaknya berangkat ke sekolah."
+          }
+        },
+        {
+          "stem": "At night, Gita's bakery ___.",
+          "options": [
+            "is very busy",
+            "isn't busy",
+            "doesn't have bread"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Gita says the bakery is very quiet at night, so it isn't busy. She makes bread at night.",
+            "id": "Kata Gita, toko roti itu sangat tenang di malam hari, jadi tidak ramai. Roti juga ada, karena Gita membuatnya malam hari."
+          }
+        },
+        {
+          "stem": "This article is about ___.",
+          "options": [
+            "two jobs at night",
+            "a new hotel",
+            "a family and their bakery"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The two people in the article start work at ten at night.",
+            "id": "Kedua orang dalam artikel ini mulai bekerja jam sepuluh malam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-sulastri",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-hours"
+      ],
+      "instructions": {
+        "en": "Sulastri talks about her son and her daughter. Listen, then answer the questions.",
+        "id": "Sulastri bercerita tentang anak laki-laki dan anak perempuannya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, I'm Sulastri. My daughter works in an office. She starts work at eight and finishes at four. My son drives a bus. He starts at four in the afternoon and finishes at eleven at night. He works from Monday to Saturday.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Sulastri's son is ___.",
+          "options": [
+            "an office worker",
+            "a driver",
+            "a student"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He drives a bus, so he is a driver. Sulastri's daughter works in an office.",
+            "id": "Dia mengemudikan bus, jadi dia sopir. Yang bekerja di kantor adalah anak perempuan Sulastri."
+          }
+        },
+        {
+          "stem": "At four o'clock in the afternoon, the daughter finishes work and the son ___.",
+          "options": [
+            "comes home",
+            "goes to bed",
+            "starts work"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The daughter works from eight to four. The son starts at four.",
+            "id": "Anak perempuannya bekerja dari jam delapan sampai jam empat. Anak laki-lakinya mulai bekerja jam empat."
+          }
+        },
+        {
+          "stem": "It's Monday, ten o'clock at night. The son is ___.",
+          "options": [
+            "at work",
+            "at home",
+            "in bed"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He works on Monday, and he finishes at eleven at night. At ten he is at work.",
+            "id": "Dia bekerja hari Senin dan baru selesai jam sebelas malam. Jadi, jam sepuluh malam dia masih bekerja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-profile",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-profile"
+      ],
+      "instructions": {
+        "en": "Write a short profile: a text about one person.",
+        "id": "Tulislah profil singkat, yaitu teks tentang satu orang."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your class has a page about people and their jobs. Write for your classmates about a person you know. Say who the person is and where he or she works. Write the hours with 'from ... to ...'. Say one thing the person does at work and one thing he or she doesn't do.",
+        "id": "Kelasmu punya halaman tentang orang-orang dan pekerjaan mereka. Tulis profil orang yang kamu kenal untuk teman-teman sekelasmu. Sebutkan siapa orangnya dan di mana dia bekerja. Tulis jam kerjanya dengan 'from ... to ...'. Lalu sebutkan satu hal yang dia lakukan di tempat kerja dan satu hal yang tidak dia lakukan."
+      },
+      "content_points": [
+        "who the person is",
+        "where the person works",
+        "the working hours, with from and to",
+        "one thing the person does at work, with -s on the verb",
+        "one thing the person doesn't do, with doesn't"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "my brother hotel. he work seven three. he help guest. no monday"
+        },
+        {
+          "band": "at",
+          "text": "My brother works in a hotel. He works from seven to three. He helps the guests and cleans the rooms. He doesn't work on Monday."
+        },
+        {
+          "band": "above",
+          "text": "My neighbour is sixty years old, and he has a small shop next to my house. He works from six in the morning to five in the afternoon. He sells eggs, rice and sugar, and his wife helps the customers too. They have a break at twelve. He doesn't work at night. He goes to bed at nine, but I go to bed at eleven!"
+        }
+      ],
+      "min_words": 15,
+      "max_words": 75
+    },
+    {
+      "id": "a18-fix-doesnt-works",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-profile"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My mother works in an office, but she doesn't works on Friday.",
+      "accepted_answers": [
+        "My mother works in an office, but she doesn't work on Friday.",
+        "My mother works in an office, but she does not work on Friday."
+      ],
+      "error_category": "word_form",
+      "explanation": {
+        "en": "After 'doesn't', the verb has no -s: 'doesn't work'.",
+        "id": "Akhiran -s sudah ada dalam 'doesn't', jadi kata kerjanya tanpa -s: 'work'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-i-she",
+      "a05-gap-iwans-list",
+      "a16-listen-set-sulastri",
+      "a15-read-set-article",
+      "a12-speak-family",
+      "a17-write-profile",
+      "a18-fix-doesnt-works"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-present-simple-he-she",
+      "g-present-simple-doesnt",
+      "g-possessive-s",
+      "g-prepositions-time"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-start"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-finish"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-from-to"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bakery"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sell"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-come-home"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-customer"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-at-night"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-he-she"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-doesnt"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-ks-ts"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-verb-z"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
