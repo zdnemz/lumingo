@@ -1,0 +1,1181 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u06",
+  "level": "A1",
+  "sequence": 6,
+  "title": {
+    "en": "Who's in this photo?",
+    "id": "Siapa saja di foto ini?"
+  },
+  "theme": "family",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u05"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-photo",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask and answer questions about the people in a family photo.",
+        "id": "Saya bisa bertanya dan menjawab tentang orang-orang dalam foto keluarga."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-present-family",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can present my family and say how people are related.",
+        "id": "Saya bisa memperkenalkan keluarga saya dan menjelaskan hubungan antaranggotanya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-who-is-who",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand who is who when someone talks about a family photo.",
+        "id": "Saya bisa memahami siapa saja yang disebut saat seseorang bercerita tentang foto keluarga."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-middle-dh",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound in the middle of 'mother' and 'brother'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' di tengah kata 'mother' dan 'brother'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-email",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short email in which someone writes about their family.",
+        "id": "Saya bisa membaca email singkat dari seseorang tentang keluarganya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-captions",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write short captions for photos of my family.",
+        "id": "Saya bisa menulis keterangan singkat untuk foto-foto keluarga saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-family",
+        "lemma": "family",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "keluarga"
+        },
+        "example": "This is my family."
+      },
+      {
+        "id": "v-photo",
+        "lemma": "photo",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "foto"
+        },
+        "example": "This photo is very funny."
+      },
+      {
+        "id": "v-mother",
+        "lemma": "mother",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ibu"
+        },
+        "example": "My mother is a doctor."
+      },
+      {
+        "id": "v-father",
+        "lemma": "father",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ayah, bapak"
+        },
+        "example": "Is he your father, Laras?"
+      },
+      {
+        "id": "v-parents",
+        "lemma": "parents",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "orang tua (ayah dan ibu)"
+        },
+        "example": "These are my parents."
+      },
+      {
+        "id": "v-sister",
+        "lemma": "sister",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "saudara perempuan (kakak atau adik)"
+        },
+        "example": "My sister is fifteen years old."
+      },
+      {
+        "id": "v-brother",
+        "lemma": "brother",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "saudara laki-laki (kakak atau adik)"
+        },
+        "example": "Bima is Laras's brother."
+      },
+      {
+        "id": "v-husband",
+        "lemma": "husband",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "suami"
+        },
+        "example": "Her husband is an engineer."
+      },
+      {
+        "id": "v-wife",
+        "lemma": "wife",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "istri"
+        },
+        "example": "My wife is at work today."
+      },
+      {
+        "id": "v-son",
+        "lemma": "son",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "anak laki-laki"
+        },
+        "example": "Our son is very quiet."
+      },
+      {
+        "id": "v-daughter",
+        "lemma": "daughter",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "anak perempuan"
+        },
+        "example": "Their daughter is a nurse."
+      },
+      {
+        "id": "v-child",
+        "lemma": "child",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "anak (lebih dari satu: children)"
+        },
+        "example": "This child is my neighbour's son."
+      },
+      {
+        "id": "v-baby",
+        "lemma": "baby",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bayi"
+        },
+        "example": "Who's this baby?"
+      },
+      {
+        "id": "v-grandmother",
+        "lemma": "grandmother",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "nenek"
+        },
+        "example": "My grandmother's phone is new."
+      },
+      {
+        "id": "v-grandfather",
+        "lemma": "grandfather",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kakek"
+        },
+        "example": "Danu's grandfather is a farmer."
+      },
+      {
+        "id": "v-grandparents",
+        "lemma": "grandparents",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kakek dan nenek"
+        },
+        "example": "My grandparents are from Semarang."
+      },
+      {
+        "id": "v-our",
+        "lemma": "our",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kami, kita (kepunyaan)"
+        },
+        "example": "Our teacher is very kind."
+      },
+      {
+        "id": "v-their",
+        "lemma": "their",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mereka (kepunyaan)"
+        },
+        "example": "What's their address?"
+      },
+      {
+        "id": "v-in-this-photo",
+        "lemma": "in this photo",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di foto ini"
+        },
+        "example": "My parents are in this photo."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-possessive-s",
+        "name": "Possessive 's",
+        "pattern": "person + 's + noun: Laras's brother, my mother's name. Question: What's your brother's name?",
+        "note": {
+          "en": "Say the person first and add 's: 'Bima's wife', 'my mother's name'. In 'She's my sister', 's is the short form of 'is'.",
+          "id": "Sebut pemiliknya dulu, lalu tambahkan 's: 'Bima's wife', 'my mother's name'. Dalam bahasa Indonesia urutannya terbalik: 'istri Bima', 'nama ibu saya'. Berbeda dengan itu, 's dalam 'She's my sister' adalah singkatan dari 'is'."
+        }
+      },
+      {
+        "id": "g-possessive-our-their",
+        "name": "our and their",
+        "pattern": "our + noun. their + noun.",
+        "note": {
+          "en": "'We' and 'our' go together. 'They' and 'their' go together: 'They're married. This is their son.'",
+          "id": "'We' berpasangan dengan 'our', dan 'they' dengan 'their': 'They're married. This is their son.' 'Our' bisa berarti 'kami' atau 'kita'."
+        }
+      },
+      {
+        "id": "g-possessive-his-her",
+        "name": "his and her with family",
+        "pattern": "his + noun (a man or a boy). her + noun (a woman or a girl).",
+        "note": {
+          "en": "Look at the person, not at the next word: Bima and his mother, Laras and her father.",
+          "id": "Lihat siapa pemiliknya, bukan kata sesudahnya. Ibu Bima adalah 'his mother' karena Bima laki-laki. Ayah Laras adalah 'her father' karena Laras perempuan."
+        }
+      },
+      {
+        "id": "g-be-he-she-it",
+        "name": "Who's this? He's ..., She's ...",
+        "pattern": "Who's this? Who's in this photo? This is + name. He's / She's + my brother, Bima's wife.",
+        "note": {
+          "en": "Ask 'Who's this?' about one person. Answer with 'This is', 'He's' or 'She's'.",
+          "id": "Pakai 'Who's this?' untuk menanyakan satu orang. Jawab dengan 'This is', 'He's', atau 'She's'."
+        }
+      },
+      {
+        "id": "g-be-we-they",
+        "name": "Who are they? They're ...",
+        "pattern": "Who are they? They're + my parents, Bima's children. We're + classmates.",
+        "note": {
+          "en": "Ask 'Who are they?' about two or more people. Answer with 'They're'.",
+          "id": "Pakai 'Who are they?' untuk menanyakan dua orang atau lebih. Jawab dengan 'They're'."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_family",
+      "identifying_people"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-dh-middle",
+        "focus": "The voiced 'th' sound in the middle of 'mother' and 'brother'",
+        "phonemes": [
+          "DH"
+        ],
+        "examples": [
+          "mother",
+          "brother",
+          "father"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-possessive-s",
+      "kind": "explanation",
+      "text": {
+        "en": "In English, the person is first. Then add 's: Bima's phone, my mother's name. Add 's to names with -s, too: Laras's brother.",
+        "id": "Bahasa Indonesia menyebut pemilik belakangan: 'ponsel Bima', 'nama ibu saya'. Bahasa Inggris menyebutnya dulu, lalu menambahkan 's: 'Bima's phone', 'my mother's name'. Nama yang berakhiran s juga begitu: 'Laras's', dibaca kira-kira 'Laras-iz'."
+      },
+      "examples": [
+        {
+          "en": "Ayu is Bima's wife.",
+          "id": "Ayu istri Bima."
+        },
+        {
+          "en": "What's your sister's name?",
+          "id": "Siapa nama saudara perempuanmu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-s-or-is",
+      "kind": "explanation",
+      "text": {
+        "en": "'She's my sister' is 'She is my sister'. Here, 's is the short form of 'is'. But 'my sister's name' isn't 'my sister is name'.",
+        "id": "Bentuk 's punya dua arti. Dalam 'She's my sister', 's adalah singkatan dari 'is'. Dalam 'my sister's name', 's menunjukkan pemilik. Untuk mengeceknya, ganti 's dengan 'is'. Kalau kalimatnya tetap masuk akal, itu 'is'."
+      },
+      "examples": [
+        {
+          "en": "She's my brother's wife.",
+          "id": "Dia istri saudara laki-laki saya."
+        },
+        {
+          "en": "My sister's a student.",
+          "id": "Saudara perempuan saya siswa."
+        }
+      ]
+    },
+    {
+      "id": "pr-our-their",
+      "kind": "explanation",
+      "text": {
+        "en": "I: my. You: your. He: his. She: her. We: our. They: their. Say these words first, too: our family, their son. 'Their' isn't 'they're'.",
+        "id": "Yang baru adalah 'our' (kami, kita) dan 'their' (mereka). Letaknya juga sebelum kata benda: 'our family', 'their son'. Jangan tertukar dengan 'they're', singkatan dari 'they are'."
+      },
+      "examples": [
+        {
+          "en": "Danu and I are classmates. Our teacher is very kind.",
+          "id": "Danu dan saya teman sekelas. Guru kami sangat baik hati."
+        },
+        {
+          "en": "They're married, and this is their daughter.",
+          "id": "Mereka sudah menikah, dan ini anak perempuan mereka."
+        }
+      ]
+    },
+    {
+      "id": "pr-brother-sister",
+      "kind": "culture_note",
+      "text": {
+        "en": "A brother is a man or a boy. A sister is a woman or a girl. Is your brother thirty years old or three years old? The word is the same!",
+        "id": "'Kakak' dan 'adik' menunjukkan siapa yang lebih tua. 'Brother' dan 'sister' menunjukkan laki-laki atau perempuan. Jadi, kakak laki-laki dan adik laki-laki sama-sama 'brother', sedangkan kakak perempuan dan adik perempuan sama-sama 'sister'."
+      },
+      "examples": [
+        {
+          "en": "This is my brother. He's six years old.",
+          "id": "Ini adik laki-laki saya. Umurnya enam tahun."
+        },
+        {
+          "en": "This is my sister. She's a doctor, and I'm a student.",
+          "id": "Ini kakak perempuan saya. Dia dokter, dan saya siswa."
+        }
+      ]
+    },
+    {
+      "id": "pr-children",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'one child', but 'two children'. No -s here! A son is a boy or a man. A daughter is a girl or a woman.",
+        "id": "'Child' berarti 'anak'. Untuk lebih dari satu anak, katakan 'children', bukan 'childs'. Untuk anak laki-laki ada kata 'son', untuk anak perempuan 'daughter', juga kalau sudah dewasa."
+      },
+      "examples": [
+        {
+          "en": "These children are my neighbour's daughters.",
+          "id": "Anak-anak ini anak perempuan tetangga saya."
+        },
+        {
+          "en": "My daughter is thirty years old.",
+          "id": "Anak perempuan saya berumur tiga puluh tahun."
+        }
+      ]
+    },
+    {
+      "id": "pr-photo-questions",
+      "kind": "tip",
+      "text": {
+        "en": "Ask about a photo: 'Who's in this photo?' One person: 'Who's this?' Two or more people: 'Who are they?' Learn 'in this photo' as one phrase.",
+        "id": "Untuk bertanya tentang foto, pakai 'Who's in this photo?' (Siapa saja di foto ini?). Untuk satu orang, tanyakan 'Who's this?' Untuk dua orang atau lebih, tanyakan 'Who are they?' Hafalkan 'in this photo' sebagai satu frasa."
+      },
+      "examples": [
+        {
+          "en": "Who's this? He's my grandfather.",
+          "id": "Siapa ini? Dia kakek saya."
+        },
+        {
+          "en": "Who are they? They're my parents.",
+          "id": "Siapa mereka? Mereka orang tua saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-dh-sound",
+      "kind": "tip",
+      "text": {
+        "en": "'Mother', 'father' and 'brother' have the 'th' sound of 'this' in the middle. It isn't the 'd' sound of 'day'.",
+        "id": "Di tengah 'mother', 'father', dan 'brother' ada bunyi 'th' yang sama dengan 'this'. Letakkan ujung lidah di antara gigi, bukan di belakangnya. Kalau di belakang gigi, yang terdengar bunyi d."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-family-photo",
+      "title": "Who's in this photo?",
+      "context": {
+        "en": "Laras and Danu are classmates. A photo of Laras's family is on her phone.",
+        "id": "Laras dan Danu teman sekelas. Laras menunjukkan foto keluarganya di ponsel."
+      },
+      "turns": [
+        {
+          "speaker": "Danu",
+          "text": "Laras, who's in this photo?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "My family! These are my parents, Eko and Wati."
+        },
+        {
+          "speaker": "Danu",
+          "text": "And is this your brother?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "Yes, it is! His name is Bima."
+        },
+        {
+          "speaker": "Danu",
+          "text": "Is this your sister?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "No, she's my brother's wife. Her name is Ayu."
+        },
+        {
+          "speaker": "Danu",
+          "text": "Oh, sorry! And who's this baby?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "That's their son. He's very funny!"
+        },
+        {
+          "speaker": "Danu",
+          "text": "And your mother is his grandmother!"
+        },
+        {
+          "speaker": "Laras",
+          "text": "Yes, she is, and she's very busy!"
+        },
+        {
+          "speaker": "Danu",
+          "text": "And is this your grandfather?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "No, that's our neighbour! He's very kind."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-photo",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-who-is-who"
+      ],
+      "instructions": {
+        "en": "Wati talks about a photo. Listen. Who's in this photo?",
+        "id": "Wati bercerita tentang sebuah foto. Dengarkan. Siapa yang ada di foto itu?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello! I'm Wati. Who's this? Is she my mother? No, she isn't. She's Eko's mother!",
+      "stem": "In this photo: ___",
+      "options": [
+        "Wati's mother",
+        "Eko's sister",
+        "Eko's mother"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Wati says 'She's Eko's mother', so she isn't Wati's mother.",
+        "id": "Wati berkata 'She's Eko's mother'. Jadi, perempuan di foto itu ibu Eko, bukan ibu Wati."
+      }
+    },
+    {
+      "id": "a02-match-family",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-present-family"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "mother",
+          "right": "ibu"
+        },
+        {
+          "left": "father",
+          "right": "ayah"
+        },
+        {
+          "left": "husband",
+          "right": "suami"
+        },
+        {
+          "left": "wife",
+          "right": "istri"
+        },
+        {
+          "left": "son",
+          "right": "anak laki-laki"
+        },
+        {
+          "left": "daughter",
+          "right": "anak perempuan"
+        },
+        {
+          "left": "grandmother",
+          "right": "nenek"
+        },
+        {
+          "left": "baby",
+          "right": "bayi"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-name-s",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-present-family"
+      ],
+      "instructions": {
+        "en": "Read the first sentence. Then type a name with 's, such as \"Bima's\".",
+        "id": "Baca kalimat pertama. Lalu ketik nama orang dengan 's, misalnya \"Bima's\"."
+      },
+      "scoring": "deterministic",
+      "text": "Eko: \"My wife is Wati.\" Wati is ___ wife.\nDanu: \"This is my umbrella.\" It's ___ umbrella.\nAyu: \"My phone is new.\" ___ phone is new.",
+      "answers": [
+        [
+          "Eko's"
+        ],
+        [
+          "Danu's"
+        ],
+        [
+          "Ayu's"
+        ]
+      ],
+      "explanation": {
+        "en": "Say the person first and add 's: Eko's wife, Danu's umbrella, Ayu's phone.",
+        "id": "Pemilik disebut dulu, lalu ditambah 's: 'Eko's wife' berarti 'istri Eko'."
+      }
+    },
+    {
+      "id": "a04-gap-our-their",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-present-family"
+      ],
+      "instructions": {
+        "en": "Type 'his', 'her', 'our' or 'their'.",
+        "id": "Ketik 'his', 'her', 'our', atau 'their'."
+      },
+      "scoring": "deterministic",
+      "text": "Laras: \"This is my mother. ___ name is Wati.\"\nLaras: \"Bima and Ayu are married. This baby is ___ son.\"\nLaras: \"Danu and I are classmates. ___ teacher is from Solo.\"\nLaras: \"This is my father. ___ name is Eko.\"",
+      "answers": [
+        [
+          "Her"
+        ],
+        [
+          "their"
+        ],
+        [
+          "Our"
+        ],
+        [
+          "His"
+        ]
+      ],
+      "explanation": {
+        "en": "One woman: her. One man: his. Bima and Ayu are 'they', so 'their'. Danu and I are 'we', so 'our'.",
+        "id": "Satu perempuan: 'her'. Satu laki-laki: 'his'. 'Bima and Ayu' sama dengan 'they', jadi 'their'. 'Danu and I' sama dengan 'we', jadi 'our'."
+      }
+    },
+    {
+      "id": "a05-gap-who-is-who",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-present-family"
+      ],
+      "instructions": {
+        "en": "Who is who? Use four of these words: brother, sister, father, mother, husband, grandmother.",
+        "id": "Siapa mereka? Pakai empat dari kata-kata ini: brother, sister, father, mother, husband, grandmother. Kata 'so' berarti 'jadi'."
+      },
+      "scoring": "deterministic",
+      "text": "Wati is Eko's wife. So Eko is Wati's ___.\nWati is Eko's wife, and Laras is their daughter. So Eko is Laras's ___.\nBima is Eko's son, and Laras is Eko's daughter. So Bima is Laras's ___.\nWati is Bima's mother, and this baby is Bima's son. So Wati is this baby's ___.",
+      "answers": [
+        [
+          "husband"
+        ],
+        [
+          "father"
+        ],
+        [
+          "brother"
+        ],
+        [
+          "grandmother"
+        ]
+      ],
+      "explanation": {
+        "en": "Look at the name with 's: 'Wati's husband' is Eko, and 'Laras's father' is Eko, too.",
+        "id": "Perhatikan nama yang memakai 's. Eko adalah suami bagi Wati ('Wati's husband') dan ayah bagi Laras ('Laras's father')."
+      }
+    },
+    {
+      "id": "a06-choose-s-is",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-present-family"
+      ],
+      "instructions": {
+        "en": "In one sentence, 's is the short form of 'is'. Which sentence?",
+        "id": "Dalam satu kalimat, 's adalah singkatan dari 'is'. Kalimat yang mana?"
+      },
+      "scoring": "deterministic",
+      "stem": "The sentence with 's = is: ___",
+      "options": [
+        "My brother's phone is new.",
+        "My brother's a driver.",
+        "This is my brother's wife."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'My brother's a driver' is 'My brother is a driver'. In the other sentences, a phone or a wife comes after 's.",
+        "id": "'My brother's a driver' sama dengan 'My brother is a driver'. Dalam dua kalimat lain, ada 'phone' dan 'wife' sesudah 's, jadi 's menunjukkan pemilik atau hubungan."
+      }
+    },
+    {
+      "id": "a07-reorder-name",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-photo"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "brother's",
+        "What's",
+        "name",
+        "your"
+      ],
+      "answer": "What's your brother's name",
+      "explanation": {
+        "en": "Say the person first, then 'name': your brother's name.",
+        "id": "Orangnya disebut dulu, baru 'name'. Urutannya terbalik dari 'nama saudaramu'."
+      }
+    },
+    {
+      "id": "a08-pairs-dh-d",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-middle-dh"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "other",
+          "b": "udder",
+          "focus": "DH and D"
+        },
+        {
+          "a": "worthy",
+          "b": "wordy",
+          "focus": "DH and D"
+        },
+        {
+          "a": "heather",
+          "b": "header",
+          "focus": "DH and D"
+        },
+        {
+          "a": "breathing",
+          "b": "breeding",
+          "focus": "DH and D"
+        }
+      ]
+    },
+    {
+      "id": "a09-read-aloud-dh",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-middle-dh"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say the 'th' sound in 'mother', 'father', 'brother' and 'grandmother'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'th' dalam 'mother', 'father', 'brother', dan 'grandmother'."
+      },
+      "scoring": "pron",
+      "text": "My mother and my father are in this photo. This is my brother, and that's my grandmother.",
+      "focus_phonemes": [
+        "DH"
+      ]
+    },
+    {
+      "id": "a10-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-photo",
+        "o4-middle-dh"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-family-photo"
+    },
+    {
+      "id": "a11-speak-family",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-present-family"
+      ],
+      "instructions": {
+        "en": "Speak for about twenty seconds.",
+        "id": "Berbicaralah selama kira-kira dua puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Show a family photo to a new classmate. It is your family or a family you know. Say who two or more people are, and say their names. Use 's one or more times, such as 'my brother's wife'.",
+        "id": "Tunjukkan sebuah foto keluarga kepada teman sekelas yang baru. Boleh keluargamu, boleh keluarga lain yang kamu kenal. Ceritakan sedikitnya dua orang di foto itu: siapa mereka dan siapa namanya. Pakai 's sedikitnya satu kali, misalnya 'my brother's wife'."
+      },
+      "content_points": [
+        "who two or more people in the family are",
+        "the names of these people",
+        "a possessive 's, such as 'my brother's wife'"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Mother, Wati. Brother name Bima."
+        },
+        {
+          "band": "at",
+          "text": "This is my mother. Her name is Wati. This is my brother, Bima. Ayu is Bima's wife."
+        },
+        {
+          "band": "above",
+          "text": "Hi! Who's in this photo? My family! These are my parents, Eko and Wati. My father is a farmer, and he's very funny. This is my brother, Bima, and that's his wife. Their son is very quiet, but he isn't quiet today!"
+        }
+      ],
+      "min_words": 8,
+      "max_words": 60
+    },
+    {
+      "id": "a12-roleplay-photos",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-photo",
+        "o3-who-is-who"
+      ],
+      "instructions": {
+        "en": "Talk with Eko about two family photos.",
+        "id": "Mengobrollah dengan Eko tentang dua foto keluarga."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Eko is your neighbour. A photo of his family is on his phone, and a photo of your family is on your phone. You can talk about a family you know, too.",
+        "id": "Eko adalah tetanggamu. Di ponselnya ada foto keluarganya, dan di ponselmu ada foto keluargamu. Kamu juga boleh bercerita tentang keluarga lain yang kamu kenal."
+      },
+      "tutor_role": "Eko, a kind neighbour who speaks slowly, uses short sentences and asks one simple question at a time about the learner's photo. In Eko's photo are his wife Wati, his daughter Laras, his son Bima and Bima's wife Ayu",
+      "learner_role": "Yourself, Eko's neighbour",
+      "goals": [
+        "Ask about a person in Eko's photo: 'Who's this?'",
+        "Ask for a name: 'What's your son's name?'",
+        "Name one person in your photo: 'This is my sister.'",
+        "Use 's: 'My sister's name is ...'",
+        "Say goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-possessive-s",
+        "g-possessive-his-her",
+        "g-be-he-she-it"
+      ],
+      "target_vocab_ids": [
+        "v-photo",
+        "v-son",
+        "v-daughter",
+        "v-wife"
+      ],
+      "max_turns": 10,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-email"
+      ],
+      "instructions": {
+        "en": "Read Wati's message to Ayu. What is on Wati's table?",
+        "id": "Bacalah pesan Wati untuk Ayu. Apa yang ada di meja Wati?"
+      },
+      "scoring": "deterministic",
+      "passage": "Good morning, Ayu!\nIs Bima at work today? His phone is on my table. And your son's bottle is in my bag!\nWati",
+      "stem": "On Wati's table: ___",
+      "options": [
+        "Bima's phone",
+        "Ayu's phone",
+        "a baby's bottle"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Wati asks about Bima and writes 'His phone': it's Bima's phone. The bottle is in her bag.",
+        "id": "Wati menanyakan Bima lalu menulis 'His phone', jadi itu ponsel Bima. Botol bayinya ada di tas Wati."
+      }
+    },
+    {
+      "id": "a14-read-set-email",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-email"
+      ],
+      "instructions": {
+        "en": "Read Danu's email. Then answer the questions.",
+        "id": "Bacalah email dari Danu. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "To: laras@example.com\nSubject: Our family photo\n\nHi, Laras!\n\nYour brother's baby is very funny! And this is our family photo. It's from today.\n\nThis is my mother. She's a farmer, and she's very kind. This is my mother's mother. She's seventy years old, but she's very busy! And this child is my sister's son. He's six, and he's very quiet.\n\nMy sister isn't in this photo. She's a police officer, and she's at work.\n\nAre your grandparents in your photos, too?\n\nSee you!\nDanu",
+      "questions": [
+        {
+          "stem": "Who's in Danu's photo?",
+          "options": [
+            "Danu's mother and his sister",
+            "Danu's mother and his grandmother",
+            "Laras's brother and his baby"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Danu writes 'my mother' and 'my mother's mother'. His sister isn't in this photo.",
+            "id": "Danu menyebut 'my mother' dan 'my mother's mother', yaitu ibu dan neneknya. Saudara perempuannya tidak ada di foto itu."
+          }
+        },
+        {
+          "stem": "Danu's grandmother is ___.",
+          "options": [
+            "seventy years old",
+            "very quiet",
+            "a farmer"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "'My mother's mother' is his grandmother. She's seventy.",
+            "id": "'My mother's mother' berarti ibu dari ibunya, yaitu nenek Danu. Umurnya tujuh puluh tahun."
+          }
+        },
+        {
+          "stem": "Danu's sister is this child's ___.",
+          "options": [
+            "sister",
+            "grandmother",
+            "mother"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Danu writes 'my sister's son', so his sister is this child's mother.",
+            "id": "'My sister's son' berarti anak laki-laki dari saudara perempuan Danu. Jadi, dia ibu anak itu."
+          }
+        },
+        {
+          "stem": "Laras: \"Is your sister in this photo, too?\" Danu: \"___\"",
+          "options": [
+            "Yes, she is. She's six.",
+            "No, she isn't. She's at work.",
+            "No, she isn't. She's a farmer."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Danu's sister is a police officer, and she's at work.",
+            "id": "Saudara perempuan Danu polisi. Dia sedang bekerja, jadi tidak ada di foto itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-listen-set-ayu",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-who-is-who"
+      ],
+      "instructions": {
+        "en": "Ayu shows a photo to a friend. Listen, then answer the questions.",
+        "id": "Ayu menunjukkan sebuah foto kepada temannya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Who's in this photo? My family! This is my father. He's a driver. This is my sister, and this is her husband. And who are these two children? They're my sister's daughters. They're five and eight, and they're very funny! My husband isn't in this photo. He's at work.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Ayu's ___ is a driver.",
+          "options": [
+            "husband",
+            "father",
+            "sister"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Ayu says 'This is my father. He's a driver.'",
+            "id": "Ayu berkata 'This is my father. He's a driver.' Kata 'he' di sini berarti ayahnya."
+          }
+        },
+        {
+          "stem": "Ayu's father: \"These two children? I'm their ___!\"",
+          "options": [
+            "grandfather",
+            "father",
+            "brother"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They're his daughter's children, so he is their grandfather.",
+            "id": "Kedua anak itu anak dari saudara perempuan Ayu. Jadi, ayah Ayu adalah kakek mereka."
+          }
+        },
+        {
+          "stem": "Who isn't in this photo?",
+          "options": [
+            "Ayu's sister",
+            "Ayu's father",
+            "Ayu's husband"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Ayu says her husband isn't in this photo. He's at work.",
+            "id": "Suami Ayu sedang bekerja, jadi dia tidak ada di foto itu. Suami saudara perempuannya ada."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-write-captions",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-captions"
+      ],
+      "instructions": {
+        "en": "Write short captions for three photos.",
+        "id": "Tulislah keterangan singkat untuk tiga foto."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Send three family photos to your classmate Danu. They are photos of your family or of a family you know. Write one or two short sentences for each photo. Say who is in it. Use 's one or more times, such as 'my mother's name'.",
+        "id": "Kamu akan mengirim tiga foto keluarga kepada Danu, teman sekelasmu. Boleh keluargamu, boleh keluarga lain yang kamu kenal. Tulis satu atau dua kalimat pendek untuk setiap foto. Jelaskan siapa yang ada di foto itu. Pakai 's sedikitnya satu kali, misalnya 'my mother's name'."
+      },
+      "content_points": [
+        "a short caption for each of three photos",
+        "who the people in the photos are",
+        "a possessive 's, such as 'my mother's name'"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "1 my mother. 2 brother me bima. 3 wife bima"
+        },
+        {
+          "band": "at",
+          "text": "Photo 1: This is my mother. Her name is Wati.\nPhoto 2: This is my brother, Bima.\nPhoto 3: This is Bima's wife, Ayu."
+        },
+        {
+          "band": "above",
+          "text": "Photo 1: These are my parents, Eko and Wati. They're very busy, but they aren't at work today!\nPhoto 2: This is my brother's son. He's very funny, and his grandmother is very tired!\nPhoto 3: Who are they? They're our neighbours, and this child is their daughter."
+        }
+      ],
+      "min_words": 8,
+      "max_words": 60
+    },
+    {
+      "id": "a17-fix-possessive",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-captions"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My brother name is Bima.",
+      "accepted_answers": [
+        "My brother's name is Bima.",
+        "My brother's name's Bima."
+      ],
+      "error_category": "word_form",
+      "explanation": {
+        "en": "The person is 'my brother', so add 's: my brother's name.",
+        "id": "Nama itu milik 'my brother', jadi tambahkan 's: 'my brother's name'. Bahasa Indonesia tidak perlu tanda ini."
+      }
+    },
+    {
+      "id": "a18-fix-children",
+      "type": "error_correction",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-present-family"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "They're my sister's childs.",
+      "accepted_answers": [
+        "They're my sister's children.",
+        "They are my sister's children."
+      ],
+      "error_category": "plural_number",
+      "explanation": {
+        "en": "One child, two children. 'Children' has no -s.",
+        "id": "Bentuk 'child' untuk lebih dari satu anak adalah 'children', tanpa -s."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-name-s",
+      "a04-gap-our-their",
+      "a15-listen-set-ayu",
+      "a14-read-set-email",
+      "a11-speak-family",
+      "a16-write-captions",
+      "a17-fix-possessive"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-possessive-s",
+      "g-possessive-our-their",
+      "g-possessive-his-her",
+      "g-be-he-she-it",
+      "g-be-we-they"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-brother"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sister"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-child"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-daughter"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-grandparents"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-their"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-possessive-s"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-possessive-our-their"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-dh-middle"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
