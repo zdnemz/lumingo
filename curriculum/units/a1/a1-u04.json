@@ -1,0 +1,1282 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u04",
+  "level": "A1",
+  "sequence": 4,
+  "title": {
+    "en": "What's your phone number?",
+    "id": "Berapa nomor teleponmu?"
+  },
+  "theme": "personal_details",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u03"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-details",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask and answer simple questions about personal details.",
+        "id": "Saya bisa bertanya dan menjawab pertanyaan sederhana tentang data diri."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-say-details",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say my age, my phone number and my city clearly.",
+        "id": "Saya bisa menyebutkan umur, nomor telepon, dan kota saya dengan jelas."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-numbers",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand numbers, ages and phone numbers when people say them slowly.",
+        "id": "Saya bisa memahami angka, umur, dan nomor telepon jika diucapkan pelan."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-ih-iy",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the sounds in 'six' and 'three'.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'six' dan 'three'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-form",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can find personal details on a simple form.",
+        "id": "Saya bisa menemukan data diri dalam formulir sederhana."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-details",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write my personal details in short sentences.",
+        "id": "Saya bisa menuliskan data diri saya dalam kalimat pendek."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-zero",
+        "lemma": "zero",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "nol (0)"
+        },
+        "example": "It's five five five, zero one one two."
+      },
+      {
+        "id": "v-eleven",
+        "lemma": "eleven",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sebelas (11)"
+        },
+        "example": "My classmate is eleven."
+      },
+      {
+        "id": "v-twelve",
+        "lemma": "twelve",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dua belas (12)"
+        },
+        "example": "I'm not eleven. I'm twelve."
+      },
+      {
+        "id": "v-thirteen",
+        "lemma": "thirteen",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tiga belas (13)"
+        },
+        "example": "She's thirteen today."
+      },
+      {
+        "id": "v-fifteen",
+        "lemma": "fifteen",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lima belas (15)"
+        },
+        "example": "He's a student, and he's fifteen."
+      },
+      {
+        "id": "v-twenty",
+        "lemma": "twenty",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dua puluh (20)"
+        },
+        "example": "I'm twenty years old."
+      },
+      {
+        "id": "v-thirty",
+        "lemma": "thirty",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tiga puluh (30)"
+        },
+        "example": "My teacher is thirty."
+      },
+      {
+        "id": "v-fifty",
+        "lemma": "fifty",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lima puluh (50)"
+        },
+        "example": "My neighbour is fifty, and he's very funny."
+      },
+      {
+        "id": "v-one-hundred",
+        "lemma": "one hundred",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "seratus (100)"
+        },
+        "example": "She's one hundred years old today!"
+      },
+      {
+        "id": "v-age",
+        "lemma": "age",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "umur, usia"
+        },
+        "example": "What's your age?"
+      },
+      {
+        "id": "v-years-old",
+        "lemma": "years old",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berumur ... tahun"
+        },
+        "example": "I'm twenty-five years old."
+      },
+      {
+        "id": "v-phone-number",
+        "lemma": "phone number",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "nomor telepon"
+        },
+        "example": "What's your phone number?"
+      },
+      {
+        "id": "v-email-address",
+        "lemma": "email address",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "alamat email"
+        },
+        "example": "My email address is new."
+      },
+      {
+        "id": "v-address",
+        "lemma": "address",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "alamat"
+        },
+        "example": "My address is 12 Kenanga Street."
+      },
+      {
+        "id": "v-city",
+        "lemma": "city",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kota"
+        },
+        "example": "Is your city quiet?"
+      },
+      {
+        "id": "v-street",
+        "lemma": "street",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jalan (seperti dalam alamat)"
+        },
+        "example": "My street is very quiet."
+      },
+      {
+        "id": "v-first-name",
+        "lemma": "first name",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "nama depan"
+        },
+        "example": "My first name is Bayu."
+      },
+      {
+        "id": "v-last-name",
+        "lemma": "last name",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "nama belakang"
+        },
+        "example": "Is Pratiwi your last name?"
+      },
+      {
+        "id": "v-married",
+        "lemma": "married",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sudah menikah"
+        },
+        "example": "Is your friend married?"
+      },
+      {
+        "id": "v-single",
+        "lemma": "single",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "belum menikah, lajang"
+        },
+        "example": "I'm not married. I'm single."
+      },
+      {
+        "id": "v-his",
+        "lemma": "his",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "-nya (milik laki-laki)"
+        },
+        "example": "This is Bayu. His last name is Saputra."
+      },
+      {
+        "id": "v-her",
+        "lemma": "her",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "-nya (milik perempuan)"
+        },
+        "example": "This is Mira. Her phone number is new."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-be-questions",
+        "name": "Yes/no questions with be",
+        "pattern": "Are you + ...? Yes, I am. / No, I'm not. Is he/she/it + ...? Yes, she is. / No, she isn't.",
+        "note": {
+          "en": "Put 'is' or 'are' first to make a question: 'She is a student.' 'Is she a student?' In a short answer, say 'Yes, I am', not 'Yes, I'm'.",
+          "id": "Untuk bertanya, pindahkan 'is' atau 'are' ke depan: 'She is a student.' menjadi 'Is she a student?' Tidak ada kata khusus seperti 'apakah'. Untuk jawaban singkat, katakan 'Yes, I am', bukan 'Yes, I'm'."
+        }
+      },
+      {
+        "id": "g-possessive-his-her",
+        "name": "his and her",
+        "pattern": "his + noun (a man or a boy). her + noun (a woman or a girl). What's his/her phone number?",
+        "note": {
+          "en": "Use 'his' for a man or a boy and 'her' for a woman or a girl. Indonesian has one ending, '-nya', for the two.",
+          "id": "Pakai 'his' untuk laki-laki dan 'her' untuk perempuan. Dalam bahasa Indonesia, keduanya cukup dengan akhiran '-nya'."
+        }
+      },
+      {
+        "id": "g-question-chunks",
+        "name": "Fixed questions: personal details",
+        "pattern": "How old are you? What's your phone number? What's your email address?",
+        "note": {
+          "en": "Learn these questions as whole sentences for now. In the last two, you can change 'your' to 'his' or 'her'.",
+          "id": "Hafalkan dulu pertanyaan ini sebagai kalimat utuh. Dalam dua pertanyaan terakhir, 'your' bisa kamu ganti dengan 'his' atau 'her'."
+        }
+      },
+      {
+        "id": "g-be-negative",
+        "name": "be: negative",
+        "pattern": "I'm not + ... He isn't + ... She isn't + ... It isn't + ...",
+        "note": {
+          "en": "Use 'not' after 'be' to say no or to correct a detail: 'I'm not married. I'm single.'",
+          "id": "Pakai 'not' setelah 'be' untuk menyangkal atau mengoreksi data: 'I'm not married. I'm single.'"
+        }
+      }
+    ],
+    "functions": [
+      "asking_for_personal_details",
+      "giving_personal_details"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ih-iy",
+        "focus": "The short sound in 'six' and the long sound in 'three'",
+        "phonemes": [
+          "IH",
+          "IY"
+        ],
+        "examples": [
+          "six",
+          "three",
+          "his",
+          "street"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-numbers-0-12",
+      "kind": "explanation",
+      "text": {
+        "en": "Numbers from 0 to 12: zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve. Learn 'eleven' and 'twelve' as new words.",
+        "id": "Angka 0 sampai 12: zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve. Angka 11 dan 12 punya kata sendiri, jadi perlu dihafal."
+      },
+      "examples": [
+        {
+          "en": "I'm not eleven. I'm twelve.",
+          "id": "Umur saya bukan sebelas, tetapi dua belas tahun."
+        }
+      ]
+    },
+    {
+      "id": "pr-numbers-13-100",
+      "kind": "explanation",
+      "text": {
+        "en": "From 13 to 19, the word ends in '-teen', and the end is strong (thir-TEEN): thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen. The tens end in '-ty', and the start is strong (THIR-ty): twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety. 25 is 'twenty-five'. 100 is 'one hundred'.",
+        "id": "Angka 13 sampai 19 berakhiran '-teen', seperti 'belas', dengan tekanan di akhir (thir-TEEN): thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen. Puluhan berakhiran '-ty', dengan tekanan di awal (THIR-ty): twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety. Untuk 25, gabungkan saja: 'twenty-five'. 100 adalah 'one hundred'."
+      },
+      "examples": [
+        {
+          "en": "She's fifteen.",
+          "id": "Umurnya lima belas."
+        },
+        {
+          "en": "She's fifty.",
+          "id": "Umurnya lima puluh."
+        }
+      ]
+    },
+    {
+      "id": "pr-age",
+      "kind": "explanation",
+      "text": {
+        "en": "Say your age with 'be': 'I'm twenty-five' or 'I'm twenty-five years old'. Do not leave out 'am', 'is' or 'are'.",
+        "id": "Dalam bahasa Indonesia kita berkata 'umur saya 25'. Dalam bahasa Inggris, pakai 'be': 'I'm twenty-five' atau 'I'm twenty-five years old'. Jangan sampai lupa 'am', 'is', atau 'are'."
+      },
+      "examples": [
+        {
+          "en": "How old are you?",
+          "id": "Berapa umurmu?"
+        },
+        {
+          "en": "I'm twenty-five years old.",
+          "id": "Umur saya dua puluh lima tahun."
+        }
+      ]
+    },
+    {
+      "id": "pr-phone-numbers",
+      "kind": "explanation",
+      "text": {
+        "en": "Say a phone number one digit at a time. For 0, you can say 'zero' or 'oh'. Stop for a moment after three or four digits. When you practise here, you can use a made-up phone number, email address and address.",
+        "id": "Sebutkan nomor telepon angka demi angka. Untuk 0, kamu bisa mengucapkan 'zero' atau 'oh'. Beri jeda sebentar setiap tiga atau empat angka. Nomor ponsel Indonesia lebih panjang, tetapi cara menyebutkannya sama. Saat berlatih di sini, kamu boleh memakai nomor telepon, alamat email, dan alamat karangan."
+      },
+      "examples": [
+        {
+          "en": "What's your phone number?",
+          "id": "Berapa nomor teleponmu?"
+        },
+        {
+          "en": "It's five five five, zero one three six.",
+          "id": "Nomornya lima lima lima, nol satu tiga enam."
+        }
+      ]
+    },
+    {
+      "id": "pr-yes-no-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "Statement: 'She is a student.' Question: 'Is she a student?' The word 'is' goes first. With 'you', the question starts with 'Are'.",
+        "id": "Kalimat biasa: 'She is a student.' Pertanyaan: 'Is she a student?' Kata 'is' pindah ke depan. Bahasa Indonesia cukup menambahkan 'apakah' atau menaikkan nada, tetapi dalam bahasa Inggris urutan katanya berubah. Untuk 'you', awali dengan 'Are'."
+      },
+      "examples": [
+        {
+          "en": "Are you a new student?",
+          "id": "Apakah kamu siswa baru?"
+        },
+        {
+          "en": "Is he from Manado?",
+          "id": "Apakah dia dari Manado?"
+        }
+      ]
+    },
+    {
+      "id": "pr-short-answers",
+      "kind": "explanation",
+      "text": {
+        "en": "Answer with more than 'yes' or 'no': 'Yes, I am.' 'No, I'm not.' 'Yes, she is.' 'No, he isn't.' Do not use the short form after 'yes': 'Yes, I'm' is not correct.",
+        "id": "Jawaban 'yes' atau 'no' saja bisa terdengar ketus. Tambahkan sedikit: 'Yes, I am.' 'No, I'm not.' 'Yes, she is.' 'No, he isn't.' Setelah 'yes', jangan pakai bentuk singkat: 'Yes, I'm' tidak benar."
+      },
+      "examples": [
+        {
+          "en": "Are you married? No, I'm not.",
+          "id": "Apakah kamu sudah menikah? Belum."
+        },
+        {
+          "en": "Is Saputra your last name? Yes, it is.",
+          "id": "Apakah Saputra nama belakangmu? Ya, benar."
+        }
+      ]
+    },
+    {
+      "id": "pr-his-her",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'his' for a man and 'her' for a woman. For Bayu, say 'his phone number'. For Mira, say 'her phone number'.",
+        "id": "'Nomor teleponnya' bisa berarti 'his phone number' atau 'her phone number'. Dalam bahasa Inggris kamu harus memilih: 'his' kalau pemiliknya laki-laki, seperti Bayu, dan 'her' kalau pemiliknya perempuan, seperti Mira."
+      },
+      "examples": [
+        {
+          "en": "This is Bayu. His address is new.",
+          "id": "Ini Bayu. Alamatnya baru."
+        },
+        {
+          "en": "This is Mira. Her address is new.",
+          "id": "Ini Mira. Alamatnya baru."
+        }
+      ]
+    },
+    {
+      "id": "pr-on-a-form",
+      "kind": "explanation",
+      "text": {
+        "en": "In an address, the number is first: '12 Kenanga Street'. In an email address, say 'at' for the @ sign and 'dot' for the full stop.",
+        "id": "Dalam alamat berbahasa Inggris, nomor ditulis lebih dulu: 'Jalan Kenanga 12' menjadi '12 Kenanga Street'. Saat menyebutkan alamat email, tanda @ dibaca 'at' dan titik dibaca 'dot'."
+      },
+      "examples": [
+        {
+          "en": "My address is 12 Kenanga Street.",
+          "id": "Alamat saya di Jalan Kenanga 12."
+        },
+        {
+          "en": "What's your email address? It's mira at example dot com.",
+          "id": "Apa alamat emailmu? Alamatnya mira@example.com."
+        }
+      ]
+    },
+    {
+      "id": "pr-one-name",
+      "kind": "culture_note",
+      "text": {
+        "en": "Many people in Indonesia have one name only. An English form often asks for a first name and a last name. Ask at the desk what to write. Some people write the same name two times.",
+        "id": "Banyak orang Indonesia hanya punya satu nama, padahal formulir berbahasa Inggris sering meminta 'first name' dan 'last name'. Tanyakan kepada petugas cara mengisinya. Ada yang menulis nama yang sama dua kali."
+      }
+    },
+    {
+      "id": "pr-personal-questions",
+      "kind": "culture_note",
+      "text": {
+        "en": "In many English-speaking countries, 'How old are you?' and 'Are you married?' are personal questions. They are fine at a clinic or at a front desk. Do not ask a person you do not know well.",
+        "id": "Di banyak negara berbahasa Inggris, 'How old are you?' dan 'Are you married?' termasuk pertanyaan pribadi. Di klinik atau meja pendaftaran, pertanyaan ini wajar. Kepada orang yang belum akrab, sebaiknya jangan bertanya begitu."
+      }
+    },
+    {
+      "id": "pr-six-three",
+      "kind": "tip",
+      "text": {
+        "en": "The sound in 'six' is short and relaxed. The sound in 'three' is long, and your lips are wide, as in a smile. 'His' has the sound of 'six'. 'He's' has the sound of 'three'.",
+        "id": "Bunyi vokal dalam 'six' pendek dan santai, mirip 'i' kedua dalam kata 'pilih'. Bunyi dalam 'three' lebih panjang, dengan bibir melebar seperti tersenyum. 'His' memakai bunyi 'six', sedangkan 'he's' memakai bunyi 'three'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-front-desk",
+      "title": "At the front desk",
+      "context": {
+        "en": "Bayu is at the front desk of an evening English course. Mrs. Yanti is writing his details on a form.",
+        "id": "Bayu berada di meja pendaftaran kursus malam bahasa Inggris. Bu Yanti mencatat data diri Bayu di formulir."
+      },
+      "turns": [
+        {
+          "speaker": "Mrs. Yanti",
+          "text": "Good evening! Are you a new student?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "Yes, I am. My name is Bayu Saputra."
+        },
+        {
+          "speaker": "Mrs. Yanti",
+          "text": "How old are you, Bayu?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "I'm twenty-four."
+        },
+        {
+          "speaker": "Mrs. Yanti",
+          "text": "And what's your phone number?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "It's five five five, zero one three six."
+        },
+        {
+          "speaker": "Mrs. Yanti",
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Bayu",
+          "text": "My friend Mira is a new student too."
+        },
+        {
+          "speaker": "Mrs. Yanti",
+          "text": "Is she from Malang?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "No, she isn't. She's from Manado."
+        },
+        {
+          "speaker": "Mrs. Yanti",
+          "text": "What's her phone number?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "It's five five five, zero one one four."
+        },
+        {
+          "speaker": "Mrs. Yanti",
+          "text": "Thank you, Bayu. See you in class!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-address",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-numbers"
+      ],
+      "instructions": {
+        "en": "Listen. Choose the number you hear.",
+        "id": "Dengarkan. Pilih angka yang kamu dengar."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello! I'm Tono. My address is thirty Kenanga Street.",
+      "stem": "Tono: \"My address is ___ Kenanga Street.\"",
+      "options": [
+        "13",
+        "30",
+        "33"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "He says 'thirty', and the start of the word is strong. 13 is 'thirteen', with a strong end.",
+        "id": "Dia mengucapkan 'thirty' dengan tekanan di awal kata. 13 adalah 'thirteen', dengan tekanan di akhir."
+      }
+    },
+    {
+      "id": "a02-match-form",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-details",
+        "o5-read-form"
+      ],
+      "instructions": {
+        "en": "This is a form for Bayu. Match each part with his details.",
+        "id": "Ini formulir Bayu. Pasangkan setiap bagian dengan data dirinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "First name",
+          "right": "Bayu"
+        },
+        {
+          "left": "Last name",
+          "right": "Saputra"
+        },
+        {
+          "left": "Age",
+          "right": "24"
+        },
+        {
+          "left": "City",
+          "right": "Malang"
+        },
+        {
+          "left": "Address",
+          "right": "8 Melati Street"
+        },
+        {
+          "left": "Phone number",
+          "right": "555 0136"
+        },
+        {
+          "left": "Email address",
+          "right": "bayu@example.com"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-numbers",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-say-details"
+      ],
+      "instructions": {
+        "en": "Type the missing number in each line.",
+        "id": "Ketik angka yang hilang di setiap baris."
+      },
+      "scoring": "deterministic",
+      "text": "ten, eleven, ___, thirteen\nfourteen, ___, sixteen, seventeen\ntwenty, thirty, ___, fifty",
+      "answers": [
+        [
+          "twelve",
+          "12"
+        ],
+        [
+          "fifteen",
+          "15"
+        ],
+        [
+          "forty",
+          "40"
+        ]
+      ],
+      "explanation": {
+        "en": "The numbers are 12, 15 and 40. 'Five' has a 'v', but 'fifteen' has an 'f'. 'Four' has a 'u', but 'forty' does not.",
+        "id": "Angkanya 12, 15, dan 40. 'Five' ditulis dengan 'v', tetapi 'fifteen' dengan 'f'. 'Four' memakai 'u', tetapi 'forty' tidak."
+      }
+    },
+    {
+      "id": "a04-gap-his-her",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-details",
+        "o2-say-details"
+      ],
+      "instructions": {
+        "en": "Type 'his' or 'her'.",
+        "id": "Ketik 'his' atau 'her'."
+      },
+      "scoring": "deterministic",
+      "text": "This is my friend Siska. ___ last name is Pratiwi, and she's an engineer. This is my neighbour Hasan. He's a driver. ___ phone number is 555 0145.",
+      "answers": [
+        [
+          "her"
+        ],
+        [
+          "his"
+        ]
+      ],
+      "explanation": {
+        "en": "Siska is 'she', so use 'her'. Hasan is 'he', so use 'his'.",
+        "id": "Siska adalah 'she', jadi pakai 'her'. Hasan adalah 'he', jadi pakai 'his'."
+      }
+    },
+    {
+      "id": "a05-short-answer",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-details"
+      ],
+      "instructions": {
+        "en": "Choose the correct answer.",
+        "id": "Pilih jawaban yang benar."
+      },
+      "scoring": "deterministic",
+      "stem": "Mira: \"Is Bayu a teacher?\"\nSiska: \"___ He's a student.\"",
+      "options": [
+        "No, he isn't.",
+        "No, he not.",
+        "No, she isn't.",
+        "Yes, he is."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Bayu is a student, so the answer is 'no'. Use 'he' for Bayu, and keep 'is' before 'not': 'he isn't'.",
+        "id": "Bayu seorang siswa, jadi jawabannya 'no'. Pakai 'he' untuk Bayu, dan 'is' harus tetap ada: 'he isn't'."
+      }
+    },
+    {
+      "id": "a06-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-details"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata ini menjadi pertanyaan."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "she",
+        "new",
+        "Is",
+        "student?",
+        "a"
+      ],
+      "answer": "Is she a new student?",
+      "explanation": {
+        "en": "In a question, 'is' goes before 'she'. Then say 'a new student'.",
+        "id": "Dalam pertanyaan, 'is' ada di depan 'she'. Setelah itu baru 'a new student'."
+      }
+    },
+    {
+      "id": "a07-dictation-phone",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-numbers"
+      ],
+      "instructions": {
+        "en": "Listen and type the sentence. You can use digits or words for the numbers.",
+        "id": "Dengarkan lalu ketik kalimatnya. Angka boleh ditulis dengan angka atau kata."
+      },
+      "scoring": "deterministic",
+      "audio_text": "My phone number is five five five, zero one nine two.",
+      "accepted_answers": [
+        "My phone number is 555 0192.",
+        "My phone number is 5550192.",
+        "My phone number is 555-0192.",
+        "My phone number is 5 5 5 0 1 9 2.",
+        "My phone number is 555 01 92.",
+        "My phone number is five five five, zero one nine two.",
+        "My phone number is five five five, oh one nine two."
+      ]
+    },
+    {
+      "id": "a08-pairs-ih-iy",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ih-iy"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "his",
+          "b": "he's",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "sit",
+          "b": "seat",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "fill",
+          "b": "feel",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "ship",
+          "b": "sheep",
+          "focus": "IH and IY"
+        }
+      ]
+    },
+    {
+      "id": "a09-read-aloud-six-three",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ih-iy"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud.",
+        "id": "Bacalah kalimat ini dengan suara keras."
+      },
+      "scoring": "pron",
+      "text": "Is he six? No, he isn't. He's three. His street is very quiet.",
+      "focus_phonemes": [
+        "IH",
+        "IY"
+      ]
+    },
+    {
+      "id": "a10-shadow-front-desk",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-details",
+        "o4-ih-iy"
+      ],
+      "instructions": {
+        "en": "Listen. Then repeat each line.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-front-desk"
+    },
+    {
+      "id": "a11-speak-details",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-say-details"
+      ],
+      "instructions": {
+        "en": "Speak for about twenty seconds. Say the phone number slowly.",
+        "id": "Berbicaralah selama kira-kira dua puluh detik. Sebutkan nomor teleponnya pelan-pelan."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You are at the front desk of an evening course. Say your name, your age, your city and your phone number.",
+        "id": "Kamu berada di meja pendaftaran kursus malam. Sebutkan nama, umur, kota, dan nomor teleponmu."
+      },
+      "content_points": [
+        "the speaker's name",
+        "the speaker's age",
+        "the speaker's city",
+        "a phone number, digit by digit"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Mira. Nineteen. Manado."
+        },
+        {
+          "band": "at",
+          "text": "Hello. My name is Mira. I'm nineteen years old. I'm from Manado. My phone number is five five five, zero one one eight."
+        },
+        {
+          "band": "above",
+          "text": "Good evening! My first name is Mira, and my last name is Lasut. I'm nineteen years old. I'm from Manado, but my address is in Malang. My phone number is five five five, zero one one eight, and my email address is mira at example dot com."
+        }
+      ],
+      "min_words": 10,
+      "max_words": 60
+    },
+    {
+      "id": "a12-roleplay-classmate",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-details",
+        "o2-say-details",
+        "o3-understand-numbers"
+      ],
+      "instructions": {
+        "en": "Talk with your classmate. Ask and answer.",
+        "id": "Berbicaralah dengan teman sekelasmu. Bertanyalah dan jawab pertanyaannya."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It is your first day at an English course. Your new classmate is friendly. Ask for her phone number and her email address.",
+        "id": "Ini hari pertamamu di kursus bahasa Inggris. Teman sekelas barumu ramah. Minta nomor telepon dan alamat emailnya."
+      },
+      "tutor_role": "Mira, a friendly new classmate from Manado. She is nineteen, her phone number is five five five, zero one one eight, and her email address is mira at example dot com. She speaks slowly, uses short sentences, asks one question at a time, asks at least one yes/no question such as 'Are you from Malang?' and asks for the learner's phone number",
+      "learner_role": "Yourself",
+      "goals": [
+        "Ask one question with 'Are you ...?'",
+        "Answer a yes/no question with a short answer",
+        "Ask for her phone number",
+        "Say your phone number digit by digit",
+        "Ask for her email address",
+        "Say goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-be-questions",
+        "g-question-chunks",
+        "g-be-negative"
+      ],
+      "target_vocab_ids": [
+        "v-phone-number",
+        "v-email-address",
+        "v-city",
+        "v-zero"
+      ],
+      "max_turns": 10,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-form"
+      ],
+      "instructions": {
+        "en": "Read the message from Mira and answer.",
+        "id": "Bacalah pesan Mira lalu jawab."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Bayu! It's Mira. This is my new phone number: 555 0118. My address is new too. It's 21 Mawar Street. My email address isn't new. See you in class!",
+      "stem": "Not new: ___",
+      "options": [
+        "her phone number",
+        "her address",
+        "her email address"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Her phone number and address are new, but she writes 'My email address isn't new'.",
+        "id": "Nomor telepon dan alamat Mira baru, tetapi dia menulis 'My email address isn't new'."
+      }
+    },
+    {
+      "id": "a14-read-set-clinic-form",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-form"
+      ],
+      "instructions": {
+        "en": "Read the form and the note. A patient is a person at a clinic. 'Right' here means 'correct'. Then answer the questions.",
+        "id": "Bacalah formulir dan catatannya, lalu jawab pertanyaannya. 'Patient' artinya pasien, 'note' artinya catatan, dan 'right' di sini artinya benar."
+      },
+      "scoring": "deterministic",
+      "passage": "City Clinic: new patient\n\nFirst name: Siska\nLast name: Pratiwi\nAge: 30\nJob: engineer\nMarried: yes\nAddress: 14 Anggrek Street\nCity: Malang\nPhone number: 555 0170\nEmail address: siska@example.com\n\nNote from Rudi, nurse\nSiska is a new patient. She is from Jayapura, but her address is in Malang. Her phone number on this form isn't right. It's 555 0117, not 555 0170. Her email address is fine.",
+      "questions": [
+        {
+          "stem": "Siska is ___.",
+          "options": [
+            "a nurse",
+            "single",
+            "married"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The form says 'Married: yes'. She is an engineer, and Rudi is the nurse.",
+            "id": "Di formulir tertulis 'Married: yes'. Dia insinyur, sedangkan perawatnya adalah Rudi."
+          }
+        },
+        {
+          "stem": "Her phone number is ___.",
+          "options": [
+            "555 0170",
+            "555 0117",
+            "555 0107"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The number on the form isn't right. Rudi writes the right number in his note: 555 0117.",
+            "id": "Nomor di formulir salah. Rudi menulis nomor yang benar di catatannya: 555 0117."
+          }
+        },
+        {
+          "stem": "Siska is from ___.",
+          "options": [
+            "Jayapura",
+            "Malang",
+            "Manado"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Her address is in Malang, but the note says 'She is from Jayapura'.",
+            "id": "Alamatnya di Malang, tetapi di catatan tertulis 'She is from Jayapura'."
+          }
+        },
+        {
+          "stem": "Is her email address right?",
+          "options": [
+            "No, it isn't.",
+            "No, she isn't.",
+            "Yes, it is."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Rudi writes 'Her email address is fine', so it is right.",
+            "id": "Rudi menulis 'Her email address is fine', jadi alamat emailnya benar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-listen-set-tono",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-numbers"
+      ],
+      "instructions": {
+        "en": "Listen to a phone message from Tono. He gives his details for a course form. Then answer the questions.",
+        "id": "Dengarkan pesan telepon Tono. Dia menyebutkan data dirinya untuk formulir kursus. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good evening! My name is Tono, and I'm a new student. I'm forty years old. I'm a nurse, and I'm married. My phone number is five five five, zero one eight three. My email address is tono at example dot com. Thank you. Goodbye!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Tono is ___ years old.",
+          "options": [
+            "40",
+            "14",
+            "50"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He says 'forty'. 14 is 'fourteen', and 50 is 'fifty'.",
+            "id": "Dia mengucapkan 'forty'. 14 adalah 'fourteen', dan 50 adalah 'fifty'."
+          }
+        },
+        {
+          "stem": "His phone number is ___.",
+          "options": [
+            "555 0138",
+            "555 0193",
+            "555 0183"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The last four digits are zero, one, eight, three.",
+            "id": "Empat angka terakhirnya zero, one, eight, three."
+          }
+        },
+        {
+          "stem": "Is Tono a doctor?",
+          "options": [
+            "Yes, he is.",
+            "No, he isn't.",
+            "No, I'm not."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He says 'I'm a nurse', so he isn't a doctor. Use 'he' for Tono.",
+            "id": "Dia berkata 'I'm a nurse', jadi dia bukan dokter. Pakai 'he' untuk Tono."
+          }
+        },
+        {
+          "stem": "Tono is ___.",
+          "options": [
+            "single",
+            "married",
+            "a teacher"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He says 'I'm married'. He is a student at the course, not a teacher.",
+            "id": "Dia berkata 'I'm married'. Di kursus itu dia siswa, bukan guru."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-write-details",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-details"
+      ],
+      "instructions": {
+        "en": "Write four or five short sentences.",
+        "id": "Tulislah empat atau lima kalimat pendek."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Mrs. Yanti works at the front desk of your English course. She needs your details for your student card. Write her a message with your name, your age, your phone number and your email address.",
+        "id": "Bu Yanti bertugas di meja pendaftaran kursus bahasa Inggrismu. Dia memerlukan data dirimu untuk membuat kartu siswa. Tulis pesan untuknya berisi nama, umur, nomor telepon, dan alamat emailmu."
+      },
+      "content_points": [
+        "the writer's name",
+        "the writer's age",
+        "a phone number",
+        "an email address"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "siska 30, number 555 0117"
+        },
+        {
+          "band": "at",
+          "text": "Hello, Mrs. Yanti. My name is Siska Pratiwi. I am 30 years old. My phone number is 555 0117. My email address is siska@example.com."
+        },
+        {
+          "band": "above",
+          "text": "Good evening, Mrs. Yanti! I'm a new student. My first name is Siska, and my last name is Pratiwi. I'm 30 years old, and I'm an engineer. My phone number is 555 0117, and my email address is siska@example.com. My address is 14 Anggrek Street, Malang. Thank you! See you in class!"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 60
+    },
+    {
+      "id": "a17-fix-age",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-details"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Ada satu kesalahan dalam kalimat ini. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I 25 years old.",
+      "accepted_answers": [
+        "I am 25 years old.",
+        "I'm 25 years old.",
+        "I am 25.",
+        "I'm 25.",
+        "I am twenty-five years old.",
+        "I'm twenty-five years old.",
+        "I am twenty-five.",
+        "I'm twenty-five.",
+        "I am twenty five years old.",
+        "I'm twenty five years old.",
+        "I am twenty five.",
+        "I'm twenty five."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "English needs 'am' after 'I' when you say your age: 'I am 25 years old.'",
+        "id": "Untuk menyebutkan umur, bahasa Inggris memerlukan 'am' setelah 'I': 'I am 25 years old.'"
+      }
+    },
+    {
+      "id": "a18-fix-her",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-details"
+      ],
+      "instructions": {
+        "en": "This question is about Mira. It has one mistake. Write it correctly.",
+        "id": "Pertanyaan ini tentang Mira. Ada satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "What's she phone number?",
+      "accepted_answers": [
+        "What's her phone number?",
+        "What is her phone number?",
+        "What's Mira's phone number?",
+        "What is Mira's phone number?"
+      ],
+      "error_category": "pronoun",
+      "explanation": {
+        "en": "Before a noun such as 'phone number', use 'her', not 'she'.",
+        "id": "Di depan kata benda seperti 'phone number', pakai 'her', bukan 'she'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-numbers",
+      "a04-gap-his-her",
+      "a05-short-answer",
+      "a15-listen-set-tono",
+      "a14-read-set-clinic-form",
+      "a11-speak-details",
+      "a16-write-details",
+      "a17-fix-age"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-be-questions",
+      "g-possessive-his-her",
+      "g-question-chunks",
+      "g-be-negative"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-thirteen"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-thirty"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fifteen"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fifty"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-years-old"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-phone-number"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-last-name"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-her"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-be-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-possessive-his-her"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ih-iy"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge and have not been checked against a word list."
+  }
+}
