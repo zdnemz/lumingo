@@ -1,0 +1,2035 @@
+{
+  "schema_version": "1.0",
+  "level": "A1",
+  "units": [
+    {
+      "id": "a1-u01",
+      "sequence": 1,
+      "title": {
+        "en": "Hello! Nice to meet you",
+        "id": "Halo! Senang bertemu denganmu"
+      },
+      "theme": "greetings_and_introductions",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can greet someone and say goodbye with simple words.",
+            "id": "Saya bisa menyapa seseorang dan berpamitan dengan kata-kata sederhana."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say my name and where I am from.",
+            "id": "Saya bisa menyebutkan nama dan asal saya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand simple greetings and questions about my name and my city when people speak slowly.",
+            "id": "Saya bisa memahami sapaan sederhana serta pertanyaan tentang nama dan kota saya jika orang berbicara pelan."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'th' sound in 'thank you'.",
+            "id": "Saya bisa mengucapkan bunyi 'th' dalam 'thank you'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a very short message in which people give their names and say where they are from.",
+            "id": "Saya bisa membaca pesan sangat singkat berisi nama dan asal orang."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write two or three short sentences to introduce myself.",
+            "id": "Saya bisa menulis dua atau tiga kalimat pendek untuk memperkenalkan diri."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-be-i-am",
+        "g-be-from",
+        "g-question-chunks"
+      ],
+      "vocabulary_field": "greetings, goodbyes, names and home towns",
+      "functions": [
+        "greeting",
+        "introducing_oneself",
+        "saying_goodbye"
+      ],
+      "pronunciation_focus": [
+        "TH in thank, against T"
+      ]
+    },
+    {
+      "id": "a1-u02",
+      "sequence": 2,
+      "title": {
+        "en": "This is my friend",
+        "id": "Ini teman saya"
+      },
+      "theme": "people_i_know",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can introduce a friend to another person.",
+            "id": "Saya bisa memperkenalkan teman kepada orang lain."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say who a person is, where they are from and what they are like.",
+            "id": "Saya bisa menyebutkan siapa seseorang, dari mana asalnya, dan seperti apa orangnya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand who people are when someone introduces them slowly.",
+            "id": "Saya bisa memahami siapa saja yang diperkenalkan jika orang berbicara pelan."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'th' sound in 'this'.",
+            "id": "Saya bisa mengucapkan bunyi 'th' dalam 'this'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short post about someone's friends and neighbours.",
+            "id": "Saya bisa membaca tulisan singkat tentang teman dan tetangga seseorang."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a few short sentences about a friend.",
+            "id": "Saya bisa menulis beberapa kalimat pendek tentang seorang teman."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-be-he-she-it",
+        "g-this-is",
+        "g-possessive-my-your",
+        "g-be-from"
+      ],
+      "vocabulary_field": "friends, classmates and neighbours, and simple words for what people are like",
+      "functions": [
+        "introducing_others",
+        "describing_people"
+      ],
+      "pronunciation_focus": [
+        "DH in this, against D"
+      ]
+    },
+    {
+      "id": "a1-u03",
+      "sequence": 3,
+      "title": {
+        "en": "I'm a nurse",
+        "id": "Saya perawat"
+      },
+      "theme": "jobs",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can say what I do and correct someone politely.",
+            "id": "Saya bisa menyebutkan pekerjaan saya dan mengoreksi orang dengan sopan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say what job two or three people do.",
+            "id": "Saya bisa menyebutkan pekerjaan dua atau tiga orang."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand people's jobs in a short, slow talk.",
+            "id": "Saya bisa memahami pekerjaan orang dalam percakapan pendek yang pelan."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the last sound in words like 'cook' and 'job'.",
+            "id": "Saya bisa mengucapkan bunyi terakhir dalam kata seperti 'cook' dan 'job'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read short notes about people and their jobs.",
+            "id": "Saya bisa membaca catatan singkat tentang orang dan pekerjaannya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write short sentences about my job and another person's job.",
+            "id": "Saya bisa menulis kalimat pendek tentang pekerjaan saya dan pekerjaan orang lain."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-article-a-an",
+        "g-be-negative",
+        "g-be-he-she-it"
+      ],
+      "vocabulary_field": "common jobs",
+      "functions": [
+        "talking_about_jobs",
+        "correcting_information"
+      ],
+      "pronunciation_focus": [
+        "Final K, B and T, as in cook, job and artist"
+      ]
+    },
+    {
+      "id": "a1-u04",
+      "sequence": 4,
+      "title": {
+        "en": "What's your phone number?",
+        "id": "Berapa nomor teleponmu?"
+      },
+      "theme": "personal_details",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask and answer simple questions about personal details.",
+            "id": "Saya bisa bertanya dan menjawab pertanyaan sederhana tentang data diri."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say my age, my phone number and my city clearly.",
+            "id": "Saya bisa menyebutkan umur, nomor telepon, dan kota saya dengan jelas."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand numbers, ages and phone numbers when people say them slowly.",
+            "id": "Saya bisa memahami angka, umur, dan nomor telepon jika diucapkan pelan."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the sounds in 'six' and 'three'.",
+            "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'six' dan 'three'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can find personal details on a simple form.",
+            "id": "Saya bisa menemukan data diri dalam formulir sederhana."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write my personal details in short sentences.",
+            "id": "Saya bisa menuliskan data diri saya dalam kalimat pendek."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-be-questions",
+        "g-possessive-his-her",
+        "g-question-chunks",
+        "g-be-negative"
+      ],
+      "vocabulary_field": "numbers to one hundred, age, phone, email and address",
+      "functions": [
+        "asking_for_personal_details",
+        "giving_personal_details"
+      ],
+      "pronunciation_focus": [
+        "IH and IY, as in six and three"
+      ]
+    },
+    {
+      "id": "a1-u05",
+      "sequence": 5,
+      "title": {
+        "en": "What are these?",
+        "id": "Apa ini?"
+      },
+      "theme": "classroom_things",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask what things are and whose they are in the classroom.",
+            "id": "Saya bisa menanyakan nama benda di kelas dan milik siapa benda itu."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can name the things in my bag and on my table.",
+            "id": "Saya bisa menyebutkan benda-benda di tas dan di meja saya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand which things people talk about in class.",
+            "id": "Saya bisa memahami benda apa yang dibicarakan orang di kelas."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the ending in words like 'pens' and 'bags'.",
+            "id": "Saya bisa mengucapkan akhiran dalam kata seperti 'pens' dan 'bags'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short notice about lost things.",
+            "id": "Saya bisa membaca pengumuman singkat tentang barang yang tertinggal."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short message about things I have found.",
+            "id": "Saya bisa menulis pesan singkat tentang barang yang saya temukan."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-plural-s",
+        "g-this-that-these-those",
+        "g-be-we-they",
+        "g-article-a-an",
+        "g-be-questions"
+      ],
+      "vocabulary_field": "things in a classroom and in a bag",
+      "functions": [
+        "naming_things",
+        "asking_about_things"
+      ],
+      "pronunciation_focus": [
+        "Z at the end of pens and bags"
+      ]
+    },
+    {
+      "id": "a1-u06",
+      "sequence": 6,
+      "title": {
+        "en": "Who's in this photo?",
+        "id": "Siapa saja di foto ini?"
+      },
+      "theme": "family",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask and answer questions about the people in a family photo.",
+            "id": "Saya bisa bertanya dan menjawab tentang orang-orang dalam foto keluarga."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can present my family and say how people are related.",
+            "id": "Saya bisa memperkenalkan keluarga saya dan menjelaskan hubungan antaranggotanya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand who is who when someone talks about a family photo.",
+            "id": "Saya bisa memahami siapa saja yang disebut saat seseorang bercerita tentang foto keluarga."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'th' sound in the middle of 'mother' and 'brother'.",
+            "id": "Saya bisa mengucapkan bunyi 'th' di tengah kata 'mother' dan 'brother'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short email in which someone writes about their family.",
+            "id": "Saya bisa membaca email singkat dari seseorang tentang keluarganya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write short captions for photos of my family.",
+            "id": "Saya bisa menulis keterangan singkat untuk foto-foto keluarga saya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-possessive-s",
+        "g-possessive-our-their",
+        "g-possessive-his-her",
+        "g-be-he-she-it",
+        "g-be-we-they"
+      ],
+      "vocabulary_field": "family members and family photos",
+      "functions": [
+        "talking_about_family",
+        "identifying_people"
+      ],
+      "pronunciation_focus": [
+        "DH in mother and brother, against D"
+      ]
+    },
+    {
+      "id": "a1-u07",
+      "sequence": 7,
+      "title": {
+        "en": "There are two bedrooms",
+        "id": "Kamar tidurnya ada dua"
+      },
+      "theme": "home",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can tell a friend about my home and react to what they say about theirs.",
+            "id": "Saya bisa bercerita kepada teman tentang rumah saya dan menanggapi cerita tentang rumahnya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe the rooms in my home and what is in them.",
+            "id": "Saya bisa menggambarkan ruangan di rumah saya dan apa saja isinya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand which rooms and furniture a person has when they describe a home.",
+            "id": "Saya bisa memahami ruangan dan perabot apa saja yang ada saat seseorang menggambarkan rumahnya."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the last sound in 'bed' and 'big' clearly.",
+            "id": "Saya bisa mengucapkan bunyi terakhir dalam 'bed' dan 'big' dengan jelas."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short advert for a house and find the number of rooms.",
+            "id": "Saya bisa membaca iklan rumah yang singkat dan menemukan jumlah ruangannya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short post about my home.",
+            "id": "Saya bisa menulis unggahan singkat tentang rumah saya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-there-is-are",
+        "g-adjective-noun",
+        "g-article-a-an",
+        "g-plural-s",
+        "g-possessive-our-their"
+      ],
+      "vocabulary_field": "rooms, furniture and simple words for size and look",
+      "functions": [
+        "describing_a_home",
+        "saying_what_there_is"
+      ],
+      "pronunciation_focus": [
+        "Final D and G, as in bed and big"
+      ]
+    },
+    {
+      "id": "a1-u08",
+      "sequence": 8,
+      "title": {
+        "en": "Where are my keys?",
+        "id": "Kunci saya di mana, ya?"
+      },
+      "theme": "things_at_home",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask where something is and help another person find it.",
+            "id": "Saya bisa menanyakan letak suatu benda dan membantu orang lain menemukannya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say where five or six things are in a room.",
+            "id": "Saya bisa menyebutkan letak lima atau enam benda di sebuah ruangan."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a short talk between two people who look for something at home.",
+            "id": "Saya bisa mengikuti percakapan pendek dua orang yang mencari barang di rumah."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the vowels in 'bag' and 'bed'.",
+            "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'bag' dan 'bed'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a note on the fridge that says where things are.",
+            "id": "Saya bisa membaca catatan di kulkas tentang letak barang-barang."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a list of my things and where they are.",
+            "id": "Saya bisa menulis daftar barang saya beserta letaknya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-prepositions-place",
+        "g-article-the",
+        "g-be-questions",
+        "g-possessive-my-your"
+      ],
+      "vocabulary_field": "everyday things at home and words for position",
+      "functions": [
+        "asking_where_things_are",
+        "saying_where_things_are"
+      ],
+      "pronunciation_focus": [
+        "AE and EH, as in bag and bed"
+      ]
+    },
+    {
+      "id": "a1-u09",
+      "sequence": 9,
+      "title": {
+        "en": "Is there a bank near here?",
+        "id": "Ada bank di dekat sini?"
+      },
+      "theme": "my_neighbourhood",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask if there is a place like a bank or a pharmacy nearby, and answer the same question.",
+            "id": "Saya bisa menanyakan apakah ada tempat seperti bank atau apotek di dekat sini, dan menjawab pertanyaan serupa."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say what there is and what there isn't on my street.",
+            "id": "Saya bisa menyebutkan apa yang ada dan yang tidak ada di jalan tempat saya tinggal."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand which places are in an area when a person who lives there describes it.",
+            "id": "Saya bisa memahami tempat apa saja yang ada di suatu daerah saat warganya menggambarkannya."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'sh' sound in 'shop'.",
+            "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'shop'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can find useful places in a short guide to a neighbourhood.",
+            "id": "Saya bisa menemukan tempat-tempat yang berguna dalam panduan singkat tentang suatu lingkungan."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a message to a new neighbour about the places near us.",
+            "id": "Saya bisa menulis pesan kepada tetangga baru tentang tempat-tempat di sekitar kami."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-there-is-questions",
+        "g-there-is-negative",
+        "g-there-is-are",
+        "g-prepositions-place",
+        "g-article-a-an"
+      ],
+      "vocabulary_field": "shops, services and public places near home",
+      "functions": [
+        "asking_about_places",
+        "describing_a_neighbourhood"
+      ],
+      "pronunciation_focus": [
+        "SH in shop, against S"
+      ]
+    },
+    {
+      "id": "a1-u10",
+      "sequence": 10,
+      "title": {
+        "en": "Welcome to our home",
+        "id": "Selamat datang di rumah kami"
+      },
+      "theme": "visiting_a_friend",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can welcome a guest, introduce the people at home and show the guest where things are.",
+            "id": "Saya bisa menyambut tamu, memperkenalkan orang di rumah, dan menunjukkan letak barang yang diperlukan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can give a short tour of a home, room by room.",
+            "id": "Saya bisa mengajak orang berkeliling rumah dan menjelaskan ruangannya satu per satu."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand a friend who shows me around a home and names the people there.",
+            "id": "Saya bisa memahami teman yang mengajak saya berkeliling rumah dan menyebutkan siapa saja di sana."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'v' sound in 'very' and 'living room'.",
+            "id": "Saya bisa mengucapkan bunyi 'v' dalam 'very' dan 'living room'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a very short story about a visit to a friend's home.",
+            "id": "Saya bisa membaca cerita sangat pendek tentang kunjungan ke rumah teman."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a thank-you card and say what is nice about a friend's home.",
+            "id": "Saya bisa menulis kartu ucapan terima kasih dan menyebutkan apa yang bagus dari rumah teman."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-this-is",
+        "g-possessive-our-their",
+        "g-there-is-are",
+        "g-adjective-noun",
+        "g-prepositions-place"
+      ],
+      "vocabulary_field": "guests and hosts, with the words for family and home from earlier units",
+      "functions": [
+        "welcoming_a_guest",
+        "showing_someone_around",
+        "thanking"
+      ],
+      "pronunciation_focus": [
+        "V in very and living, against F and P"
+      ]
+    },
+    {
+      "id": "a1-u11",
+      "sequence": 11,
+      "title": {
+        "en": "I don't drink coffee",
+        "id": "Saya tidak minum kopi"
+      },
+      "theme": "food_and_drink",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can talk with a friend about food we like and don't like.",
+            "id": "Saya bisa mengobrol dengan teman tentang makanan yang kami suka dan tidak suka."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say what I eat and drink for breakfast, lunch and dinner.",
+            "id": "Saya bisa menyebutkan apa yang saya makan dan minum saat sarapan, makan siang, dan makan malam."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand what people like to eat and drink in a short talk.",
+            "id": "Saya bisa memahami makanan dan minuman kesukaan orang dalam percakapan pendek."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the vowels in 'good' and 'food'.",
+            "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'good' dan 'food'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read short posts in which people write about their breakfast.",
+            "id": "Saya bisa membaca unggahan singkat orang-orang tentang sarapan mereka."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can fill in a short food survey with sentences about what I eat and don't eat.",
+            "id": "Saya bisa mengisi survei makanan singkat dengan kalimat tentang apa yang saya makan dan tidak makan."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-present-simple-i-you",
+        "g-present-simple-dont",
+        "g-plural-s"
+      ],
+      "vocabulary_field": "common food and drinks, and the names of meals",
+      "functions": [
+        "talking_about_food",
+        "expressing_likes_and_dislikes"
+      ],
+      "pronunciation_focus": [
+        "UH and UW, as in good and food"
+      ]
+    },
+    {
+      "id": "a1-u12",
+      "sequence": 12,
+      "title": {
+        "en": "What time is it?",
+        "id": "Jam berapa sekarang?"
+      },
+      "theme": "telling_the_time",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask for the time and tell another person the time.",
+            "id": "Saya bisa menanyakan jam dan memberi tahu orang lain jam berapa sekarang."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say the days and times of my classes, my work and other things I do every week.",
+            "id": "Saya bisa menyebutkan hari dan jam kelas, kerja, dan kegiatan mingguan saya yang lain."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can catch the day and the time in a short announcement.",
+            "id": "Saya bisa menangkap hari dan jam dalam pengumuman singkat."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say 'three' and 'thirty' with the 'th' sound, and 'five' and 'seven' with the 'v' sound.",
+            "id": "Saya bisa mengucapkan 'three' dan 'thirty' dengan bunyi 'th', serta 'five' dan 'seven' dengan bunyi 'v'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can find the day and the time of a class in a timetable.",
+            "id": "Saya bisa menemukan hari dan jam sebuah kelas dalam jadwal."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a message to tell a friend when a class or meeting is.",
+            "id": "Saya bisa menulis pesan untuk memberi tahu teman kapan sebuah kelas atau pertemuan diadakan."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-it-time-weather",
+        "g-prepositions-time",
+        "g-be-questions"
+      ],
+      "vocabulary_field": "clock times, days of the week and parts of the day",
+      "functions": [
+        "asking_for_the_time",
+        "telling_the_time"
+      ],
+      "pronunciation_focus": [
+        "TH in three and thirty, against T",
+        "V in five and seven, against F and P"
+      ]
+    },
+    {
+      "id": "a1-u13",
+      "sequence": 13,
+      "title": {
+        "en": "Do you get up early?",
+        "id": "Kamu bangun pagi-pagi?"
+      },
+      "theme": "daily_routine",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask a friend yes or no questions about their day and answer questions about mine.",
+            "id": "Saya bisa mengajukan pertanyaan ya atau tidak tentang keseharian teman dan menjawab pertanyaan tentang keseharian saya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can tell someone about my normal day from morning to night.",
+            "id": "Saya bisa menceritakan hari biasa saya dari pagi sampai malam."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand what a person does in the morning and in the evening, and at what time.",
+            "id": "Saya bisa memahami apa yang dilakukan seseorang di pagi dan malam hari, dan jam berapa."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the vowels in 'dinner' and 'sleep'.",
+            "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'dinner' dan 'sleep'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short interview about someone's day.",
+            "id": "Saya bisa membaca wawancara singkat tentang keseharian seseorang."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short post about my working day or school day.",
+            "id": "Saya bisa menulis unggahan singkat tentang hari kerja atau hari sekolah saya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-present-simple-do-questions",
+        "g-present-simple-i-you",
+        "g-present-simple-dont",
+        "g-prepositions-time"
+      ],
+      "vocabulary_field": "everyday actions from morning to night",
+      "functions": [
+        "describing_a_routine",
+        "asking_about_habits"
+      ],
+      "pronunciation_focus": [
+        "IH and IY, as in dinner and sleep"
+      ]
+    },
+    {
+      "id": "a1-u14",
+      "sequence": 14,
+      "title": {
+        "en": "My sister works at night",
+        "id": "Kakak saya bekerja malam hari"
+      },
+      "theme": "working_hours",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can tell a friend about the working day of someone I know and compare it with my own.",
+            "id": "Saya bisa bercerita kepada teman tentang hari kerja orang yang saya kenal dan membandingkannya dengan hari kerja saya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe what a person in my family does every day and what they don't do.",
+            "id": "Saya bisa menceritakan apa yang dilakukan dan tidak dilakukan seorang anggota keluarga saya setiap hari."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand when a person starts and finishes work when someone talks about them.",
+            "id": "Saya bisa memahami jam mulai dan selesai kerja seseorang saat orang lain menceritakannya."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the endings in 'works' and 'starts', and in 'goes' and 'comes'.",
+            "id": "Saya bisa mengucapkan akhiran dalam 'works' dan 'starts', serta dalam 'goes' dan 'comes'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short article about people who work at night.",
+            "id": "Saya bisa membaca artikel singkat tentang orang-orang yang bekerja malam hari."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short profile of a person I know and their working day.",
+            "id": "Saya bisa menulis profil singkat tentang orang yang saya kenal dan hari kerjanya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-present-simple-he-she",
+        "g-present-simple-doesnt",
+        "g-possessive-s",
+        "g-prepositions-time"
+      ],
+      "vocabulary_field": "workplaces, working hours and things people do at work",
+      "functions": [
+        "describing_other_peoples_routines",
+        "comparing_routines"
+      ],
+      "pronunciation_focus": [
+        "Final KS and TS, as in works and starts",
+        "Z at the end of goes and comes"
+      ]
+    },
+    {
+      "id": "a1-u15",
+      "sequence": 15,
+      "title": {
+        "en": "A busy week",
+        "id": "Minggu yang sibuk"
+      },
+      "theme": "my_week",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can compare my week with a friend's week and find a free day for both of us.",
+            "id": "Saya bisa membandingkan jadwal seminggu saya dengan jadwal teman dan menemukan hari kosong bagi kami berdua."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say what I do on different days and what a person close to me does.",
+            "id": "Saya bisa menceritakan kegiatan saya dan kegiatan orang terdekat pada hari yang berbeda."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can match days with activities when a person talks about their week.",
+            "id": "Saya bisa mencocokkan hari dengan kegiatan saat seseorang bercerita tentang minggunya."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'z' sound in 'busy' and 'Tuesday', and the 'th' sound in 'Thursday'.",
+            "id": "Saya bisa mengucapkan bunyi 'z' dalam 'busy' dan 'Tuesday', serta bunyi 'th' dalam 'Thursday'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a page from a weekly planner and see when a person is free.",
+            "id": "Saya bisa membaca satu halaman agenda mingguan dan mengetahui kapan seseorang punya waktu luang."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short email to a friend about my week.",
+            "id": "Saya bisa menulis email singkat kepada teman tentang minggu saya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-present-simple-i-you",
+        "g-present-simple-he-she",
+        "g-present-simple-do-questions",
+        "g-present-simple-doesnt",
+        "g-prepositions-time"
+      ],
+      "vocabulary_field": "weekly activities at work, at home and at the weekend",
+      "functions": [
+        "talking_about_a_week",
+        "finding_a_free_day"
+      ],
+      "pronunciation_focus": [
+        "Z in busy and Tuesday, against S",
+        "TH in Thursday, against T"
+      ]
+    },
+    {
+      "id": "a1-u16",
+      "sequence": 16,
+      "title": {
+        "en": "Where does she work?",
+        "id": "Dia bekerja di mana?"
+      },
+      "theme": "new_neighbours",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask and answer questions about where people live, what they do and when they are at home.",
+            "id": "Saya bisa bertanya dan menjawab tentang tempat tinggal orang, pekerjaannya, dan kapan mereka ada di rumah."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can tell a friend four or five facts about a new neighbour.",
+            "id": "Saya bisa menyampaikan empat atau lima hal tentang tetangga baru kepada teman."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand questions and answers about a new person in the building or street.",
+            "id": "Saya bisa memahami tanya jawab tentang penghuni baru di gedung atau di jalan rumah saya."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'v' sound at the end of 'live' and 'have'.",
+            "id": "Saya bisa mengucapkan bunyi 'v' di akhir kata 'live' dan 'have'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a notice that introduces a new neighbour.",
+            "id": "Saya bisa membaca pengumuman yang memperkenalkan tetangga baru."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a list of questions for a person I want to know better.",
+            "id": "Saya bisa menulis daftar pertanyaan untuk orang yang ingin saya kenal lebih dekat."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-present-simple-does-questions",
+        "g-present-simple-wh",
+        "g-present-simple-he-she",
+        "g-possessive-his-her"
+      ],
+      "vocabulary_field": "facts about people: home, work, study and family",
+      "functions": [
+        "asking_about_people",
+        "exchanging_information"
+      ],
+      "pronunciation_focus": [
+        "V at the end of live and have, against F and P"
+      ]
+    },
+    {
+      "id": "a1-u17",
+      "sequence": 17,
+      "title": {
+        "en": "How much are these shoes?",
+        "id": "Sepatu ini berapa harganya?"
+      },
+      "theme": "shopping_and_prices",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask a seller for prices and say which thing I want to buy.",
+            "id": "Saya bisa menanyakan harga kepada penjual dan menyebutkan barang mana yang ingin saya beli."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe two or three things in a shop and say their prices.",
+            "id": "Saya bisa menggambarkan dua atau tiga barang di toko dan menyebutkan harganya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand prices and colours when a customer and a seller talk.",
+            "id": "Saya bisa memahami harga dan warna saat pembeli dan penjual berbicara."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'sh' sound in 'shirt' and 'shoes', and the 'th' sound in 'thousand'.",
+            "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'shirt' dan 'shoes', serta bunyi 'th' dalam 'thousand'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an advert from a clothes shop and find what I can buy with my money.",
+            "id": "Saya bisa membaca iklan toko pakaian dan menemukan barang yang cukup dengan uang saya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a message to an online seller to ask about a thing and its price.",
+            "id": "Saya bisa menulis pesan kepada penjual online untuk menanyakan barang dan harganya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-how-much-is",
+        "g-this-that-these-those",
+        "g-adjective-noun",
+        "g-plural-s"
+      ],
+      "vocabulary_field": "clothes, colours, sizes and prices in thousands",
+      "functions": [
+        "asking_for_prices",
+        "buying_things"
+      ],
+      "pronunciation_focus": [
+        "SH in shirt and shoes, against S",
+        "TH in thousand, against T"
+      ]
+    },
+    {
+      "id": "a1-u18",
+      "sequence": 18,
+      "title": {
+        "en": "Can I have the menu, please?",
+        "id": "Boleh minta menunya?"
+      },
+      "theme": "ordering_food",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can order food and drinks in a café and ask for the bill.",
+            "id": "Saya bisa memesan makanan dan minuman di kafe serta meminta bon."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say what I want from a menu and what it costs.",
+            "id": "Saya bisa menyebutkan pesanan saya dari menu dan harganya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand an order and the total price in a café.",
+            "id": "Saya bisa memahami pesanan dan total harga di kafe."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the vowels in 'sugar' and 'juice'.",
+            "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'sugar' dan 'juice'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can find a meal, a drink and their prices on a menu.",
+            "id": "Saya bisa menemukan makanan, minuman, dan harganya di menu."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short review of a place where I eat.",
+            "id": "Saya bisa menulis ulasan singkat tentang tempat makan langganan saya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-can-requests",
+        "g-article-the",
+        "g-how-much-is",
+        "g-adjective-noun"
+      ],
+      "vocabulary_field": "dishes, drinks and things on a café table",
+      "functions": [
+        "ordering_food",
+        "making_requests"
+      ],
+      "pronunciation_focus": [
+        "UH and UW, as in sugar and juice"
+      ]
+    },
+    {
+      "id": "a1-u19",
+      "sequence": 19,
+      "title": {
+        "en": "We don't have any eggs",
+        "id": "Telurnya habis"
+      },
+      "theme": "groceries",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can check with someone at home what we have and what we need to buy.",
+            "id": "Saya bisa mengecek bersama orang di rumah apa yang masih ada dan apa yang perlu dibeli."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say what there is in my kitchen and what is missing for a meal.",
+            "id": "Saya bisa menyebutkan apa yang ada di dapur saya dan apa yang kurang untuk memasak."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can note the food and the numbers when people plan their shopping.",
+            "id": "Saya bisa mencatat bahan makanan dan jumlahnya saat orang merencanakan belanja."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say all the last sounds in 'milk' and 'eggs'.",
+            "id": "Saya bisa mengucapkan semua bunyi terakhir dalam 'milk' dan 'eggs'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read messages between two people about food for dinner.",
+            "id": "Saya bisa membaca pesan antara dua orang tentang bahan untuk makan malam."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a shopping list with numbers for a family meal.",
+            "id": "Saya bisa menulis daftar belanja beserta jumlahnya untuk makan bersama keluarga."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-some-any",
+        "g-how-many",
+        "g-there-is-negative",
+        "g-present-simple-dont",
+        "g-present-simple-do-questions"
+      ],
+      "vocabulary_field": "food for cooking, packets, bottles and numbers of things",
+      "functions": [
+        "checking_what_is_needed",
+        "talking_about_quantity"
+      ],
+      "pronunciation_focus": [
+        "Final LK and GZ, as in milk and eggs"
+      ]
+    },
+    {
+      "id": "a1-u20",
+      "sequence": 20,
+      "title": {
+        "en": "When is your birthday?",
+        "id": "Ulang tahunmu kapan?"
+      },
+      "theme": "birthdays_and_dates",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask people for their birthday and ask a friend to bring something to a party.",
+            "id": "Saya bisa menanyakan tanggal ulang tahun orang dan meminta teman membawa sesuatu ke pesta."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say important dates in my year and what my family does on those days.",
+            "id": "Saya bisa menyebutkan tanggal penting dalam setahun dan apa yang dilakukan keluarga saya pada hari itu."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand the date, the time and the place of a party in a voice message.",
+            "id": "Saya bisa memahami tanggal, jam, dan tempat pesta dalam pesan suara."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'th' sound in 'birthday' and 'month'.",
+            "id": "Saya bisa mengucapkan bunyi 'th' dalam 'birthday' dan 'month'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a party invitation and find when and where the party is.",
+            "id": "Saya bisa membaca undangan pesta dan menemukan kapan dan di mana pestanya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short email to answer an invitation and ask one question about the party.",
+            "id": "Saya bisa menulis email singkat untuk membalas undangan dan mengajukan satu pertanyaan tentang pestanya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-prepositions-time",
+        "g-be-questions",
+        "g-present-simple-wh",
+        "g-how-many",
+        "g-can-requests"
+      ],
+      "vocabulary_field": "months, dates and things for a party",
+      "functions": [
+        "asking_for_dates",
+        "planning_a_party",
+        "answering_an_invitation"
+      ],
+      "pronunciation_focus": [
+        "TH in birthday and month, against T"
+      ]
+    },
+    {
+      "id": "a1-u21",
+      "sequence": 21,
+      "title": {
+        "en": "I can't swim",
+        "id": "Saya tidak bisa berenang"
+      },
+      "theme": "abilities",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask what another person can do and offer my own skills for a shared task.",
+            "id": "Saya bisa menanyakan kemampuan orang lain dan menawarkan kemampuan saya untuk tugas bersama."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say what I can do well, what I can do a little and what I can't do.",
+            "id": "Saya bisa menyebutkan apa yang saya kuasai, yang saya bisa sedikit, dan yang tidak saya bisa."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand who can do what when a group plans an event.",
+            "id": "Saya bisa memahami siapa bisa melakukan apa saat sebuah kelompok merencanakan acara."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between 'can' and 'can't'.",
+            "id": "Saya bisa membedakan dan mengucapkan 'can' dan 'can't'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a poster that looks for helpers and see if I am the right person.",
+            "id": "Saya bisa membaca poster yang mencari sukarelawan dan menilai apakah saya cocok."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can fill in a form for helpers with sentences about what I can and can't do.",
+            "id": "Saya bisa mengisi formulir sukarelawan dengan kalimat tentang apa yang bisa dan tidak bisa saya lakukan."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-can-ability",
+        "g-can-questions",
+        "g-present-simple-dont"
+      ],
+      "vocabulary_field": "skills such as cooking, driving, swimming and speaking languages",
+      "functions": [
+        "talking_about_abilities",
+        "offering_help"
+      ],
+      "pronunciation_focus": [
+        "Final NT in can't, against final N in can"
+      ]
+    },
+    {
+      "id": "a1-u22",
+      "sequence": 22,
+      "title": {
+        "en": "Turn left at the bank",
+        "id": "Sampai di bank, belok kiri"
+      },
+      "theme": "places_and_directions",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can stop someone politely, ask for a place and check the directions.",
+            "id": "Saya bisa menyapa orang dengan sopan, menanyakan suatu tempat, dan memastikan arahnya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can explain the way from one place to another in three or four steps.",
+            "id": "Saya bisa menjelaskan jalan dari satu tempat ke tempat lain dalam tiga atau empat langkah."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow spoken directions and know which place they lead to.",
+            "id": "Saya bisa mengikuti petunjuk arah lisan dan tahu tempat yang dituju."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the vowels in 'bank' and 'left', and say the 'th' sound in 'the' and 'there'.",
+            "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'bank' dan 'left', serta mengucapkan bunyi 'th' dalam 'the' dan 'there'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an email with directions to an office and put the steps in order.",
+            "id": "Saya bisa membaca email berisi petunjuk arah ke sebuah kantor dan mengurutkan langkahnya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a message to a visitor with the way to my home.",
+            "id": "Saya bisa menulis pesan kepada tamu tentang jalan menuju rumah saya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-imperatives",
+        "g-there-is-questions",
+        "g-prepositions-place",
+        "g-article-the"
+      ],
+      "vocabulary_field": "places in town, streets and direction words",
+      "functions": [
+        "asking_for_directions",
+        "giving_directions"
+      ],
+      "pronunciation_focus": [
+        "AE and EH, as in bank and left",
+        "DH in the and there, against D"
+      ]
+    },
+    {
+      "id": "a1-u23",
+      "sequence": 23,
+      "title": {
+        "en": "How do you get to work?",
+        "id": "Naik apa ke tempat kerja?"
+      },
+      "theme": "transport",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask how to travel to a place and tell a passenger which bus or train to take.",
+            "id": "Saya bisa menanyakan cara pergi ke suatu tempat dan memberi tahu penumpang harus naik bus atau kereta apa."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe my trip to work, to school or to the market.",
+            "id": "Saya bisa menceritakan perjalanan saya ke tempat kerja, sekolah, atau pasar."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can catch the platform and the time in a station announcement.",
+            "id": "Saya bisa menangkap nomor peron dan jam dalam pengumuman di stasiun."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'sh' sound in 'station', and hear and say the difference between the vowels in 'ticket' and 'seat'.",
+            "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'station', serta membedakan dan mengucapkan bunyi vokal dalam 'ticket' dan 'seat'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can use a bus timetable to find the right bus and its times.",
+            "id": "Saya bisa memakai jadwal bus untuk menemukan bus yang tepat dan jamnya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short post about how people in my family travel every day.",
+            "id": "Saya bisa menulis unggahan singkat tentang cara anggota keluarga saya bepergian setiap hari."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-prepositions-travel",
+        "g-present-simple-wh",
+        "g-present-simple-does-questions",
+        "g-imperatives"
+      ],
+      "vocabulary_field": "buses, trains, motorbikes and words for travel",
+      "functions": [
+        "asking_about_transport",
+        "describing_a_journey"
+      ],
+      "pronunciation_focus": [
+        "SH in station, against S",
+        "IH and IY, as in ticket and seat"
+      ]
+    },
+    {
+      "id": "a1-u24",
+      "sequence": 24,
+      "title": {
+        "en": "I love this song",
+        "id": "Saya suka sekali lagu ini"
+      },
+      "theme": "free_time",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can suggest something to do with a friend and say yes or no to an idea politely.",
+            "id": "Saya bisa mengusulkan kegiatan kepada teman dan menerima atau menolak usul dengan sopan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can talk about songs, films or sports I like and the people I enjoy them with.",
+            "id": "Saya bisa bercerita tentang lagu, film, atau olahraga kesukaan saya dan dengan siapa saya menikmatinya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand if two friends like the same singers and films.",
+            "id": "Saya bisa memahami apakah dua teman menyukai penyanyi dan film yang sama."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'th' sound in 'them' and 'together'.",
+            "id": "Saya bisa mengucapkan bunyi 'th' dalam 'them' dan 'together'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short film review and see if the writer likes the film.",
+            "id": "Saya bisa membaca ulasan film singkat dan mengetahui apakah penulisnya menyukai film itu."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write an invitation to a friend for a film, a game or a concert.",
+            "id": "Saya bisa menulis undangan kepada teman untuk menonton film, pertandingan, atau konser."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-object-pronouns",
+        "g-lets",
+        "g-present-simple-do-questions",
+        "g-present-simple-dont"
+      ],
+      "vocabulary_field": "music, films, sports and hobbies",
+      "functions": [
+        "talking_about_free_time",
+        "making_suggestions"
+      ],
+      "pronunciation_focus": [
+        "DH in them and together, against D"
+      ]
+    },
+    {
+      "id": "a1-u25",
+      "sequence": 25,
+      "title": {
+        "en": "Let's go to the beach",
+        "id": "Ayo ke pantai"
+      },
+      "theme": "a_day_out",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can plan a day out with a friend and agree on the place, the time and the transport.",
+            "id": "Saya bisa merencanakan jalan-jalan sehari dengan teman dan menyepakati tempat, jam, serta kendaraannya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can present a plan for a day out, step by step.",
+            "id": "Saya bisa menyampaikan rencana jalan-jalan sehari, langkah demi langkah."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand where and when a group meets and what each person brings.",
+            "id": "Saya bisa memahami di mana dan kapan sebuah rombongan berkumpul serta apa yang dibawa tiap orang."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'z' sound in 'zoo' and 'museum'.",
+            "id": "Saya bisa mengucapkan bunyi 'z' dalam 'zoo' dan 'museum'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can use a leaflet about a park or a museum to find opening times and prices.",
+            "id": "Saya bisa memakai brosur taman atau museum untuk menemukan jam buka dan harga tiketnya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a message to a group with the plan for a day out.",
+            "id": "Saya bisa menulis pesan kepada rombongan tentang rencana jalan-jalan sehari."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-lets",
+        "g-prepositions-travel",
+        "g-imperatives",
+        "g-can-questions",
+        "g-it-time-weather"
+      ],
+      "vocabulary_field": "places to visit and things to bring, with travel words from earlier units",
+      "functions": [
+        "planning_a_day_out",
+        "agreeing_on_a_plan"
+      ],
+      "pronunciation_focus": [
+        "Z in zoo and museum, against S"
+      ]
+    },
+    {
+      "id": "a1-u26",
+      "sequence": 26,
+      "title": {
+        "en": "I have a headache",
+        "id": "Kepala saya sakit"
+      },
+      "theme": "feeling_unwell",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can say what is wrong with me and understand simple advice from another person.",
+            "id": "Saya bisa menyebutkan keluhan saya dan memahami saran sederhana dari orang lain."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can tell a friend who has a cold what to do and what not to do.",
+            "id": "Saya bisa memberi tahu teman yang sedang pilek apa yang perlu dilakukan dan dihindari."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand when and how to take a medicine when a pharmacist explains it.",
+            "id": "Saya bisa memahami kapan dan bagaimana minum obat saat apoteker menjelaskannya."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the vowels in 'bad' and 'head', and say the last 'd' in both words.",
+            "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'bad' dan 'head', serta mengucapkan bunyi 'd' di akhir keduanya."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a notice in a clinic with tips for a cold.",
+            "id": "Saya bisa membaca pengumuman di klinik berisi tips saat pilek."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short email to my teacher or manager to say that I am ill today.",
+            "id": "Saya bisa menulis email singkat kepada guru atau atasan untuk mengabarkan bahwa saya sakit hari ini."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-imperatives-dont",
+        "g-imperatives",
+        "g-object-pronouns",
+        "g-some-any",
+        "g-be-i-am"
+      ],
+      "vocabulary_field": "parts of the body, a cold, a headache and simple medicine",
+      "functions": [
+        "saying_what_is_wrong",
+        "giving_simple_advice"
+      ],
+      "pronunciation_focus": [
+        "AE and EH, as in bad and head",
+        "Final D in bad and head, against T"
+      ]
+    },
+    {
+      "id": "a1-u27",
+      "sequence": 27,
+      "title": {
+        "en": "It's raining. Take an umbrella",
+        "id": "Hujan, bawa payung, ya"
+      },
+      "theme": "weather_and_clothes",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can talk about today's weather and tell someone what to take with them.",
+            "id": "Saya bisa mengobrol tentang cuaca hari ini dan memberi tahu orang lain apa yang perlu dibawa."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe the weather and the clothes that people are wearing now.",
+            "id": "Saya bisa menggambarkan cuaca dan pakaian yang sedang dipakai orang."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand the weather in two or three cities from a short report.",
+            "id": "Saya bisa memahami cuaca di dua atau tiga kota dari laporan singkat."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the 'th' sound in 'weather' and all the last sounds in 'cold' and 'wind'.",
+            "id": "Saya bisa mengucapkan bunyi 'th' dalam 'weather' dan semua bunyi terakhir dalam 'cold' dan 'wind'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a weather page and choose the right clothes for the day.",
+            "id": "Saya bisa membaca halaman cuaca dan memilih pakaian yang cocok untuk hari itu."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short post about the weather in my city and what I am wearing.",
+            "id": "Saya bisa menulis unggahan singkat tentang cuaca di kota saya dan pakaian yang sedang saya pakai."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-present-continuous",
+        "g-it-time-weather",
+        "g-imperatives-dont",
+        "g-adjective-noun",
+        "g-article-a-an"
+      ],
+      "vocabulary_field": "weather words and clothes for hot, cold and wet days",
+      "functions": [
+        "talking_about_the_weather",
+        "describing_clothes"
+      ],
+      "pronunciation_focus": [
+        "DH in weather, against D",
+        "Final LD and ND, as in cold and wind"
+      ]
+    },
+    {
+      "id": "a1-u28",
+      "sequence": 28,
+      "title": {
+        "en": "What are you doing?",
+        "id": "Kamu sedang apa?"
+      },
+      "theme": "happening_now",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can call someone, ask what they are doing and say if I am busy.",
+            "id": "Saya bisa menelepon seseorang, menanyakan apa yang sedang dilakukannya, dan mengatakan apakah saya sibuk."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe what different people are doing in a busy place.",
+            "id": "Saya bisa menceritakan apa yang sedang dilakukan orang-orang di tempat yang ramai."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand what the people in a family are doing from a phone call.",
+            "id": "Saya bisa memahami apa yang sedang dilakukan anggota keluarga dari percakapan telepon."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the first vowels in 'cooking' and 'doing'.",
+            "id": "Saya bisa membedakan dan mengucapkan vokal pertama dalam 'cooking' dan 'doing'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a group chat and see who is busy and who is free.",
+            "id": "Saya bisa membaca obrolan grup dan mengetahui siapa yang sibuk dan siapa yang senggang."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write captions that say what is happening in my photos.",
+            "id": "Saya bisa menulis keterangan tentang apa yang sedang terjadi dalam foto-foto saya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-present-continuous-questions",
+        "g-present-continuous-negative",
+        "g-present-continuous",
+        "g-object-pronouns"
+      ],
+      "vocabulary_field": "actions at home, at work and in the street",
+      "functions": [
+        "asking_what_is_happening",
+        "describing_actions_now"
+      ],
+      "pronunciation_focus": [
+        "UH and UW, as in cooking and doing"
+      ]
+    },
+    {
+      "id": "a1-u29",
+      "sequence": 29,
+      "title": {
+        "en": "I'm not working today",
+        "id": "Hari ini saya libur"
+      },
+      "theme": "a_day_off",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can talk with a friend about our work days and what we are doing on a day off.",
+            "id": "Saya bisa mengobrol dengan teman tentang hari kerja kami dan apa yang sedang kami lakukan saat libur."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can say what a person does every day and what is different today.",
+            "id": "Saya bisa menceritakan apa yang dilakukan seseorang setiap hari dan apa yang berbeda hari ini."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can tell if a speaker is talking about every day or about now.",
+            "id": "Saya bisa mengetahui apakah pembicara menceritakan kebiasaan sehari-hari atau hal yang terjadi sekarang."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can hear and say the difference between the first vowels in 'sitting' and 'sleeping'.",
+            "id": "Saya bisa membedakan dan mengucapkan vokal pertama dalam 'sitting' dan 'sleeping'."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short story about a day that is not like other days.",
+            "id": "Saya bisa membaca cerita pendek tentang hari yang tidak seperti biasanya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a postcard about where I am and what I am doing on my day off.",
+            "id": "Saya bisa menulis kartu pos tentang di mana saya berada dan apa yang sedang saya lakukan saat libur."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-present-continuous",
+        "g-present-continuous-negative",
+        "g-present-continuous-questions",
+        "g-present-simple-i-you",
+        "g-present-simple-he-she"
+      ],
+      "vocabulary_field": "work days and days off, with time words such as every day, today and now",
+      "functions": [
+        "contrasting_every_day_and_now",
+        "talking_about_a_day_off"
+      ],
+      "pronunciation_focus": [
+        "IH and IY, as in sitting and sleeping"
+      ]
+    },
+    {
+      "id": "a1-u30",
+      "sequence": 30,
+      "title": {
+        "en": "Tell me about yourself",
+        "id": "Ceritakan tentang dirimu"
+      },
+      "theme": "an_online_language_club",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can have a short first talk with a new club member and keep it going with my own questions.",
+            "id": "Saya bisa mengobrol singkat dengan anggota klub yang baru dikenal dan menjaga obrolan dengan pertanyaan saya sendiri."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can talk about myself for about a minute: where I am from, my days, my skills and my life now.",
+            "id": "Saya bisa bercerita tentang diri saya selama kira-kira satu menit: asal, keseharian, kemampuan, dan kegiatan saya saat ini."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand the main facts when a new member introduces themselves on a video call.",
+            "id": "Saya bisa memahami hal-hal utama saat anggota baru memperkenalkan diri dalam panggilan video."
+          }
+        },
+        {
+          "skill": "pronunciation",
+          "can_do": {
+            "en": "I can say the last sound in 'job', 'read' and 'big' clearly when I talk about myself.",
+            "id": "Saya bisa mengucapkan bunyi terakhir dalam 'job', 'read', dan 'big' dengan jelas saat bercerita tentang diri saya."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read the online profiles of club members and choose a good partner to practise with.",
+            "id": "Saya bisa membaca profil online anggota klub dan memilih teman latihan yang cocok."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write an email to a new practice partner to introduce myself and ask two questions.",
+            "id": "Saya bisa menulis email kepada teman latihan baru untuk memperkenalkan diri dan mengajukan dua pertanyaan."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-be-i-am",
+        "g-be-from",
+        "g-present-simple-wh",
+        "g-can-ability",
+        "g-present-continuous"
+      ],
+      "vocabulary_field": "personal facts, routines, skills and interests from the whole level",
+      "functions": [
+        "introducing_oneself",
+        "keeping_a_conversation_going"
+      ],
+      "pronunciation_focus": [
+        "Final B, D and G, as in job, read and big"
+      ]
+    }
+  ]
+}
