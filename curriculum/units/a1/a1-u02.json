@@ -1,0 +1,1161 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u02",
+  "level": "A1",
+  "sequence": 2,
+  "title": {
+    "en": "This is my friend",
+    "id": "Ini teman saya"
+  },
+  "theme": "people_i_know",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u01"
+  ],
+  "objectives": [
+    {
+      "id": "o1-introduce-friend",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can introduce a friend to another person.",
+        "id": "Saya bisa memperkenalkan teman kepada orang lain."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-describe-person",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say who a person is, where they are from and what they are like.",
+        "id": "Saya bisa menyebutkan siapa seseorang, dari mana asalnya, dan seperti apa orangnya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-people",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand who people are when someone introduces them slowly.",
+        "id": "Saya bisa memahami siapa saja yang diperkenalkan jika orang berbicara pelan."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-th-in-this",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound in 'this'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' dalam 'this'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-post",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short post about someone's friends and neighbours.",
+        "id": "Saya bisa membaca tulisan singkat tentang teman dan tetangga seseorang."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-friend",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a few short sentences about a friend.",
+        "id": "Saya bisa menulis beberapa kalimat pendek tentang seorang teman."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-this",
+        "lemma": "this",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ini"
+        },
+        "example": "This is Maya."
+      },
+      {
+        "id": "v-who",
+        "lemma": "who",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "siapa"
+        },
+        "example": "Who's this?"
+      },
+      {
+        "id": "v-he",
+        "lemma": "he",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dia (laki-laki)"
+        },
+        "example": "This is Yusuf. He's my friend."
+      },
+      {
+        "id": "v-she",
+        "lemma": "she",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dia (perempuan)"
+        },
+        "example": "This is Intan. She's my classmate."
+      },
+      {
+        "id": "v-my",
+        "lemma": "my",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "saya, -ku (kepunyaan)"
+        },
+        "example": "Lestari is my neighbour."
+      },
+      {
+        "id": "v-your",
+        "lemma": "your",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kamu, -mu (kepunyaan)"
+        },
+        "example": "Yusuf is your classmate."
+      },
+      {
+        "id": "v-friend",
+        "lemma": "friend",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "teman"
+        },
+        "example": "This is my friend Yusuf."
+      },
+      {
+        "id": "v-classmate",
+        "lemma": "classmate",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "teman sekelas"
+        },
+        "example": "Intan is my classmate."
+      },
+      {
+        "id": "v-neighbour",
+        "lemma": "neighbour",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tetangga"
+        },
+        "example": "Hi! I'm your neighbour."
+      },
+      {
+        "id": "v-teacher",
+        "lemma": "teacher",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "guru"
+        },
+        "example": "He's my teacher."
+      },
+      {
+        "id": "v-student",
+        "lemma": "student",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "siswa, murid"
+        },
+        "example": "Maya is my student."
+      },
+      {
+        "id": "v-new",
+        "lemma": "new",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "baru"
+        },
+        "example": "Intan is new."
+      },
+      {
+        "id": "v-kind",
+        "lemma": "kind",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "baik hati"
+        },
+        "example": "My neighbour is very kind."
+      },
+      {
+        "id": "v-funny",
+        "lemma": "funny",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lucu (membuat tertawa)"
+        },
+        "example": "Yusuf is funny."
+      },
+      {
+        "id": "v-quiet",
+        "lemma": "quiet",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pendiam, tenang"
+        },
+        "example": "My classmate is quiet."
+      },
+      {
+        "id": "v-very",
+        "lemma": "very",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sangat"
+        },
+        "example": "Lestari is very kind."
+      },
+      {
+        "id": "v-and",
+        "lemma": "and",
+        "pos": "conjunction",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dan"
+        },
+        "example": "She's quiet and kind."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-be-he-she-it",
+        "name": "be: he is, she is, it is",
+        "pattern": "He is / He's + my friend, kind. She is / She's + my friend, kind. It is / It's + new, quiet. Name + is.",
+        "note": {
+          "en": "Use 'he' for a man or a boy, 'she' for a woman or a girl, and 'it' for a thing or a place. Always keep 'is': 'She is kind', not 'She kind'.",
+          "id": "Gunakan 'he' untuk laki-laki, 'she' untuk perempuan, dan 'it' untuk benda atau tempat. Kata 'is' harus selalu ada: 'She is kind', bukan 'She kind'."
+        }
+      },
+      {
+        "id": "g-this-is",
+        "name": "This is + person",
+        "pattern": "This is + name. This is my / your + noun. Fixed question: Who's this?",
+        "note": {
+          "en": "Use 'This is' to introduce a person near you or in a photo. Learn 'Who's this?' as a whole question for now.",
+          "id": "Gunakan 'This is' untuk memperkenalkan orang di dekatmu atau di foto. Hafalkan 'Who's this?' (Siapa ini?) sebagai kalimat utuh dulu."
+        }
+      },
+      {
+        "id": "g-possessive-my-your",
+        "name": "my and your",
+        "pattern": "my + noun. your + noun.",
+        "note": {
+          "en": "'My' and 'your' come before the noun: 'my friend', 'your teacher'. In Indonesian, the owner comes after the noun.",
+          "id": "'My' dan 'your' diletakkan sebelum kata benda: 'my friend', 'your teacher'. Dalam bahasa Indonesia urutannya terbalik: 'teman saya', 'gurumu'."
+        }
+      },
+      {
+        "id": "g-be-from",
+        "name": "be + from",
+        "pattern": "He's from + place. She's from + place. Name + is from + place.",
+        "note": {
+          "en": "You know 'I'm from'. For another person, use 'is from': 'He is from Ambon'.",
+          "id": "Kamu sudah mengenal 'I'm from'. Untuk orang lain, gunakan 'is from': 'He is from Ambon'."
+        }
+      }
+    ],
+    "functions": [
+      "introducing_others",
+      "describing_people"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-dh-voiced",
+        "focus": "The voiced 'th' sound, as in 'this'",
+        "phonemes": [
+          "DH"
+        ],
+        "examples": [
+          "this",
+          "that",
+          "they"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-this-is",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'This is' to introduce a person. Say a name, or say 'my' or 'your' and a word like 'friend'. To ask about a person, say 'Who's this?'",
+        "id": "Gunakan 'This is' untuk memperkenalkan seseorang. Lanjutkan dengan nama, atau dengan 'my' atau 'your' dan kata seperti 'friend'. Untuk menanyakan siapa seseorang, katakan 'Who's this?'"
+      },
+      "examples": [
+        {
+          "en": "Who's this?",
+          "id": "Siapa ini?"
+        },
+        {
+          "en": "This is Intan.",
+          "id": "Ini Intan."
+        },
+        {
+          "en": "This is my neighbour.",
+          "id": "Ini tetangga saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-he-she-it",
+      "kind": "explanation",
+      "text": {
+        "en": "Indonesian has one word, 'dia'. English has two: 'he' for a man or a boy, and 'she' for a woman or a girl. For a thing or a place, use 'it'.",
+        "id": "Kata 'dia' bisa dipakai untuk laki-laki maupun perempuan. Bahasa Inggris membedakannya: 'he' untuk laki-laki dan 'she' untuk perempuan. Untuk benda atau tempat, gunakan 'it'."
+      },
+      "examples": [
+        {
+          "en": "This is Yusuf. He is my friend.",
+          "id": "Ini Yusuf. Dia teman saya."
+        },
+        {
+          "en": "This is Lestari. She is my neighbour.",
+          "id": "Ini Lestari. Dia tetangga saya."
+        },
+        {
+          "en": "This is my school. It is new.",
+          "id": "Ini sekolah saya. Sekolah ini baru."
+        }
+      ]
+    },
+    {
+      "id": "pr-keep-is",
+      "kind": "explanation",
+      "text": {
+        "en": "In Indonesian you can say 'Dia lucu'. In English you need 'is': 'He is funny'. The short forms are 'he's', 'she's' and 'it's'. After 'is', use the word alone: 'funny', 'kind'. Use 'very' to say 'sangat': 'very funny'.",
+        "id": "Dalam bahasa Indonesia kita cukup berkata 'Dia lucu'. Dalam bahasa Inggris harus ada 'is': 'He is funny'. Bentuk singkatnya 'he's', 'she's', dan 'it's'. Setelah 'is', kata sifat bisa langsung dipakai: 'funny', 'kind'. Untuk mengatakan 'sangat', tambahkan 'very' sebelum kata sifat: 'very funny'."
+      },
+      "examples": [
+        {
+          "en": "He's funny.",
+          "id": "Dia lucu."
+        },
+        {
+          "en": "She's very kind.",
+          "id": "Dia sangat baik hati."
+        },
+        {
+          "en": "Intan is quiet and kind.",
+          "id": "Intan pendiam dan baik hati."
+        },
+        {
+          "en": "She's from Padang.",
+          "id": "Dia dari Padang."
+        }
+      ]
+    },
+    {
+      "id": "pr-my-your",
+      "kind": "explanation",
+      "text": {
+        "en": "'My' and 'your' come first, and the person comes after: 'my teacher', 'your classmate'. 'Teacher my' is not correct.",
+        "id": "'My' dan 'your' selalu di depan, lalu diikuti orangnya: 'my teacher' (guru saya), 'your classmate' (teman sekelasmu). 'Teacher my' tidak benar."
+      },
+      "examples": [
+        {
+          "en": "Mr. Johan is my teacher.",
+          "id": "Pak Johan guru saya."
+        },
+        {
+          "en": "Maya is your neighbour.",
+          "id": "Maya tetanggamu."
+        }
+      ]
+    },
+    {
+      "id": "pr-dh-sound",
+      "kind": "tip",
+      "text": {
+        "en": "Put the tip of your tongue between your teeth, as in 'thank'. Now use your voice: 'this'. Do not stop the air, or it sounds like 'd'.",
+        "id": "Untuk bunyi 'th' pada 'this', letakkan ujung lidah dengan ringan di antara gigi, seperti pada 'thank'. Bedanya, kali ini suaramu ikut keluar sehingga tenggorokan terasa bergetar. Jangan hentikan aliran udaranya, karena bunyinya akan menjadi 'd'."
+      }
+    },
+    {
+      "id": "pr-names",
+      "kind": "culture_note",
+      "text": {
+        "en": "In English, friends and neighbours often use only the name: 'Hi, Lestari!' For a teacher, many people use 'Mr.' for a man and 'Ms.' or 'Mrs.' for a woman. In Indonesia, people often use it with a first name: 'Mr. Johan'. In many other countries, people use it with a family name.",
+        "id": "Dalam bahasa Inggris, teman dan tetangga sering saling menyapa dengan nama saja: 'Hi, Lestari!' Untuk guru, banyak orang memakai 'Mr.' (laki-laki) atau 'Ms.' dan 'Mrs.' (perempuan) sebelum nama. Di Indonesia, sebutan ini sering dipakai dengan nama depan: 'Mr. Johan'. Di banyak negara lain, sebutan ini dipakai dengan nama keluarga."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-school-corridor",
+      "title": "In the school corridor",
+      "context": {
+        "en": "Maya is with Intan in the school corridor. Intan is new. Yusuf says hello.",
+        "id": "Maya sedang bersama Intan di koridor sekolah. Intan siswa baru. Yusuf menyapa mereka."
+      },
+      "turns": [
+        {
+          "speaker": "Yusuf",
+          "text": "Good morning, Maya! How are you?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "I'm fine, thank you. Yusuf, this is Intan."
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "Hi, Intan. Nice to meet you."
+        },
+        {
+          "speaker": "Intan",
+          "text": "Nice to meet you too."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Intan is my classmate. She's new."
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "Where are you from, Intan?"
+        },
+        {
+          "speaker": "Intan",
+          "text": "I'm from Padang. And you?"
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "I'm from Ambon."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Yusuf is my friend. He's very funny."
+        },
+        {
+          "speaker": "Yusuf",
+          "text": "Thank you! And Maya is very kind."
+        },
+        {
+          "speaker": "Intan",
+          "text": "Thank you, Maya. See you, Yusuf!"
+        }
+      ]
+    },
+    {
+      "id": "d-neighbourhood-gathering",
+      "title": "Who's this?",
+      "context": {
+        "en": "It is evening. Maya is at a neighbourhood gathering with Mr. Johan. He is new in the street.",
+        "id": "Malam ini ada acara kumpul warga. Maya datang bersama Pak Johan, warga baru di jalan itu."
+      },
+      "turns": [
+        {
+          "speaker": "Maya",
+          "text": "Good evening, Lestari! How are you?"
+        },
+        {
+          "speaker": "Lestari",
+          "text": "Hi, Maya! I'm fine, thank you. Who's this?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "This is my teacher. And he's your neighbour too!"
+        },
+        {
+          "speaker": "Mr. Johan",
+          "text": "Hello! My name is Johan."
+        },
+        {
+          "speaker": "Lestari",
+          "text": "Hi! I'm Lestari. Where are you from?"
+        },
+        {
+          "speaker": "Mr. Johan",
+          "text": "I'm from Semarang. And you?"
+        },
+        {
+          "speaker": "Lestari",
+          "text": "I'm from Semarang too! Nice to meet you, neighbour!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-he-she",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-people"
+      ],
+      "instructions": {
+        "en": "Listen. Which sentence do you hear?",
+        "id": "Dengarkan. Kalimat mana yang kamu dengar?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "She's from Semarang.",
+      "stem": "You hear: ___",
+      "options": [
+        "He's from Semarang.",
+        "She's from Semarang.",
+        "I'm from Semarang."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The speaker says 'She's', so the person is a woman or a girl.",
+        "id": "Pembicara mengatakan 'She's', jadi orang yang dibicarakan adalah perempuan."
+      }
+    },
+    {
+      "id": "a02-match-people",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-introduce-friend",
+        "o2-describe-person"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "friend",
+          "right": "teman"
+        },
+        {
+          "left": "classmate",
+          "right": "teman sekelas"
+        },
+        {
+          "left": "neighbour",
+          "right": "tetangga"
+        },
+        {
+          "left": "teacher",
+          "right": "guru"
+        },
+        {
+          "left": "student",
+          "right": "siswa"
+        },
+        {
+          "left": "kind",
+          "right": "baik hati"
+        },
+        {
+          "left": "quiet",
+          "right": "pendiam"
+        },
+        {
+          "left": "new",
+          "right": "baru"
+        }
+      ]
+    },
+    {
+      "id": "a03-word-funny",
+      "type": "mcq",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-describe-person"
+      ],
+      "instructions": {
+        "en": "Choose the best word.",
+        "id": "Pilih kata yang paling tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Ha ha ha! Yusuf is very ___.",
+      "options": [
+        "funny",
+        "quiet",
+        "new"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "'Ha ha ha!' shows that you laugh. A person who makes you laugh is funny.",
+        "id": "'Ha ha ha!' menunjukkan bahwa kamu tertawa. Orang yang membuatmu tertawa itu lucu, atau 'funny'."
+      }
+    },
+    {
+      "id": "a04-gap-he-it-is",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-person"
+      ],
+      "instructions": {
+        "en": "You show two photos to a friend. Write one word in each gap: he, she, it or is.",
+        "id": "Kamu menunjukkan dua foto kepada teman. Isi setiap bagian kosong dengan satu kata: he, she, it, atau is."
+      },
+      "scoring": "deterministic",
+      "text": "This is my school. ___ is very quiet. This is Mr. Johan. ___ is my teacher. He ___ from Semarang.",
+      "answers": [
+        [
+          "It"
+        ],
+        [
+          "He"
+        ],
+        [
+          "is"
+        ]
+      ],
+      "explanation": {
+        "en": "A school is a place, so use 'it'. Mr. Johan is a man, so use 'he'. Use 'is' before 'from'.",
+        "id": "Sekolah adalah tempat, jadi gunakan 'it'. Mr. Johan laki-laki, jadi gunakan 'he'. Sebelum 'from' harus ada 'is'."
+      }
+    },
+    {
+      "id": "a05-sentence-quiet",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-person"
+      ],
+      "instructions": {
+        "en": "Intan is a girl. Choose the correct sentence.",
+        "id": "Intan perempuan. Pilih kalimat yang benar."
+      },
+      "scoring": "deterministic",
+      "stem": "Intan: ___",
+      "options": [
+        "She very quiet.",
+        "He is very quiet.",
+        "She is very quiet."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Use 'she' for a girl, and keep 'is' before 'very quiet'.",
+        "id": "Gunakan 'she' untuk perempuan, dan 'is' harus ada sebelum 'very quiet'."
+      }
+    },
+    {
+      "id": "a06-reorder-this-is",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-introduce-friend"
+      ],
+      "instructions": {
+        "en": "Put the words in order.",
+        "id": "Susun kata-kata berikut menjadi kalimat."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "classmate",
+        "is",
+        "my",
+        "This"
+      ],
+      "answer": "This is my classmate",
+      "explanation": {
+        "en": "The order is: This is + my + person.",
+        "id": "Urutannya: This is + my + orangnya. 'My' ada di depan 'classmate'."
+      }
+    },
+    {
+      "id": "a07-your-classmate",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-introduce-friend"
+      ],
+      "instructions": {
+        "en": "Choose the correct words.",
+        "id": "Pilih kata-kata yang benar."
+      },
+      "scoring": "deterministic",
+      "stem": "Yusuf, this is Intan. She's ___.",
+      "options": [
+        "your classmate",
+        "classmate your",
+        "you classmate"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "'Your' comes before the noun: your classmate. 'You' is the person, and 'your' shows whose classmate.",
+        "id": "'Your' ada di depan kata benda: your classmate. 'You' berarti 'kamu', sedangkan untuk kepunyaan gunakan 'your'."
+      }
+    },
+    {
+      "id": "a08-dictation-teacher",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-people"
+      ],
+      "instructions": {
+        "en": "Listen and type the sentence.",
+        "id": "Dengarkan lalu ketik kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "My teacher is kind and funny.",
+      "accepted_answers": [
+        "My teacher is kind and funny.",
+        "My teacher's kind and funny."
+      ]
+    },
+    {
+      "id": "a09-pairs-dh",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-in-this"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "they",
+          "b": "day",
+          "focus": "DH and D"
+        },
+        {
+          "a": "then",
+          "b": "den",
+          "focus": "DH and D"
+        },
+        {
+          "a": "though",
+          "b": "dough",
+          "focus": "DH and D"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-this",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-in-this"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud.",
+        "id": "Bacalah kalimat berikut dengan suara keras."
+      },
+      "scoring": "pron",
+      "text": "Who's this? This is my neighbour. And this is my friend.",
+      "focus_phonemes": [
+        "DH"
+      ]
+    },
+    {
+      "id": "a11-shadow-corridor",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-introduce-friend",
+        "o4-th-in-this"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-school-corridor"
+    },
+    {
+      "id": "a12-listen-set-lestari",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-people"
+      ],
+      "instructions": {
+        "en": "Listen to Lestari. Then answer the questions.",
+        "id": "Lestari sedang di acara kumpul warga. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good evening! I'm Lestari. This is Maya. She's my neighbour. She's quiet and very kind. And this is my friend Hasan. He's from Ambon. He's new, and he's very funny!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Lestari: \"Maya is my ___.\"",
+          "options": [
+            "teacher",
+            "classmate",
+            "neighbour"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Lestari says about Maya: She's my neighbour.",
+            "id": "Tentang Maya, Lestari berkata: She's my neighbour."
+          }
+        },
+        {
+          "stem": "___ is from Ambon.",
+          "options": [
+            "Hasan",
+            "Maya",
+            "Lestari"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "'He's from Ambon' is about Hasan.",
+            "id": "'He's from Ambon' adalah kalimat tentang Hasan."
+          }
+        },
+        {
+          "stem": "Maya is ___.",
+          "options": [
+            "very funny",
+            "quiet and kind",
+            "new"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Lestari says about Maya: She's quiet and very kind. Hasan is the new and funny one.",
+            "id": "Tentang Maya, Lestari berkata: She's quiet and very kind. Yang baru dan lucu adalah Hasan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13-read-notice",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-post"
+      ],
+      "instructions": {
+        "en": "Read the notice in your street and answer.",
+        "id": "Bacalah pengumuman di jalan dekat rumahmu, lalu jawab. 'Street' artinya 'jalan'."
+      },
+      "scoring": "deterministic",
+      "passage": "NEW IN YOUR STREET\n\nThis is Mr. Johan. He is from Semarang. He is quiet and very kind.\n\nHello, Mr. Johan! Nice to meet you!",
+      "stem": "Mr. Johan is your ___.",
+      "options": [
+        "classmate",
+        "neighbour",
+        "student"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Mr. Johan is new in your street, so he is your neighbour.",
+        "id": "Mr. Johan orang baru di jalan dekat rumahmu, jadi dia tetanggamu."
+      }
+    },
+    {
+      "id": "a14-read-set-post",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-post"
+      ],
+      "instructions": {
+        "en": "Read the post on the school page. Then answer the questions.",
+        "id": "Bacalah tulisan Intan di media sosial sekolah, lalu jawab pertanyaannya. 'At school' artinya 'di sekolah'."
+      },
+      "scoring": "deterministic",
+      "passage": "Hello from Intan!\n\nGood morning! I'm Intan. I'm from Padang, and I'm new at school.\n\nThis is Maya. She's my classmate, and she's my neighbour too. She's very kind.\n\nThis is Yusuf. He's my classmate. He's from Ambon. He's very funny!\n\nAnd this is my teacher, Mr. Johan. He's from Semarang. He's quiet and kind.\n\nThank you, Maya, Yusuf and Mr. Johan! See you at school!",
+      "questions": [
+        {
+          "stem": "Intan: \"___ is my classmate and my neighbour.\"",
+          "options": [
+            "Yusuf",
+            "Maya",
+            "Mr. Johan"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Maya is a classmate and a neighbour. Yusuf is only a classmate in this post.",
+            "id": "Maya teman sekelas sekaligus tetangga Intan. Dalam tulisan ini, Yusuf hanya disebut sebagai teman sekelas."
+          }
+        },
+        {
+          "stem": "Yusuf: ___",
+          "options": [
+            "He is from Padang and he is quiet.",
+            "He is from Semarang and he is kind.",
+            "He is from Ambon and he is funny."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Intan writes about Yusuf: He's from Ambon. He's very funny!",
+            "id": "Tentang Yusuf, Intan menulis: He's from Ambon. He's very funny!"
+          }
+        },
+        {
+          "stem": "___ is new at school.",
+          "options": [
+            "Intan",
+            "Maya",
+            "Yusuf"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Intan writes: I'm new at school. So Intan is new.",
+            "id": "Intan menulis: I'm new at school. Jadi, siswa barunya adalah Intan."
+          }
+        },
+        {
+          "stem": "Mr. Johan is ___.",
+          "options": [
+            "very funny",
+            "from Padang",
+            "quiet and kind"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Intan writes about Mr. Johan: He's quiet and kind.",
+            "id": "Tentang Mr. Johan, Intan menulis: He's quiet and kind."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-fix-missing-is",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-friend"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "She my neighbour.",
+      "accepted_answers": [
+        "She is my neighbour.",
+        "She's my neighbour.",
+        "She is my neighbor.",
+        "She's my neighbor."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "English needs 'is' after 'she': She is my neighbour.",
+        "id": "Bahasa Inggris membutuhkan 'is' setelah 'she': She is my neighbour."
+      }
+    },
+    {
+      "id": "a16-speak-friend",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-describe-person",
+        "o1-introduce-friend"
+      ],
+      "instructions": {
+        "en": "Speak for about fifteen seconds.",
+        "id": "Berbicaralah selama kira-kira lima belas detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You are with a friend. Introduce your friend to a new neighbour. Say who your friend is, where your friend is from, and what your friend is like.",
+        "id": "Kamu sedang bersama seorang teman. Perkenalkan temanmu kepada tetangga baru. Sebutkan siapa dia, dari mana asalnya, dan seperti apa orangnya."
+      },
+      "content_points": [
+        "the friend's name and who the friend is to the speaker",
+        "where the friend is from",
+        "one word for what the friend is like"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Yusuf. Friend. Ambon."
+        },
+        {
+          "band": "at",
+          "text": "This is Yusuf. He's my friend. He's from Ambon. He's very funny."
+        },
+        {
+          "band": "above",
+          "text": "Good evening! This is my friend Yusuf. He's from Ambon, and he's my classmate too. He's quiet in class, but he's very funny!"
+        }
+      ],
+      "min_words": 8,
+      "max_words": 45
+    },
+    {
+      "id": "a17-roleplay-gathering",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-introduce-friend",
+        "o2-describe-person",
+        "o3-understand-people"
+      ],
+      "instructions": {
+        "en": "Talk with your neighbour.",
+        "id": "Berbicaralah dengan tetanggamu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and a friend are at a neighbourhood gathering. Your neighbour Lestari says hello. Introduce your friend to Lestari.",
+        "id": "Kamu dan seorang teman datang ke acara kumpul warga. Tetanggamu, Lestari, menyapa. Perkenalkan temanmu kepada Lestari."
+      },
+      "tutor_role": "Lestari, a warm and curious neighbour who speaks slowly, uses short sentences and asks 'Who's this?'",
+      "learner_role": "Yourself, at the gathering with a friend",
+      "goals": [
+        "Greet Lestari",
+        "Introduce your friend by name",
+        "Say where your friend is from",
+        "Say what your friend is like",
+        "Say goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-this-is",
+        "g-be-he-she-it",
+        "g-possessive-my-your",
+        "g-be-from"
+      ],
+      "target_vocab_ids": [
+        "v-this",
+        "v-he",
+        "v-she",
+        "v-my",
+        "v-friend",
+        "v-kind",
+        "v-funny"
+      ],
+      "max_turns": 10,
+      "mode": "fluency"
+    },
+    {
+      "id": "a18-write-friend",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-friend"
+      ],
+      "instructions": {
+        "en": "Write three or four sentences.",
+        "id": "Tulislah tiga atau empat kalimat."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A friend is coming with you to Lestari's gathering. Send Lestari a photo of your friend and write a short message, so she knows who it is. Say who your friend is, where your friend is from, and what your friend is like.",
+        "id": "Seorang teman akan ikut denganmu ke acara di rumah Lestari. Kirim foto temanmu dan tulis pesan singkat supaya Lestari tahu siapa dia. Sebutkan siapa temanmu, dari mana asalnya, dan seperti apa orangnya."
+      },
+      "content_points": [
+        "a greeting to Lestari",
+        "the friend's name and who the friend is to the writer",
+        "where the friend is from",
+        "one word for what the friend is like"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "hello lestari intan friend padang"
+        },
+        {
+          "band": "at",
+          "text": "Hello, Lestari! This is my friend Intan. She is from Padang. She is very kind."
+        },
+        {
+          "band": "above",
+          "text": "Hi, Lestari! This is my friend Intan. She's from Padang, and she's my classmate too. She's quiet, but she's very funny! See you this evening!"
+        }
+      ],
+      "min_words": 10,
+      "max_words": 45
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-word-funny",
+      "a04-gap-he-it-is",
+      "a12-listen-set-lestari",
+      "a14-read-set-post",
+      "a15-fix-missing-is",
+      "a16-speak-friend",
+      "a18-write-friend"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-be-he-she-it",
+      "g-this-is",
+      "g-possessive-my-your",
+      "g-be-from"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-he"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-she"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-neighbour"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-classmate"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-kind"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-quiet"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-be-he-she-it"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-this-is"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-possessive-my-your"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-dh-voiced"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge and have not been checked against a word list."
+  }
+}
