@@ -1,0 +1,1208 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u09",
+  "level": "A1",
+  "sequence": 9,
+  "title": {
+    "en": "Is there a bank near here?",
+    "id": "Ada bank di dekat sini?"
+  },
+  "theme": "my_neighbourhood",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u08"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-places",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask if there is a place like a bank or a pharmacy nearby, and answer the same question.",
+        "id": "Saya bisa menanyakan apakah ada tempat seperti bank atau apotek di dekat sini, dan menjawab pertanyaan serupa."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-my-street",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say what there is and what there isn't on my street.",
+        "id": "Saya bisa menyebutkan apa yang ada dan yang tidak ada di jalan tempat saya tinggal."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-understand-area",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand which places are in an area when a person who lives there describes it.",
+        "id": "Saya bisa memahami tempat apa saja yang ada di suatu daerah saat warganya menggambarkannya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-sh-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'sh' sound in 'shop'.",
+        "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'shop'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-guide",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can find useful places in a short guide to a neighbourhood.",
+        "id": "Saya bisa menemukan tempat-tempat yang berguna dalam panduan singkat tentang suatu lingkungan."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-neighbour",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to a new neighbour about the places near us.",
+        "id": "Saya bisa menulis pesan kepada tetangga baru tentang tempat-tempat di sekitar kami."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-place",
+        "lemma": "place",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tempat"
+        },
+        "example": "This park is a quiet place."
+      },
+      {
+        "id": "v-near",
+        "lemma": "near",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dekat, di dekat"
+        },
+        "example": "My school is near the market."
+      },
+      {
+        "id": "v-near-here",
+        "lemma": "near here",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di dekat sini"
+        },
+        "example": "Is there a restaurant near here?"
+      },
+      {
+        "id": "v-opposite",
+        "lemma": "opposite",
+        "pos": "preposition",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di seberang, berhadapan dengan"
+        },
+        "example": "The bank is opposite the school."
+      },
+      {
+        "id": "v-excuse-me",
+        "lemma": "excuse me",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "permisi"
+        },
+        "example": "Excuse me. Is this the bus stop?"
+      },
+      {
+        "id": "v-bank",
+        "lemma": "bank",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bank"
+        },
+        "example": "There isn't a bank on my street."
+      },
+      {
+        "id": "v-pharmacy",
+        "lemma": "pharmacy",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "apotek"
+        },
+        "example": "The pharmacy is next to the hospital."
+      },
+      {
+        "id": "v-market",
+        "lemma": "market",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pasar"
+        },
+        "example": "There's a big market behind our house."
+      },
+      {
+        "id": "v-supermarket",
+        "lemma": "supermarket",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "supermarket, pasar swalayan"
+        },
+        "example": "There aren't any supermarkets near here."
+      },
+      {
+        "id": "v-shop",
+        "lemma": "shop",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "toko"
+        },
+        "example": "There are three shops on this street."
+      },
+      {
+        "id": "v-school",
+        "lemma": "school",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sekolah"
+        },
+        "example": "My son's school is near the park."
+      },
+      {
+        "id": "v-hospital",
+        "lemma": "hospital",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "rumah sakit"
+        },
+        "example": "Is there a hospital near your house?"
+      },
+      {
+        "id": "v-restaurant",
+        "lemma": "restaurant",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "restoran, rumah makan"
+        },
+        "example": "Are there any restaurants near your flat?"
+      },
+      {
+        "id": "v-cafe",
+        "lemma": "cafe",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kafe"
+        },
+        "example": "The cafe is small, but it's very clean."
+      },
+      {
+        "id": "v-park",
+        "lemma": "park",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "taman umum (bukan tempat parkir)"
+        },
+        "example": "The park is small, but it's beautiful."
+      },
+      {
+        "id": "v-mosque",
+        "lemma": "mosque",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "masjid"
+        },
+        "example": "The mosque is between the school and the park."
+      },
+      {
+        "id": "v-church",
+        "lemma": "church",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "gereja"
+        },
+        "example": "There's a church opposite our house."
+      },
+      {
+        "id": "v-bus-stop",
+        "lemma": "bus stop",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "halte bus"
+        },
+        "example": "The bus stop is next to the supermarket."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-there-is-questions",
+        "name": "Is there ...? Are there ...?",
+        "pattern": "Is there a + place? Yes, there is. / No, there isn't. Are there any + places? Yes, there are. / No, there aren't.",
+        "note": {
+          "en": "Put 'is' or 'are' before 'there'. Use 'a' for one place and 'any' for two or more.",
+          "id": "Letakkan 'is' atau 'are' sebelum 'there'. Pakai 'a' untuk satu tempat dan 'any' untuk bentuk jamak. Jawaban pendeknya 'Yes, there is', bukan 'Yes, there's'."
+        }
+      },
+      {
+        "id": "g-there-is-negative",
+        "name": "There isn't, there aren't",
+        "pattern": "There isn't a + place. There aren't any + places.",
+        "note": {
+          "en": "Use 'isn't a' with one place. Use 'aren't any' with a word with -s.",
+          "id": "Untuk 'tidak ada', pakai 'There isn't a ...' dengan bentuk tunggal atau 'There aren't any ...' dengan bentuk jamak."
+        }
+      },
+      {
+        "id": "g-there-is-are",
+        "name": "There is, there are with places",
+        "pattern": "There is / There's + a/an + place. There are + two/three + places.",
+        "note": {
+          "en": "Say 'there's' for one place and 'there are' for two or more.",
+          "id": "Pakai 'there's' untuk satu tempat dan 'there are' untuk dua tempat atau lebih. Dalam bahasa Indonesia, keduanya 'ada'."
+        }
+      },
+      {
+        "id": "g-prepositions-place",
+        "name": "near, opposite and other place words",
+        "pattern": "near / opposite / next to / behind + the + place. between + the + place + and + the + place. Fixed phrases: near here, on my street, on this street.",
+        "note": {
+          "en": "Put the place after 'near' or 'opposite'. Do not add 'from'. Learn 'on my street' as one phrase.",
+          "id": "Setelah 'near' dan 'opposite', langsung sebutkan tempatnya, tanpa 'from'. Hafalkan 'on my street' sebagai frasa utuh."
+        }
+      },
+      {
+        "id": "g-article-a-an",
+        "name": "a with one place",
+        "pattern": "Is there a + place? There isn't a + place. No 'a' with -s: There are two shops.",
+        "note": {
+          "en": "Use 'a' for one place, in questions and with 'isn't' too.",
+          "id": "Pakai 'a' untuk satu tempat, juga dalam pertanyaan dan setelah 'isn't': 'Is there a bank?', bukan 'Is there bank?'"
+        }
+      }
+    ],
+    "functions": [
+      "asking_about_places",
+      "describing_a_neighbourhood"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-sh",
+        "focus": "The 'sh' sound in 'shop', not 's'",
+        "phonemes": [
+          "SH"
+        ],
+        "examples": [
+          "shop",
+          "shoe",
+          "she"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-places",
+      "kind": "explanation",
+      "text": {
+        "en": "A shop is one place: a shoe shop, a phone shop. A supermarket is a very big shop. In a market, there are thirty, forty or fifty small shops.",
+        "id": "'Shop' berarti toko, 'supermarket' berarti supermarket, dan 'market' berarti pasar. Jadi, 'market' bukan singkatan dari 'supermarket'. Perhatikan juga 'pharmacy' (apotek) dan 'park' (taman umum, bukan tempat parkir)."
+      },
+      "examples": [
+        {
+          "en": "There's a phone shop next to the bank.",
+          "id": "Ada toko ponsel di sebelah bank."
+        },
+        {
+          "en": "The market is behind the mosque.",
+          "id": "Pasarnya ada di belakang masjid."
+        },
+        {
+          "en": "There's a pharmacy near the church.",
+          "id": "Ada apotek di dekat gereja."
+        }
+      ]
+    },
+    {
+      "id": "pr-near-opposite",
+      "kind": "explanation",
+      "text": {
+        "en": "'Near the bank': not far from the bank. 'Opposite the bank': the street is between you and the bank. 'On my street' is one phrase for places: There's a shop on my street.",
+        "id": "'Near' berarti dekat dan 'opposite' berarti di seberang. Kita biasa berkata 'dekat dari sini', tetapi dalam bahasa Inggris jangan tambahkan 'from': 'near here', 'near my house'. Hafalkan juga 'on my street' sebagai satu frasa. Artinya 'di jalan tempat saya tinggal', bukan 'di atas jalan'."
+      },
+      "examples": [
+        {
+          "en": "Our house is near the market.",
+          "id": "Rumah kami dekat pasar."
+        },
+        {
+          "en": "The cafe is opposite the park.",
+          "id": "Kafenya ada di seberang taman."
+        },
+        {
+          "en": "There are two cafes on our street.",
+          "id": "Ada dua kafe di jalan tempat kami tinggal."
+        }
+      ]
+    },
+    {
+      "id": "pr-is-there",
+      "kind": "explanation",
+      "text": {
+        "en": "To ask, put 'is' or 'are' first. One place: Is there a bank? Two or more: Are there any shops? Use 'any' with -s in a question.",
+        "id": "Untuk bertanya, letakkan 'is' atau 'are' di depan 'there'. Bahasa Indonesia cukup memakai 'Ada ...?' Bahasa Inggris membedakan satu tempat ('Is there a ...?') dan lebih dari satu ('Are there any ...?'). Kata 'any' di sini tidak perlu diterjemahkan."
+      },
+      "examples": [
+        {
+          "en": "Is there a hospital near here?",
+          "id": "Ada rumah sakit di dekat sini?"
+        },
+        {
+          "en": "Are there any cafes on your street?",
+          "id": "Ada kafe di jalan tempat kamu tinggal?"
+        }
+      ]
+    },
+    {
+      "id": "pr-short-answers",
+      "kind": "explanation",
+      "text": {
+        "en": "Is there ...? Yes, there is. No, there isn't. Are there ...? Yes, there are. No, there aren't. Do not say 'Yes, there's'.",
+        "id": "Dalam bahasa Indonesia, jawabannya cukup 'Ada' atau 'Tidak ada'. Dalam bahasa Inggris, pakai 'there' dan ulangi 'is' atau 'are' dari pertanyaannya. Jadi, jawablah 'Yes, there is', bukan 'Yes, it is' atau 'Yes, there's'."
+      },
+      "examples": [
+        {
+          "en": "Is there a park near here? Yes, there is.",
+          "id": "Ada taman di dekat sini? Ada."
+        },
+        {
+          "en": "Are there any banks near here? No, there aren't.",
+          "id": "Ada bank di dekat sini? Tidak ada."
+        }
+      ]
+    },
+    {
+      "id": "pr-there-isnt",
+      "kind": "explanation",
+      "text": {
+        "en": "With 'a': There isn't a bank. With 'any' and -s: There aren't any shops. Both are for zero places.",
+        "id": "'Tidak ada' juga punya dua bentuk: 'There isn't a ...' dan 'There aren't any ...'. Keduanya berarti jumlahnya nol. Setelah 'any' di sini, kata tempatnya memakai -s."
+      },
+      "examples": [
+        {
+          "en": "There isn't a bus stop on my street.",
+          "id": "Tidak ada halte bus di jalan tempat saya tinggal."
+        },
+        {
+          "en": "There aren't any restaurants near the school.",
+          "id": "Tidak ada restoran di dekat sekolah."
+        }
+      ]
+    },
+    {
+      "id": "pr-excuse-me",
+      "kind": "tip",
+      "text": {
+        "en": "Say 'Excuse me' first when you ask a person you do not know a question. Say 'Sorry' after a mistake.",
+        "id": "Ucapkan 'Excuse me' (permisi) sebelum bertanya kepada orang yang belum kamu kenal. 'Sorry' (maaf) diucapkan setelah berbuat salah."
+      },
+      "examples": [
+        {
+          "en": "Excuse me. Is there a pharmacy on this street?",
+          "id": "Permisi. Ada apotek di jalan ini?"
+        }
+      ]
+    },
+    {
+      "id": "pr-sh-sound",
+      "kind": "tip",
+      "text": {
+        "en": "For 'sh' in 'shop', make your lips round and say 'shhh'. For 's' in 'supermarket', say 'sss'.",
+        "id": "Bunyi 'sh' pada 'shop' mirip 'sy' pada 'syarat'. Majukan bibir sedikit, lalu ucapkan 'shhh', seperti saat meminta orang diam. Jangan menggantinya dengan bunyi s."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-new-on-the-street",
+      "title": "New on this street",
+      "context": {
+        "en": "Taufik is new on this street. He asks Rina about places near here.",
+        "id": "Taufik baru pindah ke jalan ini. Dia bertemu Rina di depan rumah dan bertanya tentang tempat-tempat di dekat sini."
+      },
+      "turns": [
+        {
+          "speaker": "Taufik",
+          "text": "Excuse me. Is there a pharmacy near here?"
+        },
+        {
+          "speaker": "Rina",
+          "text": "Yes, there is. It's on this street, next to the bank."
+        },
+        {
+          "speaker": "Taufik",
+          "text": "Thank you. And are there any restaurants on this street?"
+        },
+        {
+          "speaker": "Rina",
+          "text": "No, there aren't. But there are two restaurants behind the market."
+        },
+        {
+          "speaker": "Taufik",
+          "text": "Is the market near here?"
+        },
+        {
+          "speaker": "Rina",
+          "text": "Yes, it is. It's opposite the mosque. Are you new here?"
+        },
+        {
+          "speaker": "Taufik",
+          "text": "Yes, I am. I'm Taufik. That's my house, next to the church."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Oh, we're neighbours! I'm Rina. Nice to meet you."
+        },
+        {
+          "speaker": "Taufik",
+          "text": "Nice to meet you too! Is there a school near here?"
+        },
+        {
+          "speaker": "Rina",
+          "text": "Yes, there is. It's near the park. It's my son's school."
+        },
+        {
+          "speaker": "Taufik",
+          "text": "Thank you very much, Rina."
+        },
+        {
+          "speaker": "Rina",
+          "text": "See you, Taufik!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-places",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-guide"
+      ],
+      "instructions": {
+        "en": "Match each place with its meaning.",
+        "id": "Pasangkan setiap tempat dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "pharmacy",
+          "right": "apotek"
+        },
+        {
+          "left": "market",
+          "right": "pasar"
+        },
+        {
+          "left": "shop",
+          "right": "toko"
+        },
+        {
+          "left": "hospital",
+          "right": "rumah sakit"
+        },
+        {
+          "left": "park",
+          "right": "taman"
+        },
+        {
+          "left": "mosque",
+          "right": "masjid"
+        },
+        {
+          "left": "church",
+          "right": "gereja"
+        },
+        {
+          "left": "bus stop",
+          "right": "halte bus"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-area",
+        "o1-ask-places"
+      ],
+      "instructions": {
+        "en": "Markus asks you a question. Listen and choose a good answer.",
+        "id": "Markus bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Excuse me. Is there a bus stop near here?",
+      "stem": "You: \"___ It's opposite the school.\"",
+      "options": [
+        "Yes, there's.",
+        "Yes, it is.",
+        "Yes, there is."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "He asks 'Is there ...?', so answer 'Yes, there is'. There is no short form after 'Yes'.",
+        "id": "Pertanyaannya 'Is there ...?', jadi jawabannya 'Yes, there is'. Dalam jawaban pendek dengan 'Yes', 'there is' tidak boleh disingkat."
+      }
+    },
+    {
+      "id": "a03-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-guide"
+      ],
+      "instructions": {
+        "en": "What place is it? Match the sentence with the place.",
+        "id": "Tempat apa ini? Pasangkan kalimat dengan tempatnya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "There are doctors, nurses and beds here.",
+          "right": "hospital"
+        },
+        {
+          "left": "There are teachers and students here.",
+          "right": "school"
+        },
+        {
+          "left": "There are fifty small shops here.",
+          "right": "market"
+        },
+        {
+          "left": "There's a cook here, and there are tables and chairs.",
+          "right": "restaurant"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-is-are",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-places"
+      ],
+      "instructions": {
+        "en": "Type 'is' or 'are'.",
+        "id": "Ketik 'is' atau 'are'."
+      },
+      "scoring": "deterministic",
+      "text": "Markus: \"___ there any cafes near here?\"\nYohana: \"Yes, there ___. They're opposite the park.\"\nMarkus: \"And ___ there a bank?\"\nYohana: \"Yes, there ___. It's next to the school.\"",
+      "answers": [
+        [
+          "Are"
+        ],
+        [
+          "are"
+        ],
+        [
+          "is"
+        ],
+        [
+          "is"
+        ]
+      ],
+      "explanation": {
+        "en": "'Any cafes' is two or more, so use 'are'. 'A bank' is one, so use 'is'. The answer has the same word as the question.",
+        "id": "'Any cafes' berbentuk jamak, jadi pakai 'are'. 'A bank' hanya satu, jadi pakai 'is'. Jawabannya mengulang kata dari pertanyaan."
+      }
+    },
+    {
+      "id": "a05-gap-street-list",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-my-street"
+      ],
+      "instructions": {
+        "en": "Read Yohana's list of places on her street. Then type 'is', 'isn't', 'are' or 'aren't'.",
+        "id": "Bacalah daftar tempat di jalan tempat Yohana tinggal. Angka 0 berarti tidak ada. Lalu ketik 'is', 'isn't', 'are', atau 'aren't'."
+      },
+      "scoring": "deterministic",
+      "text": "My street: 1 bank, 3 shops, 0 parks, 0 restaurants\n\nThere ___ a bank on my street.\nThere ___ a park.\nThere ___ three shops.\nThere ___ any restaurants.",
+      "answers": [
+        [
+          "is"
+        ],
+        [
+          "isn't",
+          "is not"
+        ],
+        [
+          "are"
+        ],
+        [
+          "aren't",
+          "are not"
+        ]
+      ],
+      "explanation": {
+        "en": "One bank: 'is'. Three shops: 'are'. For zero, use 'isn't a' or 'aren't any'.",
+        "id": "Satu bank memakai 'is' dan tiga toko memakai 'are'. Untuk yang tidak ada, pakai 'isn't' sebelum 'a' dan 'aren't' sebelum 'any'."
+      }
+    },
+    {
+      "id": "a06-gap-any-plural",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-places",
+        "o2-my-street"
+      ],
+      "instructions": {
+        "en": "Look at the word in brackets. Type it with or without -s or -es.",
+        "id": "Perhatikan kata dalam kurung. Ketik kata itu dengan atau tanpa akhiran -s atau -es."
+      },
+      "scoring": "deterministic",
+      "text": "Are there any ___ (cafe) near here?\nThere isn't a ___ (park) on my street.\nThere aren't any ___ (church) near our house.",
+      "answers": [
+        [
+          "cafes",
+          "cafés"
+        ],
+        [
+          "park"
+        ],
+        [
+          "churches"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'any', add -s or -es. After 'a', do not add -s.",
+        "id": "Setelah 'any' di sini, pakai bentuk jamak: 'cafes', 'churches'. Setelah 'a', pakai bentuk tunggal: 'park'."
+      }
+    },
+    {
+      "id": "a07-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-places"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "any",
+        "here",
+        "there",
+        "near",
+        "Are",
+        "restaurants"
+      ],
+      "answer": "Are there any restaurants near here",
+      "explanation": {
+        "en": "In a question, 'are' comes before 'there': Are there any + places + near here?",
+        "id": "Dalam kalimat tanya, 'are' ada sebelum 'there'. 'Near here' ada di akhir, seperti 'di dekat sini'."
+      }
+    },
+    {
+      "id": "a08-gap-three-words",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-places",
+        "o2-my-street"
+      ],
+      "instructions": {
+        "en": "Type three words in each gap. Use 'there' and 'a' or 'any' every time.",
+        "id": "Ketik tiga kata di setiap bagian kosong. Selalu pakai 'there' dan salah satu dari 'a' atau 'any'."
+      },
+      "scoring": "deterministic",
+      "text": "Yohana: \"Excuse me. ___ restaurants near here?\"\nRina: \"Yes, there are. They're behind the market.\"\nYohana: \"And ___ bank?\"\nRina: \"Yes, there is. It's next to the pharmacy.\"\nYohana: \"And supermarkets?\"\nRina: \"Sorry, ___ supermarkets near here.\"",
+      "answers": [
+        [
+          "Are there any"
+        ],
+        [
+          "is there a"
+        ],
+        [
+          "there aren't any",
+          "there are not any"
+        ]
+      ],
+      "explanation": {
+        "en": "'Restaurants' and 'supermarkets' have -s, so use 'are' or 'aren't' and 'any'. 'Bank' is one place, so use 'is' and 'a'.",
+        "id": "'Restaurants' dan 'supermarkets' berbentuk jamak, jadi pakai 'are' atau 'aren't' dengan 'any'. 'Bank' berbentuk tunggal, jadi pakai 'is' dengan 'a'. Dalam pertanyaan, 'is' atau 'are' ada sebelum 'there'."
+      }
+    },
+    {
+      "id": "a09-pairs-sh-s",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-sound"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "she",
+          "b": "see",
+          "focus": "SH and S"
+        },
+        {
+          "a": "show",
+          "b": "so",
+          "focus": "SH and S"
+        },
+        {
+          "a": "shelf",
+          "b": "self",
+          "focus": "SH and S"
+        },
+        {
+          "a": "shine",
+          "b": "sign",
+          "focus": "SH and S"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-sh",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-sound"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'sh' in 'she's', 'shop' and 'shoe'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'sh' dalam 'she's', 'shop', dan 'shoe'."
+      },
+      "scoring": "pron",
+      "text": "She's a shop assistant. Is her shop near here? Yes, it is. It's a small shoe shop.",
+      "focus_phonemes": [
+        "SH"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-places"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-new-on-the-street"
+    },
+    {
+      "id": "a12-speak-my-street",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-my-street"
+      ],
+      "instructions": {
+        "en": "Speak for about twenty seconds.",
+        "id": "Berbicaralah selama kira-kira dua puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a new classmate about your street. Name two or more places on your street. Say where one place is, such as 'next to my house'. Then say what isn't there: 'There isn't a ...' or 'There aren't any ...'.",
+        "id": "Ceritakan jalan tempat kamu tinggal kepada teman sekelas yang baru. Sebutkan sedikitnya dua tempat di sana dan letak salah satunya, misalnya 'next to my house'. Lalu sebutkan apa yang tidak ada dengan 'There isn't a ...' atau 'There aren't any ...'."
+      },
+      "content_points": [
+        "two or more places on the speaker's street, with there is or there are",
+        "where one place is",
+        "one place that is not there, with there isn't or there aren't"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My street, shop. Two cafe. No bank."
+        },
+        {
+          "band": "at",
+          "text": "There's a small shop on my street, and there are two cafes. The shop is next to my house. There isn't a bank."
+        },
+        {
+          "band": "above",
+          "text": "My street is very quiet. There's an old mosque opposite my house, and there's a small park behind the mosque. There are three shops near the park, but there aren't any restaurants. There isn't a pharmacy on my street, but there's a big pharmacy next to the hospital."
+        }
+      ],
+      "min_words": 10,
+      "max_words": 60
+    },
+    {
+      "id": "a13-roleplay-shop",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-places",
+        "o3-understand-area"
+      ],
+      "instructions": {
+        "en": "Talk with Markus in the shop.",
+        "id": "Berbicaralah dengan Markus di toko."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You are new here. You are in a small shop, and Markus is the shop assistant. Ask him about places near the shop. He asks about your street too.",
+        "id": "Kamu baru di daerah ini. Kamu berada di sebuah toko kecil, dan Markus adalah penjaga tokonya. Tanyakan tempat-tempat di dekat toko itu. Markus juga akan bertanya tentang jalan tempat kamu tinggal."
+      },
+      "tutor_role": "Markus, a friendly shop assistant who speaks slowly and uses short sentences. There is a pharmacy opposite the shop, next to the school. There aren't any restaurants near here, but there is a small cafe behind the mosque. Markus gives this information only when the learner asks, never gives directions, and then asks the learner one question at a time: 'Is there a market near your house?' and 'Are there any cafes on your street?'",
+      "learner_role": "Yourself, new in this part of the city",
+      "goals": [
+        "Start politely: 'Excuse me.'",
+        "Ask about a pharmacy: 'Is there a pharmacy near here?'",
+        "Ask about restaurants: 'Are there any restaurants near here?'",
+        "Answer his questions: 'Yes, there is' or 'No, there isn't', 'Yes, there are' or 'No, there aren't'",
+        "Say thank you and goodbye"
+      ],
+      "target_grammar_ids": [
+        "g-there-is-questions",
+        "g-there-is-negative",
+        "g-prepositions-place"
+      ],
+      "target_vocab_ids": [
+        "v-excuse-me",
+        "v-near-here",
+        "v-pharmacy",
+        "v-restaurant",
+        "v-market"
+      ],
+      "max_turns": 12,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-guide"
+      ],
+      "instructions": {
+        "en": "Read the message to Taufik. Then complete Yohana's sentence.",
+        "id": "Bacalah pesan untuk Taufik. Lalu lengkapi kalimat Yohana."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Taufik!\nThere isn't a supermarket on your street, but there's a new supermarket on my street. It's opposite the bus stop. My house is next to the supermarket.\nSee you!\nYohana",
+      "stem": "Yohana: \"My house is ___.\"",
+      "options": [
+        "near the bus stop",
+        "on your street",
+        "behind the supermarket"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Her house is next to the supermarket, and the supermarket is opposite the bus stop. So her house is near the bus stop.",
+        "id": "Rumah Yohana di sebelah supermarket, dan supermarket itu di seberang halte. Jadi, rumahnya dekat halte."
+      }
+    },
+    {
+      "id": "a15-read-set-guide",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-guide"
+      ],
+      "instructions": {
+        "en": "This is a guide to Kampung Awan Jingga, a place in Semarang. Read it. Then answer the questions.",
+        "id": "Ini panduan ('guide') singkat tentang Kampung Awan Jingga, sebuah lingkungan di Semarang. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "NEW IN KAMPUNG AWAN JINGGA, SEMARANG?\n\nShops: There's a big market opposite the mosque. There are four small shops near the market, but there aren't any supermarkets.\n\nBank and pharmacy: The bank is next to the market. The pharmacy is opposite the bank.\n\nSchools: There are two schools. The old school is behind the mosque. The new school is next to the church.\n\nPark: Our park is small, but it's very clean. The bus stop is between the park and the church.\n\nHospital: There isn't a hospital in Kampung Awan Jingga.",
+      "questions": [
+        {
+          "stem": "This guide is for ___.",
+          "options": [
+            "doctors and nurses",
+            "new neighbours",
+            "shop assistants"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The guide starts with 'New in Kampung Awan Jingga?'. It is for people who are new there.",
+            "id": "Panduan ini dibuka dengan 'New in Kampung Awan Jingga?', jadi ditujukan untuk warga baru."
+          }
+        },
+        {
+          "stem": "Rina is in the market. \"Is there a pharmacy near here?\"",
+          "options": [
+            "Yes, there is.",
+            "Yes, it is.",
+            "No, there isn't."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The bank is next to the market, and the pharmacy is opposite the bank. So the pharmacy is near the market.",
+            "id": "Bank ada di sebelah pasar, dan apotek ada di seberang bank. Jadi, ada apotek di dekat pasar."
+          }
+        },
+        {
+          "stem": "The school near the bus stop is ___.",
+          "options": [
+            "old",
+            "small",
+            "new"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The bus stop is near the church, and the school next to the church is new.",
+            "id": "Halte itu ada di antara taman dan gereja, dan sekolah di sebelah gereja adalah sekolah yang baru."
+          }
+        },
+        {
+          "stem": "Taufik: \"Are there any supermarkets in Kampung Awan Jingga?\" Rina: \"___\"",
+          "options": [
+            "Yes, there are four.",
+            "No, there aren't, but there's a market.",
+            "No, there isn't a market."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "There are four small shops and a big market, but there aren't any supermarkets.",
+            "id": "Di sana ada empat toko kecil dan satu pasar besar, tetapi tidak ada supermarket."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-markus",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-understand-area"
+      ],
+      "instructions": {
+        "en": "Markus talks about his street. Listen, then answer the questions.",
+        "id": "Markus bercerita tentang jalan tempat dia tinggal. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! I'm Markus. My street is old, but it's beautiful. There's a small cafe opposite my flat, and there are two shops next to the cafe. There isn't a supermarket on my street. The bus stop is behind the church, and the hospital is near the bus stop.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Are there any shops on his street?",
+          "options": [
+            "No, there aren't.",
+            "Yes, there is.",
+            "Yes, there are."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "There are two shops next to the cafe. The question has 'Are there', so the answer is 'Yes, there are'.",
+            "id": "Ada dua toko di sebelah kafe. Pertanyaannya memakai 'Are there', jadi jawabannya 'Yes, there are'."
+          }
+        },
+        {
+          "stem": "Markus: \"There isn't a ___ on my street.\"",
+          "options": [
+            "supermarket",
+            "cafe",
+            "shop"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "There are shops and a cafe on his street, but there isn't a supermarket.",
+            "id": "Di jalan itu ada toko dan kafe, tetapi tidak ada supermarket."
+          }
+        },
+        {
+          "stem": "Is there a hospital near the church?",
+          "options": [
+            "No, there isn't.",
+            "Yes, there is.",
+            "Yes, there are."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The bus stop is behind the church, and the hospital is near the bus stop. So the hospital is near the church.",
+            "id": "Halte ada di belakang gereja, dan rumah sakit ada di dekat halte. Jadi, rumah sakit itu dekat gereja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-neighbour",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-neighbour"
+      ],
+      "instructions": {
+        "en": "Write a short message to Yohana.",
+        "id": "Tulislah pesan singkat untuk Yohana."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Yohana is your new neighbour. Write her a message about the places near you. Say hello and name two or more places. Say where one place is. Then name one place that isn't near you, with 'There isn't a ...' or 'There aren't any ...'.",
+        "id": "Yohana adalah tetangga barumu. Tulis pesan untuknya tentang tempat-tempat di sekitar kalian. Sapa dia dan sebutkan sedikitnya dua tempat. Jelaskan letak salah satunya. Lalu sebutkan satu tempat yang tidak ada di dekat kalian dengan 'There isn't a ...' atau 'There aren't any ...'."
+      },
+      "content_points": [
+        "a greeting to Yohana",
+        "two or more places near the writer, with there is or there are",
+        "where one place is",
+        "one place that is not near, with there isn't or there aren't"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "yohana market near. two restaurant. bank no"
+        },
+        {
+          "band": "at",
+          "text": "Hello, Yohana! There's a market near our street. It's behind the school. There are two small restaurants too, but there aren't any supermarkets."
+        },
+        {
+          "band": "above",
+          "text": "Good morning, Yohana! I'm Rina, your neighbour from the old house opposite the church. There's a big market behind the school, and there are two small restaurants next to the market. There aren't any banks near here, but there's a bank near the hospital. See you!"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 60
+    },
+    {
+      "id": "a18-fix-near",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-neighbour"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "There's a cafe near from my house.",
+      "accepted_answers": [
+        "There's a cafe near my house.",
+        "There is a cafe near my house.",
+        "There's a cafe near to my house.",
+        "There is a cafe near to my house."
+      ],
+      "error_category": "preposition",
+      "explanation": {
+        "en": "Do not use 'from' after 'near'. Say 'near my house'.",
+        "id": "'Dekat dari rumah saya' cukup menjadi 'near my house', tanpa 'from'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a08-gap-three-words",
+      "a05-gap-street-list",
+      "a16-listen-set-markus",
+      "a15-read-set-guide",
+      "a12-speak-my-street",
+      "a17-write-neighbour",
+      "a18-fix-near"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-there-is-questions",
+      "g-there-is-negative",
+      "g-there-is-are",
+      "g-prepositions-place",
+      "g-article-a-an"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-near-here"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-opposite"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-excuse-me"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-pharmacy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-market"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-shop"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-church"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bus-stop"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-there-is-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-there-is-negative"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-sh"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-29",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
