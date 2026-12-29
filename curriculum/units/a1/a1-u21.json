@@ -1,0 +1,1285 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u21",
+  "level": "A1",
+  "sequence": 21,
+  "title": {
+    "en": "I can't swim",
+    "id": "Saya tidak bisa berenang"
+  },
+  "theme": "abilities",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u20"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-and-offer",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask what another person can do and offer my own skills for a shared task.",
+        "id": "Saya bisa menanyakan kemampuan orang lain dan menawarkan kemampuan saya untuk tugas bersama."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-what-i-can-do",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say what I can do well, what I can do a little and what I can't do.",
+        "id": "Saya bisa menyebutkan apa yang saya kuasai, yang saya bisa sedikit, dan yang tidak saya bisa."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-who-can-do-what",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand who can do what when a group plans an event.",
+        "id": "Saya bisa memahami siapa bisa melakukan apa saat sebuah kelompok merencanakan acara."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-can-cant-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between 'can' and 'can't'.",
+        "id": "Saya bisa membedakan dan mengucapkan 'can' dan 'can't'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-poster",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a poster that looks for helpers and see if I am the right person.",
+        "id": "Saya bisa membaca poster yang mencari sukarelawan dan menilai apakah saya cocok."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-volunteer-form",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can fill in a form for helpers with sentences about what I can and can't do.",
+        "id": "Saya bisa mengisi formulir sukarelawan dengan kalimat tentang apa yang bisa dan tidak bisa saya lakukan."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-can",
+        "lemma": "can",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bisa"
+        },
+        "example": "I can cook fried rice."
+      },
+      {
+        "id": "v-cant",
+        "lemma": "can't",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tidak bisa"
+        },
+        "example": "My daughter is two. She can't read."
+      },
+      {
+        "id": "v-swim",
+        "lemma": "swim",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berenang"
+        },
+        "example": "Can your children swim?"
+      },
+      {
+        "id": "v-sing",
+        "lemma": "sing",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menyanyi"
+        },
+        "example": "The students sing in class every Friday."
+      },
+      {
+        "id": "v-dance",
+        "lemma": "dance",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menari"
+        },
+        "example": "My sister can dance very well."
+      },
+      {
+        "id": "v-draw",
+        "lemma": "draw",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menggambar"
+        },
+        "example": "My son can draw a house and a bus."
+      },
+      {
+        "id": "v-play-the-guitar",
+        "lemma": "play the guitar",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bermain gitar"
+        },
+        "example": "Leo plays the guitar in the evening."
+      },
+      {
+        "id": "v-ride-a-bike",
+        "lemma": "ride a bike",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "naik sepeda, mengendarai sepeda"
+        },
+        "example": "I ride a bike to school."
+      },
+      {
+        "id": "v-ride-a-motorbike",
+        "lemma": "ride a motorbike",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "naik motor, mengendarai motor"
+        },
+        "example": "My grandfather can't ride a motorbike."
+      },
+      {
+        "id": "v-speak",
+        "lemma": "speak",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berbicara (dalam suatu bahasa)"
+        },
+        "example": "She can speak three languages."
+      },
+      {
+        "id": "v-language",
+        "lemma": "language",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bahasa"
+        },
+        "example": "English is a language."
+      },
+      {
+        "id": "v-indonesian",
+        "lemma": "Indonesian",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bahasa Indonesia"
+        },
+        "example": "Our new neighbour can speak Indonesian."
+      },
+      {
+        "id": "v-use-a-computer",
+        "lemma": "use a computer",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "memakai komputer"
+        },
+        "example": "I use a computer at work."
+      },
+      {
+        "id": "v-fix",
+        "lemma": "fix",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "memperbaiki"
+        },
+        "example": "Can you fix this lamp?"
+      },
+      {
+        "id": "v-run",
+        "lemma": "run",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berlari"
+        },
+        "example": "I run in the park every Sunday."
+      },
+      {
+        "id": "v-well",
+        "lemma": "well",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dengan baik, dengan pandai (menjelaskan cara melakukan sesuatu)"
+        },
+        "example": "He can cook very well."
+      },
+      {
+        "id": "v-a-little",
+        "lemma": "a little",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sedikit"
+        },
+        "example": "I can speak English a little."
+      },
+      {
+        "id": "v-volunteer",
+        "lemma": "volunteer",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sukarelawan"
+        },
+        "example": "We need two volunteers for the kitchen."
+      },
+      {
+        "id": "v-form",
+        "lemma": "form",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "formulir"
+        },
+        "example": "There's a form on the table. Is your name on it?"
+      },
+      {
+        "id": "v-team",
+        "lemma": "team",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tim, regu"
+        },
+        "example": "There are five people in our team."
+      },
+      {
+        "id": "v-poster",
+        "lemma": "poster",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "poster"
+        },
+        "example": "The poster is on the school wall."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-can-ability",
+        "name": "can and can't",
+        "pattern": "I / you / he / she / we / they + can + verb: She can swim. can't (cannot) + verb: She can't swim. can + verb + well / a little: I can swim well.",
+        "note": {
+          "en": "After 'can' and 'can't', the verb has no -s and no 'to'.",
+          "id": "Setelah 'can' dan 'can't', kata kerjanya tanpa -s dan tanpa 'to'."
+        }
+      },
+      {
+        "id": "g-can-questions",
+        "name": "Can you ...?",
+        "pattern": "Can + you / he / she / they + verb? Yes, I can. / No, I can't. Yes, she can. / No, she can't.",
+        "note": {
+          "en": "Put 'can' first in a question. Use 'can' in the short answer, too.",
+          "id": "Letakkan 'can' di depan untuk bertanya. Jawaban singkatnya juga memakai 'can' atau 'can't'."
+        }
+      },
+      {
+        "id": "g-present-simple-dont",
+        "name": "I don't or I can't",
+        "pattern": "I can't + verb: I can't cook. I / we / they + don't + verb: I can cook, but I don't cook every day. I don't have a bike.",
+        "note": {
+          "en": "'I can't cook' and 'I don't cook' are different. Do not say 'I don't can'.",
+          "id": "'I can't cook' berarti tidak bisa memasak. 'I don't cook' berarti tidak memasak, walaupun mungkin bisa."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_abilities",
+      "offering_help"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-can-cant",
+        "focus": "The end of 'can't' (n and t), against the end of 'can' (n)",
+        "phonemes": [
+          "N",
+          "T"
+        ],
+        "examples": [
+          "I can swim.",
+          "I can't swim."
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-can",
+      "kind": "explanation",
+      "text": {
+        "en": "'Can' is the same with 'I', 'you', 'he', 'she', 'we' and 'they'. The verb after it has no -s: 'She can swim.'",
+        "id": "'Can' berarti 'bisa' dan bentuknya sama untuk siapa pun. Kata kerja setelahnya juga tidak berubah: 'She can swim', bukan 'She can swims'."
+      },
+      "examples": [
+        {
+          "en": "I can ride a bike.",
+          "id": "Saya bisa naik sepeda."
+        },
+        {
+          "en": "My father can fix computers.",
+          "id": "Ayah saya bisa memperbaiki komputer."
+        }
+      ]
+    },
+    {
+      "id": "pr-cant",
+      "kind": "explanation",
+      "text": {
+        "en": "For 'no', say 'can't'. It's the short form of 'cannot'. Do not say 'don't can' or 'not can'.",
+        "id": "'Tidak bisa' cukup menjadi satu kata, yaitu 'can't'. Jangan menambahkan 'don't': 'I can't dance', bukan 'I don't can dance'."
+      },
+      "examples": [
+        {
+          "en": "I can't dance.",
+          "id": "Saya tidak bisa menari."
+        },
+        {
+          "en": "Leo can't ride a motorbike.",
+          "id": "Leo tidak bisa naik motor."
+        }
+      ]
+    },
+    {
+      "id": "pr-can-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "In a question, 'can' is first: 'Can you swim?' Answer 'Yes, I can' or 'No, I can't', not 'Yes, I do'.",
+        "id": "Untuk bertanya, pindahkan 'can' ke depan, tanpa 'do'. Jawaban singkatnya juga memakai 'can': 'Yes, I can' atau 'No, I can't'."
+      },
+      "examples": [
+        {
+          "en": "Can you use a computer? Yes, I can.",
+          "id": "Kamu bisa memakai komputer? Bisa."
+        },
+        {
+          "en": "Can he drive? No, he can't.",
+          "id": "Dia bisa menyetir? Tidak bisa."
+        }
+      ]
+    },
+    {
+      "id": "pr-well-a-little",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I can sing well' or 'I can sing a little'. The words 'well' and 'a little' are at the end. 'Good' goes with a thing or a person: 'a good cook'.",
+        "id": "'Well' menjelaskan caranya, jadi letakkan di akhir: 'I can cook well'. 'Good' menjelaskan benda atau orang: 'a good cook'. Untuk kemampuan yang masih sedikit, pakai 'a little'."
+      },
+      "examples": [
+        {
+          "en": "Ayu can draw very well.",
+          "id": "Ayu pandai sekali menggambar."
+        },
+        {
+          "en": "I can speak English a little.",
+          "id": "Saya bisa berbahasa Inggris sedikit."
+        },
+        {
+          "en": "I can't swim very well.",
+          "id": "Saya tidak begitu pandai berenang."
+        }
+      ]
+    },
+    {
+      "id": "pr-play-ride-speak",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn the whole phrase: play the guitar, ride a bike, ride a motorbike, drive a bus, speak English.",
+        "id": "Pakai 'ride' untuk sepeda dan motor, tetapi 'drive' untuk bus. Untuk alat musik ada 'the': 'play the guitar'. Untuk bahasa, langsung saja: 'speak English'."
+      },
+      "examples": [
+        {
+          "en": "My mother rides a motorbike to the market.",
+          "id": "Ibu saya naik motor ke pasar."
+        },
+        {
+          "en": "They speak two languages at home.",
+          "id": "Mereka memakai dua bahasa di rumah."
+        }
+      ]
+    },
+    {
+      "id": "pr-cant-or-dont",
+      "kind": "explanation",
+      "text": {
+        "en": "'I can't cook' is about what you can do. 'I don't cook' is about your day or your week. 'I can cook, but I don't cook on Monday.'",
+        "id": "'I can't cook' berarti saya tidak bisa memasak. 'I don't cook' berarti saya tidak memasak, walaupun mungkin saya bisa. Untuk 'tidak punya', tetap pakai 'I don't have'."
+      },
+      "examples": [
+        {
+          "en": "I can ride a bike, but I don't have a bike.",
+          "id": "Saya bisa naik sepeda, tetapi saya tidak punya sepeda."
+        },
+        {
+          "en": "I can drive, but I don't drive at night.",
+          "id": "Saya bisa menyetir, tetapi saya tidak menyetir pada malam hari."
+        }
+      ]
+    },
+    {
+      "id": "pr-offer-help",
+      "kind": "explanation",
+      "text": {
+        "en": "Your team needs help. Say 'I can help on Sunday' or 'I can make the cake'. Then ask, 'What can you do?'",
+        "id": "'I can ...' juga dipakai untuk menawarkan bantuan, seperti 'Saya bisa bantu ...'. Setelah itu, tanyakan kemampuan temanmu dengan 'What can you do?' (Kamu bisa apa?)."
+      },
+      "examples": [
+        {
+          "en": "I can't cook, but I can bring some chairs.",
+          "id": "Saya tidak bisa memasak, tetapi saya bisa membawa kursi."
+        },
+        {
+          "en": "What can you do, Panji? I can fix things.",
+          "id": "Kamu bisa apa, Panji? Saya bisa memperbaiki barang."
+        }
+      ]
+    },
+    {
+      "id": "pr-can-cant-sound",
+      "kind": "tip",
+      "text": {
+        "en": "In 'I can swim', say 'can' fast and 'swim' slowly. In 'I can't swim', say 'can't' slowly, too, with a 't' at the end. In 'Yes, I can', 'can' is slow.",
+        "id": "Bunyi t dalam 'can't' sering hampir tidak terdengar, jadi perhatikan tekanannya. 'Can' diucapkan pendek dan ringan, sedangkan 'can't' diucapkan lebih panjang dan kuat. Di akhir jawaban 'Yes, I can', kata 'can' juga diucapkan kuat."
+      },
+      "examples": [
+        {
+          "en": "I can swim.",
+          "id": "Saya bisa berenang."
+        },
+        {
+          "en": "I can't swim.",
+          "id": "Saya tidak bisa berenang."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-party-team",
+      "title": "A team of four",
+      "context": {
+        "en": "There's a party for the children on Leo and Sari's street. Leo and Sari need volunteers.",
+        "id": "Akan ada pesta untuk anak-anak di jalan tempat Leo dan Sari tinggal. Mereka mencari sukarelawan."
+      },
+      "turns": [
+        {
+          "speaker": "Sari",
+          "text": "Leo, the children's party is on the seventeenth of August!"
+        },
+        {
+          "speaker": "Leo",
+          "text": "Yes! How many volunteers do we need?"
+        },
+        {
+          "speaker": "Sari",
+          "text": "Four. Can you cook?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "No, I can't. But I can play the guitar."
+        },
+        {
+          "speaker": "Sari",
+          "text": "Good! Can you sing, too?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "A little. My sister Ayu can sing very well."
+        },
+        {
+          "speaker": "Sari",
+          "text": "Can she draw? We need a big poster."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Yes, she can. She's an artist!"
+        },
+        {
+          "speaker": "Sari",
+          "text": "And what about Panji? What can he do?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "He can fix things, and he can ride a motorbike."
+        },
+        {
+          "speaker": "Sari",
+          "text": "Good. I can't ride a motorbike, but I can make cakes."
+        },
+        {
+          "speaker": "Leo",
+          "text": "You, Ayu, Panji and I. That's a team!"
+        },
+        {
+          "speaker": "Sari",
+          "text": "Yes! Here's your volunteer form, Leo."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Thank you. Can I have a form for Ayu, too?"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-skills",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-what-i-can-do"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "swim",
+          "right": "berenang"
+        },
+        {
+          "left": "sing",
+          "right": "menyanyi"
+        },
+        {
+          "left": "dance",
+          "right": "menari"
+        },
+        {
+          "left": "draw",
+          "right": "menggambar"
+        },
+        {
+          "left": "run",
+          "right": "berlari"
+        },
+        {
+          "left": "fix",
+          "right": "memperbaiki"
+        },
+        {
+          "left": "speak",
+          "right": "berbicara"
+        },
+        {
+          "left": "ride a bike",
+          "right": "naik sepeda"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-ask-and-offer",
+        "o4-can-cant-sounds"
+      ],
+      "instructions": {
+        "en": "Sari asks you a question. Listen and choose a good answer.",
+        "id": "Sari bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello! We have two guests from London, and I'm very busy. Can you speak English?",
+      "stem": "You: \"___\"",
+      "options": [
+        "Yes, I can. A little.",
+        "Yes, I am. I'm busy.",
+        "No, I don't. I'm from London."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Sari asks 'Can you ...?', so answer with 'I can' or 'I can't'.",
+        "id": "Pertanyaannya 'Can you ...?', jadi jawabannya memakai 'I can' atau 'I can't', bukan 'I am' atau 'I don't'."
+      }
+    },
+    {
+      "id": "a03-match-volunteers",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-and-offer"
+      ],
+      "instructions": {
+        "en": "The team needs help. Match each sentence from the team with the right volunteer.",
+        "id": "Tim ini perlu bantuan. Pasangkan setiap kalimat dari tim dengan sukarelawan yang cocok."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "There are fifty children here, and they need lunch.",
+          "right": "\"I can cook.\""
+        },
+        {
+          "left": "Our guest is from London. He doesn't speak Indonesian.",
+          "right": "\"I can speak English.\""
+        },
+        {
+          "left": "It's five o'clock, but the clock on the wall says three.",
+          "right": "\"I can fix things.\""
+        },
+        {
+          "left": "There are twenty emails for the team today.",
+          "right": "\"I can use a computer.\""
+        },
+        {
+          "left": "The cakes are at the bakery, but there isn't a bus today.",
+          "right": "\"I can ride a motorbike.\""
+        },
+        {
+          "left": "Leo's guitar is here, but Leo is at work.",
+          "right": "\"I can play the guitar.\""
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-panjis-list",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-what-i-can-do"
+      ],
+      "instructions": {
+        "en": "Read Panji's list. Then type 'can' or 'can't'.",
+        "id": "Bacalah daftar Panji. Lalu ketik 'can' atau 'can't'."
+      },
+      "scoring": "deterministic",
+      "text": "Swim: yes\nSing: no\nRide a motorbike: yes\nSpeak English: no\n\nPanji ___ swim, but he ___ sing.\nHe ___ speak English, but he ___ ride a motorbike.",
+      "answers": [
+        [
+          "can"
+        ],
+        [
+          "can't",
+          "cannot"
+        ],
+        [
+          "can't",
+          "cannot"
+        ],
+        [
+          "can"
+        ]
+      ],
+      "explanation": {
+        "en": "'Yes' on the list is 'can', and 'no' is 'can't'. It's the same word for 'I' and for 'he'.",
+        "id": "'Yes' di daftar berarti 'can', dan 'no' berarti 'can't'. Bentuknya sama untuk 'I' maupun 'he'."
+      }
+    },
+    {
+      "id": "a05-gap-verb-after-can",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-what-i-can-do"
+      ],
+      "instructions": {
+        "en": "Read the first sentence. Then type the verb after 'can' or 'can't'.",
+        "id": "Bacalah kalimat pertama. Lalu ketik kata kerja setelah 'can' atau 'can't'."
+      },
+      "scoring": "deterministic",
+      "text": "Ayu speaks two languages. She can ___ English and Indonesian.\nLeo plays the guitar every evening. He can ___ the guitar very well.\nPanji fixes bikes. He can ___ your bike, too.\nMy sister dances well, but my brother can't ___.",
+      "answers": [
+        [
+          "speak"
+        ],
+        [
+          "play"
+        ],
+        [
+          "fix"
+        ],
+        [
+          "dance"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'can' and 'can't', the verb has no -s: speak, play, fix, dance.",
+        "id": "Tanpa 'can', kata kerjanya memakai -s atau -es: 'Ayu speaks'. Setelah 'can' atau 'can't', akhiran itu hilang: 'She can speak'."
+      }
+    },
+    {
+      "id": "a06-gap-can-do",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-and-offer"
+      ],
+      "instructions": {
+        "en": "Type 'can', 'can't', 'do' or 'don't'. Use each word one time.",
+        "id": "Ketik 'can', 'can't', 'do', atau 'don't'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Sari: \"Can you ride a bike?\"\nLeo: \"Yes, I ___, but I ___ have a bike.\"\nSari: \"Do you have a guitar?\"\nLeo: \"Yes, I ___. It's in my room.\"\nSari: \"Can you play it this evening?\"\nLeo: \"Sorry, I ___. I'm busy.\"",
+      "answers": [
+        [
+          "can"
+        ],
+        [
+          "don't",
+          "do not"
+        ],
+        [
+          "do"
+        ],
+        [
+          "can't",
+          "cannot"
+        ]
+      ],
+      "explanation": {
+        "en": "Look at the question. 'Can you ...?' needs 'can' or 'can't'. 'Do you ...?' needs 'do'. With 'have', say 'don't'.",
+        "id": "Lihat awal pertanyaannya. 'Can you ...?' dijawab dengan 'can' atau 'can't', dan 'Do you ...?' dengan 'do'. Untuk 'tidak punya', pakai 'don't have'."
+      }
+    },
+    {
+      "id": "a07-gap-good-well",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-what-i-can-do"
+      ],
+      "instructions": {
+        "en": "Type 'good' or 'well'.",
+        "id": "Ketik 'good' atau 'well'."
+      },
+      "scoring": "deterministic",
+      "text": "Ayu is a ___ artist. She can draw very ___.\nLeo can speak English, but not very ___.\nSari makes ___ cakes.",
+      "answers": [
+        [
+          "good"
+        ],
+        [
+          "well"
+        ],
+        [
+          "well"
+        ],
+        [
+          "good"
+        ]
+      ],
+      "explanation": {
+        "en": "'Good' goes with a person or a thing: a good artist, good cakes. 'Well' goes with a verb: draw well, speak well.",
+        "id": "'Good' menjelaskan orang atau benda: 'a good artist', 'good cakes'. 'Well' menjelaskan kata kerja: 'draw well', 'speak well'."
+      }
+    },
+    {
+      "id": "a08-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-and-offer"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "guitar",
+        "your",
+        "well",
+        "Can",
+        "the",
+        "play",
+        "brother"
+      ],
+      "answer": "Can your brother play the guitar well",
+      "explanation": {
+        "en": "Start with 'Can', then the person, then the verb. 'Well' is at the end.",
+        "id": "Mulai dengan 'Can', lalu orangnya, lalu kata kerjanya tanpa -s. 'Well' ada di akhir."
+      }
+    },
+    {
+      "id": "a09-listen-can-cant",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o4-can-cant-sounds",
+        "o3-who-can-do-what"
+      ],
+      "instructions": {
+        "en": "Leo talks about what he can do. Listen for 'can' and 'can't'. Then complete the sentence.",
+        "id": "Leo bercerita tentang kemampuannya. Perhatikan 'can' dan 'can't', lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "I can ride a bike, but I can't ride a motorbike. I can't run very well, but I can swim.",
+      "stem": "Leo can ___.",
+      "options": [
+        "ride a bike and run well",
+        "ride a motorbike and swim",
+        "ride a bike and swim"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Leo says 'can' with the bike and with 'swim'. He says 'can't' with the motorbike and with 'run'.",
+        "id": "Leo berkata 'can' untuk naik sepeda dan berenang. Untuk naik motor dan berlari, dia berkata 'can't'. Kata 'but' juga menandai perbedaannya."
+      }
+    },
+    {
+      "id": "a10-read-aloud-can-cant",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-can-cant-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'can' fast. Say 'can't' slowly, with a 't' at the end.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan 'can' dengan ringan dan cepat. Ucapkan 'can't' lebih panjang, dengan t di akhir."
+      },
+      "scoring": "pron",
+      "text": "I can swim, but I can't dance. My sister can dance, but she can't swim. Can you dance? No, I can't.",
+      "focus_phonemes": [
+        "N",
+        "T"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-and-offer",
+        "o4-can-cant-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-party-team"
+    },
+    {
+      "id": "a12-speak-my-skills",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-what-i-can-do"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You are a new volunteer. Tell the team what you can do. Say one thing you can do well. Say one thing you can do a little. Then say two things you can't do.",
+        "id": "Kamu sukarelawan baru. Ceritakan kemampuanmu kepada tim. Sebutkan satu hal yang kamu kuasai dengan 'well', dan satu hal yang kamu bisa sedikit dengan 'a little'. Lalu sebutkan dua hal yang tidak bisa kamu lakukan."
+      },
+      "content_points": [
+        "one thing the speaker can do well",
+        "one thing the speaker can do a little",
+        "two things the speaker can't do"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I can cook. English little. I no can swim. No can dance."
+        },
+        {
+          "band": "at",
+          "text": "I can cook very well, and I can speak English a little. I can't swim, and I can't play the guitar. I can help in the kitchen."
+        },
+        {
+          "band": "above",
+          "text": "Hello, team! I'm Yusuf, and I work in a bakery. I can make bread and cakes very well, and I can ride a motorbike. I can speak two languages, Indonesian and Javanese, and I can speak English a little. I can't draw, and I can't sing. My wife can sing, but she doesn't like parties! I can swim, but not very well. I'm free on Saturday and Sunday. What can you do?"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-party-team",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-and-offer"
+      ],
+      "instructions": {
+        "en": "Talk with Ayu and plan the party.",
+        "id": "Berbicaralah dengan Ayu dan rencanakan pestanya."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "There's a party for the children on your street on Sunday. You and Ayu are volunteers. The team needs food, a big poster and some cakes from the bakery. The bakery isn't near your street. Find a person for each job: you, Ayu or Ayu's brother Leo.",
+        "id": "Hari Minggu ada pesta untuk anak-anak di jalan tempat kamu tinggal. Kamu dan Ayu menjadi sukarelawan. Tim kalian perlu makanan, poster besar, dan kue dari toko roti yang agak jauh. Tentukan siapa yang mengerjakan setiap tugas: kamu, Ayu, atau Leo, saudara Ayu."
+      },
+      "tutor_role": "Ayu, a cheerful volunteer who speaks slowly and uses short sentences. Ayu is an artist. She can draw and sing very well, and she can cook a little. She can't ride a motorbike, and she can't drive. Her brother Leo can play the guitar and ride a bike, but he can't cook, and he can't ride a motorbike. Ayu says what she or Leo can do only when the learner asks. She asks one question at a time: 'Can you cook?', 'Can you ride a motorbike?', 'What can you do?' When the learner offers help, she says 'Thank you!' and names the next thing they need: the food, the poster or the cakes. If nobody can ride a motorbike, she says 'Leo can bring the cakes on my bike.' At the end she asks the learner to say the job of each person, and then she says 'We have a team!'",
+      "learner_role": {
+        "en": "Yourself, a volunteer for the party",
+        "id": "Dirimu sendiri, sukarelawan untuk pesta itu"
+      },
+      "goals": [
+        {
+          "en": "Ask what Ayu can do: 'Can you draw?'",
+          "id": "Tanyakan kemampuan Ayu: 'Can you draw?'"
+        },
+        {
+          "en": "Ask about Leo: 'Can Leo cook?'",
+          "id": "Tanyakan kemampuan Leo: 'Can Leo cook?'"
+        },
+        {
+          "en": "Offer your help: 'I can make the food.'",
+          "id": "Tawarkan bantuanmu: 'I can make the food.'"
+        },
+        {
+          "en": "Say one thing you can't do: 'I can't ride a motorbike.'",
+          "id": "Sebutkan satu hal yang tidak bisa kamu lakukan: 'I can't ride a motorbike.'"
+        },
+        {
+          "en": "Say the team's jobs at the end: 'You draw the poster, and I cook.'",
+          "id": "Di akhir, sebutkan pembagian tugasnya: 'You draw the poster, and I cook.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-can-ability",
+        "g-can-questions"
+      ],
+      "target_vocab_ids": [
+        "v-can",
+        "v-cant",
+        "v-draw",
+        "v-ride-a-motorbike",
+        "v-team"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-panjis-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-poster"
+      ],
+      "instructions": {
+        "en": "Read the message from Panji to Sari. Then choose.",
+        "id": "Bacalah pesan Panji untuk Sari, lalu pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Sari!\nI'm free on Sunday, and I can help at the party. I can't cook or sing, and I can't draw very well. But I can fix lamps, chairs and bikes, and I can use a computer. See you on Friday!\nPanji",
+      "stem": "What is a good job for Panji?",
+      "options": [
+        "Make lunch for fifty children",
+        "Help a child with an old bike",
+        "Draw a poster for the school wall"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Panji can fix bikes. He can't cook, and he can't draw very well.",
+        "id": "Panji bisa memperbaiki sepeda. Dia tidak bisa memasak dan tidak begitu pandai menggambar."
+      }
+    },
+    {
+      "id": "a15-read-set-poster",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-poster"
+      ],
+      "instructions": {
+        "en": "Read the poster. Then answer the questions.",
+        "id": "Bacalah poster ini, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "VOLUNTEERS FOR THE CHILDREN'S PARTY!\nSunday, 17 August, 9.00 to 12.00, in the park\n\nCan you help? We need four people:\n1. A cook. You start at five o'clock in the morning in Sari's kitchen.\n2. A person with a motorbike. You bring the cakes from the bakery.\n3. An artist. You draw with the children.\n4. A person with a guitar. You play, and the children sing.\n\nYou don't need English. Our team meeting is on Friday, 15 August, at 7.00 in the evening.\n\nForms are in Leo's shop, or call Leo: 555 0164.",
+      "questions": [
+        {
+          "stem": "Ayu gets up at seven o'clock. She can cook and draw, but she can't play the guitar. Which number is good for Ayu?",
+          "options": [
+            "Number 1",
+            "Number 3",
+            "Number 4"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The cook starts at five, but Ayu gets up at seven. She can draw, so number 3 is good.",
+            "id": "Juru masak mulai jam lima, padahal Ayu bangun jam tujuh. Dia bisa menggambar, jadi nomor 3 cocok untuknya."
+          }
+        },
+        {
+          "stem": "The volunteer with the motorbike ___.",
+          "options": [
+            "makes the cakes",
+            "sells the cakes",
+            "brings the cakes"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The cakes are from the bakery. The volunteer doesn't make or sell the cakes.",
+            "id": "Kuenya dibuat di toko roti. Sukarelawan ini hanya membawanya ke taman."
+          }
+        },
+        {
+          "stem": "The first day for the team is ___.",
+          "options": [
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The team meeting is on Friday, 15 August. The party is on Sunday.",
+            "id": "Rapat tim diadakan hari Jumat, dua hari sebelum pesta hari Minggu."
+          }
+        },
+        {
+          "stem": "Your neighbour can play the guitar, but he can't speak English. Can he help?",
+          "options": [
+            "No, he can't. The team speaks English.",
+            "Yes, he can. He's good for number 4.",
+            "No, he can't. There's a guitar in the park."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The poster says 'You don't need English'. Number 4 is a person with a guitar.",
+            "id": "Di poster tertulis 'You don't need English', dan nomor 4 mencari orang yang punya gitar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-sari",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-who-can-do-what"
+      ],
+      "instructions": {
+        "en": "Sari has a message for the team. Listen, then answer the questions.",
+        "id": "Sari mengirim pesan suara untuk tim. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, team! It's Sari. My mother can cook for the children, and I can make the cakes. Leo can play the guitar, but he can't sing very well. Ayu can sing, and she can dance, too. Panji can't sing or dance, but he can use a computer. Panji, we need fifty invitations, please! See you on Friday!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "At the party Leo plays the guitar, and ___ sings.",
+          "options": [
+            "Leo",
+            "Panji",
+            "Ayu"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Leo can't sing very well, and Panji can't sing. Ayu can sing.",
+            "id": "Leo tidak begitu pandai menyanyi, dan Panji tidak bisa. Yang bisa menyanyi adalah Ayu."
+          }
+        },
+        {
+          "stem": "___ makes lunch for the children.",
+          "options": [
+            "Sari",
+            "Sari's mother",
+            "Ayu"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Sari's mother can cook for the children. Sari makes the cakes.",
+            "id": "Ibu Sari yang memasak untuk anak-anak, sedangkan Sari membuat kue."
+          }
+        },
+        {
+          "stem": "Panji makes the invitations with ___.",
+          "options": [
+            "a computer",
+            "a pencil",
+            "his friend Leo"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Panji can use a computer, and Sari needs fifty invitations.",
+            "id": "Panji bisa memakai komputer, jadi Sari meminta lima puluh undangan darinya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-form",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-volunteer-form"
+      ],
+      "instructions": {
+        "en": "Fill in a form for volunteers. Write full sentences.",
+        "id": "Isilah formulir sukarelawan. Tulis kalimat lengkap."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Sari needs volunteers for a children's party. This is her form. Write one sentence for each number.\n1. Your name\n2. One thing you can do well\n3. One thing you can do a little\n4. One thing you can't do\n5. Your free day or days",
+        "id": "Sari mencari sukarelawan untuk pesta anak-anak. Ini formulirnya. Tulis satu kalimat untuk setiap nomor.\n1. Namamu\n2. Satu hal yang kamu kuasai\n3. Satu hal yang kamu bisa sedikit\n4. Satu hal yang tidak bisa kamu lakukan\n5. Hari ketika kamu punya waktu luang"
+      },
+      "content_points": [
+        "the writer's name",
+        "one thing with 'can' and 'well'",
+        "one thing with 'can' and 'a little'",
+        "one thing with 'can't'",
+        "when the writer is free"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "dewi. can cook good. english little. not can swim. sunday"
+        },
+        {
+          "band": "at",
+          "text": "My name is Dewi. I can cook very well. I can draw a little. I can't ride a motorbike. I'm free on Sunday."
+        },
+        {
+          "band": "above",
+          "text": "My name is Rangga, and I'm a student from Medan. I can play the guitar very well, and I can teach the children a little. I can speak English a little, too, and I can help the guests from London. I can use a computer, but I can't cook or draw. I can ride a motorbike, but I don't have a motorbike. I'm free on Friday evening and on Sunday."
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-dont-can",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-volunteer-form",
+        "o2-what-i-can-do"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I don't can swim, but I can run.",
+      "accepted_answers": [
+        "I can't swim, but I can run.",
+        "I cannot swim, but I can run.",
+        "I don't swim, but I can run."
+      ],
+      "error_category": "negation",
+      "explanation": {
+        "en": "The short form of 'cannot' is 'can't'. Do not use 'don't' with 'can'.",
+        "id": "'Tidak bisa' cukup menjadi 'can't'. 'Don't' dan 'can' tidak dipakai bersama."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-panjis-list",
+      "a05-gap-verb-after-can",
+      "a06-gap-can-do",
+      "a16-listen-set-sari",
+      "a15-read-set-poster",
+      "a12-speak-my-skills",
+      "a17-write-form",
+      "a18-fix-dont-can"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-can-ability",
+      "g-can-questions",
+      "g-present-simple-dont"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-swim"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sing"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-draw"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-ride-a-motorbike"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-speak"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-language"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fix"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-well"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-a-little"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-volunteer"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-can-ability"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-can-questions"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-can-cant"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
