@@ -1,0 +1,1338 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u03",
+  "level": "A2",
+  "sequence": 3,
+  "title": {
+    "en": "My first day at work",
+    "id": "Hari pertama saya bekerja"
+  },
+  "theme": "a_first_day_at_work",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u02"
+  ],
+  "objectives": [
+    {
+      "id": "o1-first-day-chat",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can tell a friend about a first day at work and answer simple questions about it.",
+        "id": "Saya bisa bercerita kepada teman tentang hari pertama bekerja dan menjawab pertanyaan sederhana tentang itu."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-tell-story",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can tell the story of one day in the past in the right order.",
+        "id": "Saya bisa menceritakan satu hari di masa lalu secara berurutan."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-new-worker",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can follow a short story about a new worker and say what happened first, next and last.",
+        "id": "Saya bisa mengikuti cerita pendek tentang karyawan baru dan menyebutkan apa yang terjadi lebih dulu, berikutnya, dan terakhir."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-last-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say all the last sounds in 'worked', 'helped' and 'asked'.",
+        "id": "Saya bisa mengucapkan semua bunyi terakhir dalam 'worked', 'helped', dan 'asked'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-blog",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a blog post about someone's first week in a new job and understand how the person felt.",
+        "id": "Saya bisa membaca tulisan blog tentang minggu pertama seseorang di pekerjaan baru dan memahami perasaannya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-diary",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a diary page about a first day at work, at school or in a new place.",
+        "id": "Saya bisa menulis satu halaman buku harian tentang hari pertama di tempat kerja, di sekolah, atau di tempat baru."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-introduce",
+        "lemma": "introduce",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memperkenalkan"
+        },
+        "example": "Tara introduced me to her boss."
+      },
+      {
+        "id": "v-show",
+        "lemma": "show",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menunjukkan, memperlihatkan"
+        },
+        "example": "A kind woman showed us the way."
+      },
+      {
+        "id": "v-explain",
+        "lemma": "explain",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menjelaskan"
+        },
+        "example": "The teacher explained the game to the children."
+      },
+      {
+        "id": "v-ask",
+        "lemma": "ask",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bertanya, menanyai"
+        },
+        "example": "I asked him a question about the bus."
+      },
+      {
+        "id": "v-thank",
+        "lemma": "thank",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berterima kasih kepada"
+        },
+        "example": "We thanked the driver at the end of the trip."
+      },
+      {
+        "id": "v-try",
+        "lemma": "try",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mencoba"
+        },
+        "example": "My aunt tried the new coffee machine."
+      },
+      {
+        "id": "v-remember",
+        "lemma": "remember",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ingat, mengingat"
+        },
+        "example": "I remembered his name, but not his face."
+      },
+      {
+        "id": "v-join",
+        "lemma": "join",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bergabung dengan"
+        },
+        "example": "Two new cooks joined the team in May."
+      },
+      {
+        "id": "v-mistake",
+        "lemma": "mistake",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kesalahan"
+        },
+        "example": "There was a small mistake on the bill."
+      },
+      {
+        "id": "v-manager",
+        "lemma": "manager",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "manajer"
+        },
+        "example": "The manager works upstairs."
+      },
+      {
+        "id": "v-staff-room",
+        "lemma": "staff room",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ruang karyawan, ruang guru"
+        },
+        "example": "There is a fridge in the staff room."
+      },
+      {
+        "id": "v-name-badge",
+        "lemma": "name badge",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tanda nama (di baju)"
+        },
+        "example": "His name badge says \"Yohanes\"."
+      },
+      {
+        "id": "v-nervous",
+        "lemma": "nervous",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "gugup, tegang"
+        },
+        "example": "I'm always nervous before a test."
+      },
+      {
+        "id": "v-excited",
+        "lemma": "excited",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bersemangat, antusias"
+        },
+        "example": "The children were excited about the trip."
+      },
+      {
+        "id": "v-confused",
+        "lemma": "confused",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bingung"
+        },
+        "example": "I was confused because there were three doors."
+      },
+      {
+        "id": "v-surprised",
+        "lemma": "surprised",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kaget, terkejut"
+        },
+        "example": "We were surprised by the high price."
+      },
+      {
+        "id": "v-proud",
+        "lemma": "proud",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bangga"
+        },
+        "example": "Her parents are very proud of her."
+      },
+      {
+        "id": "v-on-time",
+        "lemma": "on time",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tepat waktu"
+        },
+        "example": "The train arrived on time."
+      },
+      {
+        "id": "v-first-of-all",
+        "lemma": "first of all",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pertama-tama"
+        },
+        "example": "First of all, I washed my hands."
+      },
+      {
+        "id": "v-after-that",
+        "lemma": "after that",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "setelah itu"
+        },
+        "example": "We cooked dinner. After that, we watched a film."
+      },
+      {
+        "id": "v-in-the-end",
+        "lemma": "in the end",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "akhirnya"
+        },
+        "example": "I looked everywhere. In the end, my keys were in the car."
+      },
+      {
+        "id": "v-well-done",
+        "lemma": "Well done!",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Bagus sekali! Hebat!"
+        },
+        "example": "You finished the race? Well done!"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-past-simple-regular",
+        "name": "verb + -ed",
+        "pattern": "I / you / he / she / it / we / they + verb + -ed: I worked, she worked, they worked. After e, add -d: arrived. y becomes -ied: try, tried; carry, carried. Short words like 'stop' and 'plan' double the last letter: stopped, planned. Fixed phrases: What happened? What happened next? I wanted to + verb.",
+        "note": {
+          "en": "Add -ed for the past. The form is the same for every person: I worked, she worked.",
+          "id": "Kata kerja bahasa Indonesia tidak berubah menurut waktu. Dalam bahasa Inggris, tambahkan -ed untuk kejadian yang sudah lewat, dan bentuknya sama untuk semua orang."
+        }
+      },
+      {
+        "id": "g-past-simple-be",
+        "name": "was, were with feelings and places",
+        "pattern": "I / he / she + was + feeling or place: I was nervous. we / you / they + were: We were in the staff room. Not with an -ed verb: I arrived, not \"I was arrived\".",
+        "note": {
+          "en": "Use 'was' for a feeling or a place. Do not put 'was' before 'arrived' or 'worked'.",
+          "id": "Pakai 'was' atau 'were' untuk perasaan dan tempat. Jangan menambahkannya di depan kejadian seperti 'arrived' atau 'worked'."
+        }
+      },
+      {
+        "id": "g-prepositions-time",
+        "name": "on, at, in, from ... to ... in a story",
+        "pattern": "on + day: on Monday, on my first day. at + time: at eight o'clock. in + part of the day: in the morning. from nine to five. before / after + noun: before lunch, after work.",
+        "note": {
+          "en": "The time words are the same in the past: on Monday, at nine, in the morning.",
+          "id": "Kata depan waktu tidak berubah pada masa lalu. Ingat, 'pada hari pertama saya' adalah 'on my first day', bukan 'in my first day'."
+        }
+      },
+      {
+        "id": "g-object-pronouns",
+        "name": "me, you, him, her, it, us, them",
+        "pattern": "verb + me / you / him / her / it / us / them: She helped me. I thanked him. show + person + thing: He showed us the kitchen. explain + thing + to + person: She explained the rules to me.",
+        "note": {
+          "en": "After a verb or after 'to', use 'me', 'him', 'her', 'us' and 'them'. Say 'She helped me', not 'She helped I'.",
+          "id": "Dalam bahasa Indonesia, 'saya' dan 'dia' tidak berubah letak maupun bentuk. Setelah kata kerja atau 'to', bahasa Inggris memakai 'me', 'him', 'her', 'us', 'them'."
+        }
+      }
+    ],
+    "functions": [
+      "telling_what_happened",
+      "putting_events_in_order"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-final-clusters",
+        "focus": "All the last sounds in 'worked', 'helped' and 'asked'",
+        "phonemes": [
+          "K",
+          "P",
+          "S",
+          "T"
+        ],
+        "examples": [
+          "worked",
+          "helped",
+          "asked",
+          "stopped"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-ed",
+      "kind": "explanation",
+      "text": {
+        "en": "For a finished action, add -ed to the verb: 'work' becomes 'worked'. It is the same for 'I', 'she' and 'they'.",
+        "id": "Untuk kejadian yang sudah selesai, tambahkan -ed pada kata kerja. Kata 'yesterday' saja tidak cukup: bukan 'Yesterday I work', tetapi 'Yesterday I worked'."
+      },
+      "examples": [
+        {
+          "en": "She started her new job on Monday.",
+          "id": "Dia mulai bekerja di tempat baru pada hari Senin."
+        },
+        {
+          "en": "They helped me with the boxes.",
+          "id": "Mereka membantu saya membawa kotak-kotak itu."
+        }
+      ]
+    },
+    {
+      "id": "pr-spelling",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'e', add only -d: arrive, arrived. When 'y' comes after a letter like 'r' or 'l', it becomes 'ied': try, tried. After 'a', 'e' or 'o', it stays: play, played. Write two letters in 'stop, stopped' and 'plan, planned'.",
+        "id": "Kalau kata kerja berakhir dengan e, cukup tambahkan -d. Konsonan + y berubah menjadi -ied: 'try, tried'. Vokal + y tetap: 'play, played'. Untuk kata pendek seperti 'stop' dan 'plan', huruf terakhirnya ditulis dua kali."
+      }
+    },
+    {
+      "id": "pr-was-or-ed",
+      "kind": "explanation",
+      "text": {
+        "en": "Choose one: 'was' for a feeling or a place, or a verb with -ed for an action. Do not use both together.",
+        "id": "Pilih salah satu: 'was' untuk perasaan atau tempat, atau kata kerja + -ed untuk kejadian. Jangan digabung. 'I was arrived' salah, yang benar 'I arrived'."
+      },
+      "examples": [
+        {
+          "en": "I was nervous, and I arrived early.",
+          "id": "Saya gugup, dan saya datang lebih awal."
+        },
+        {
+          "en": "He was in the kitchen. He cooked for us.",
+          "id": "Dia di dapur. Dia memasak untuk kami."
+        }
+      ]
+    },
+    {
+      "id": "pr-show-explain",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn the word order: 'show me the room', 'ask him a question', 'thank her for her help'. But: 'explain it to me' and 'introduce me to the team'.",
+        "id": "Perhatikan susunannya. 'Show', 'ask', dan 'thank' langsung diikuti orangnya. 'Explain' berbeda: sebutkan dulu bendanya, lalu 'to' + orang. Jangan berkata 'explain me'."
+      },
+      "examples": [
+        {
+          "en": "He explained the computer to us.",
+          "id": "Dia menjelaskan komputer itu kepada kami."
+        },
+        {
+          "en": "Ibu Sari introduced me to the cook.",
+          "id": "Ibu Sari memperkenalkan saya kepada juru masak."
+        }
+      ]
+    },
+    {
+      "id": "pr-story-order",
+      "kind": "explanation",
+      "text": {
+        "en": "Tell a story in order: 'first of all', 'then' or 'next', 'after that', 'in the end'. Put these words at the start of a sentence.",
+        "id": "Supaya ceritamu mudah diikuti, urutkan dengan 'first of all', 'then' atau 'next', 'after that', dan 'in the end'. Letakkan di awal kalimat."
+      },
+      "examples": [
+        {
+          "en": "First of all, I tried on my uniform.",
+          "id": "Pertama-tama, saya mencoba seragam saya."
+        },
+        {
+          "en": "In the end, everyone laughed.",
+          "id": "Akhirnya, semua orang tertawa."
+        }
+      ]
+    },
+    {
+      "id": "pr-time",
+      "kind": "explanation",
+      "text": {
+        "en": "Say when things happened: 'on Monday', 'on my first day', 'at ten o'clock', 'in the afternoon', 'after lunch'.",
+        "id": "Sebutkan kapan kejadiannya. Untuk hari, termasuk 'my first day', pakai 'on'. Untuk jam pakai 'at', dan untuk 'the afternoon' pakai 'in'."
+      }
+    },
+    {
+      "id": "pr-feelings",
+      "kind": "explanation",
+      "text": {
+        "en": "Before a new job, you can be nervous or excited, or both! With a difficult machine, you are perhaps confused. After good work, you are proud.",
+        "id": "Sebelum hari pertama, wajar kalau kamu 'nervous' (gugup) sekaligus 'excited' (bersemangat). Kalau tidak mengerti, kamu 'confused' (bingung). Setelah berhasil, kamu 'proud' (bangga)."
+      },
+      "examples": [
+        {
+          "en": "I was confused, but Dina helped me.",
+          "id": "Saya bingung, tetapi Dina membantu saya."
+        },
+        {
+          "en": "My father was proud of me.",
+          "id": "Ayah saya bangga kepada saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-listen",
+      "kind": "tip",
+      "text": {
+        "en": "Your friend is telling a story? Say 'Really?', 'Oh no!' or 'What happened next?' At the end, say 'Well done!'",
+        "id": "Saat temanmu bercerita, tunjukkan bahwa kamu mendengarkan: 'Really?', 'Oh no!', atau 'What happened next?' (Lalu apa yang terjadi?). Kalau akhir ceritanya bagus, ucapkan 'Well done!'."
+      }
+    },
+    {
+      "id": "pr-ed-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "The -ed in 'worked', 'helped' and 'asked' is only a 't' sound: 'workt'. In 'arrived' it is a 'd'. After 't' or 'd', as in 'started', there is one more syllable. Do not lose the last 't'.",
+        "id": "Akhiran -ed dalam 'worked', 'helped', dan 'asked' dibaca t saja, tanpa bunyi e: 'workt', bukan 'work-ed'. Dalam 'arrived', bunyinya d. Hanya setelah t atau d, seperti 'started', ada suku kata tambahan. Bahasa Indonesia jarang memakai dua konsonan di akhir kata, jadi jangan sampai bunyi t-nya hilang."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-two-hundred-tickets",
+      "title": "Two hundred tickets",
+      "context": {
+        "en": "Siska started a new job at a museum today. In the evening, her friend Hugo calls her.",
+        "id": "Hari ini Siska mulai bekerja di sebuah museum. Malam harinya, temannya, Hugo, menelepon."
+      },
+      "turns": [
+        {
+          "speaker": "Hugo",
+          "text": "Hi, Siska! How was your first day at the museum?"
+        },
+        {
+          "speaker": "Siska",
+          "text": "It was long! I was nervous, and I arrived at seven. The museum opens at nine."
+        },
+        {
+          "speaker": "Hugo",
+          "text": "Two hours early? What happened next?"
+        },
+        {
+          "speaker": "Siska",
+          "text": "I waited outside with the guard. He was very kind, and we shared his breakfast."
+        },
+        {
+          "speaker": "Hugo",
+          "text": "Ha! And then?"
+        },
+        {
+          "speaker": "Siska",
+          "text": "At half past eight the manager arrived. She introduced me to everyone and showed me the ticket office."
+        },
+        {
+          "speaker": "Hugo",
+          "text": "Was the work difficult?"
+        },
+        {
+          "speaker": "Siska",
+          "text": "Yes, at first. Maya explained the ticket machine to me, but I was confused. I asked her the same question four times!"
+        },
+        {
+          "speaker": "Hugo",
+          "text": "Poor Maya!"
+        },
+        {
+          "speaker": "Siska",
+          "text": "After that, sixty schoolchildren arrived. I pressed the wrong button, and the machine printed two hundred tickets!"
+        },
+        {
+          "speaker": "Hugo",
+          "text": "Oh no! Was the manager angry?"
+        },
+        {
+          "speaker": "Siska",
+          "text": "No, she laughed! In the end, a little boy asked for the extra tickets. He wanted to draw on them."
+        },
+        {
+          "speaker": "Hugo",
+          "text": "That's a lovely idea. Were you happy with your day?"
+        },
+        {
+          "speaker": "Siska",
+          "text": "Yes, I was proud. I remembered everyone's name, and nobody was angry with me."
+        },
+        {
+          "speaker": "Hugo",
+          "text": "Well done, Siska! And tomorrow?"
+        },
+        {
+          "speaker": "Siska",
+          "text": "Tomorrow I start at half past eight, not at seven!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-feelings",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-tell-story"
+      ],
+      "instructions": {
+        "en": "How do these people feel? Match each situation with a feeling.",
+        "id": "Bagaimana perasaan orang-orang ini? Pasangkan setiap keadaan dengan perasaannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "There are ten buttons on the machine, and I don't understand them.",
+          "right": "confused"
+        },
+        {
+          "left": "My first job interview is in five minutes, and my hands are cold.",
+          "right": "nervous"
+        },
+        {
+          "left": "Our holiday starts tomorrow! My bag is ready, and I can't sleep.",
+          "right": "excited"
+        },
+        {
+          "left": "My grandson painted this picture. Look, everyone!",
+          "right": "proud"
+        },
+        {
+          "left": "A cake for me? But it isn't my birthday!",
+          "right": "surprised"
+        }
+      ]
+    },
+    {
+      "id": "a02-gap-ed-verbs",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-tell-story"
+      ],
+      "instructions": {
+        "en": "Type the verbs in brackets in the past.",
+        "id": "Ketik kata kerja dalam kurung dalam bentuk lampau."
+      },
+      "scoring": "deterministic",
+      "text": "On Monday Ratu ___ (start) work at a post office. She ___ (arrive) at half past seven and ___ (try) on her uniform. A colleague ___ (show) her the letters for each street. At ten o'clock the computer ___ (stop), and the customers ___ (be) angry. But Ratu smiled, and everyone waited.",
+      "answers": [
+        [
+          "started"
+        ],
+        [
+          "arrived"
+        ],
+        [
+          "tried"
+        ],
+        [
+          "showed"
+        ],
+        [
+          "stopped"
+        ],
+        [
+          "were"
+        ]
+      ],
+      "explanation": {
+        "en": "Add -ed: started, showed. After 'e', add -d: arrived. 'Try' becomes 'tried', and 'stop' has two p's: 'stopped'. 'Angry' is a feeling here, and it needs 'were'.",
+        "id": "Tambahkan -ed: 'started', 'showed'. Setelah e cukup -d: 'arrived'. 'Try' menjadi 'tried', dan p dalam 'stopped' ditulis dua kali. 'Angry' adalah perasaan, jadi pakai 'were'."
+      }
+    },
+    {
+      "id": "a03-listen-ola",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-new-worker"
+      ],
+      "instructions": {
+        "en": "You have a new job in a restaurant. Listen to a message from the manager. Then choose the answer.",
+        "id": "Kamu mendapat pekerjaan baru di sebuah restoran. Dengarkan pesan dari manajernya. Lalu pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, this is Ola, the manager. Your first day is Thursday, not Wednesday. Please arrive at quarter to eight. From eight to nine we're in the staff room. After that, Beno shows you the kitchen. See you soon!",
+      "stem": "It's twenty past nine on your first day. Where are you?",
+      "options": [
+        "In the staff room with Ola",
+        "In the kitchen with Beno",
+        "At home, because it's Wednesday"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "From eight to nine you're in the staff room. After that, Beno shows you the kitchen.",
+        "id": "Dari jam delapan sampai jam sembilan kamu di ruang karyawan. Jam 9.20 kamu sudah di dapur bersama Beno. Hari pertamamu Kamis, bukan Rabu."
+      }
+    },
+    {
+      "id": "a04-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-first-day-chat",
+        "o4-last-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to Hugo and Siska. Repeat each line.",
+        "id": "Dengarkan Hugo dan Siska. Tirukan setiap baris."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-two-hundred-tickets"
+    },
+    {
+      "id": "a05-mcq-showed",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-tell-story"
+      ],
+      "instructions": {
+        "en": "Choose the best verb for this story.",
+        "id": "Pilih kata kerja yang paling tepat untuk cerita ini."
+      },
+      "scoring": "deterministic",
+      "stem": "\"Yesterday a colleague ___ me the staff room.\"",
+      "options": [
+        "showed",
+        "was showed",
+        "show",
+        "shows"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "'Yesterday' is in the past, and 'show' is an action. Use the verb with -ed, and do not add 'was'.",
+        "id": "'Yesterday' menunjukkan masa lalu, dan 'show' adalah tindakan. Cukup pakai 'showed', tanpa 'was'."
+      }
+    },
+    {
+      "id": "a06-pairs-last-sounds",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-last-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to the end of the word. The past has a small 't' sound at the end. Which word do you hear?",
+        "id": "Dengarkan bunyi di akhir kata. Bentuk lampau berakhir dengan bunyi t yang pelan. Kata mana yang kamu dengar?"
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "helped",
+          "b": "help",
+          "focus": "PT and P"
+        },
+        {
+          "a": "work",
+          "b": "worked",
+          "focus": "K and KT"
+        },
+        {
+          "a": "stopped",
+          "b": "stop",
+          "focus": "PT and P"
+        },
+        {
+          "a": "look",
+          "b": "looked",
+          "focus": "K and KT"
+        },
+        {
+          "a": "ask",
+          "b": "asked",
+          "focus": "SK and SKT"
+        }
+      ]
+    },
+    {
+      "id": "a07-gap-pronouns",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-first-day-chat"
+      ],
+      "instructions": {
+        "en": "Fandy talks about his first day in an office. Type 'her', 'him', 'me', 'them' or 'us'. Use each word one time.",
+        "id": "Fandy bercerita tentang hari pertamanya di kantor. Ketik 'her', 'him', 'me', 'them', atau 'us'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Fandy: \"I was new, but two people helped ___. The first was Arum, a young woman at the next desk. She explained the computer, and I thanked ___ with a cup of coffee. The second was Mr Dullah, the driver. I asked ___ the way to the bank. There were nine forms on my desk, and I finished ___ before lunch. After work, Arum, Mr Dullah and I were hungry, and the manager invited all three of ___ to dinner!\"",
+      "answers": [
+        [
+          "me"
+        ],
+        [
+          "her"
+        ],
+        [
+          "him"
+        ],
+        [
+          "them"
+        ],
+        [
+          "us"
+        ]
+      ],
+      "explanation": {
+        "en": "After a verb, use 'me', 'her' (Arum), 'him' (Mr Dullah) and 'them' (the forms). 'All three of us' is Arum, Mr Dullah and Fandy.",
+        "id": "Setelah kata kerja, pakai 'me', 'her' (Arum), 'him' (Pak Dullah), dan 'them' (formulir). 'All three of us' berarti Arum, Pak Dullah, dan Fandy sendiri."
+      }
+    },
+    {
+      "id": "a08-read-blog",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-blog"
+      ],
+      "instructions": {
+        "en": "Read Rahel's blog about her first week in a new job. Then answer the questions.",
+        "id": "Baca blog Rahel tentang minggu pertamanya di pekerjaan baru. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "A NEW JOB AT FIFTY-TWO\n\nMonday\nFor twenty years I worked in an office, but it closed in May. Today I started work at a bakery. I arrived at four in the morning! The other workers are all under twenty-five. A young man, Ucok, showed me the ovens. I was nervous and very quiet.\n\nTuesday\nI opened the wrong oven, and sixty small cakes landed on the floor. I wanted to go home. The manager looked at the floor, and then he cleaned it with me. His only words were \"It happens to everyone.\"\n\nThursday\nThe shop computer stopped, and there was a long line of customers. The young workers were confused. I looked at the screen and laughed. It was the same program as in my old office! I fixed it in five minutes.\n\nFriday\nThis morning Ucok asked, \"Can you teach us, Rahel?\" After work I explained the program to the whole team. They call me \"Teacher\" now. I walked home with warm bread in my bag and a big smile.",
+      "questions": [
+        {
+          "stem": "Why was Rahel's first day difficult for her?",
+          "options": [
+            "The manager was angry with her.",
+            "Everything was new to her.",
+            "She arrived late."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She worked in an office for twenty years. The bakery was very different, and she was nervous.",
+            "id": "Rahel bekerja di kantor selama dua puluh tahun, jadi toko roti itu dunia yang baru baginya. Manajernya tidak marah, dan dia datang jam empat pagi."
+          }
+        },
+        {
+          "stem": "What kind of person is the manager?",
+          "options": [
+            "Kind",
+            "Lazy",
+            "Noisy"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "There was a big mistake, but he cleaned the floor with her and was not angry.",
+            "id": "Kesalahannya besar, tetapi manajer itu ikut membersihkan lantai dan berkata bahwa semua orang pernah mengalaminya."
+          }
+        },
+        {
+          "stem": "Why was the computer easy for Rahel?",
+          "options": [
+            "Ucok explained it to her.",
+            "She asked a customer for help.",
+            "She used the program in her old job."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "It was the same program as in her old office, and she worked there for twenty years.",
+            "id": "Programnya sama dengan program di kantor lamanya, tempat dia bekerja selama dua puluh tahun. Ucok menunjukkan oven, bukan komputer."
+          }
+        },
+        {
+          "stem": "Why do they call her \"Teacher\"?",
+          "options": [
+            "She helped the team with the computer program.",
+            "She worked at a school before.",
+            "She showed them the ovens."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Ucok asked her for help, and after work she explained the program to everyone.",
+            "id": "Ucok meminta bantuannya, dan sepulang kerja Rahel menjelaskan program itu kepada seluruh tim. Dulu dia bekerja di kantor, bukan di sekolah."
+          }
+        },
+        {
+          "stem": "What were Rahel's feelings that week?",
+          "options": [
+            "First proud, then nervous, and sad on Friday",
+            "First excited, then proud, and angry on Friday",
+            "First nervous, then sad, and happy on Friday"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "On Monday she was nervous. On Tuesday she wanted to go home. On Friday she walked home with a big smile.",
+            "id": "Hari Senin dia gugup. Hari Selasa dia ingin pulang. Hari Jumat dia berjalan pulang dengan senyum lebar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a09-reorder-asked",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-tell-story"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a sentence.",
+        "id": "Susun kata-kata berikut menjadi kalimat."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "question",
+        "my",
+        "He",
+        "about",
+        "me",
+        "job",
+        "a",
+        "asked",
+        "old"
+      ],
+      "answer": "He asked me a question about my old job",
+      "explanation": {
+        "en": "After 'ask', say the person and then the thing: 'asked me a question'. Do not use 'to'.",
+        "id": "Setelah 'ask', sebutkan orangnya dulu, lalu bendanya: 'asked me a question'. 'Bertanya kepada saya' tidak memakai 'to' dalam bahasa Inggris."
+      }
+    },
+    {
+      "id": "a10-speak-one-day",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-tell-story"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell the story of a first day: at a job, at a school or in a new home. Say when it was. Were you nervous or excited in the morning? Say three things that happened, in the right order. Use 'first of all', 'after that' and 'in the end'. Then say your feeling at the end of the day.",
+        "id": "Ceritakan suatu hari pertama: di tempat kerja, di sekolah, atau di rumah baru. Sebutkan kapan itu terjadi dan bagaimana perasaanmu pagi itu. Ceritakan tiga kejadian secara berurutan. Pakai 'first of all', 'after that', dan 'in the end'. Lalu sebutkan perasaanmu di akhir hari."
+      },
+      "content_points": [
+        "when it was, and the speaker's feeling in the morning",
+        "three things that happened, in order, with -ed verbs",
+        "words for the order, such as 'after that'",
+        "the speaker's feeling at the end of the day"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "First day I work in shop. I am nervous. Boss talk to me. I clean. Finish. Happy."
+        },
+        {
+          "band": "at",
+          "text": "My first day at the hospital was in January. I was very nervous. First of all, the manager introduced me to the nurses. Then she showed me the staff room. After that, I helped an old man with his lunch, and he thanked me. In the end, I missed my bus and walked home, but I was happy."
+        },
+        {
+          "band": "above",
+          "text": "I remember my first day at secondary school very well. It was a Monday in July, and I was excited but also a bit nervous because my best friend was at a different school. First of all, I looked for my classroom for ten minutes. I opened a door and smiled at the teacher, but it was the wrong room! Everyone laughed. After that, a girl called Wulan showed me the way, and we talked all morning. At lunchtime we shared her noodles and played badminton. In the end, I walked home with three new friends. My mother asked me a hundred questions, and I answered them all. I was tired, but I was very proud."
+        }
+      ],
+      "min_words": 25,
+      "max_words": 140
+    },
+    {
+      "id": "a11-gap-story-order",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-tell-story",
+        "o3-new-worker"
+      ],
+      "instructions": {
+        "en": "Type 'after that', 'at', 'first of all', 'in the end' or 'on'. Use each answer one time.",
+        "id": "Ketik 'after that', 'at', 'first of all', 'in the end', atau 'on'. Pakai setiap jawaban satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "I started my job at a hotel ___ Monday. ___, the manager showed me the building. That was ___ seven o'clock. ___, I cleaned rooms with Wening from eight to three. Then there was a problem: my name badge wasn't on my shirt! We looked for it for an hour. ___, Wening opened the big fridge, and there it was, next to the milk.",
+      "answers": [
+        [
+          "on"
+        ],
+        [
+          "first of all"
+        ],
+        [
+          "at"
+        ],
+        [
+          "after that"
+        ],
+        [
+          "in the end"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'on' with a day and 'at' with a time. The story starts with 'first of all' and finishes with 'in the end'.",
+        "id": "Pakai 'on' untuk hari dan 'at' untuk jam. Cerita dimulai dengan 'first of all' (jam tujuh), lanjut dengan 'after that' (jam delapan), dan ditutup dengan 'in the end'."
+      }
+    },
+    {
+      "id": "a12-match-endings",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-first-day-chat",
+        "o6-write-diary"
+      ],
+      "instructions": {
+        "en": "Find the right end for each sentence.",
+        "id": "Temukan akhir yang tepat untuk setiap kalimat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "She explained the rules",
+          "right": "to us twice."
+        },
+        {
+          "left": "I thanked my colleague",
+          "right": "for her help."
+        },
+        {
+          "left": "The rain stopped,",
+          "right": "and the sky was blue again."
+        },
+        {
+          "left": "He joined",
+          "right": "the football team in June."
+        },
+        {
+          "left": "I tried on",
+          "right": "three uniforms, and they were all very big."
+        },
+        {
+          "left": "We arrived",
+          "right": "at the station on time."
+        }
+      ]
+    },
+    {
+      "id": "a13-read-aloud-ed",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-last-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say all the last sounds in 'worked', 'asked' and 'helped'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan semua bunyi terakhir dalam 'worked', 'asked', dan 'helped'."
+      },
+      "scoring": "pron",
+      "text": "I worked in the kitchen on my first day. I asked a question about the soup, and an old cook helped us.",
+      "focus_phonemes": [
+        "K",
+        "P",
+        "S",
+        "T"
+      ]
+    },
+    {
+      "id": "a14-read-card",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-blog"
+      ],
+      "instructions": {
+        "en": "Read the card. Then choose the answer.",
+        "id": "Baca kartu ini. Lalu pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Dear Mr Udin,\n\nToday is my last day in this factory. On my first day I was always lost. You showed me the way to the canteen three times, and you never laughed at me! On my second day I dropped twenty plates there, and you stayed and helped me. I remember it all.\n\nOn Monday I start work at a school in Kendari. Here is my new address. Please visit me!\n\nStella",
+      "stem": "Why does Stella write to Mr Udin today?",
+      "options": [
+        "She wants to say sorry for a mistake.",
+        "She's new, and she needs his help.",
+        "She has a new job, and she wants to thank him."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "It's her last day, and on Monday she starts at a school. The plates and the canteen are stories from her first days.",
+        "id": "Hari ini hari terakhirnya, dan mulai Senin dia bekerja di sebuah sekolah. Cerita tentang piring dan kantin adalah kenangan dari hari-hari pertamanya."
+      }
+    },
+    {
+      "id": "a15-roleplay-nico",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-first-day-chat"
+      ],
+      "instructions": {
+        "en": "Tell Nico about a first day at work.",
+        "id": "Ceritakan hari pertama bekerja kepada Nico."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Your friend Nico calls you in the evening. He wants to hear about your first day at work. Tell him about a real first day, or use this one: you started work at a hotel today. Answer his questions. Then ask about his first day.",
+        "id": "Temanmu, Nico, meneleponmu malam ini. Dia ingin mendengar cerita hari pertamamu bekerja. Ceritakan hari pertama yang nyata, atau pakai cerita ini: hari ini kamu mulai bekerja di sebuah hotel. Jawab pertanyaannya. Lalu tanyakan hari pertama Nico."
+      },
+      "tutor_role": "Nico, an old friend, twenty-eight years old, warm and curious. He speaks slowly, in short sentences. He asks one question at a time. The learner meets questions with 'did' in a later unit, so he chooses questions that work without it: 'How was your first day?', 'Were you nervous?', 'Who helped you?', 'What happened next?', 'Were you tired in the evening?' For anything else he gives the learner a sentence to finish: 'And at lunchtime you ...?' He reacts with 'Really?', 'Oh no!' and 'Well done!' If the learner says 'I work' about the past, he repeats it naturally: 'Oh, you worked in the kitchen!' The small surprise, only when the learner asks about his first day: he arrived at his new office at seven o'clock, in a new shirt, and waited for an hour. The office was closed, because it was Sunday!",
+      "learner_role": {
+        "en": "Yourself, on the evening after a first day at work",
+        "id": "Dirimu sendiri, pada malam setelah hari pertama bekerja"
+      },
+      "goals": [
+        {
+          "en": "Say your feeling in the morning: 'I was nervous.'",
+          "id": "Sebutkan perasaanmu pagi itu: 'I was nervous.'"
+        },
+        {
+          "en": "Say three things that happened, in order: 'First of all, I arrived at seven.'",
+          "id": "Ceritakan tiga kejadian secara berurutan: 'First of all, I arrived at seven.'"
+        },
+        {
+          "en": "Say who helped you: 'My colleague showed me the kitchen.'",
+          "id": "Sebutkan siapa yang membantumu: 'My colleague showed me the kitchen.'"
+        },
+        {
+          "en": "Answer two of Nico's questions.",
+          "id": "Jawab dua pertanyaan Nico."
+        },
+        {
+          "en": "Ask about his day: 'How was your first day?'",
+          "id": "Tanyakan harinya: 'How was your first day?'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-past-simple-regular",
+        "g-past-simple-be",
+        "g-object-pronouns"
+      ],
+      "target_vocab_ids": [
+        "v-show",
+        "v-introduce",
+        "v-nervous",
+        "v-first-of-all",
+        "v-after-that"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a16-listen-galang",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-new-worker"
+      ],
+      "instructions": {
+        "en": "A mother talks about her son and his new job. Listen, then answer the questions.",
+        "id": "Seorang ibu bercerita tentang anaknya dan pekerjaan barunya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "My son Galang is twenty. Last week he started work at a zoo. On his first day he was nervous, and he arrived an hour early. First, he cleaned the elephant house. Next, he helped the animal doctor with a baby bird. At twelve o'clock he opened his lunch box, but it was empty! There was a big elephant behind him, and it looked very happy. After that, he talked to forty schoolchildren about fish. At five o'clock he called me. Mum, I'm hungry, but I love this job!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "What was Galang's first job that day?",
+          "options": [
+            "He helped the doctor.",
+            "He worked in the elephants' home.",
+            "He talked to some children."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The mother says 'First, he cleaned the elephant house'. The doctor was next, and the children were last.",
+            "id": "Setelah kata 'First', ibunya menyebut kandang gajah. Dokter hewan ada di urutan berikutnya, dan anak-anak sekolah paling akhir."
+          }
+        },
+        {
+          "stem": "The baby bird was with Galang and the doctor ___.",
+          "options": [
+            "before lunch",
+            "after lunch",
+            "at five o'clock"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He helped the doctor, and then at twelve o'clock he opened his lunch box.",
+            "id": "Galang membantu dokter hewan dulu. Baru setelah itu, jam dua belas, dia membuka kotak makannya."
+          }
+        },
+        {
+          "stem": "Where was Galang's lunch?",
+          "options": [
+            "At home on the table",
+            "In the doctor's bag",
+            "In the elephant's stomach"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The box was empty, and the elephant behind him looked very happy!",
+            "id": "Kotaknya kosong, dan gajah di belakangnya tampak sangat senang. Jadi, gajah itulah yang memakan bekalnya."
+          }
+        },
+        {
+          "stem": "What was his last job at the zoo that day?",
+          "options": [
+            "He talked to children about fish.",
+            "He carried food to the elephants.",
+            "He opened the zoo for a school."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "After lunch he talked to forty schoolchildren. Then he called his mother.",
+            "id": "Setelah jam makan siang, dia berbicara dengan empat puluh anak sekolah. Sesudah itu dia menelepon ibunya."
+          }
+        },
+        {
+          "stem": "How was Galang at five o'clock?",
+          "options": [
+            "Nervous and tired of the job",
+            "Hungry but happy",
+            "Angry with the elephant"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He was hungry because his lunch box was empty, but he loves the job.",
+            "id": "Dia lapar karena bekalnya hilang, tetapi dia menyukai pekerjaan itu. Rasa gugupnya hanya di pagi hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-diary",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-diary"
+      ],
+      "instructions": {
+        "en": "Write a page in your diary.",
+        "id": "Tulislah satu halaman buku harian."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Write a diary page about a first day at work, at school or in a new place. It's for you, and perhaps for your children one day. Start with the day or the date. Write about your feeling in the morning. Write three things that happened, in order. Write about one person from that day. End with your feeling in the evening.",
+        "id": "Tulis satu halaman buku harian tentang hari pertama di tempat kerja, di sekolah, atau di tempat baru. Tulisan ini untukmu sendiri, dan mungkin untuk anak-anakmu kelak. Mulai dengan hari atau tanggalnya. Tulis perasaanmu pagi itu. Tulis tiga kejadian secara berurutan. Ceritakan satu orang yang kamu temui. Tutup dengan perasaanmu malam itu."
+      },
+      "content_points": [
+        "the day or date, and the feeling in the morning",
+        "three things that happened, in order",
+        "one person from that day",
+        "the feeling in the evening"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Monday. Today first day. I am arrive 8. I am nervous. I meet boss and he is good. I work. I go home."
+        },
+        {
+          "band": "at",
+          "text": "Monday, 6 July\nToday I started my new job at a pharmacy. I was nervous in the morning, and I arrived early. First of all, the manager showed me the shelves. After that, I worked with Joko. He's funny, and he explained everything to me. I asked him about fifty questions! In the afternoon I helped my first customer. I'm tired tonight, but I'm proud."
+        },
+        {
+          "band": "above",
+          "text": "Tuesday, 1 September\nMy first day in Makassar! I arrived at the bus station at five in the morning with two big bags and no breakfast. I was excited, but I was also a bit sad because my family is far away. First of all, I looked for my new room. I asked an old man, and he walked with me to the door. His name is Mr Baso, and he lives next door! After that, I cleaned the room and washed the floor twice. In the evening Mr Baso's wife knocked on my door. She invited me to dinner and introduced me to her daughters. We talked and laughed until ten o'clock. I was nervous this morning, but now this city feels a bit like home."
+        }
+      ],
+      "min_words": 35,
+      "max_words": 140
+    },
+    {
+      "id": "a18-fix-arrived",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-diary"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "On my first day I was arrived at eight o'clock.",
+      "accepted_answers": [
+        "On my first day I arrived at eight o'clock.",
+        "On my first day, I arrived at eight o'clock.",
+        "I arrived at eight o'clock on my first day."
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "'Arrived' is already in the past. It does not need 'was'.",
+        "id": "'Arrived' sudah berbentuk lampau, jadi tidak perlu 'was'. Pakai 'was' untuk perasaan atau tempat: 'I was nervous'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a02-gap-ed-verbs",
+      "a07-gap-pronouns",
+      "a08-read-blog",
+      "a16-listen-galang",
+      "a10-speak-one-day",
+      "a17-write-diary",
+      "a18-fix-arrived"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-past-simple-regular",
+      "g-past-simple-be",
+      "g-prepositions-time",
+      "g-object-pronouns"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-introduce"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-show"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-explain"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-ask"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-thank"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-mistake"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-nervous"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-proud"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-after-that"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-in-the-end"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-regular"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-object-pronouns"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-clusters"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The past uses only regular verbs and 'was' and 'were'. Irregular verbs, 'didn't' and 'did' questions come in a2-u04 and a2-u05. 'What happened next?' and 'I wanted to' are fixed phrases."
+  }
+}
