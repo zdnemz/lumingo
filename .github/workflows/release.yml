@@ -79,6 +79,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           key: ${{ matrix.platform }}
+          cache-on-failure: true
 
       # sherpa-lib.mjs leaves espeak-ng (GPL-3.0) out of the speech library, and
       # --check looks for it in the finished program.
@@ -114,7 +115,11 @@ jobs:
         run: |
           work="$RUNNER_TEMP/opened"
           mkdir -p "$work"
-          unzip -q "$ZIP" -d "$work"
+          if [ "$RUNNER_OS" = Windows ]; then
+            7z x -y -bso0 "-o$work" "$ZIP" # there is no unzip on this image
+          else
+            unzip -q "$ZIP" -d "$work"
+          fi
           if [ "$RUNNER_OS" = macOS ]; then
             codesign --verify --deep --strict --verbose=2 "$work/Lumingo.app"
           fi
