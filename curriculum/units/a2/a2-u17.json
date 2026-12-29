@@ -1,0 +1,1334 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u17",
+  "level": "A2",
+  "sequence": 17,
+  "title": {
+    "en": "Don't worry, I'll help you",
+    "id": "Tenang, saya bantu"
+  },
+  "theme": "helping_at_work",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u16"
+  ],
+  "objectives": [
+    {
+      "id": "o1-offer-and-accept",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can offer to help a colleague with a small problem and accept help myself.",
+        "id": "Saya bisa menawarkan bantuan kepada rekan kerja yang punya masalah kecil dan menerima bantuan dari orang lain."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-voice-message",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can leave a voice message to say what is wrong and what I will do about it.",
+        "id": "Saya bisa meninggalkan pesan suara tentang apa yang bermasalah dan apa yang akan saya lakukan."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-problem-and-helper",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand what the problem is in an office and who will solve it.",
+        "id": "Saya bisa memahami apa masalah di sebuah kantor dan siapa yang akan menyelesaikannya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-last-two-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the last two sounds in 'help' and 'ink'.",
+        "id": "Saya bisa mengucapkan dua bunyi terakhir dalam 'help' dan 'ink'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-message-chain",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a chain of short work messages and see what is ready and what is not.",
+        "id": "Saya bisa membaca rangkaian pesan kerja singkat dan mengetahui apa yang sudah beres dan apa yang belum."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-answer-with-offer",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can answer a colleague's message with an offer of help and a time.",
+        "id": "Saya bisa membalas pesan rekan kerja dengan tawaran bantuan dan waktunya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-printer",
+        "lemma": "printer",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "printer, mesin cetak"
+        },
+        "example": "The new printer is very quiet."
+      },
+      {
+        "id": "v-ink",
+        "lemma": "ink",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tinta"
+        },
+        "example": "Black ink is cheaper than blue ink."
+      },
+      {
+        "id": "v-out-of",
+        "lemma": "out of (paper, ink)",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kehabisan (kertas, tinta)"
+        },
+        "example": "We're out of paper again."
+      },
+      {
+        "id": "v-stuck",
+        "lemma": "stuck",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "macet, tersangkut"
+        },
+        "example": "The drawer is stuck, and my keys are in it."
+      },
+      {
+        "id": "v-plug",
+        "lemma": "plug",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "steker, colokan"
+        },
+        "example": "This plug is from the UK, so it's bigger."
+      },
+      {
+        "id": "v-plug-in",
+        "lemma": "plug in",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mencolokkan (ke listrik)"
+        },
+        "example": "Could you plug in the lamp, please?"
+      },
+      {
+        "id": "v-cable",
+        "lemma": "cable",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kabel"
+        },
+        "example": "There's a long cable behind the desk."
+      },
+      {
+        "id": "v-charger",
+        "lemma": "charger",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pengisi daya, cas"
+        },
+        "example": "I left my charger at the cafe."
+      },
+      {
+        "id": "v-battery",
+        "lemma": "battery",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "baterai"
+        },
+        "example": "The battery in this clock is old."
+      },
+      {
+        "id": "v-screen",
+        "lemma": "screen",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "layar"
+        },
+        "example": "My screen went black this morning."
+      },
+      {
+        "id": "v-keyboard",
+        "lemma": "keyboard",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "papan ketik, keyboard"
+        },
+        "example": "There's rice under the keyboard!"
+      },
+      {
+        "id": "v-password",
+        "lemma": "password",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kata sandi"
+        },
+        "example": "Don't write your password on the wall."
+      },
+      {
+        "id": "v-file",
+        "lemma": "file",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berkas, file"
+        },
+        "example": "The file has forty photos in it."
+      },
+      {
+        "id": "v-print",
+        "lemma": "print",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mencetak (dengan printer)"
+        },
+        "example": "Did you print the tickets?"
+      },
+      {
+        "id": "v-spare",
+        "lemma": "spare",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "cadangan"
+        },
+        "example": "There's a spare key at reception."
+      },
+      {
+        "id": "v-fix",
+        "lemma": "fix",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memperbaiki"
+        },
+        "example": "My aunt can fix any phone."
+      },
+      {
+        "id": "v-lend",
+        "lemma": "lend",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "meminjamkan"
+        },
+        "example": "Dewa lent me his umbrella."
+      },
+      {
+        "id": "v-borrow",
+        "lemma": "borrow",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "meminjam"
+        },
+        "example": "I borrowed a pen from my manager."
+      },
+      {
+        "id": "v-off-and-on",
+        "lemma": "turn it off and on again",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "matikan lalu nyalakan lagi"
+        },
+        "example": "It's very slow. Let's turn it off and on again."
+      },
+      {
+        "id": "v-right-away",
+        "lemma": "right away",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "sekarang juga, segera"
+        },
+        "example": "She answered my message right away."
+      },
+      {
+        "id": "v-very-kind",
+        "lemma": "That's very kind of you.",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Kamu baik sekali. Terima kasih, ya."
+        },
+        "example": "You made tea for us? That's very kind of you."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-will-offers-decisions",
+        "name": "I'll help you: I decide it now",
+        "pattern": "I'll / We'll / She'll + verb: I'll help you. We'll carry the boxes. Full form: I will help you. Fixed phrase: Don't worry, I'll ...",
+        "note": {
+          "en": "Use 'I'll' when you offer help or decide something now, while you speak.",
+          "id": "Pakai 'I'll' saat menawarkan bantuan atau memutuskan sesuatu saat itu juga. 'Saya bantu' menjadi 'I'll help you', bukan 'I help you'."
+        }
+      },
+      {
+        "id": "g-could-requests",
+        "name": "Could you ...? Could I ...?",
+        "pattern": "Could you + verb ...? Could I + verb ...? Could you help me? Could I borrow yours? Yes, of course.",
+        "note": {
+          "en": "Ask politely with 'could', and answer with 'I'll': 'OK, I'll do it now.'",
+          "id": "Minta tolong dengan 'could', lalu orang lain bisa menjawab dengan 'I'll': 'OK, I'll do it now.'"
+        }
+      },
+      {
+        "id": "g-possessive-pronouns",
+        "name": "mine, yours, his, hers, ours, theirs",
+        "pattern": "mine / yours / his / hers / ours / theirs, with no noun after it: Take mine. Is this charger yours?",
+        "note": {
+          "en": "Say 'my charger' or 'mine', but not 'mine charger'.",
+          "id": "Katakan 'my charger' atau cukup 'mine' (punya saya). Setelah 'mine' tidak ada kata benda lagi."
+        }
+      },
+      {
+        "id": "g-object-pronouns",
+        "name": "help him, call her, send it to them",
+        "pattern": "verb + me / you / him / her / it / us / them: I'll call him. lend + person + thing: I'll lend you a pen. send + thing + to + person: Send it to me.",
+        "note": {
+          "en": "Don't stop after 'help' or 'fix'. Say who or what: 'I'll help you', 'I'll fix it'.",
+          "id": "Setelah 'help' atau 'fix', sebutkan siapa atau apa: 'I'll help you', 'I'll fix it'. Dalam bahasa Indonesia, objeknya sering tidak disebut ('Nanti saya perbaiki')."
+        }
+      },
+      {
+        "id": "g-present-continuous-plans",
+        "name": "I'm meeting a client at two: a plan from before",
+        "pattern": "am / is / are + verb + -ing + future time: Mira is buying some ink this afternoon.",
+        "note": {
+          "en": "This plan is older than the conversation. For a new idea, use 'I'll'.",
+          "id": "Rencana ini sudah ada sebelum percakapan. Untuk keputusan yang baru saja muncul, pakai 'I'll'."
+        }
+      }
+    ],
+    "functions": [
+      "offering_help",
+      "deciding_on_the_spot"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-lp-nk",
+        "focus": "The last two sounds in 'help' (l and p) and 'ink' (ng and k)",
+        "phonemes": [
+          "L",
+          "P",
+          "NG",
+          "K"
+        ],
+        "examples": [
+          "help",
+          "ink",
+          "think",
+          "drink"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-i-will-help",
+      "kind": "explanation",
+      "text": {
+        "en": "Your colleague has a problem, and you want to help now. Say 'I'll' and the verb: 'I'll help you.' 'I help you' is wrong here, because it is about something you do every day.",
+        "id": "Saat rekan kerjamu punya masalah, kita biasa berkata 'Saya bantu, ya'. Dalam bahasa Inggris, tawaran seperti itu memerlukan 'I'll'. Kalimat 'I help you' terdengar seperti kebiasaan sehari-hari, bukan tawaran."
+      },
+      "examples": [
+        {
+          "en": "Don't worry, I'll help you.",
+          "id": "Tenang, saya bantu."
+        },
+        {
+          "en": "I'll open the window for you.",
+          "id": "Saya bukakan jendelanya, ya."
+        },
+        {
+          "en": "We'll carry these boxes.",
+          "id": "Kotak-kotak ini biar kami yang bawa."
+        }
+      ]
+    },
+    {
+      "id": "pr-verb-after-will",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'I'll', the verb is short. Don't put 'to' after it: 'I'll call', not 'I'll to call'. It's the same for everyone: 'she'll call', with no '-s'.",
+        "id": "Setelah 'I'll' atau 'she'll', pakai bentuk dasar kata kerja, tanpa 'to' dan tanpa -s. Dalam percakapan orang hampir selalu memakai bentuk singkat 'I'll'. Bentuk lengkapnya 'I will'."
+      },
+      "examples": [
+        {
+          "en": "I'll call him right away.",
+          "id": "Saya telepon dia sekarang juga."
+        },
+        {
+          "en": "She'll bring a spare one.",
+          "id": "Dia akan membawakan yang cadangan."
+        }
+      ]
+    },
+    {
+      "id": "pr-now-or-before",
+      "kind": "explanation",
+      "text": {
+        "en": "Did you decide now or before? 'The ink is finished? OK, I'll buy some.' That's a new idea. 'I'm buying some ink this afternoon.' That was already your plan.",
+        "id": "Tanyakan pada dirimu: keputusan ini baru muncul sekarang atau sudah direncanakan? Kalau baru muncul, pakai 'I'll'. Kalau sudah direncanakan sebelum percakapan, pakai 'I'm ...-ing'."
+      },
+      "examples": [
+        {
+          "en": "You don't have a pen? I'll lend you mine.",
+          "id": "Kamu tidak punya bolpoin? Pakai punya saya saja."
+        },
+        {
+          "en": "Sorry, I can't. I'm meeting a client at two.",
+          "id": "Maaf, tidak bisa. Jam dua saya bertemu klien."
+        }
+      ]
+    },
+    {
+      "id": "pr-not-working",
+      "kind": "explanation",
+      "text": {
+        "en": "In English, a machine isn't 'error'. Say 'The printer isn't working.' Then say why: 'It's out of ink' or 'There's some paper stuck in it.'",
+        "id": "Kita sering berkata 'printernya error'. Dalam bahasa Inggris, 'error' adalah kata benda, jadi katakan 'The printer isn't working'. Setelah itu, jelaskan masalahnya dengan 'It's out of ...' (kehabisan) atau '... is stuck' (macet)."
+      },
+      "examples": [
+        {
+          "en": "What's wrong with it?",
+          "id": "Apa masalahnya?"
+        },
+        {
+          "en": "It's out of ink.",
+          "id": "Tintanya habis."
+        },
+        {
+          "en": "The door is stuck.",
+          "id": "Pintunya macet."
+        }
+      ]
+    },
+    {
+      "id": "pr-lend-borrow",
+      "kind": "explanation",
+      "text": {
+        "en": "The owner lends, and the other person borrows. 'Could I borrow your charger?' 'Of course. I'll lend you mine.'",
+        "id": "Bahasa Indonesia memakai kata dasar 'pinjam' untuk kedua arah. Dalam bahasa Inggris, pemilik barang 'lends' (meminjamkan), sedangkan orang yang memerlukan 'borrows' (meminjam)."
+      },
+      "examples": [
+        {
+          "en": "I'll lend you my umbrella.",
+          "id": "Saya pinjamkan payung saya."
+        },
+        {
+          "en": "Could I borrow your keyboard?",
+          "id": "Boleh saya pinjam keyboard-mu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-say-yes-to-help",
+      "kind": "explanation",
+      "text": {
+        "en": "When a person offers help, say 'Yes, please' or 'That's very kind of you.' You don't need help? Say 'Thanks, but I'm OK.' Don't say just 'No'. It isn't very friendly.",
+        "id": "Untuk menerima bantuan, ucapkan 'Yes, please' atau 'That's very kind of you'. Untuk menolaknya, ucapkan 'Thanks, but I'm OK'. Menjawab 'no' saja terdengar kurang ramah."
+      },
+      "examples": [
+        {
+          "en": "I'll make some coffee. Would you like some?",
+          "id": "Saya mau bikin kopi. Kamu mau?"
+        },
+        {
+          "en": "Yes, please. That's very kind of you.",
+          "id": "Mau. Kamu baik sekali."
+        }
+      ]
+    },
+    {
+      "id": "pr-off-and-on",
+      "kind": "tip",
+      "text": {
+        "en": "Something isn't working? Ask two simple questions first: 'Did you plug it in?' and 'Did you turn it off and on again?' The word 'it' goes in the middle: 'plug it in', 'turn it off'.",
+        "id": "Ada alat yang tidak menyala? Mulailah dengan dua pertanyaan sederhana ini. Perhatikan letak 'it': di tengah, seperti pada 'plug it in' (colokkan) dan 'turn it off' (matikan)."
+      },
+      "examples": []
+    },
+    {
+      "id": "pr-lp-nk-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "Say both sounds at the end. 'Help' is 'l' and then 'p': close your lips. 'Ink' ends with 'ng' and then 'k'. Without the 'k', 'think' sounds like 'thing'.",
+        "id": "Ucapkan kedua bunyi terakhirnya. Pada 'help', lidah menyentuh belakang gigi atas untuk 'l', lalu bibir menutup untuk 'p'. Pada 'ink', bunyinya 'ng' lalu 'k'. Jangan menyisipkan vokal seperti 'helep'. Tanpa 'k', 'think' terdengar seperti 'thing'."
+      },
+      "examples": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-ten-minutes",
+      "title": "Ten minutes before the meeting",
+      "context": {
+        "en": "Wulan and Tomas work for a small travel company. Wulan has a meeting soon, and she needs some papers.",
+        "id": "Wulan dan Tomas bekerja di biro perjalanan kecil. Sebentar lagi Wulan ada rapat, dan dia memerlukan beberapa lembar kertas."
+      },
+      "turns": [
+        {
+          "speaker": "Wulan",
+          "text": "Oh no! The printer isn't working, and my meeting is in ten minutes."
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Don't worry, I'll help you. What's wrong with it?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "I don't know. There's a red light."
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Let me look. Ah, there's some paper stuck in it. I'll take it out."
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Thank you! Is it OK now?"
+        },
+        {
+          "speaker": "Tomas",
+          "text": "No, now it's out of ink. Do we have any spare ink?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "No, we don't. Mira is buying some this afternoon."
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Then I'll print your file upstairs. Could you send it to me?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Yes, I'll do it right away. Oh no, my battery is nearly empty!"
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Where's your charger?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "It's at home. Could I borrow yours?"
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Of course. It's on my desk, next to the lamp. How many copies do you need?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Six, please. That's very kind of you, Tomas."
+        },
+        {
+          "speaker": "Tomas",
+          "text": "No problem. I'll bring them to the meeting room."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-office-things",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-voice-message",
+        "o3-problem-and-helper"
+      ],
+      "instructions": {
+        "en": "What is it? Match each sentence with the right thing.",
+        "id": "Benda apa ini? Pasangkan setiap kalimat dengan benda yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It puts words and pictures on paper.",
+          "right": "printer"
+        },
+        {
+          "left": "You use your fingers on it to write an email.",
+          "right": "keyboard"
+        },
+        {
+          "left": "It's a secret word, and only you know it.",
+          "right": "password"
+        },
+        {
+          "left": "It's the part of a laptop with the pictures on it.",
+          "right": "screen"
+        },
+        {
+          "left": "It's blue or black, and it's in a pen.",
+          "right": "ink"
+        },
+        {
+          "left": "It's inside your phone. At 1 percent, it's nearly empty.",
+          "right": "battery"
+        },
+        {
+          "left": "You put it into the wall, and the lamp works.",
+          "right": "plug"
+        }
+      ]
+    },
+    {
+      "id": "a02-choose-offer",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-offer-and-accept"
+      ],
+      "instructions": {
+        "en": "Offer your help. Choose the best answer.",
+        "id": "Tawarkan bantuanmu. Pilih jawaban yang paling tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Your colleague has a big box in her arms, and the door is closed.\nYou: \"___\"",
+      "options": [
+        "I open the door for you.",
+        "I opened the door for you.",
+        "I'll open the door for you."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "You decide to help at this moment, so say 'I'll open'. 'I open' is for something you do every day.",
+        "id": "Kamu memutuskan untuk membantu saat itu juga, jadi pakai 'I'll open'. 'I open' menyatakan kebiasaan, dan 'I opened' berarti pintunya sudah kamu buka."
+      }
+    },
+    {
+      "id": "a03-shadow-ten-minutes",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-offer-and-accept",
+        "o4-last-two-sounds"
+      ],
+      "instructions": {
+        "en": "Listen and repeat. Wulan is worried, and Tomas is calm. Can people hear that in your voice?",
+        "id": "Dengarkan, lalu tirukan. Wulan cemas, sedangkan Tomas tenang. Coba tunjukkan perbedaan itu lewat suaramu."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-ten-minutes"
+    },
+    {
+      "id": "a04-gap-office-notes",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o3-problem-and-helper",
+        "o5-read-message-chain"
+      ],
+      "instructions": {
+        "en": "These are notes on an office wall. Type 'battery', 'cable', 'out of', 'spare' or 'stuck'. Use each one time.",
+        "id": "Ini catatan di dinding kantor. Ketik 'battery', 'cable', 'out of', 'spare', atau 'stuck'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "1. The printer on this floor is ___ paper. There's some in the cupboard.\n2. This clock is ten minutes slow. It needs a new ___.\n3. Please don't close this window. Yesterday it was ___, and nobody could open it.\n4. The ___ from the computer to the big screen is on the floor. Please walk carefully!\n5. We only have one ___ key for the front door. Please bring it back.",
+      "answers": [
+        [
+          "out of"
+        ],
+        [
+          "battery"
+        ],
+        [
+          "stuck"
+        ],
+        [
+          "cable"
+        ],
+        [
+          "spare"
+        ]
+      ],
+      "explanation": {
+        "en": "'Out of paper' means there is no paper now. A 'stuck' window doesn't move. A 'spare' key is an extra one.",
+        "id": "'Out of paper' berarti kertasnya habis. Jendela yang 'stuck' tidak bisa digerakkan. Kunci 'spare' adalah kunci cadangan."
+      }
+    },
+    {
+      "id": "a05-match-problem-offer",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-offer-and-accept"
+      ],
+      "instructions": {
+        "en": "Your colleagues have some small problems. Match each problem with a good offer.",
+        "id": "Rekan kerjamu punya beberapa masalah kecil. Pasangkan setiap masalah dengan tawaran yang cocok."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "\"I don't have a pen for this form.\"",
+          "right": "\"I'll lend you mine.\""
+        },
+        {
+          "left": "\"These two boxes are really heavy.\"",
+          "right": "\"I'll carry one of them.\""
+        },
+        {
+          "left": "\"I don't know this computer program.\"",
+          "right": "\"I'll show you the first steps.\""
+        },
+        {
+          "left": "\"I didn't have time to buy lunch.\"",
+          "right": "\"I'll get you some noodles.\""
+        },
+        {
+          "left": "\"It's very hot in this room.\"",
+          "right": "\"I'll open a window.\""
+        },
+        {
+          "left": "\"I can't hear the people on this video call.\"",
+          "right": "\"I'll close the door.\""
+        }
+      ]
+    },
+    {
+      "id": "a06-gap-i-will",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-offer-and-accept",
+        "o6-answer-with-offer"
+      ],
+      "instructions": {
+        "en": "Complete Joko's offers. Type 'I'll' and one verb: 'call', 'carry', 'lend', 'print' or 'wait'. Use each verb one time.",
+        "id": "Lengkapi tawaran Joko. Ketik 'I'll' dan satu kata kerja: 'call', 'carry', 'lend', 'print', atau 'wait'. Pakai setiap kata kerja satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Sari: \"I forgot my charger.\"\nJoko: \"No problem. ___ you mine.\"\n\nSari: \"This suitcase is so heavy!\"\nJoko: \"___ it to the car for you.\"\n\nSari: \"I need this page on paper, but I'm late.\"\nJoko: \"Send it to me. ___ it for you.\"\n\nSari: \"The lift is stuck, and there's a man in it!\"\nJoko: \"___ the building manager right away.\"\n\nSari: \"I need five more minutes.\"\nJoko: \"That's fine. ___ for you downstairs.\"",
+      "answers": [
+        [
+          "I'll lend",
+          "I will lend"
+        ],
+        [
+          "I'll carry",
+          "I will carry"
+        ],
+        [
+          "I'll print",
+          "I will print"
+        ],
+        [
+          "I'll call",
+          "I will call"
+        ],
+        [
+          "I'll wait",
+          "I will wait"
+        ]
+      ],
+      "explanation": {
+        "en": "Joko decides all these things now, so he uses 'I'll' and the short verb, with no 'to'.",
+        "id": "Joko memutuskan semuanya saat itu juga, jadi dia memakai 'I'll' dan kata kerja bentuk dasar tanpa 'to'. Dalam percakapan, 'I'll' lebih lazim daripada 'I will'."
+      }
+    },
+    {
+      "id": "a07-listen-lukas",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-problem-and-helper",
+        "o1-offer-and-accept"
+      ],
+      "instructions": {
+        "en": "Lukas calls you from the meeting room. Listen. What does he need?",
+        "id": "Lukas menelepon dari ruang rapat. Dengarkan. Apa yang dia perlukan?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Lukas. I can't start the film. The big screen is on, and the computer is on too, but there's nothing between them. I looked in all the cupboards here. Could you look in your office, please?",
+      "stem": "Choose the best answer for Lukas.",
+      "options": [
+        "\"OK, I'll turn the screen on.\"",
+        "\"OK, I'll bring you a cable.\"",
+        "\"OK, I'll give you the password.\""
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The screen and the computer both work, but there's nothing between them. He needs a cable.",
+        "id": "Layar dan komputernya sudah menyala, tetapi tidak ada yang menghubungkan keduanya. Jadi, Lukas memerlukan kabel."
+      }
+    },
+    {
+      "id": "a08-gap-mine-them",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-offer-and-accept"
+      ],
+      "instructions": {
+        "en": "Type 'him', 'it', 'mine', 'them' or 'yours'. Use each word one time.",
+        "id": "Ketik 'him', 'it', 'mine', 'them', atau 'yours'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Sari: \"This isn't my laptop. This one is black, but ___ is white. Is this one ___?\"\nJoko: \"No, I didn't bring a laptop today. Rudi was here this morning. I'll ask ___.\"\nSari: \"Thanks. Oh, and your keys are on my desk. Don't forget ___!\"\nJoko: \"My keys! Thank you. And where's my phone?\"\nSari: \"You're holding ___, Joko.\"",
+      "answers": [
+        [
+          "mine"
+        ],
+        [
+          "yours"
+        ],
+        [
+          "him"
+        ],
+        [
+          "them"
+        ],
+        [
+          "it"
+        ]
+      ],
+      "explanation": {
+        "en": "'Mine' is 'my laptop', and 'yours' is 'your laptop'. After a verb, use 'him' for Rudi, 'them' for the keys and 'it' for the phone.",
+        "id": "'Mine' menggantikan 'my laptop' dan 'yours' menggantikan 'your laptop'. Setelah kata kerja, pakai 'him' untuk Rudi, 'them' untuk kunci (lebih dari satu), dan 'it' untuk ponsel."
+      }
+    },
+    {
+      "id": "a09-dictation-offer",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-offer-and-accept",
+        "o4-last-two-sounds"
+      ],
+      "instructions": {
+        "en": "Listen and type what you hear.",
+        "id": "Dengarkan, lalu ketik apa yang kamu dengar."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Don't worry. I'll ask Frank for some spare ink.",
+      "accepted_answers": [
+        "Don't worry. I'll ask Frank for some spare ink.",
+        "Don't worry, I'll ask Frank for some spare ink.",
+        "Do not worry. I will ask Frank for some spare ink.",
+        "Don't worry. I will ask Frank for some spare ink."
+      ]
+    },
+    {
+      "id": "a10-read-set-thursday",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-message-chain"
+      ],
+      "instructions": {
+        "en": "Four colleagues at a language school are getting ready for some guests. Read their messages. Then answer the questions.",
+        "id": "Empat rekan kerja di sebuah tempat kursus bahasa sedang bersiap menyambut tamu. Bacalah pesan mereka, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THURSDAY'S GUESTS\n\nMonday\n9.05 Hendra: Morning, everyone! Twelve guests are coming on Thursday. We need name cards, our film, the big screen and lunch. What's ready?\n9.12 Intan: The name cards are. They're in a box on my desk.\n9.20 Yusuf: The film isn't. It's on my old laptop, the battery is empty, and I can't find my charger.\n9.24 Intan: I have a spare one. I'll bring it to you after lunch.\n9.31 Clara: The big screen is fine, but its cable is broken. I'll buy a new one tomorrow.\n9.46 Clara: Oh, and lunch isn't a problem. The cafe is bringing it at twelve. I paid them on Friday.\n\nTuesday\n3.15 Yusuf: The film is ready! Thanks, Intan. Clara, I'm going to the computer shop for some ink now. I'll get your cable too.\n3.18 Clara: Great! That's very kind of you.\n4.50 Yusuf: Sorry, Clara. I have the ink, but they didn't have your cable.\n4.55 Hendra: Don't worry. I'll call the school next door and borrow theirs.",
+      "questions": [
+        {
+          "stem": "It's ten o'clock on Monday. What is ready for Thursday?",
+          "options": [
+            "The name cards and the film",
+            "The name cards and the lunch",
+            "The film and the big screen"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The cards are in a box, and Clara paid for the lunch. The film and the cable aren't ready.",
+            "id": "Kartu nama sudah ada di kotak, dan makan siang sudah dibayar Clara. Filmnya belum siap, dan layar besar belum punya kabel."
+          }
+        },
+        {
+          "stem": "How did Intan help Yusuf?",
+          "options": [
+            "She lent him a charger.",
+            "She finished the film.",
+            "She gave him a new laptop."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Yusuf couldn't find his charger, and Intan had 'a spare one'. 'One' here is a charger.",
+            "id": "Yusuf tidak menemukan casnya, lalu Intan menulis 'I have a spare one'. Kata 'one' di sini berarti 'charger'."
+          }
+        },
+        {
+          "stem": "Why did Yusuf go to the computer shop on Tuesday?",
+          "options": [
+            "Clara asked him to buy a cable.",
+            "His laptop was broken.",
+            "He needed something for the printer."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He went there for ink. The cable was only his offer to Clara. She didn't ask him.",
+            "id": "Dia pergi untuk membeli tinta. Membelikan kabel adalah tawarannya sendiri, bukan permintaan Clara."
+          }
+        },
+        {
+          "stem": "It's five o'clock on Tuesday. What do they still need?",
+          "options": [
+            "A cable",
+            "Some ink",
+            "Lunch for twelve people"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Yusuf has the ink, but the shop didn't have the cable. Hendra is going to borrow one.",
+            "id": "Tinta sudah didapat, tetapi toko itu tidak punya kabelnya. Karena itu Hendra mau meminjam dari sekolah sebelah."
+          }
+        },
+        {
+          "stem": "Who has the right cable?",
+          "options": [
+            "The cafe",
+            "Another school",
+            "Clara"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Hendra writes 'borrow theirs'. 'Theirs' is the cable of the school next door.",
+            "id": "Hendra menulis 'borrow theirs'. 'Theirs' berarti kabel milik sekolah sebelah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a11-read-aloud-help",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-last-two-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say both sounds at the end of 'think', 'ink', 'help' and 'drink'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan kedua bunyi di akhir 'think', 'ink', 'help', dan 'drink'."
+      },
+      "scoring": "pron",
+      "text": "I think the printer needs ink. Could you help me, please? Then I'll buy you a cold drink.",
+      "focus_phonemes": [
+        "L",
+        "P",
+        "NG",
+        "K"
+      ]
+    },
+    {
+      "id": "a12-listen-set-morning",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-problem-and-helper"
+      ],
+      "instructions": {
+        "en": "Mrs. Lestari is the manager of a small office. She's talking to her team in the morning. Listen, then answer the questions.",
+        "id": "Bu Lestari adalah manajer sebuah kantor kecil. Pagi ini dia berbicara kepada timnya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning, everyone. We have three small problems today. First, the front door is stuck, so please come in through the garden. I'll call someone about it at ten. Second, Maya can't open her files because she forgot her new password. Eko, you helped Rani with that last week. Could you help Maya too? Thank you, Eko. And the last thing. The printer is out of ink again. Rani is meeting a client in town this morning, and she'll buy some on the way back. So please don't print anything before lunch.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "How do people get into the office this morning?",
+          "options": [
+            "They wait until ten o'clock.",
+            "They ask Eko for a key.",
+            "They use a different door."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The front door is stuck, so people come in through the garden.",
+            "id": "Pintu depan macet, jadi semua orang masuk lewat taman, bukan lewat pintu depan."
+          }
+        },
+        {
+          "stem": "What is Maya's problem?",
+          "options": [
+            "She can't remember something.",
+            "Her computer is broken.",
+            "She lost some papers."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She forgot her password, so she can't open her files. The computer is OK.",
+            "id": "Dia lupa kata sandinya, jadi tidak bisa membuka berkasnya. Komputernya tidak rusak."
+          }
+        },
+        {
+          "stem": "Who is going to help Maya?",
+          "options": [
+            "Rani",
+            "Eko",
+            "Mrs. Lestari"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Eko helped Rani last week, and today he's helping Maya.",
+            "id": "Minggu lalu Eko membantu Rani. Hari ini dia diminta membantu Maya."
+          }
+        },
+        {
+          "stem": "When can people print again?",
+          "options": [
+            "At ten o'clock",
+            "This afternoon",
+            "Tomorrow morning"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Rani is coming back with ink, and people can't print before lunch. So they can print after lunch.",
+            "id": "Rani membeli tinta dalam perjalanan pulang, dan sebelum makan siang belum bisa mencetak. Jadi, baru bisa setelah makan siang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13-reorder-right-away",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o6-answer-with-offer"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make an offer.",
+        "id": "Susun kata-kata berikut menjadi sebuah tawaran."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "you",
+        "away",
+        "photos",
+        "I'll",
+        "right",
+        "the",
+        "send"
+      ],
+      "answer": "I'll send you the photos right away",
+      "explanation": {
+        "en": "After 'send', say the person first and then the thing: 'send you the photos'. 'Right away' is at the end.",
+        "id": "Setelah 'send', sebutkan orangnya dulu, baru bendanya: 'send you the photos'. 'Right away' ada di akhir kalimat."
+      }
+    },
+    {
+      "id": "a14-roleplay-mei",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-offer-and-accept"
+      ],
+      "instructions": {
+        "en": "Talk with your colleague Mei. First you help her, and then she helps you.",
+        "id": "Berbicaralah dengan rekan kerjamu, Mei. Pertama kamu membantunya, lalu dia membantumu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're at the office. Your colleague Mei is standing next to the printer, and she isn't happy. Ask about the problem and offer to help. You have a problem too: your laptop battery is nearly empty, and your charger is at home. You're meeting a client at eleven o'clock.",
+        "id": "Kamu ada di kantor. Rekan kerjamu, Mei, berdiri di samping printer dan kelihatan kesal. Tanyakan masalahnya dan tawarkan bantuan. Kamu juga punya masalah: baterai laptopmu hampir habis, sedangkan casmu ada di rumah. Jam sebelas kamu bertemu klien."
+      },
+      "tutor_role": "Mei, a friendly colleague who speaks clearly and uses short sentences. It is half past ten. She starts with 'Oh, this printer!' and waits for a question. Her problem: she needs ten copies of a price list for a client, but the printer is not working. When the learner asks what is wrong, she says 'There's a red light.' If the learner offers to look at it or to print the file, she says yes and thanks the learner. The small surprise: then she says 'Oh! The client is coming at quarter to eleven, not at twelve!' and asks 'What can we do?' She accepts any good idea, such as sending the file to the learner or borrowing a printer on another floor. Then she asks 'And you? Is everything OK?' When the learner talks about the battery, she says 'I'll lend you my charger.' but her cable is very short, so the learner has to sit next to her desk. She asks one question at a time and does not use words above A2.",
+      "learner_role": {
+        "en": "Yourself, a colleague of Mei",
+        "id": "Dirimu sendiri, sebagai rekan kerja Mei"
+      },
+      "goals": [
+        {
+          "en": "Ask about the problem: 'What's wrong with it?'",
+          "id": "Tanyakan masalahnya: 'What's wrong with it?'"
+        },
+        {
+          "en": "Offer two things with 'I'll': 'Don't worry, I'll ...'",
+          "id": "Tawarkan dua hal dengan 'I'll': 'Don't worry, I'll ...'"
+        },
+        {
+          "en": "Listen to Mei's news and find a quick answer",
+          "id": "Dengarkan kabar dari Mei dan cari jalan keluar yang cepat"
+        },
+        {
+          "en": "Tell Mei about your battery and ask politely: 'Could I borrow ...?'",
+          "id": "Ceritakan masalah bateraimu dan minta dengan sopan: 'Could I borrow ...?'"
+        },
+        {
+          "en": "Say yes to her help: 'That's very kind of you.'",
+          "id": "Terima bantuannya: 'That's very kind of you.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-will-offers-decisions",
+        "g-could-requests",
+        "g-possessive-pronouns"
+      ],
+      "target_vocab_ids": [
+        "v-printer",
+        "v-battery",
+        "v-charger",
+        "v-lend",
+        "v-borrow",
+        "v-very-kind"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a15-fix-will-to",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-answer-with-offer"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I will to bring you a spare cable after lunch.",
+      "accepted_answers": [
+        "I will bring you a spare cable after lunch.",
+        "I'll bring you a spare cable after lunch."
+      ],
+      "error_category": "modal",
+      "explanation": {
+        "en": "After 'will', use the short verb with no 'to': 'I will bring'. It's the same after 'can' and 'could'.",
+        "id": "Setelah 'will', kata kerjanya langsung menyusul tanpa 'to': 'I will bring'. Aturannya sama dengan 'can' dan 'could'."
+      }
+    },
+    {
+      "id": "a16-read-printer-note",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-message-chain"
+      ],
+      "instructions": {
+        "en": "There's a note on the printer. Read it. Then answer the question.",
+        "id": "Ada catatan di printer. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hello, everyone,\n\nThis printer isn't broken! It was out of paper, and now it's OK. There's more paper in the cupboard under the window.\n\nBut please print only in black today, because the blue and red ink are finished. I'm working at home this afternoon. I'm coming in at eight tomorrow, and I'll bring some new ink with me.\n\nThank you!\nSinta",
+      "stem": "You need a page with a big red heart on it. What is the best plan?",
+      "options": [
+        "Look for red ink in the cupboard",
+        "Print it tomorrow morning",
+        "Ask Sinta to fix the printer today"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "There's no red ink today, and Sinta is bringing some tomorrow at eight. In the cupboard there's only paper.",
+        "id": "Hari ini tinta merah habis, dan Sinta baru membawanya besok jam delapan. Di lemari hanya ada kertas, dan printernya tidak rusak."
+      }
+    },
+    {
+      "id": "a17-speak-voice-message",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-voice-message"
+      ],
+      "instructions": {
+        "en": "Leave a voice message. Speak for about forty seconds.",
+        "id": "Tinggalkan pesan suara. Berbicaralah selama kira-kira empat puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You and your colleague Tari have a meeting with some guests at three o'clock today. You're in the meeting room now, and one thing isn't working or isn't there, for example the screen, the printer, the lights or the cups. Tari is still at home. Leave her a voice message. Say who you are and where you are, what is wrong, and two things you'll do about it. Then ask her for one thing with 'Could you'.",
+        "id": "Kamu dan rekan kerjamu, Tari, akan menerima tamu dalam rapat jam tiga hari ini. Sekarang kamu ada di ruang rapat, dan ada satu hal yang tidak berfungsi atau tidak ada, misalnya layar, printer, lampu, atau cangkir. Tari masih di rumah. Tinggalkan pesan suara untuknya. Sebutkan siapa kamu dan di mana kamu berada, apa masalahnya, dan dua hal yang akan kamu lakukan. Lalu minta satu hal kepadanya dengan 'Could you'."
+      },
+      "content_points": [
+        "who is speaking and where",
+        "what is wrong, with one detail",
+        "two things the speaker decides to do, with 'I'll'",
+        "one polite request to Tari with 'could'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello Tari. I am in meeting room. Printer not working. No ink. I buy ink. You bring paper, please. Bye."
+        },
+        {
+          "band": "at",
+          "text": "Hi, Tari. This is Agus. I'm in the meeting room, and we have a small problem. The big screen isn't working because the cable is broken. But don't worry. I'll ask Budi for a spare one, and I'll print the pictures too. Could you bring some paper from your house, please? Thanks. See you at three!"
+        },
+        {
+          "band": "above",
+          "text": "Hi, Tari, it's Agus. I'm calling from the meeting room, and everything was fine until five minutes ago. Now the lights aren't working, and it's really dark in here because there's only one small window. I turned them off and on again, but nothing happened. Don't worry, though. I'll call the building manager right away, and I'll ask Ratih for her room on the second floor. Hers is smaller than ours, but it has two big windows. The guests are having coffee with Pak Danu at half past two, so we have some time. Could you come a little earlier, please, and could you bring your laptop? The battery in mine is nearly empty. Thanks, Tari. I'll send you a message with the new room."
+        }
+      ],
+      "min_words": 30,
+      "max_words": 140
+    },
+    {
+      "id": "a18-write-answer-laras",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-answer-with-offer"
+      ],
+      "instructions": {
+        "en": "Answer Laras's message. Write about 60 words.",
+        "id": "Balaslah pesan Laras, kira-kira 60 kata."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your colleague Laras writes: 'Help! I'm giving a talk to twenty new clients tomorrow at two, and nothing is ready. My laptop is very slow, I can't find a good photo of our shop, and I don't have any name cards. Are you busy today?' Answer her. Say something kind. Offer to do two things, and say when you'll come or when you're free. Then ask her one question or ask for one thing you need.",
+        "id": "Rekan kerjamu, Laras, menulis: 'Help! I'm giving a talk to twenty new clients tomorrow at two, and nothing is ready. My laptop is very slow, I can't find a good photo of our shop, and I don't have any name cards. Are you busy today?' Balaslah pesannya. Tulis sesuatu yang menenangkan. Tawarkan dua bantuan, lalu sebutkan kapan kamu datang atau kapan kamu punya waktu. Terakhir, ajukan satu pertanyaan atau minta satu hal yang kamu perlukan."
+      },
+      "content_points": [
+        "something kind to Laras, such as 'Don't worry'",
+        "two offers with 'I'll' that suit her problems",
+        "a time for the help",
+        "one question or request"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hi Laras. Don't worry. I help you. I have laptop, you can use. I make name card today. What the name? Bye"
+        },
+        {
+          "band": "at",
+          "text": "Hi Laras,\n\nDon't worry, I'll help you! You can borrow my laptop tomorrow, because it's faster than yours. I'm meeting a client this morning, but I'm free from two o'clock. I'll come to your desk then, and we can look for a photo together. I'll make the name cards this evening. Could you send me the twenty names, please?\n\nSee you at two,\nBagas"
+        },
+        {
+          "band": "above",
+          "text": "Hi Laras,\n\nPoor you! But don't worry, tomorrow at two is still a long time away. I'm having lunch with Pak Yan today, so I can't come right away, but I'll be at your desk at half past one.\n\nI took some photos of the shop last month, and there's a really good one with all the lights on. I'll send it to you in five minutes. I'll also print the name cards, because your printer is out of ink and the one on my floor isn't. Could you give me a list of the names before four o'clock?\n\nFor your talk, please don't use your slow laptop. Take mine! It's quick, and the battery is new. Would you like to practise with me this afternoon? I'll bring some cake.\n\nBagas"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 150
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a06-gap-i-will",
+      "a08-gap-mine-them",
+      "a12-listen-set-morning",
+      "a10-read-set-thursday",
+      "a17-speak-voice-message",
+      "a18-write-answer-laras",
+      "a15-fix-will-to"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-will-offers-decisions",
+      "g-could-requests",
+      "g-possessive-pronouns",
+      "g-object-pronouns",
+      "g-present-continuous-plans"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-printer"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-ink"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-out-of"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stuck"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cable"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-battery"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-password"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-spare"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fix"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lend"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-borrow"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-off-and-on"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-right-away"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-will-offers-decisions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-possessive-pronouns"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-continuous-plans"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-lp-nk"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. Indonesian leads the learner wrong in five places: an offer has no marker ('saya bantu'), so learners say 'I help you'; the object is often left out ('nanti saya perbaiki'); one root, 'pinjam', covers both 'lend' and 'borrow'; 'error' is used as an adjective; and a vowel is put into final clusters ('helep')."
+  }
+}
