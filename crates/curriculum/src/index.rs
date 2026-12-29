@@ -10,8 +10,6 @@ use crate::model::{Level, Localized, Skill, Unit};
 
 /// Number of activities per skill in one unit. Both speaking skills count as `speaking`.
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct SkillCounts {
     pub listening: u32,
     pub speaking: u32,
@@ -46,8 +44,6 @@ impl SkillCounts {
 
 /// One row of the unit index.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct UnitIndexEntry {
     pub id: String,
     pub level: Level,

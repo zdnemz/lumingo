@@ -10,8 +10,6 @@ use serde::{Deserialize, Serialize};
 
 /// CEFR level of a unit. The order is the learning order, so `A1 < C2`.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum Level {
     A1,
     A2,
@@ -72,8 +70,6 @@ impl std::fmt::Display for Level {
 
 /// Word-list level of a vocabulary item. `Unlisted` means no word list has the word.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum LevelTag {
     A1,
     A2,
@@ -116,8 +112,6 @@ impl From<Level> for LevelTag {
 /// Skill an objective or an activity trains.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum Skill {
     Listening,
     Reading,
@@ -133,20 +127,15 @@ pub enum Skill {
 /// English text plus optional Indonesian. The validators require `id` for levels A1 to B1.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Localized {
     pub en: String,
     #[serde(default, skip_serializing_if = "Option::is_none")]
-    #[cfg_attr(feature = "ts", ts(optional))]
     pub id: Option<String>,
 }
 
 /// One authored unit of about 60 learning minutes.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Unit {
     /// Always `1.0` for this schema.
     pub schema_version: String,
@@ -172,8 +161,6 @@ pub struct Unit {
 /// An observable can-do statement tied to a skill.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Objective {
     pub id: String,
     pub skill: Skill,
@@ -185,8 +172,6 @@ pub struct Objective {
 /// What the unit teaches.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Targets {
     pub vocabulary: Vec<VocabItem>,
     pub grammar: Vec<GrammarPoint>,
@@ -196,8 +181,6 @@ pub struct Targets {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum PartOfSpeech {
     Noun,
     Verb,
@@ -214,16 +197,12 @@ pub enum PartOfSpeech {
 /// Indonesian gloss of a vocabulary item. The schema has no English field here.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Gloss {
     pub id: String,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct VocabItem {
     pub id: String,
     pub lemma: String,
@@ -235,8 +214,6 @@ pub struct VocabItem {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct GrammarPoint {
     pub id: String,
     pub name: String,
@@ -246,8 +223,6 @@ pub struct GrammarPoint {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct PronFocus {
     pub id: String,
     pub focus: String,
@@ -258,8 +233,6 @@ pub struct PronFocus {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum PresentationKind {
     Explanation,
     Tip,
@@ -268,21 +241,16 @@ pub enum PresentationKind {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct PresentationBlock {
     pub id: String,
     pub kind: PresentationKind,
     pub text: Localized,
     #[serde(default, skip_serializing_if = "Option::is_none")]
-    #[cfg_attr(feature = "ts", ts(optional))]
     pub examples: Option<Vec<Localized>>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct DialogueTurn {
     pub speaker: String,
     pub text: String,
@@ -291,8 +259,6 @@ pub struct DialogueTurn {
 /// A model dialogue, used for listening and shadowing.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Dialogue {
     pub id: String,
     pub title: String,
@@ -303,8 +269,6 @@ pub struct Dialogue {
 /// How an activity is scored.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum Scoring {
     Deterministic,
     Rubric,
@@ -315,8 +279,6 @@ pub enum Scoring {
 /// Quality band of a model answer. The three bands double as rubric scorer anchors.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum Band {
     Below,
     At,
@@ -325,8 +287,6 @@ pub enum Band {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct ModelAnswer {
     pub band: Band,
     pub text: String,
@@ -335,8 +295,6 @@ pub struct ModelAnswer {
 /// A multiple-choice question inside a `reading_set` or `listening_set`.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Question {
     pub stem: String,
     pub options: Vec<String>,
@@ -346,8 +304,6 @@ pub struct Question {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct MatchPair {
     pub left: String,
     pub right: String,
@@ -355,8 +311,6 @@ pub struct MatchPair {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct MinimalPair {
     pub a: String,
     pub b: String,
@@ -365,8 +319,6 @@ pub struct MinimalPair {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum MinimalPairsMode {
     ListenChoose,
     SayBoth,
@@ -374,8 +326,6 @@ pub enum MinimalPairsMode {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum RoleplayMode {
     Fluency,
     Accuracy,
@@ -394,8 +344,6 @@ macro_rules! activity_struct {
         $(#[$meta])*
         #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
         #[serde(deny_unknown_fields)]
-        #[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-        #[cfg_attr(feature = "ts", ts(export))]
         pub struct $name {
             pub id: String,
             pub skill: Skill,
@@ -413,11 +361,9 @@ activity_struct! {
     Mcq {
         /// Reading text shown above the stem.
         #[serde(default, skip_serializing_if = "Option::is_none")]
-        #[cfg_attr(feature = "ts", ts(optional))]
         passage: Option<String>,
         /// Text spoken by TTS and not shown.
         #[serde(default, skip_serializing_if = "Option::is_none")]
-        #[cfg_attr(feature = "ts", ts(optional))]
         audio_text: Option<String>,
         stem: String,
         options: Vec<String>,
@@ -442,7 +388,6 @@ activity_struct! {
         tokens: Vec<String>,
         answer: String,
         #[serde(default, skip_serializing_if = "Option::is_none")]
-        #[cfg_attr(feature = "ts", ts(optional))]
         explanation: Option<Localized>,
     }
 }
@@ -504,8 +449,8 @@ activity_struct! {
     Roleplay {
         scenario: Localized,
         tutor_role: String,
-        learner_role: String,
-        goals: Vec<String>,
+        learner_role: Localized,
+        goals: Vec<Localized>,
         target_grammar_ids: Vec<String>,
         target_vocab_ids: Vec<String>,
         max_turns: u8,
@@ -535,10 +480,8 @@ activity_struct! {
     /// TTS audio with several questions. Exactly one of `audio_text` and `dialogue_id` is present.
     ListeningSet {
         #[serde(default, skip_serializing_if = "Option::is_none")]
-        #[cfg_attr(feature = "ts", ts(optional))]
         audio_text: Option<String>,
         #[serde(default, skip_serializing_if = "Option::is_none")]
-        #[cfg_attr(feature = "ts", ts(optional))]
         dialogue_id: Option<String>,
         replays_allowed: u8,
         questions: Vec<Question>,
@@ -558,8 +501,6 @@ activity_struct! {
 /// Every activity type of the schema, tagged by `type`.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(tag = "type", rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum Activity {
     Mcq(Mcq),
     GapFill(GapFill),
@@ -581,8 +522,6 @@ pub enum Activity {
 /// The activity type names as they appear in the `type` field.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum ActivityType {
     Mcq,
     GapFill,
@@ -685,8 +624,6 @@ impl Activity {
 /// The scored subset of activities that decides whether the unit is passed.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Checkpoint {
     pub pass_score: f64,
     pub activity_ids: Vec<String>,
@@ -695,8 +632,6 @@ pub struct Checkpoint {
 /// Item types the runtime model may generate.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum GeneratedType {
     Mcq,
     GapFill,
@@ -706,8 +641,6 @@ pub enum GeneratedType {
 /// Limits for extra practice generated at run time.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct GenerationPolicy {
     pub allowed_types: Vec<GeneratedType>,
     pub max_items_per_session: u8,
@@ -717,8 +650,6 @@ pub struct GenerationPolicy {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum ReviewKind {
     Vocab,
     Grammar,
@@ -728,8 +659,6 @@ pub enum ReviewKind {
 /// A target that enters spaced repetition.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct ReviewItem {
     pub kind: ReviewKind,
     pub r#ref: String,
@@ -738,8 +667,6 @@ pub struct ReviewItem {
 /// How far a unit was checked. Only the owner sets the two human values.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub enum ReviewStatus {
     Unreviewed,
     CriticPassed,
@@ -749,8 +676,6 @@ pub enum ReviewStatus {
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
-#[cfg_attr(feature = "ts", derive(ts_rs::TS))]
-#[cfg_attr(feature = "ts", ts(export))]
 pub struct Provenance {
     pub authored_by: String,
     pub authoring_model: String,
@@ -761,6 +686,5 @@ pub struct Provenance {
     /// Date of the last change, `YYYY-MM-DD`.
     pub updated: String,
     #[serde(default, skip_serializing_if = "Option::is_none")]
-    #[cfg_attr(feature = "ts", ts(optional))]
     pub notes: Option<String>,
 }

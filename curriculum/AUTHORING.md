@@ -93,6 +93,8 @@ Words at A1: a reading passage has 60 to 100, a listening set 25 to 60, and the
   target with nothing extra, `above` goes beyond it.
 - A writing task names a reader and a purpose. A roleplay gives the tutor a role
   and a way of speaking, and the learner goals that can be ticked off.
+  The learner's role and the goals are bilingual; an English model sentence in a
+  goal stays English in the Indonesian text. The learner never sees `tutor_role`.
 - The app shows no pictures, so near and far, a place or an action must be clear
   from the words.
 - Text that is spoken uses letters, digits and `. , ? ! ' -` only, and no short

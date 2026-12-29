@@ -824,14 +824,35 @@
         "id": "Hari sudah malam. Gilang, tetangga barumu, ada di depan pintu. Salah satu anggota keluargamu juga ada di rumah. Di meja sudah ada teh. Kamar mandi ada di lantai atas, di sebelah kamar tidurmu."
       },
       "tutor_role": "Gilang, a friendly new neighbour and a polite guest, who speaks slowly and uses short sentences. Gilang waits at the door for a welcome, says 'Yes, please' to tea, asks 'Excuse me, where's the bathroom?' and says one nice thing about the home",
-      "learner_role": "Yourself, at home with one person from your family",
+      "learner_role": {
+        "en": "Yourself, at home with one person from your family",
+        "id": "Dirimu sendiri, di rumah bersama satu anggota keluargamu"
+      },
       "goals": [
-        "Welcome Gilang at the door: 'Welcome to our home. Come in, please.'",
-        "Name the person at home: 'This is my brother.'",
-        "Say 'Please sit down'",
-        "Give Gilang the tea: 'Here's your tea.'",
-        "Say where the bathroom is: 'It's upstairs, next to my bedroom.'",
-        "Say goodbye: 'Good night, Gilang! See you!'"
+        {
+          "en": "Welcome Gilang at the door: 'Welcome to our home. Come in, please.'",
+          "id": "Sambut Gilang di pintu: 'Welcome to our home. Come in, please.'"
+        },
+        {
+          "en": "Name the person at home: 'This is my brother.'",
+          "id": "Perkenalkan orang yang ada di rumah: 'This is my brother.'"
+        },
+        {
+          "en": "Say 'Please sit down'",
+          "id": "Katakan 'Please sit down'"
+        },
+        {
+          "en": "Give Gilang the tea: 'Here's your tea.'",
+          "id": "Berikan teh kepada Gilang: 'Here's your tea.'"
+        },
+        {
+          "en": "Say where the bathroom is: 'It's upstairs, next to my bedroom.'",
+          "id": "Beri tahu letak kamar mandi: 'It's upstairs, next to my bedroom.'"
+        },
+        {
+          "en": "Say goodbye: 'Good night, Gilang! See you!'",
+          "id": "Ucapkan salam perpisahan: 'Good night, Gilang! See you!'"
+        }
       ],
       "target_grammar_ids": [
         "g-this-is",
@@ -1138,7 +1159,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

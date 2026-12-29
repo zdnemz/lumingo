@@ -615,13 +615,31 @@
         "id": "Ini hari pertama Anda di kelas bahasa Inggris. Seorang teman sekelas menyapa Anda."
       },
       "tutor_role": "Sam, a friendly new classmate who speaks slowly and uses short sentences",
-      "learner_role": "Yourself",
+      "learner_role": {
+        "en": "Yourself",
+        "id": "Dirimu sendiri"
+      },
       "goals": [
-        "Greet your classmate",
-        "Say your name",
-        "Ask for the classmate's name",
-        "Say where you are from",
-        "Say goodbye"
+        {
+          "en": "Greet your classmate",
+          "id": "Sapa teman sekelasmu"
+        },
+        {
+          "en": "Say your name",
+          "id": "Sebutkan namamu"
+        },
+        {
+          "en": "Ask for the classmate's name",
+          "id": "Tanyakan nama teman sekelasmu"
+        },
+        {
+          "en": "Say where you are from",
+          "id": "Sebutkan asalmu"
+        },
+        {
+          "en": "Say goodbye",
+          "id": "Ucapkan salam perpisahan"
+        }
       ],
       "target_grammar_ids": [
         "g-be-i-am",

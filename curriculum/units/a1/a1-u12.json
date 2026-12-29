@@ -934,14 +934,35 @@
         "id": "Temanmu, Bagas, kuliah di Tokyo, dan kamu ada di Bandung. Kalian sedang bertelepon. Di Bandung sekarang jam 6.30 malam, tetapi jam di Tokyo berbeda. Tanyakan jam berapa di sana, lalu mengobrollah tentang kelas kalian."
       },
       "tutor_role": "Bagas, a friendly student in Tokyo who speaks slowly and uses short sentences. In Tokyo it is half past eight in the evening. He has a new English class on Thursday at quarter to ten in the morning. Bagas gives this information only when the learner asks. He asks one question at a time: 'What time is it in Bandung?', 'When is your class?' and 'Is it in the evening?' He says times in words, never uses am or pm, and never asks a question with 'do' or 'does'.",
-      "learner_role": "Yourself, at home in Bandung",
+      "learner_role": {
+        "en": "Yourself, at home in Bandung",
+        "id": "Dirimu sendiri, sedang di rumah di Bandung"
+      },
       "goals": [
-        "Say hello: 'Good evening, Bagas!'",
-        "Ask for the time in Tokyo: 'What time is it in Tokyo?'",
-        "Say the time in Bandung: 'It's half past six.'",
-        "Ask about his class: 'When is your class?'",
-        "Say the day and time of your class or meeting: 'I have a class on Monday at seven o'clock.'",
-        "Say goodbye"
+        {
+          "en": "Say hello: 'Good evening, Bagas!'",
+          "id": "Sapa Bagas: 'Good evening, Bagas!'"
+        },
+        {
+          "en": "Ask for the time in Tokyo: 'What time is it in Tokyo?'",
+          "id": "Tanyakan jam di Tokyo: 'What time is it in Tokyo?'"
+        },
+        {
+          "en": "Say the time in Bandung: 'It's half past six.'",
+          "id": "Sebutkan jam di Bandung: 'It's half past six.'"
+        },
+        {
+          "en": "Ask about his class: 'When is your class?'",
+          "id": "Tanyakan kelasnya: 'When is your class?'"
+        },
+        {
+          "en": "Say the day and time of your class or meeting: 'I have a class on Monday at seven o'clock.'",
+          "id": "Sebutkan hari dan jam kelas atau rapatmu: 'I have a class on Monday at seven o'clock.'"
+        },
+        {
+          "en": "Say goodbye",
+          "id": "Ucapkan salam perpisahan"
+        }
       ],
       "target_grammar_ids": [
         "g-it-time-weather",
@@ -1259,7 +1280,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

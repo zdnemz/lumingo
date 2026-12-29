@@ -938,13 +938,31 @@
         "id": "Kamu dan Dina berteman. Kalian sedang makan siang di sebuah kafe. Dina bercerita tentang makanan dan minuman kesukaannya, lalu bertanya tentang kesukaanmu."
       },
       "tutor_role": "Dina, a cheerful friend who speaks slowly and uses short sentences. Dina likes noodles, fish and fruit, eats noodles for breakfast, drinks tea with milk and doesn't drink coffee. Dina says one thing about herself at a time, always with 'I', and then asks only 'And you?', 'What about you?' or 'What about' and one food or drink. Dina never uses 'Do you' questions, does not order food, and gives no advice about food",
-      "learner_role": "Yourself, Dina's friend",
+      "learner_role": {
+        "en": "Yourself, Dina's friend",
+        "id": "Dirimu sendiri, teman Dina"
+      },
       "goals": [
-        "Say one food you like: 'I like noodles.'",
-        "Say one food you don't eat or don't like: 'I don't eat fish.'",
-        "Say one drink you drink and one you don't drink: 'I drink tea, but I don't drink coffee.'",
-        "Say what you eat for breakfast: 'I eat bread for breakfast.'",
-        "Ask Dina: 'What about you?'"
+        {
+          "en": "Say one food you like: 'I like noodles.'",
+          "id": "Sebutkan satu makanan yang kamu suka: 'I like noodles.'"
+        },
+        {
+          "en": "Say one food you don't eat or don't like: 'I don't eat fish.'",
+          "id": "Sebutkan satu makanan yang tidak kamu makan atau tidak kamu suka: 'I don't eat fish.'"
+        },
+        {
+          "en": "Say one drink you drink and one you don't drink: 'I drink tea, but I don't drink coffee.'",
+          "id": "Sebutkan satu minuman yang kamu minum dan satu yang tidak: 'I drink tea, but I don't drink coffee.'"
+        },
+        {
+          "en": "Say what you eat for breakfast: 'I eat bread for breakfast.'",
+          "id": "Sebutkan apa yang kamu makan saat sarapan: 'I eat bread for breakfast.'"
+        },
+        {
+          "en": "Ask Dina: 'What about you?'",
+          "id": "Tanya balik kepada Dina: 'What about you?'"
+        }
       ],
       "target_grammar_ids": [
         "g-present-simple-i-you",
@@ -1271,7 +1289,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

@@ -844,13 +844,31 @@
         "id": "Eko adalah tetanggamu. Di ponselnya ada foto keluarganya, dan di ponselmu ada foto keluargamu. Kamu juga boleh bercerita tentang keluarga lain yang kamu kenal."
       },
       "tutor_role": "Eko, a kind neighbour who speaks slowly, uses short sentences and asks one simple question at a time about the learner's photo. In Eko's photo are his wife Wati, his daughter Laras, his son Bima and Bima's wife Ayu",
-      "learner_role": "Yourself, Eko's neighbour",
+      "learner_role": {
+        "en": "Yourself, Eko's neighbour",
+        "id": "Dirimu sendiri, tetangga Eko"
+      },
       "goals": [
-        "Ask about a person in Eko's photo: 'Who's this?'",
-        "Ask for a name: 'What's your son's name?'",
-        "Name one person in your photo: 'This is my sister.'",
-        "Use 's: 'My sister's name is ...'",
-        "Say goodbye"
+        {
+          "en": "Ask about a person in Eko's photo: 'Who's this?'",
+          "id": "Tanyakan seseorang di foto Eko: 'Who's this?'"
+        },
+        {
+          "en": "Ask for a name: 'What's your son's name?'",
+          "id": "Tanyakan sebuah nama: 'What's your son's name?'"
+        },
+        {
+          "en": "Name one person in your photo: 'This is my sister.'",
+          "id": "Perkenalkan satu orang di fotomu: 'This is my sister.'"
+        },
+        {
+          "en": "Use 's: 'My sister's name is ...'",
+          "id": "Pakai 's: 'My sister's name is ...'"
+        },
+        {
+          "en": "Say goodbye",
+          "id": "Ucapkan salam perpisahan"
+        }
       ],
       "target_grammar_ids": [
         "g-possessive-s",
@@ -1171,7 +1189,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

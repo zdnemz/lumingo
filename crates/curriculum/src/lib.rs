@@ -4,9 +4,6 @@
 //! `docs/CURRICULUM_SPEC.md`. [`model`] mirrors the schema, [`load`] checks a file against
 //! the schema before it deserialises it, and [`index`] holds the plain row that
 //! `app-core` writes to the database index. This crate does not depend on `storage`.
-//!
-//! The optional `ts` feature derives `ts_rs::TS` for every public unit type so the UI can
-//! reuse the types. It is off by default.
 
 #![forbid(unsafe_code)]
 

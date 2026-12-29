@@ -868,14 +868,35 @@
         "id": "Kamu dan Citra berteman di kelas bahasa Inggris. Kalian sedang bertelepon. Citra baru pindah rumah. Ceritakan juga rumahmu. Rumahnya boleh sungguhan atau karangan."
       },
       "tutor_role": "Citra, a warm friend who speaks slowly and uses short sentences. Citra's new home is a house: three bedrooms, a small clean kitchen, a very big living room and a beautiful garden. Citra describes one room at a time and waits for a reaction. To ask about the learner's home, Citra uses questions such as 'Is your home a flat?' or 'Is your kitchen big?', never 'Is there' or 'Do you have'. Citra is happy to hear about every home, small, shared or big",
-      "learner_role": "Yourself, a friend from the same English class",
+      "learner_role": {
+        "en": "Yourself, a friend from the same English class",
+        "id": "Dirimu sendiri, teman dari kelas bahasa Inggris yang sama"
+      },
       "goals": [
-        "Say what your home is: 'It's a small flat.'",
-        "Name one or more rooms: 'There are two bedrooms.'",
-        "Name a thing in your room: 'There's a lamp in my room.'",
-        "Ask about Citra's home: 'Is your kitchen big?'",
-        "Citra talks about a room or a garden. Say 'That's beautiful!' or 'It's very big!'",
-        "Say goodbye"
+        {
+          "en": "Say what your home is: 'It's a small flat.'",
+          "id": "Sebutkan jenis rumahmu: 'It's a small flat.'"
+        },
+        {
+          "en": "Name one or more rooms: 'There are two bedrooms.'",
+          "id": "Sebutkan satu ruangan atau lebih: 'There are two bedrooms.'"
+        },
+        {
+          "en": "Name a thing in your room: 'There's a lamp in my room.'",
+          "id": "Sebutkan satu benda di kamarmu: 'There's a lamp in my room.'"
+        },
+        {
+          "en": "Ask about Citra's home: 'Is your kitchen big?'",
+          "id": "Tanyakan rumah Citra: 'Is your kitchen big?'"
+        },
+        {
+          "en": "Citra talks about a room or a garden. Say 'That's beautiful!' or 'It's very big!'",
+          "id": "Citra bercerita tentang sebuah ruangan atau taman. Katakan 'That's beautiful!' atau 'It's very big!'"
+        },
+        {
+          "en": "Say goodbye",
+          "id": "Ucapkan salam perpisahan"
+        }
       ],
       "target_grammar_ids": [
         "g-there-is-are",
@@ -1205,7 +1226,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

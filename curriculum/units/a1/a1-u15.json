@@ -919,14 +919,35 @@
         "id": "Kamu dan Dedi sekelas di kelas bahasa Inggris. Kalian punya PR yang dikerjakan berdua. Ceritakan minggumu, tanyakan minggu Dedi, lalu temukan hari ketika kalian berdua punya waktu luang."
       },
       "tutor_role": "Dedi, a friendly classmate who speaks slowly and uses short sentences. He works from Monday to Friday. On Saturday he washes clothes in the morning, and he is free in the afternoon. On Sunday he calls his parents in the morning, and he is free in the afternoon. He is at home every evening at seven o'clock. Dedi talks about a day only when the learner asks about it. He asks the learner one question at a time: 'Do you work on Saturday?' and 'Are you free on Sunday?' If the learner is busy at the weekend, he says 'How about Wednesday evening?' When a day is good for both, he says the day and the time again and then 'See you on ...'",
-      "learner_role": "Yourself, with your own week",
+      "learner_role": {
+        "en": "Yourself, with your own week",
+        "id": "Dirimu sendiri, dengan jadwal minggumu sendiri"
+      },
       "goals": [
-        "Ask about a day: 'Are you free on Monday?'",
-        "Ask about work: 'Do you work on Saturday?'",
-        "Say two things you do this week: 'On Monday I go to the gym.'",
-        "Say a new day: 'How about Sunday?'",
-        "Find a day: 'We're both free on Sunday.'",
-        "Say goodbye with the day: 'See you on Sunday!'"
+        {
+          "en": "Ask about a day: 'Are you free on Monday?'",
+          "id": "Tanyakan satu hari: 'Are you free on Monday?'"
+        },
+        {
+          "en": "Ask about work: 'Do you work on Saturday?'",
+          "id": "Tanyakan pekerjaannya: 'Do you work on Saturday?'"
+        },
+        {
+          "en": "Say two things you do this week: 'On Monday I go to the gym.'",
+          "id": "Sebutkan dua kegiatanmu minggu ini: 'On Monday I go to the gym.'"
+        },
+        {
+          "en": "Say a new day: 'How about Sunday?'",
+          "id": "Usulkan hari lain: 'How about Sunday?'"
+        },
+        {
+          "en": "Find a day: 'We're both free on Sunday.'",
+          "id": "Temukan harinya: 'We're both free on Sunday.'"
+        },
+        {
+          "en": "Say goodbye with the day: 'See you on Sunday!'",
+          "id": "Ucapkan salam perpisahan dengan harinya: 'See you on Sunday!'"
+        }
       ],
       "target_grammar_ids": [
         "g-present-simple-do-questions",
@@ -1256,7 +1277,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

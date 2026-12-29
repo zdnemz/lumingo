@@ -156,7 +156,7 @@ fn collect_activity<'a>(
             if everything {
                 localized(&mut push, "scenario", &a.scenario);
                 for (g, goal) in a.goals.iter().enumerate() {
-                    push(format!("goals/{g}"), goal);
+                    localized(&mut push, &format!("goals/{g}"), goal);
                 }
             }
         }

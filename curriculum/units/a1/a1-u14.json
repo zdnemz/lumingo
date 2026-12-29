@@ -910,13 +910,31 @@
         "id": "Kamu dan Iwan minum teh di rumahmu. Iwan bercerita tentang harinya dan hari kakaknya. Ceritakan hari kerja orang yang kamu kenal, lalu bandingkan dengan harimu sendiri."
       },
       "tutor_role": "Iwan, a friendly neighbour who speaks slowly and uses short sentences. He works in a shoe factory from seven in the morning to three in the afternoon. His brother cleans offices from nine at night to five in the morning and doesn't work on Sunday. Iwan starts with one or two sentences about his brother, then says 'And your family?' or 'And your friend?'. He asks one question at a time, only with 'Is he ...?', 'Is she ...?' or 'Do you ...?', such as 'Is she at work now?' and 'Do you work at night?'. To hear about hours or days, he does not ask: he says a sentence about his brother and gives the turn back with the person the learner talks about, such as 'My brother starts at nine. And your sister?' or 'My brother doesn't work on Sunday. And your father?'. To hear about the learner's own day he says 'I start at seven. And you?'. He never asks questions with 'does', 'what time' or 'where', and never asks about money. He is happy to hear about study or work at home too",
-      "learner_role": "Yourself, at home with a neighbour",
+      "learner_role": {
+        "en": "Yourself, at home with a neighbour",
+        "id": "Dirimu sendiri, di rumah bersama seorang tetangga"
+      },
       "goals": [
-        "Say where a person works: 'My sister works in an office.'",
-        "Say the hours: 'She works from eight to four.'",
-        "Say one thing the person doesn't do: 'She doesn't work on Sunday.'",
-        "Talk about the person and you: 'She starts at eight, but I start at seven.'",
-        "Say goodbye: 'See you, Iwan!'"
+        {
+          "en": "Say where a person works: 'My sister works in an office.'",
+          "id": "Sebutkan tempat kerja seseorang: 'My sister works in an office.'"
+        },
+        {
+          "en": "Say the hours: 'She works from eight to four.'",
+          "id": "Sebutkan jam kerjanya: 'She works from eight to four.'"
+        },
+        {
+          "en": "Say one thing the person doesn't do: 'She doesn't work on Sunday.'",
+          "id": "Sebutkan satu hal yang tidak dia lakukan: 'She doesn't work on Sunday.'"
+        },
+        {
+          "en": "Talk about the person and you: 'She starts at eight, but I start at seven.'",
+          "id": "Bandingkan orang itu denganmu: 'She starts at eight, but I start at seven.'"
+        },
+        {
+          "en": "Say goodbye: 'See you, Iwan!'",
+          "id": "Ucapkan salam perpisahan: 'See you, Iwan!'"
+        }
       ],
       "target_grammar_ids": [
         "g-present-simple-he-she",
@@ -1228,7 +1246,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

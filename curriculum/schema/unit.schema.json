@@ -1063,16 +1063,14 @@
           "minLength": 1
         },
         "learner_role": {
-          "type": "string",
-          "minLength": 1
+          "$ref": "#/$defs/localized"
         },
         "goals": {
           "type": "array",
           "minItems": 1,
           "maxItems": 6,
           "items": {
-            "type": "string",
-            "minLength": 1
+            "$ref": "#/$defs/localized"
           }
         },
         "target_grammar_ids": {

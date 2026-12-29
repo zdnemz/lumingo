@@ -109,8 +109,8 @@ pub enum Body {
     Roleplay {
         scenario: Localized,
         tutor_role: String,
-        learner_role: String,
-        goals: Vec<String>,
+        learner_role: Localized,
+        goals: Vec<Localized>,
         max_turns: u8,
     },
 }

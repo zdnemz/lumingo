@@ -889,12 +889,27 @@
         "id": "Kamu dan temanmu, Andi, ada di ruang tamu rumahnya. Kacamatamu tidak ada di dalam tasmu. Dompet Andi juga tidak ada di dalam tasnya, tetapi kamu tahu letaknya: di lantai, di belakang sofa."
       },
       "tutor_role": "Andi, a relaxed friend who speaks slowly and uses short sentences. The learner's glasses are on the shelf, between the clock and the lamp. Andi first answers one question about another place with 'No, they aren't', then says where the glasses are. After that he asks 'Where's my wallet?' and guesses a wrong place, such as 'Is it under the table?'",
-      "learner_role": "Yourself, a friend in Andi's home",
+      "learner_role": {
+        "en": "Yourself, a friend in Andi's home",
+        "id": "Dirimu sendiri, teman yang sedang berada di rumah Andi"
+      },
       "goals": [
-        "Ask about your glasses: 'Where are my glasses?'",
-        "Ask about one place: 'Are they on the table?'",
-        "Say 'Here they are!' and thank Andi",
-        "Help Andi: 'Your wallet is behind the sofa.'"
+        {
+          "en": "Ask about your glasses: 'Where are my glasses?'",
+          "id": "Tanyakan kacamatamu: 'Where are my glasses?'"
+        },
+        {
+          "en": "Ask about one place: 'Are they on the table?'",
+          "id": "Tanyakan satu tempat: 'Are they on the table?'"
+        },
+        {
+          "en": "Say 'Here they are!' and thank Andi",
+          "id": "Katakan 'Here they are!' dan ucapkan terima kasih kepada Andi"
+        },
+        {
+          "en": "Help Andi: 'Your wallet is behind the sofa.'",
+          "id": "Bantu Andi: 'Your wallet is behind the sofa.'"
+        }
       ],
       "target_grammar_ids": [
         "g-be-questions",
@@ -1201,7 +1216,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

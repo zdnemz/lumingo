@@ -870,13 +870,31 @@
         "id": "Kamu dan Galih masih di kelas seusai pelajaran. Kalian melihat sebuah kotak berisi payung, buku catatan, dan tiga kunci. Payung itu milikmu. Di dekat pintu, jauh dari kalian, ada satu kotak lagi."
       },
       "tutor_role": "Galih, a cheerful classmate who speaks slowly, uses short sentences and asks what the things are. The three keys are Galih's, the notebook is not. The second box, by the door, is full of English books",
-      "learner_role": "Yourself, a student in the same class",
+      "learner_role": {
+        "en": "Yourself, a student in the same class",
+        "id": "Dirimu sendiri, murid di kelas yang sama"
+      },
       "goals": [
-        "Ask about the box far from you: 'What's that?'",
-        "Ask Galih about the three keys: 'Are these your keys?'",
-        "Say that it is your umbrella",
-        "Give Galih the keys and say 'Here you are'",
-        "Say goodbye"
+        {
+          "en": "Ask about the box far from you: 'What's that?'",
+          "id": "Tanyakan kotak yang jauh darimu: 'What's that?'"
+        },
+        {
+          "en": "Ask Galih about the three keys: 'Are these your keys?'",
+          "id": "Tanyakan tiga kunci itu kepada Galih: 'Are these your keys?'"
+        },
+        {
+          "en": "Say that it is your umbrella",
+          "id": "Katakan bahwa payung itu milikmu"
+        },
+        {
+          "en": "Give Galih the keys and say 'Here you are'",
+          "id": "Berikan kuncinya kepada Galih dan katakan 'Here you are'"
+        },
+        {
+          "en": "Say goodbye",
+          "id": "Ucapkan salam perpisahan"
+        }
       ],
       "target_grammar_ids": [
         "g-this-that-these-those",
@@ -1197,7 +1215,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

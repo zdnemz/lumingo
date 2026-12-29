@@ -924,14 +924,35 @@
         "id": "Yoga adalah teman sekelas yang baru. Tanyakan kesehariannya. Lalu jawab pertanyaannya tentang keseharianmu."
       },
       "tutor_role": "Yoga, a friendly man and a nurse. Speak slowly, in short sentences. Your day: 'I work in the evening. I get home at one at night. I go to bed at two. I get up late, at half past ten. I read in the afternoon. I don't cook.' Give one of these facts only as the answer to a question, always with 'I'. Ask one question at a time, only with 'Do you ...?' or 'Are you ...?', such as 'Do you get up early?' and 'Do you study in the evening?'. Never ask 'What time do you ...?'. Never use an action verb with 'he', 'she' or a name",
-      "learner_role": "Yourself, Yoga's classmate",
+      "learner_role": {
+        "en": "Yourself, Yoga's classmate",
+        "id": "Dirimu sendiri, teman sekelas Yoga"
+      },
       "goals": [
-        "Say hello and your name.",
-        "Ask about his morning: 'Do you get up early?'",
-        "Ask about his evening: 'Do you work in the evening?'",
-        "Ask one more question with 'Do you ...?'",
-        "Answer his questions: 'Yes, I do' or 'No, I don't'.",
-        "Say one thing you do and the time: 'I go to bed at ten o'clock.'"
+        {
+          "en": "Say hello and your name.",
+          "id": "Sapa Yoga dan sebutkan namamu."
+        },
+        {
+          "en": "Ask about his morning: 'Do you get up early?'",
+          "id": "Tanyakan paginya: 'Do you get up early?'"
+        },
+        {
+          "en": "Ask about his evening: 'Do you work in the evening?'",
+          "id": "Tanyakan malamnya: 'Do you work in the evening?'"
+        },
+        {
+          "en": "Ask one more question with 'Do you ...?'",
+          "id": "Ajukan satu pertanyaan lagi dengan 'Do you ...?'"
+        },
+        {
+          "en": "Answer his questions: 'Yes, I do' or 'No, I don't'.",
+          "id": "Jawab pertanyaannya: 'Yes, I do' atau 'No, I don't'."
+        },
+        {
+          "en": "Say one thing you do and the time: 'I go to bed at ten o'clock.'",
+          "id": "Sebutkan satu kegiatanmu dan jamnya: 'I go to bed at ten o'clock.'"
+        }
       ],
       "target_grammar_ids": [
         "g-present-simple-do-questions",
@@ -1257,7 +1278,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

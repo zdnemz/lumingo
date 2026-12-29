@@ -733,13 +733,31 @@
         "id": "Ini hari pertamamu di kelas bahasa Inggris. Seorang teman sekelas baru menyapamu."
       },
       "tutor_role": "Rani, a friendly new classmate from Yogyakarta who speaks slowly, uses very short sentences and asks one simple question at a time",
-      "learner_role": "Yourself, a new student in the class",
+      "learner_role": {
+        "en": "Yourself, a new student in the class",
+        "id": "Dirimu sendiri, murid baru di kelas itu"
+      },
       "goals": [
-        "Greet your classmate",
-        "Say your name",
-        "Ask for the classmate's name",
-        "Say where you are from",
-        "Say goodbye"
+        {
+          "en": "Greet your classmate",
+          "id": "Sapa teman sekelasmu"
+        },
+        {
+          "en": "Say your name",
+          "id": "Sebutkan namamu"
+        },
+        {
+          "en": "Ask for the classmate's name",
+          "id": "Tanyakan nama teman sekelasmu"
+        },
+        {
+          "en": "Say where you are from",
+          "id": "Sebutkan asalmu"
+        },
+        {
+          "en": "Say goodbye",
+          "id": "Ucapkan salam perpisahan"
+        }
       ],
       "target_grammar_ids": [
         "g-be-i-am",
@@ -1054,7 +1072,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],

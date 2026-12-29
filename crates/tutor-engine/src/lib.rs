@@ -1,5 +1,5 @@
-//! Tutoring logic. Handlers in `apps/server` call into this crate and never
-//! contain tutoring, scoring or prompt logic themselves.
+//! Tutoring logic. The app calls into this crate through `app-core` and never
+//! contains tutoring, scoring or prompt logic themselves.
 #![forbid(unsafe_code)]
 
 mod activity;

@@ -130,6 +130,7 @@ impl UnitPlayer {
             })
             .collect();
         let scenario = a.scenario.en.clone();
+        let goals: Vec<String> = a.goals.iter().map(|goal| goal.en.clone()).collect();
         let config = ChatConfig {
             profile_id: self.config.profile_id,
             provider_profile_id: self.env.provider_profile_id,
@@ -146,8 +147,8 @@ impl UnitPlayer {
                 activity_id: a.id.clone(),
                 scenario: scenario.clone(),
                 tutor_role: a.tutor_role.clone(),
-                learner_role: a.learner_role.clone(),
-                goals: a.goals.clone(),
+                learner_role: a.learner_role.en.clone(),
+                goals: goals.clone(),
                 target_language: vocabulary_and_grammar(&self.unit, &a),
                 objectives,
             }),
@@ -160,7 +161,7 @@ impl UnitPlayer {
             max_turns: a.max_turns,
             learner_texts: Vec::new(),
             scenario,
-            goals: a.goals.clone(),
+            goals,
         })
     }
 

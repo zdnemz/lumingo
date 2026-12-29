@@ -882,13 +882,31 @@
         "id": "Kamu baru di daerah ini. Kamu berada di sebuah toko kecil, dan Markus adalah penjaga tokonya. Tanyakan tempat-tempat di dekat toko itu. Markus juga akan bertanya tentang jalan tempat kamu tinggal."
       },
       "tutor_role": "Markus, a friendly shop assistant who speaks slowly and uses short sentences. There is a pharmacy opposite the shop, next to the school. There aren't any restaurants near here, but there is a small cafe behind the mosque. Markus gives this information only when the learner asks, never gives directions, and then asks the learner one question at a time: 'Is there a market near your house?' and 'Are there any cafes on your street?'",
-      "learner_role": "Yourself, new in this part of the city",
+      "learner_role": {
+        "en": "Yourself, new in this part of the city",
+        "id": "Dirimu sendiri, orang baru di bagian kota ini"
+      },
       "goals": [
-        "Start politely: 'Excuse me.'",
-        "Ask about a pharmacy: 'Is there a pharmacy near here?'",
-        "Ask about restaurants: 'Are there any restaurants near here?'",
-        "Answer his questions: 'Yes, there is' or 'No, there isn't', 'Yes, there are' or 'No, there aren't'",
-        "Say thank you and goodbye"
+        {
+          "en": "Start politely: 'Excuse me.'",
+          "id": "Mulailah dengan sopan: 'Excuse me.'"
+        },
+        {
+          "en": "Ask about a pharmacy: 'Is there a pharmacy near here?'",
+          "id": "Tanyakan apotek: 'Is there a pharmacy near here?'"
+        },
+        {
+          "en": "Ask about restaurants: 'Are there any restaurants near here?'",
+          "id": "Tanyakan restoran: 'Are there any restaurants near here?'"
+        },
+        {
+          "en": "Answer his questions: 'Yes, there is' or 'No, there isn't', 'Yes, there are' or 'No, there aren't'",
+          "id": "Jawab pertanyaannya: 'Yes, there is' atau 'No, there isn't', 'Yes, there are' atau 'No, there aren't'"
+        },
+        {
+          "en": "Say thank you and goodbye",
+          "id": "Ucapkan terima kasih dan salam perpisahan"
+        }
       ],
       "target_grammar_ids": [
         "g-there-is-questions",
@@ -1198,7 +1216,7 @@
     "authored_by": "Lumingo curriculum agent",
     "authoring_model": "claude-opus-5-6",
     "review_status": "critic_passed",
-    "content_version": "0.2.0",
+    "content_version": "0.3.0",
     "sources": [
       "Original content written for this project"
     ],
