@@ -1,0 +1,1313 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u06",
+  "level": "A2",
+  "sequence": 6,
+  "title": {
+    "en": "What happened to your foot?",
+    "id": "Kakimu kenapa?"
+  },
+  "theme": "a_small_accident",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u05"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-and-be-kind",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask someone how they got hurt and say something kind.",
+        "id": "Saya bisa menanyakan bagaimana seseorang sampai terluka dan mengucapkan kata-kata yang menghibur."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-explain-accident",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can explain what happened in a small accident, why it happened and what I did next.",
+        "id": "Saya bisa menjelaskan apa yang terjadi dalam kecelakaan kecil, mengapa itu terjadi, dan apa yang saya lakukan setelahnya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-tell-the-nurse",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand how a small accident happened when someone tells a nurse about it.",
+        "id": "Saya bisa memahami bagaimana sebuah kecelakaan kecil terjadi saat seseorang menceritakannya kepada perawat."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-foot-shoe",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowels in 'foot' and 'shoe'.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'foot' dan 'shoe'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-accident-report",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short accident report and find the cause and the result.",
+        "id": "Saya bisa membaca laporan kecelakaan singkat dan menemukan penyebab serta akibatnya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-cant-come",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to my manager or teacher to explain why I can't come after a small accident.",
+        "id": "Saya bisa menulis pesan kepada atasan atau guru untuk menjelaskan mengapa saya tidak bisa datang setelah kecelakaan kecil."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-fall",
+        "lemma": "fall",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jatuh"
+        },
+        "example": "Don't run on the stairs. You can fall!"
+      },
+      {
+        "id": "v-slip",
+        "lemma": "slip",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "terpeleset"
+        },
+        "example": "I slipped on a banana skin."
+      },
+      {
+        "id": "v-cut",
+        "lemma": "cut",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "teriris, memotong"
+        },
+        "example": "Gita cut her hand on a broken glass."
+      },
+      {
+        "id": "v-burn",
+        "lemma": "burn",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "terkena benda panas, membakar"
+        },
+        "example": "I burned my hand on the iron."
+      },
+      {
+        "id": "v-break",
+        "lemma": "break",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mematahkan, memecahkan"
+        },
+        "example": "He broke his arm at football practice."
+      },
+      {
+        "id": "v-hit",
+        "lemma": "hit",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "terbentur, memukul"
+        },
+        "example": "I hit my head on the cupboard door."
+      },
+      {
+        "id": "v-drop",
+        "lemma": "drop",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menjatuhkan"
+        },
+        "example": "She dropped her phone in the sink."
+      },
+      {
+        "id": "v-ankle",
+        "lemma": "ankle",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "pergelangan kaki"
+        },
+        "example": "My ankle hurts after the long walk."
+      },
+      {
+        "id": "v-knee",
+        "lemma": "knee",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lutut"
+        },
+        "example": "Grandpa has a bad knee."
+      },
+      {
+        "id": "v-finger",
+        "lemma": "finger",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jari tangan"
+        },
+        "example": "She has a ring on every finger."
+      },
+      {
+        "id": "v-elbow",
+        "lemma": "elbow",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "siku"
+        },
+        "example": "Your elbow is in my soup!"
+      },
+      {
+        "id": "v-bandage",
+        "lemma": "bandage",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "perban"
+        },
+        "example": "There's a clean bandage in the box."
+      },
+      {
+        "id": "v-plaster",
+        "lemma": "plaster",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "plester"
+        },
+        "example": "Do you have a plaster for my finger?"
+      },
+      {
+        "id": "v-clinic",
+        "lemma": "clinic",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "klinik"
+        },
+        "example": "The clinic opens at eight."
+      },
+      {
+        "id": "v-accident",
+        "lemma": "accident",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kecelakaan"
+        },
+        "example": "There was a small accident in the kitchen."
+      },
+      {
+        "id": "v-stairs",
+        "lemma": "stairs",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tangga (di dalam rumah atau gedung)"
+        },
+        "example": "The stairs are very dark at night."
+      },
+      {
+        "id": "v-ladder",
+        "lemma": "ladder",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tangga (yang bisa dipindahkan)"
+        },
+        "example": "He stood on a ladder and painted the wall."
+      },
+      {
+        "id": "v-be-careful",
+        "lemma": "Be careful!",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Hati-hati!"
+        },
+        "example": "Be careful! The floor is wet."
+      },
+      {
+        "id": "v-are-you-all-right",
+        "lemma": "Are you all right?",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Kamu tidak apa-apa?"
+        },
+        "example": "I heard a noise. Are you all right?"
+      },
+      {
+        "id": "v-poor-you",
+        "lemma": "Poor you!",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Kasihan kamu!"
+        },
+        "example": "You worked all night? Poor you!"
+      },
+      {
+        "id": "v-better-soon",
+        "lemma": "I hope you feel better soon.",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Semoga kamu lekas sembuh."
+        },
+        "example": "Rest today. I hope you feel better soon."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-because-so",
+        "name": "I fell because the floor was wet",
+        "pattern": "result + because + reason: I fell because the floor was wet. Because + reason, + result: Because the floor was wet, I fell. reason, + so + result: The floor was wet, so I fell.",
+        "note": {
+          "en": "'Because' comes before the reason. 'So' comes before the result. Use one of them, not both.",
+          "id": "'Because' diikuti penyebab, 'so' diikuti akibat. Pakai salah satu saja. Dalam bahasa Indonesia ada 'karena ..., jadi ...', tetapi dalam bahasa Inggris tidak."
+        }
+      },
+      {
+        "id": "g-past-simple-questions",
+        "name": "How did it happen? What happened?",
+        "pattern": "How / When / Where / Why + did + you / he / she / it + verb? How did it happen? Did you break it? Without 'did': What happened? What happened to your foot?",
+        "note": {
+          "en": "Say 'How did it happen?' but 'What happened?' There is no 'did' in 'What happened?'",
+          "id": "'How did it happen?' memakai 'did', tetapi 'What happened?' tidak, karena 'what' adalah subjeknya. Hafalkan keduanya sebagai frasa utuh."
+        }
+      },
+      {
+        "id": "g-past-simple-negative",
+        "name": "I didn't see the water",
+        "pattern": "I / you / he / she / it / we / they + didn't + verb: I didn't see the water. She didn't break her arm.",
+        "note": {
+          "en": "After 'didn't', use the short verb: didn't fall, didn't break.",
+          "id": "Setelah 'didn't' selalu bentuk dasar: 'didn't fall', bukan 'didn't fell'."
+        }
+      },
+      {
+        "id": "g-past-simple-irregular",
+        "name": "I fell, I broke, I cut",
+        "pattern": "fall > fell, break > broke, feel > felt, stand > stood, run > ran, take > took, go > went. No change: cut > cut, hurt > hurt, hit > hit, put > put.",
+        "note": {
+          "en": "'Cut', 'hurt', 'hit' and 'put' don't change in the past. Be careful: fall, fell, but feel, felt.",
+          "id": "'Cut', 'hurt', 'hit', dan 'put' tidak berubah di masa lalu. Jangan tertukar: 'fell' dari 'fall' (jatuh), 'felt' dari 'feel' (merasa)."
+        }
+      }
+    ],
+    "functions": [
+      "explaining_a_cause",
+      "showing_sympathy"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-uh-uw",
+        "focus": "The short vowel in 'foot' and the long vowel in 'shoe'",
+        "phonemes": [
+          "UH",
+          "UW"
+        ],
+        "examples": [
+          "foot",
+          "look",
+          "shoe",
+          "soup"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-because-so",
+      "kind": "explanation",
+      "text": {
+        "en": "'Because' answers 'Why?': I fell because it was dark. 'So' says what came next: It was dark, so I fell.",
+        "id": "'Because' menjawab pertanyaan 'mengapa', sedangkan 'so' memperkenalkan akibatnya. Urutannya terbalik, tetapi ceritanya sama."
+      },
+      "examples": [
+        {
+          "en": "I stayed at home because my knee hurt.",
+          "id": "Saya di rumah saja karena lutut saya sakit."
+        },
+        {
+          "en": "My knee hurt, so I stayed at home.",
+          "id": "Lutut saya sakit, jadi saya di rumah saja."
+        }
+      ]
+    },
+    {
+      "id": "pr-not-both",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'because' or 'so', not both. Don't say 'Because it rained, so I slipped.' Say it with one of the two words.",
+        "id": "Kita biasa berkata 'Karena hujan, jadi saya terpeleset'. Dalam bahasa Inggris, dua kata itu tidak boleh dipakai bersama. Pilih 'because' atau 'so'."
+      },
+      "examples": [
+        {
+          "en": "Because it rained, the road was wet.",
+          "id": "Karena hujan, jalannya basah."
+        }
+      ]
+    },
+    {
+      "id": "pr-ask-what-happened",
+      "kind": "explanation",
+      "text": {
+        "en": "See a bandage? Ask 'What happened to your hand?' Then ask 'How did it happen?' or 'Did you break it?'",
+        "id": "Untuk 'tanganmu kenapa?', pakai 'What happened to your hand?'. Perhatikan 'to' sebelum bagian tubuh, dan jangan memakai 'did' setelah 'what' di sini."
+      },
+      "examples": [
+        {
+          "en": "What happened to your knee? I fell off my bike.",
+          "id": "Lututmu kenapa? Saya jatuh dari sepeda."
+        },
+        {
+          "en": "Why did you stop? A cat ran in front of me.",
+          "id": "Kenapa kamu berhenti? Seekor kucing lari di depan saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-i-cut-my-finger",
+      "kind": "explanation",
+      "text": {
+        "en": "In English, the person is first, and we say 'my': I cut my finger. I broke my arm. It was an accident, but we still say 'I'.",
+        "id": "Dalam bahasa Indonesia, 'jari saya teriris' tidak menyebut pelakunya. Dalam bahasa Inggris kita berkata 'I cut my finger', walaupun tidak sengaja. Jangan lupa 'my' sebelum bagian tubuh."
+      },
+      "examples": [
+        {
+          "en": "She burned her hand on a pan.",
+          "id": "Tangannya terkena wajan panas."
+        },
+        {
+          "en": "He hit his head on the door.",
+          "id": "Kepalanya terbentur pintu."
+        }
+      ]
+    },
+    {
+      "id": "pr-foot-leg",
+      "kind": "explanation",
+      "text": {
+        "en": "Your foot is in your shoe. Your leg is long, and your knee is in the middle of it. Your ankle is between your foot and your leg.",
+        "id": "Kata 'kaki' punya dua padanan. 'Foot' adalah bagian yang masuk ke sepatu, dan jamaknya 'feet'. 'Leg' adalah tungkai. Kalau kamu bilang 'I broke my leg', orang tidak membayangkan telapak kakimu."
+      },
+      "examples": [
+        {
+          "en": "My feet are wet.",
+          "id": "Kaki saya basah."
+        },
+        {
+          "en": "I hurt my foot, not my leg.",
+          "id": "Yang sakit telapak kaki saya, bukan tungkainya."
+        }
+      ]
+    },
+    {
+      "id": "pr-fall-verbs",
+      "kind": "explanation",
+      "text": {
+        "en": "'Slip' is before 'fall': I slipped, but I didn't fall. Say 'fall off a bike' and 'fall on the stairs'. 'Drop' is for a thing: I dropped a plate.",
+        "id": "'Jatuh' untuk orang adalah 'fall', bentuk lampaunya 'fell'. Kalau kamu menjatuhkan benda, pakai 'drop', bukan 'fall'. 'Slip' berarti terpeleset, dan belum tentu jatuh."
+      },
+      "examples": [
+        {
+          "en": "My son fell off his chair.",
+          "id": "Anak saya jatuh dari kursinya."
+        },
+        {
+          "en": "Ouch! I dropped a book on my foot.",
+          "id": "Aduh! Buku yang saya pegang jatuh mengenai kaki saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-kind-words",
+      "kind": "tip",
+      "text": {
+        "en": "First say something kind: 'Oh no! Poor you!' or 'I'm sorry to hear that.' At the end, say 'I hope you feel better soon.'",
+        "id": "'I'm sorry' tidak selalu berarti minta maaf. Di sini artinya kamu ikut prihatin. 'Poor you!' juga tidak ada hubungannya dengan uang, dan cocok untuk teman, bukan untuk kabar yang sangat berat."
+      },
+      "examples": [
+        {
+          "en": "I'm sorry to hear that. Does it hurt?",
+          "id": "Saya ikut prihatin. Sakit tidak?"
+        }
+      ]
+    },
+    {
+      "id": "pr-foot-shoe",
+      "kind": "tip",
+      "text": {
+        "en": "The vowel in 'foot' is short, and your lips are relaxed. The vowel in 'shoe' is long, and your lips are round.",
+        "id": "Bunyi u dalam 'foot' pendek dan bibirmu santai. Dalam 'shoe', bunyinya lebih panjang dan bibirmu maju membulat. Ejaan 'oo' tidak selalu berbunyi sama: pendek dalam 'look', panjang dalam 'school'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-egg-on-the-floor",
+      "title": "An egg on the floor",
+      "context": {
+        "en": "Arga comes to work on Monday morning with a bandage on his foot. His colleague Yuni sees it.",
+        "id": "Arga masuk kerja hari Senin pagi dengan perban di kakinya. Yuni, rekan kerjanya, melihatnya."
+      },
+      "turns": [
+        {
+          "speaker": "Yuni",
+          "text": "Arga! What happened to your foot?"
+        },
+        {
+          "speaker": "Arga",
+          "text": "I slipped in my kitchen yesterday and hurt my ankle."
+        },
+        {
+          "speaker": "Yuni",
+          "text": "Oh no, poor you! How did it happen?"
+        },
+        {
+          "speaker": "Arga",
+          "text": "My son dropped an egg on the floor. I didn't see it because I was on the phone."
+        },
+        {
+          "speaker": "Yuni",
+          "text": "So you slipped on an egg?"
+        },
+        {
+          "speaker": "Arga",
+          "text": "Yes! And I had a plate of rice in my hand, so now there's rice behind the fridge too."
+        },
+        {
+          "speaker": "Yuni",
+          "text": "Did you break anything?"
+        },
+        {
+          "speaker": "Arga",
+          "text": "Only the plate. The doctor looked at my ankle, and it's not very bad."
+        },
+        {
+          "speaker": "Yuni",
+          "text": "I'm happy to hear that. Does it still hurt?"
+        },
+        {
+          "speaker": "Arga",
+          "text": "Yes, it does, so I came by taxi today."
+        },
+        {
+          "speaker": "Yuni",
+          "text": "And how's your son?"
+        },
+        {
+          "speaker": "Arga",
+          "text": "He was very sorry, so he made me breakfast this morning."
+        },
+        {
+          "speaker": "Yuni",
+          "text": "That's so sweet! What did he make?"
+        },
+        {
+          "speaker": "Arga",
+          "text": "Eggs, of course!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-sari",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-ask-and-be-kind"
+      ],
+      "instructions": {
+        "en": "Your friend Sari calls you. Listen. What's a good answer?",
+        "id": "Temanmu, Sari, meneleponmu. Dengarkan. Apa jawaban yang tepat?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Sari. I can't come to lunch today. I'm at the clinic with my grandfather. He fell on the stairs this morning, and he hurt his knee.",
+      "stem": "You: \"___\"",
+      "options": [
+        "Oh no, poor you! Does your knee hurt?",
+        "I'm sorry to hear that. How is he now?",
+        "That's great! See you at lunch."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Sari's grandfather had the accident, not Sari. So ask about him, and say something kind.",
+        "id": "Yang jatuh adalah kakek Sari, bukan Sari. Jadi, ucapkan kata-kata yang menghibur, lalu tanyakan keadaan kakeknya dengan 'he'."
+      }
+    },
+    {
+      "id": "a02-match-body",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-explain-accident",
+        "o5-accident-report"
+      ],
+      "instructions": {
+        "en": "Match each sentence with the right word.",
+        "id": "Kalimat ini tentang apa? Pasangkan setiap kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It's between your foot and your leg.",
+          "right": "ankle"
+        },
+        {
+          "left": "It's in the middle of your leg.",
+          "right": "knee"
+        },
+        {
+          "left": "It's in the middle of your arm.",
+          "right": "elbow"
+        },
+        {
+          "left": "You wear a ring on it.",
+          "right": "finger"
+        },
+        {
+          "left": "It's very small, and you put it on a little cut.",
+          "right": "plaster"
+        },
+        {
+          "left": "It's long and white, and it goes around an arm or a foot.",
+          "right": "bandage"
+        },
+        {
+          "left": "You can see a nurse or a doctor there.",
+          "right": "clinic"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-because-so",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-accident"
+      ],
+      "instructions": {
+        "en": "Type 'because' or 'so'.",
+        "id": "Ketik 'because' atau 'so'."
+      },
+      "scoring": "deterministic",
+      "text": "The light on the stairs was broken, ___ Rudi didn't see the toy car. He fell ___ he stepped on it. His hand hurt, ___ his wife took him to the clinic. Now he can't write ___ he has a bandage on his hand.",
+      "answers": [
+        [
+          "so"
+        ],
+        [
+          "because"
+        ],
+        [
+          "so"
+        ],
+        [
+          "because"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'so' there is a result: he didn't see the car. After 'because' there is a reason: he stepped on it.",
+        "id": "Setelah 'so' ada akibat: Rudi tidak melihat mobil mainan, istrinya membawanya ke klinik. Setelah 'because' ada penyebab: dia menginjaknya, tangannya diperban."
+      }
+    },
+    {
+      "id": "a04-shadow",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-and-be-kind",
+        "o4-foot-shoe"
+      ],
+      "instructions": {
+        "en": "Repeat after Yuni and Arga. Say 'Oh no, poor you!' in a kind voice.",
+        "id": "Tirukan Yuni dan Arga. Ucapkan 'Oh no, poor you!' dengan nada yang ramah."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-egg-on-the-floor"
+    },
+    {
+      "id": "a05-match-halves",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-accident",
+        "o5-accident-report"
+      ],
+      "instructions": {
+        "en": "Match the two parts of each sentence.",
+        "id": "Pasangkan kedua bagian setiap kalimat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "I burned my hand",
+          "right": "because the pan was very hot."
+        },
+        {
+          "left": "Grandpa fell off the ladder",
+          "right": "because he stood on a broken step."
+        },
+        {
+          "left": "Nobody saw the hole in the road",
+          "right": "because it was full of water."
+        },
+        {
+          "left": "Mia cut her finger,",
+          "right": "so I gave her a plaster."
+        },
+        {
+          "left": "My new shoes hurt my feet,",
+          "right": "so I took them off."
+        },
+        {
+          "left": "The plates were very wet,",
+          "right": "so I dropped three of them."
+        }
+      ]
+    },
+    {
+      "id": "a06-gap-accidents",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-explain-accident"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'broke', 'burned', 'cut', 'dropped' or 'slipped'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'broke', 'burned', 'cut', 'dropped', atau 'slipped'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "I ___ my mouth because the soup was very hot.\nThe floor was wet, so I ___, but I didn't fall.\nI ___ my finger with a kitchen knife.\nLina ___ a heavy box on her foot.\nMy uncle fell off a ladder and ___ his leg, so he can't walk now.",
+      "answers": [
+        [
+          "burned"
+        ],
+        [
+          "slipped"
+        ],
+        [
+          "cut"
+        ],
+        [
+          "dropped"
+        ],
+        [
+          "broke"
+        ]
+      ],
+      "explanation": {
+        "en": "Hot things burn you, and a knife cuts you. You drop a thing. You slip on a wet floor.",
+        "id": "Benda panas berarti 'burn', pisau berarti 'cut'. Benda yang jatuh dari tangan memakai 'drop'. Lantai basah membuat orang 'slip', dan kaki yang patah memakai 'break'."
+      }
+    },
+    {
+      "id": "a07-choose-question",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-and-be-kind"
+      ],
+      "instructions": {
+        "en": "Your neighbour has a bandage on his arm. Choose the right question.",
+        "id": "Ada perban di lengan tetanggamu. Pilih pertanyaan yang benar."
+      },
+      "scoring": "deterministic",
+      "stem": "You: \"___\"\nYour neighbour: \"A dog ran in front of my bike, and I fell.\"",
+      "options": [
+        "What did you happen?",
+        "What was happen to your arm?",
+        "What happened to your arm?"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Say 'What happened to ...?' There is no 'did' and no 'was' in this question.",
+        "id": "Pertanyaannya 'What happened to your arm?'. Di sini 'what' adalah subjek, jadi tidak ada 'did' atau 'was'."
+      }
+    },
+    {
+      "id": "a08-read-ani",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-accident-report",
+        "o6-write-cant-come"
+      ],
+      "instructions": {
+        "en": "Ani and Joko play badminton together every Tuesday evening. Read Ani's message to Joko.",
+        "id": "Ani dan Joko bermain badminton setiap Selasa malam. Bacalah pesan Ani kepada Joko."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Joko! I'm sorry, but I can't play tonight. I washed the dishes this morning and broke a glass. I'm fine! The cut is small, and it doesn't hurt now. But it's on my right hand, and there's a big plaster on it, so I can't hold anything with that hand. Can you play with Hendra? See you next week!\nAni",
+      "stem": "Why can't Ani play tonight?",
+      "options": [
+        "She can't use her right hand.",
+        "Her hand hurts very much.",
+        "She broke her arm."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Her hand doesn't hurt now, but she can't hold anything with it. She broke a glass, not her arm.",
+        "id": "Tangannya sudah tidak sakit, tetapi dia tidak bisa memegang apa pun dengan tangan kanannya. Yang pecah adalah gelas, bukan lengannya."
+      }
+    },
+    {
+      "id": "a09-pairs-full-fool",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-foot-shoe"
+      ],
+      "instructions": {
+        "en": "Listen for the short vowel or the long vowel. Choose the word you hear. You can do this without the meanings.",
+        "id": "Perhatikan vokalnya, pendek atau panjang. Pilih kata yang kamu dengar. Kamu tidak perlu tahu artinya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "full",
+          "b": "fool",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "pull",
+          "b": "pool",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "look",
+          "b": "Luke",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "hood",
+          "b": "who'd",
+          "focus": "UH and UW"
+        }
+      ]
+    },
+    {
+      "id": "a10-gap-grandma",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-accident",
+        "o6-write-cant-come"
+      ],
+      "instructions": {
+        "en": "Read about Grandma's accident. Type the verb in brackets in the past. For 'not', use 'didn't'.",
+        "id": "Baca cerita tentang kecelakaan kecil Nenek. Ketik kata kerja dalam kurung dalam bentuk lampau. Untuk 'not', pakai 'didn't'."
+      },
+      "scoring": "deterministic",
+      "text": "Last Sunday Grandma ___ (fall) in the garden because she ___ (not see) the cat. She ___ (hit) her elbow on a chair, but she ___ (not break) it. My aunt ___ (take) her to the clinic. On Monday Grandma ___ (feel) fine, and she gave the cat some fish.",
+      "answers": [
+        [
+          "fell"
+        ],
+        [
+          "didn't see",
+          "did not see"
+        ],
+        [
+          "hit"
+        ],
+        [
+          "didn't break",
+          "did not break"
+        ],
+        [
+          "took"
+        ],
+        [
+          "felt"
+        ]
+      ],
+      "explanation": {
+        "en": "'Fall' becomes 'fell', and 'feel' becomes 'felt'. 'Hit' doesn't change. After 'didn't', use the short verb.",
+        "id": "'Fall' menjadi 'fell', sedangkan 'feel' menjadi 'felt'. 'Hit' tidak berubah. Setelah 'didn't', pakai bentuk dasar: 'didn't see', 'didn't break'."
+      }
+    },
+    {
+      "id": "a11-reorder-elbow",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-and-be-kind"
+      ],
+      "instructions": {
+        "en": "Your friend's elbow is blue. Put the words in order and ask about it.",
+        "id": "Siku temanmu biru. Susun kata-kata berikut untuk menanyakannya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "hurt",
+        "yesterday",
+        "you",
+        "How",
+        "elbow",
+        "did",
+        "your"
+      ],
+      "answer": "How did you hurt your elbow yesterday",
+      "explanation": {
+        "en": "Say 'How did you', then the verb 'hurt', then 'your elbow'. The time is at the end.",
+        "id": "Mulai dengan 'How did you', lalu kata kerja 'hurt', lalu 'your elbow'. Keterangan waktu 'yesterday' ada di akhir."
+      }
+    },
+    {
+      "id": "a12-read-set-bakery",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-accident-report"
+      ],
+      "instructions": {
+        "en": "This is a report from a bakery. Read it. Look for the reasons and the results.",
+        "id": "Ini laporan dari sebuah toko roti. Bacalah dan cari penyebab serta akibatnya. 'Tray' di sini berarti loyang."
+      },
+      "scoring": "deterministic",
+      "passage": "ACCIDENT REPORT\n\nPlace: Hill Street Bakery, kitchen\nDay and time: Tuesday 14 May, 6.40 in the morning\nName: Dimas, baker\nReport by: Helen, manager\n\nWhat happened?\nDimas carried a tray of hot bread to the table. Our old fridge had a problem in the night, so there was some water on the floor. Dimas didn't see it. He slipped and fell. He burned his left hand on the tray and hurt his knee.\n\nWhat did we do?\nLia, our cook, drove Dimas to the clinic. A nurse looked at his hand and put a bandage on it. His knee wasn't very bad. I cleaned the kitchen floor. We usually open at eight, but on that day we opened at nine.\n\nWhat is different now?\nWe bought a new fridge on Wednesday, and there's a 'Wet floor' sign next to the kitchen door. Dimas came back to work on Monday 20 May.",
+      "questions": [
+        {
+          "stem": "Why was the floor wet?",
+          "options": [
+            "Dimas dropped some water.",
+            "Helen cleaned the floor.",
+            "Water came from the fridge."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The old fridge had a problem in the night, and the water came from it. Helen cleaned the floor after the accident.",
+            "id": "Kulkas lama bermasalah pada malam hari, dan air di lantai itu berasal dari sana. Helen baru membersihkan lantai setelah kecelakaan itu."
+          }
+        },
+        {
+          "stem": "How did Dimas burn his hand?",
+          "options": [
+            "The bread tray was hot.",
+            "There was hot water on the floor.",
+            "He put his hand in the oven."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He carried a tray of hot bread, and he burned his hand on the tray.",
+            "id": "Dimas membawa loyang berisi roti panas, dan tangannya terkena loyang itu saat dia jatuh. Air di lantai tidak panas."
+          }
+        },
+        {
+          "stem": "What was different for the customers that Tuesday?",
+          "options": [
+            "The bakery was closed all day.",
+            "The bakery opened an hour late.",
+            "There was no bread."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The bakery usually opens at eight. On that day it opened at nine.",
+            "id": "Toko roti itu biasanya buka jam delapan, tetapi hari itu baru buka jam sembilan, jadi terlambat satu jam."
+          }
+        },
+        {
+          "stem": "Dimas didn't work for ___ after the accident.",
+          "options": [
+            "one day",
+            "almost a week",
+            "two weeks"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The accident was on 14 May, and he came back on 20 May. That's almost a week.",
+            "id": "Kecelakaannya tanggal 14 Mei dan dia kembali bekerja tanggal 20 Mei, jadi hampir seminggu. Yang terjadi sehari setelahnya adalah pembelian kulkas baru."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13-speak-small-accident",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-explain-accident"
+      ],
+      "instructions": {
+        "en": "Speak for forty-five to sixty seconds.",
+        "id": "Berbicaralah selama empat puluh lima sampai enam puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a friend about a small accident at home, at work or in the street. It can be true or invented, and it can be funny. Say where you were and what happened. Say why it happened. Then say what you did next.",
+        "id": "Ceritakan kepada teman tentang kecelakaan kecil di rumah, di tempat kerja, atau di jalan. Ceritanya boleh nyata, boleh karangan, dan boleh lucu. Sebutkan di mana kamu berada dan apa yang terjadi. Jelaskan mengapa itu terjadi. Lalu ceritakan apa yang kamu lakukan setelahnya."
+      },
+      "content_points": [
+        "where the speaker was and what happened, in the past",
+        "the reason, with 'because' or 'so'",
+        "what the speaker did next",
+        "how the speaker feels now or felt after it"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I fall in bathroom. Floor wet. My knee pain. I sleep."
+        },
+        {
+          "band": "at",
+          "text": "Last week I had a small accident in my kitchen. I cut my finger because the knife was new and I talked to my sister at the same time. It hurt, so I washed my hand and put a plaster on the cut. Then my sister cooked dinner, and I sat on the sofa. My finger is fine now."
+        },
+        {
+          "band": "above",
+          "text": "This is a silly story. Last month I painted my bedroom. I stood on a chair because I didn't have a ladder. My phone rang, so I looked down, and I fell off the chair. I hit my elbow on the bed, and I dropped the paint on the floor. Then my cat walked in the paint and ran into the living room! My elbow hurt, but I cleaned the floor for two hours because my mother was on her way home. I didn't go to the clinic, but my arm was blue for a week. My bedroom is green now, and my cat is a little green too."
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    },
+    {
+      "id": "a14-fix-because-so",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-cant-come",
+        "o2-explain-accident"
+      ],
+      "instructions": {
+        "en": "There is one word too many. Write the sentence correctly.",
+        "id": "Kalimat ini kelebihan satu kata. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Because the floor was wet, so I slipped.",
+      "accepted_answers": [
+        "Because the floor was wet, I slipped.",
+        "The floor was wet, so I slipped.",
+        "The floor was wet so I slipped.",
+        "Because the floor was wet I slipped.",
+        "I slipped because the floor was wet.",
+        "I slipped, because the floor was wet."
+      ],
+      "error_category": "linking",
+      "explanation": {
+        "en": "Use 'because' or 'so', not both in one sentence. The first word gives the reason, and the comma is enough.",
+        "id": "'Karena ..., jadi ...' biasa dipakai dalam bahasa Indonesia. Dalam bahasa Inggris pilih salah satu."
+      }
+    },
+    {
+      "id": "a15-listen-set-elbow",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-tell-the-nurse"
+      ],
+      "instructions": {
+        "en": "Harun is at a clinic. He tells the nurse about his accident. Listen, then answer the questions.",
+        "id": "Harun ada di klinik. Dia menceritakan kecelakaannya kepada perawat. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, nurse. It's my left elbow. I fell off my bike this morning on the way to work. There were no cars, but a little cat ran across the road, so I stopped. It rained last night, and the road was still wet, so my bike slipped. The cat is fine! My knee is fine too because I had long trousers on, but I only had a T-shirt. No, I didn't go to work. I called my boss, and she was very kind.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Why did Harun stop?",
+          "options": [
+            "There was an animal in the road.",
+            "There was a car in front of him.",
+            "His boss called him."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "There were no cars. He stopped because a little cat ran across the road.",
+            "id": "Tidak ada mobil di sana. Dia berhenti karena seekor kucing kecil lari menyeberang jalan."
+          }
+        },
+        {
+          "stem": "Why did the bike slip?",
+          "options": [
+            "The bike was old.",
+            "Harun was late.",
+            "The road was wet."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "It rained last night, so the road was still wet in the morning.",
+            "id": "Semalam hujan, jadi pagi itu jalannya masih basah. Harun tidak berkata bahwa dia terlambat atau sepedanya tua."
+          }
+        },
+        {
+          "stem": "Harun hurt his elbow, but he didn't hurt his knee. Why?",
+          "options": [
+            "He fell on the cat.",
+            "His trousers helped him.",
+            "He fell on his hands."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He had long trousers on, so his knee is fine. But his T-shirt didn't help his elbow.",
+            "id": "Celana panjang melindungi lututnya, sedangkan kaus lengan pendek tidak menutupi sikunya."
+          }
+        },
+        {
+          "stem": "What did Harun do after the accident?",
+          "options": [
+            "He went to the office and then to the clinic.",
+            "He took the cat to the clinic.",
+            "He told his boss about it."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He didn't go to work, but he called his boss.",
+            "id": "Harun tidak pergi bekerja, tetapi dia menelepon atasannya dan memberitahunya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-read-aloud",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-foot-shoe"
+      ],
+      "instructions": {
+        "en": "Read the text aloud. Use the short vowel in 'foot', 'good', 'look' and 'cook'. Use the long vowel in 'shoe', 'two' and 'soup'.",
+        "id": "Bacalah teks berikut dengan suara keras. Vokalnya pendek dalam 'foot', 'good', 'look', dan 'cook', tetapi panjang dalam 'shoe', 'two', dan 'soup'."
+      },
+      "scoring": "pron",
+      "text": "Look at my foot! The cook dropped hot soup on my shoe. It hurt for two days, but it looks good now.",
+      "focus_phonemes": [
+        "UH",
+        "UW"
+      ]
+    },
+    {
+      "id": "a17-write-to-manager",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-cant-come"
+      ],
+      "instructions": {
+        "en": "Write a message to your manager or your teacher.",
+        "id": "Tulislah pesan untuk atasan atau gurumu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You had a small accident yesterday, and you can't come to work or to class today. Write a message to your manager or teacher, Mrs. Clarke. Say you're sorry. Explain what happened and why. Say what you did after that. Then say when you can come back.",
+        "id": "Kemarin kamu mengalami kecelakaan kecil, dan hari ini kamu tidak bisa masuk kerja atau kelas. Tulis pesan kepada atasan atau gurumu, Mrs. Clarke. Minta maaf. Jelaskan apa yang terjadi dan mengapa. Sebutkan apa yang kamu lakukan setelah itu. Lalu katakan kapan kamu bisa masuk lagi."
+      },
+      "content_points": [
+        "a greeting to Mrs. Clarke, and 'sorry'",
+        "what happened and why, with 'because' or 'so'",
+        "what the writer did after the accident",
+        "when the writer can come back",
+        "a goodbye and a name"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello Mrs Clarke. I not come today because I fall. My foot sick. Thank you. Bayu"
+        },
+        {
+          "band": "at",
+          "text": "Dear Mrs. Clarke,\nI'm sorry, but I can't come to work today. Yesterday evening I fell on the stairs at home because the light was broken. I hurt my ankle, so my brother took me to the clinic. It isn't very bad, but I can't walk well today. I can come back on Thursday.\nThank you,\nBayu"
+        },
+        {
+          "band": "above",
+          "text": "Dear Mrs. Clarke,\nI'm very sorry, but I can't teach my class today. I had a small accident on the way home last night. It rained all evening, so the road was wet, and my motorbike slipped near the market. I didn't break anything, but I cut my hand and hurt my knee. Two kind people stopped and drove me to the clinic. The nurse put a bandage on my hand, so I can't write or drive now. The lesson for today is in the blue book on my desk, and Rani has the students' homework. I can come back on Friday, and I can answer emails at home. Thank you for your help.\nBest wishes,\nDian"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    },
+    {
+      "id": "a18-roleplay-slamet",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-and-be-kind"
+      ],
+      "instructions": {
+        "en": "Talk to your neighbour Slamet. Ask about his accident and be kind.",
+        "id": "Berbicaralah dengan tetanggamu, Slamet. Tanyakan kecelakaannya dan hibur dia."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You meet your neighbour Slamet in front of your house. He's a teacher at a primary school. Today there's a big bandage on his foot. Ask him what happened, and say something kind.",
+        "id": "Kamu bertemu tetanggamu, Slamet, di depan rumah. Dia guru SD. Hari ini ada perban besar di kakinya. Tanyakan apa yang terjadi, lalu ucapkan kata-kata yang menghibur."
+      },
+      "tutor_role": "Slamet, a friendly primary school teacher, sixty years old. He speaks slowly, in short sentences. His accident was yesterday at school. The small surprise: he said to his class 'Don't stand on chairs!' Then he stood on a chair because he wanted a book from a high shelf. The chair broke, so he fell and hurt his ankle. The children were very kind, and they made him a card. Slamet is a little shy about the story, so he first says only 'Oh, it was a small accident at school.' He tells one part at a time, and only when the learner asks. A nurse at the clinic put the bandage on. He didn't break his foot. After the learner says something kind, he asks: 'What about you? Do you have a story about a small accident?' and then 'Why did it happen?' He never gives medical advice. At the end he says thank you.",
+      "learner_role": {
+        "en": "Yourself, Slamet's neighbour",
+        "id": "Dirimu sendiri, tetangga Slamet"
+      },
+      "goals": [
+        {
+          "en": "Ask about his foot: 'What happened to your foot?'",
+          "id": "Tanyakan kakinya: 'What happened to your foot?'"
+        },
+        {
+          "en": "Say something kind: 'Poor you!' or 'I'm sorry to hear that.'",
+          "id": "Ucapkan sesuatu yang menghibur: 'Poor you!' atau 'I'm sorry to hear that.'"
+        },
+        {
+          "en": "Ask how or why: 'How did it happen?'",
+          "id": "Tanyakan bagaimana atau mengapa: 'How did it happen?'"
+        },
+        {
+          "en": "Ask one more question with 'Did you ...?'",
+          "id": "Ajukan satu pertanyaan lagi dengan 'Did you ...?'"
+        },
+        {
+          "en": "Tell him about a small accident, and use 'because' or 'so'",
+          "id": "Ceritakan satu kecelakaan kecil dengan 'because' atau 'so'"
+        },
+        {
+          "en": "Say goodbye: 'I hope you feel better soon.'",
+          "id": "Ucapkan salam perpisahan: 'I hope you feel better soon.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-past-simple-questions",
+        "g-because-so",
+        "g-past-simple-irregular",
+        "g-past-simple-negative"
+      ],
+      "target_vocab_ids": [
+        "v-poor-you",
+        "v-better-soon",
+        "v-fall",
+        "v-ankle",
+        "v-accident"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-because-so",
+      "a10-gap-grandma",
+      "a15-listen-set-elbow",
+      "a12-read-set-bakery",
+      "a13-speak-small-accident",
+      "a17-write-to-manager",
+      "a14-fix-because-so"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-because-so",
+      "g-past-simple-questions",
+      "g-past-simple-negative",
+      "g-past-simple-irregular"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-fall"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-slip"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cut"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-burn"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-break"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-ankle"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-elbow"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bandage"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stairs"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-poor-you"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-better-soon"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-because-so"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-irregular"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-uh-uw"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
