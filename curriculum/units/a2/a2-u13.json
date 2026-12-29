@@ -1,0 +1,1377 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u13",
+  "level": "A2",
+  "sequence": 13,
+  "title": {
+    "en": "Breathe slowly",
+    "id": "Tarik napas pelan-pelan"
+  },
+  "theme": "morning_exercise",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u12"
+  ],
+  "objectives": [
+    {
+      "id": "o1-join-class",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can join an exercise class, ask how to do a movement and say if it hurts.",
+        "id": "Saya bisa mengikuti kelas olahraga, menanyakan cara melakukan gerakan, dan mengatakan kalau terasa sakit."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-lead-exercise",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can lead a friend through a short exercise and say how to do each step.",
+        "id": "Saya bisa memandu teman melakukan olahraga singkat dan menjelaskan cara melakukan setiap langkah."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-follow-teacher",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can follow a teacher's spoken instructions in the right order.",
+        "id": "Saya bisa mengikuti petunjuk lisan pelatih dengan urutan yang benar."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-th-ld-nd",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound at the end of 'breathe', and all the last sounds in 'hold' and 'bend'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' di akhir 'breathe', serta semua bunyi terakhir dalam 'hold' dan 'bend'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-poster",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a poster with exercises for people who sit all day and understand what to do carefully.",
+        "id": "Saya bisa membaca poster gerakan untuk orang yang duduk seharian dan memahami bagian yang perlu dilakukan dengan hati-hati."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-steps",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write simple exercise instructions for an older person in my family.",
+        "id": "Saya bisa menulis petunjuk olahraga sederhana untuk anggota keluarga yang sudah lanjut usia."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-exercise",
+        "lemma": "exercise",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "olahraga, gerakan olahraga"
+        },
+        "example": "This exercise is good for tired legs."
+      },
+      {
+        "id": "v-stretch",
+        "lemma": "stretch",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "meregangkan (badan)"
+        },
+        "example": "Stretch your arms in front of you."
+      },
+      {
+        "id": "v-bend",
+        "lemma": "bend",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menekuk, membungkuk"
+        },
+        "example": "Bend your knees and sit down."
+      },
+      {
+        "id": "v-lift",
+        "lemma": "lift",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengangkat"
+        },
+        "example": "Can you lift this box with me?"
+      },
+      {
+        "id": "v-hold",
+        "lemma": "hold",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memegang, menahan (posisi)"
+        },
+        "example": "Hold the chair with one hand."
+      },
+      {
+        "id": "v-breathe-in",
+        "lemma": "breathe in",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menarik napas"
+        },
+        "example": "Breathe in through your nose."
+      },
+      {
+        "id": "v-breathe-out",
+        "lemma": "breathe out",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengembuskan napas"
+        },
+        "example": "Breathe out and put your arms down."
+      },
+      {
+        "id": "v-relax",
+        "lemma": "relax",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bersantai, mengendurkan badan"
+        },
+        "example": "Sit down and relax for five minutes."
+      },
+      {
+        "id": "v-warm-up",
+        "lemma": "warm up",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "melakukan pemanasan"
+        },
+        "example": "We always warm up before a football match."
+      },
+      {
+        "id": "v-shoulder",
+        "lemma": "shoulder",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bahu"
+        },
+        "example": "My bag is heavy, and my shoulder hurts."
+      },
+      {
+        "id": "v-neck",
+        "lemma": "neck",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "leher"
+        },
+        "example": "Wear a scarf round your neck."
+      },
+      {
+        "id": "v-toe",
+        "lemma": "toe",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jari kaki"
+        },
+        "example": "There's sand between my toes."
+      },
+      {
+        "id": "v-mat",
+        "lemma": "mat",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "matras, tikar"
+        },
+        "example": "Put your mat next to mine."
+      },
+      {
+        "id": "v-keep-back-straight",
+        "lemma": "keep your back straight",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menjaga punggung tetap tegak"
+        },
+        "example": "Keep your back straight at your desk."
+      },
+      {
+        "id": "v-slowly",
+        "lemma": "slowly",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pelan-pelan, dengan lambat"
+        },
+        "example": "My grandfather walks slowly."
+      },
+      {
+        "id": "v-quickly",
+        "lemma": "quickly",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dengan cepat"
+        },
+        "example": "She answered my message quickly."
+      },
+      {
+        "id": "v-gently",
+        "lemma": "gently",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dengan lembut, tidak keras-keras"
+        },
+        "example": "He washed the baby's hair gently."
+      },
+      {
+        "id": "v-quietly",
+        "lemma": "quietly",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dengan tenang, tanpa berisik"
+        },
+        "example": "They talked quietly in the library."
+      },
+      {
+        "id": "v-carefully",
+        "lemma": "carefully",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dengan hati-hati"
+        },
+        "example": "Read the poster carefully."
+      },
+      {
+        "id": "v-well",
+        "lemma": "well",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dengan baik"
+        },
+        "example": "You dance very well."
+      },
+      {
+        "id": "v-does-it-hurt",
+        "lemma": "Does it hurt?",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Apakah terasa sakit?"
+        },
+        "example": "Does it hurt? Then let's stop."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-adverbs-manner",
+        "name": "slowly, gently, well",
+        "pattern": "verb + (object) + adverb: Breathe slowly. Lift your arms gently. adjective + -ly: slow, slowly; quiet, quietly; careful, carefully. gentle, gently; easy, easily. No -ly: good, well; fast, fast. After 'be', use the adjective: Be careful.",
+        "note": {
+          "en": "An adverb says how you do something. Put it after the verb and the thing: 'Lift your arms gently.'",
+          "id": "Kata keterangan cara menjelaskan bagaimana sesuatu dilakukan. Letaknya setelah kata kerja dan objeknya: 'Lift your arms gently', bukan 'Lift gently your arms'."
+        }
+      },
+      {
+        "id": "g-imperatives",
+        "name": "Stretch. Bend. Hold.",
+        "pattern": "verb first: Stretch your arms. Bend your knees. Then + verb: Then relax.",
+        "note": {
+          "en": "Start with the verb and don't say 'you'. Add 'please' to be friendlier.",
+          "id": "Petunjuk langsung dimulai dengan kata kerja, tanpa 'you'. Tambahkan 'please' supaya terdengar lebih ramah."
+        }
+      },
+      {
+        "id": "g-imperatives-dont",
+        "name": "Don't move quickly.",
+        "pattern": "Don't + verb: Don't bend your back. Don't stand up quickly.",
+        "note": {
+          "en": "Use 'Don't' and the verb for something that is not a good idea.",
+          "id": "'Don't' berarti 'jangan'. Setelahnya langsung kata kerja, bukan 'Don't to bend' atau 'Don't bending'."
+        }
+      },
+      {
+        "id": "g-frequency-adverbs",
+        "name": "Always warm up. Never run here.",
+        "pattern": "Always / Never + verb: Always warm up first. Never lift it quickly. person + usually / often / sometimes + verb: I usually exercise at six.",
+        "note": {
+          "en": "In an instruction, 'always' and 'never' come first. Do not use 'don't' with 'never'.",
+          "id": "Dalam petunjuk, 'always' dan 'never' ada di awal kalimat. 'Never' sudah berarti 'jangan pernah', jadi tidak perlu 'don't' lagi."
+        }
+      },
+      {
+        "id": "g-object-pronouns",
+        "name": "Hold it. Lift them.",
+        "pattern": "verb + me / him / her / it / us / them: Hold it. Lift them. Follow me. after with, to, at, near: Look at me.",
+        "note": {
+          "en": "Use 'it' for one thing and 'them' for two, and never leave them out: 'Lift them.'",
+          "id": "Bahasa Indonesia cukup dengan 'angkat' atau 'tahan'. Dalam bahasa Inggris, bendanya harus disebut: 'Lift them', 'Hold it'."
+        }
+      }
+    ],
+    "functions": [
+      "giving_instructions",
+      "saying_how_to_do_something"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-dh-breathe",
+        "focus": "The 'th' sound at the end of 'breathe', not 'd'",
+        "phonemes": [
+          "DH",
+          "D"
+        ],
+        "examples": [
+          "breathe",
+          "with them",
+          "smooth"
+        ]
+      },
+      {
+        "id": "p-ld-nd",
+        "focus": "Both last sounds in 'hold' and 'bend'",
+        "phonemes": [
+          "L",
+          "N",
+          "D"
+        ],
+        "examples": [
+          "hold",
+          "bend",
+          "stand",
+          "old"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-move",
+      "kind": "explanation",
+      "text": {
+        "en": "Four useful verbs: stretch (make your arms or legs long), bend (your knees or your back), lift (up!) and hold (don't move, or keep something in your hand).",
+        "id": "'Hold' punya dua arti di kelas olahraga: memegang benda ('Hold the chair') dan menahan posisi ('Hold it there'). 'Toe' adalah jari kaki, sedangkan jari tangan adalah 'finger'."
+      },
+      "examples": [
+        {
+          "en": "Stretch your legs and touch your toes.",
+          "id": "Regangkan kakimu dan sentuh jari-jari kakimu."
+        },
+        {
+          "en": "Lift your left foot and hold it there.",
+          "id": "Angkat kaki kirimu dan tahan di situ."
+        }
+      ]
+    },
+    {
+      "id": "pr-ly",
+      "kind": "explanation",
+      "text": {
+        "en": "How do you do it? Take the adjective and add -ly: slow, slowly. With 'gentle' and 'easy' the spelling changes: gently, easily.",
+        "id": "Dalam bahasa Indonesia, 'lambat' bisa menjelaskan benda dan juga cara: 'lagu lambat', 'berjalan lambat'. Bahasa Inggris membedakannya: 'a slow song', tetapi 'walk slowly'."
+      },
+      "examples": [
+        {
+          "en": "It's a quiet street. My neighbours talk quietly.",
+          "id": "Jalan itu tenang. Tetangga saya berbicara dengan suara pelan."
+        },
+        {
+          "en": "She's a careful driver. She drives carefully.",
+          "id": "Dia pengemudi yang hati-hati. Dia menyetir dengan hati-hati."
+        }
+      ]
+    },
+    {
+      "id": "pr-well-fast",
+      "kind": "explanation",
+      "text": {
+        "en": "Good becomes 'well'. Fast stays 'fast'. After 'be', use the adjective: 'Be careful', 'Be quiet'.",
+        "id": "'Good' menjadi 'well', bukan 'goodly'. 'Fast' tidak berubah. Setelah 'be' pakai kata sifat, karena kalimatnya menjelaskan orangnya, bukan caranya bergerak."
+      },
+      "examples": [
+        {
+          "en": "He's a good swimmer. He swims well.",
+          "id": "Dia perenang yang bagus. Dia berenang dengan baik."
+        },
+        {
+          "en": "Be careful! Walk carefully on the wet floor.",
+          "id": "Hati-hati! Berjalanlah dengan hati-hati di lantai yang basah."
+        }
+      ]
+    },
+    {
+      "id": "pr-place",
+      "kind": "explanation",
+      "text": {
+        "en": "Say the verb, then the thing, then how: 'Close the door quietly.' Do not put the adverb between the verb and the thing.",
+        "id": "Kita bisa berkata 'Tutup pelan-pelan pintunya'. Dalam bahasa Inggris, sebut dulu bendanya, baru caranya: 'Close the door quietly.'"
+      },
+      "examples": [
+        {
+          "en": "Lift the box carefully.",
+          "id": "Angkat kotak itu dengan hati-hati."
+        },
+        {
+          "en": "Turn your neck gently.",
+          "id": "Putar lehermu pelan-pelan, jangan dipaksa."
+        }
+      ]
+    },
+    {
+      "id": "pr-always-never",
+      "kind": "explanation",
+      "text": {
+        "en": "For a rule, start with 'Always', 'Never' or 'Don't'. Your own habits are different: 'I usually exercise in the evening.'",
+        "id": "Untuk aturan, 'Always' dan 'Never' ada di awal kalimat. Saat menceritakan kebiasaan, kata itu berada setelah orangnya: 'I never exercise at night.'"
+      },
+      "examples": [
+        {
+          "en": "Always warm up first.",
+          "id": "Selalu lakukan pemanasan dulu."
+        },
+        {
+          "en": "Never lift heavy things quickly.",
+          "id": "Jangan pernah mengangkat barang berat dengan cepat."
+        }
+      ]
+    },
+    {
+      "id": "pr-class-talk",
+      "kind": "explanation",
+      "text": {
+        "en": "In a class you can ask: 'Like this?', 'How do I do it?' or 'Can you show me again?' Is something wrong? Say 'My knee hurts.'",
+        "id": "Untuk rasa sakit, 'hurt' adalah kata kerja: 'My knee hurts', bukan 'My knee is pain'. Untuk dua bagian tubuh, tidak pakai -s: 'My knees hurt.'"
+      },
+      "examples": [
+        {
+          "en": "Sorry, my shoulder hurts. Can I sit down?",
+          "id": "Maaf, bahu saya sakit. Boleh saya duduk?"
+        },
+        {
+          "en": "How do I do it? Can you show me again?",
+          "id": "Bagaimana caranya? Bisa tolong tunjukkan lagi?"
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "'Breathe' has a long 'ee' and a soft 'th'. Put your tongue between your teeth and use your voice. In 'hold' and 'bend', say the 'd' too.",
+        "id": "'Breathe' (kata kerja, bernapas) berbeda dari 'breath' (kata benda, napas). Pada 'breathe', bunyi 'th' di akhir bergetar. Jangan hilangkan bunyi 'd' di akhir 'hold' dan 'bend', karena 'hold' tanpa 'd' terdengar seperti 'hole' (lubang)."
+      },
+      "examples": [
+        {
+          "en": "Breathe with me.",
+          "id": "Bernapaslah bersama saya."
+        },
+        {
+          "en": "Hold my hand and bend your knees.",
+          "id": "Pegang tangan saya dan tekuk lututmu."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-park-class",
+      "title": "New in the park",
+      "context": {
+        "en": "There's a free exercise class in the park every Sunday morning. Yuni is the teacher. Today is Marten's first time.",
+        "id": "Setiap Minggu pagi ada kelas olahraga gratis di taman. Yuni adalah pelatihnya. Hari ini Marten baru pertama kali ikut."
+      },
+      "turns": [
+        {
+          "speaker": "Yuni",
+          "text": "Good morning, everybody! Stand on your mats, please, and breathe in slowly."
+        },
+        {
+          "speaker": "Marten",
+          "text": "Excuse me, can I stand here, behind you? I'm new."
+        },
+        {
+          "speaker": "Yuni",
+          "text": "Of course. Welcome! Now put your hands on your knees and bend them gently."
+        },
+        {
+          "speaker": "Marten",
+          "text": "Like this?"
+        },
+        {
+          "speaker": "Yuni",
+          "text": "Nearly. Keep your back straight and look at me. Yes! You're doing it well."
+        },
+        {
+          "speaker": "Marten",
+          "text": "Thanks. Now what do I do?"
+        },
+        {
+          "speaker": "Yuni",
+          "text": "Hold it there and count to five quietly. Then stand up and relax."
+        },
+        {
+          "speaker": "Marten",
+          "text": "One, two, three... Ouch!"
+        },
+        {
+          "speaker": "Yuni",
+          "text": "Are you all right? Does it hurt?"
+        },
+        {
+          "speaker": "Marten",
+          "text": "Yes, a little. It's my left knee. It often hurts in the morning."
+        },
+        {
+          "speaker": "Yuni",
+          "text": "Then don't bend it. Take that chair and stretch your arms with us."
+        },
+        {
+          "speaker": "Marten",
+          "text": "Ah, that's much better. I can do this all day!"
+        },
+        {
+          "speaker": "Yuni",
+          "text": "Good! And never hurry in my class. It's Sunday!"
+        }
+      ]
+    },
+    {
+      "id": "d-office-neck",
+      "title": "Two minutes at the desk",
+      "context": {
+        "en": "Ben and Winda work in the same office. It's three o'clock, and Ben is tired.",
+        "id": "Ben dan Winda bekerja di kantor yang sama. Sekarang jam tiga sore, dan Ben lelah."
+      },
+      "turns": [
+        {
+          "speaker": "Ben",
+          "text": "My neck is tired. I always sit badly at this desk."
+        },
+        {
+          "speaker": "Winda",
+          "text": "Here's an easy exercise. Put your feet on the floor and keep your back straight."
+        },
+        {
+          "speaker": "Ben",
+          "text": "OK. And now?"
+        },
+        {
+          "speaker": "Winda",
+          "text": "Turn your head to the left. Slowly, Ben! You aren't looking for a taxi."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Sorry. Can you show me again?"
+        },
+        {
+          "speaker": "Winda",
+          "text": "Watch me. I turn my head gently, and I don't move my shoulders."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Oh, that feels good. Do you do this every day?"
+        },
+        {
+          "speaker": "Winda",
+          "text": "Usually twice. The second time is before our meetings."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-lead-exercise",
+        "o1-join-class"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "stretch",
+          "right": "meregangkan"
+        },
+        {
+          "left": "bend",
+          "right": "menekuk"
+        },
+        {
+          "left": "lift",
+          "right": "mengangkat"
+        },
+        {
+          "left": "hold",
+          "right": "memegang, menahan"
+        },
+        {
+          "left": "shoulder",
+          "right": "bahu"
+        },
+        {
+          "left": "neck",
+          "right": "leher"
+        },
+        {
+          "left": "toe",
+          "right": "jari kaki"
+        },
+        {
+          "left": "warm up",
+          "right": "melakukan pemanasan"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-position",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-follow-teacher"
+      ],
+      "instructions": {
+        "en": "A teacher is talking to Nia. Do the movements too. Then choose what Nia says at the end.",
+        "id": "Seorang pelatih berbicara kepada Nia. Ikuti juga gerakannya. Lalu pilih apa yang dikatakan Nia pada akhirnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Nia, come here and stand in front of me. Put your right hand on your left shoulder. That's it. Now bend your knees a little. No, no, don't look at your toes. Look at me. Very good! Now stay there and breathe slowly.",
+      "stem": "Nia: \"Is this right? ___\"",
+      "options": [
+        "My left hand is on my right shoulder, and I'm looking at you.",
+        "My right hand is on my left shoulder, and I'm looking at my toes.",
+        "My right hand is on my left shoulder, and I'm looking at you."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "The right hand is on the left shoulder. First Nia looks down, but then the teacher says 'Look at me.'",
+        "id": "Tangan kanan di bahu kiri. Awalnya Nia melihat ke bawah, tetapi pelatihnya berkata 'don't look at your toes' lalu 'Look at me'."
+      }
+    },
+    {
+      "id": "a03-gap-steps",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-lead-exercise",
+        "o6-write-steps"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'bend', 'breathe', 'hold', 'lift' or 'touch'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'bend', 'breathe', 'hold', 'lift', atau 'touch'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "1. Stand on your mat and ___ in through your nose.\n2. Your arms are down. Now ___ them slowly up to the sky.\n3. Go down again and ___ the floor with your fingers. Is that difficult? Then ___ your knees a little.\n4. ___ this position and count to five.",
+      "answers": [
+        [
+          "breathe"
+        ],
+        [
+          "lift"
+        ],
+        [
+          "touch"
+        ],
+        [
+          "bend"
+        ],
+        [
+          "Hold"
+        ]
+      ],
+      "explanation": {
+        "en": "You lift something up, and you hold a position. With bent knees, the floor is nearer.",
+        "id": "'Lift ... up' berarti mengangkat, 'hold this position' berarti menahan posisi. Kalau lutut ditekuk, lantai lebih mudah disentuh, jadi jawabannya 'bend'."
+      }
+    },
+    {
+      "id": "a04-gap-how",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-lead-exercise",
+        "o6-write-steps"
+      ],
+      "instructions": {
+        "en": "Marten is writing about his teacher. Look at the word in brackets. Type the adjective or the adverb.",
+        "id": "Marten menulis tentang pelatihnya. Lihat kata dalam kurung. Ketik bentuk kata sifat atau kata keterangan yang tepat."
+      },
+      "scoring": "deterministic",
+      "text": "Yuni is a ___ (good) teacher. She explains every exercise ___ (good), and she never shouts. She talks ___ (quiet), but we can all hear her. We do everything ___ (slow), because many of us are over fifty. \"Be ___ (careful) with your knees,\" she always says. After the class we lift the chairs ___ (careful) and take them back.",
+      "answers": [
+        [
+          "good"
+        ],
+        [
+          "well"
+        ],
+        [
+          "quietly"
+        ],
+        [
+          "slowly"
+        ],
+        [
+          "careful"
+        ],
+        [
+          "carefully"
+        ]
+      ],
+      "explanation": {
+        "en": "Use an adjective before a noun (a good teacher) and after 'be' (be careful). Use an adverb for how someone does something.",
+        "id": "Pakai kata sifat sebelum kata benda ('a good teacher') dan setelah 'be' ('be careful'). Untuk cara melakukan sesuatu, pakai kata keterangan: 'explains well', 'talks quietly'."
+      }
+    },
+    {
+      "id": "a05-match-how",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-join-class",
+        "o2-lead-exercise"
+      ],
+      "instructions": {
+        "en": "What do you say? Match the two parts.",
+        "id": "Apa yang kamu katakan? Pasangkan kedua bagian kalimat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "The baby is sleeping. Please talk",
+          "right": "quietly."
+        },
+        {
+          "left": "The bus is leaving! Put your shoes on",
+          "right": "quickly."
+        },
+        {
+          "left": "This glass was my grandmother's, and it's very old. Hold it",
+          "right": "carefully."
+        },
+        {
+          "left": "Sorry, my English isn't very good. Please speak",
+          "right": "slowly."
+        },
+        {
+          "left": "I love your singing. You sing very",
+          "right": "well."
+        }
+      ]
+    },
+    {
+      "id": "a06-reorder-never",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-lead-exercise"
+      ],
+      "instructions": {
+        "en": "Put the words in order and make a rule for the class. The word for 'how' comes last.",
+        "id": "Susun kata-kata berikut menjadi aturan untuk kelas. Kata yang menjelaskan cara ada di akhir."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "quickly",
+        "your",
+        "Never",
+        "head",
+        "turn"
+      ],
+      "answer": "Never turn your head quickly",
+      "explanation": {
+        "en": "'Never' starts the rule. Then come the verb, the thing and how. Don't add 'don't'.",
+        "id": "Aturan ini dimulai dengan 'Never', lalu kata kerja, bendanya, dan terakhir caranya. Tidak perlu 'don't', karena 'never' sudah berarti 'jangan pernah'."
+      }
+    },
+    {
+      "id": "a07-pairs-last-sounds",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-ld-nd"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? The end of the word is important. You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Perhatikan akhir katanya. Kamu tidak perlu tahu arti semua kata ini."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "breathe",
+          "b": "breed",
+          "focus": "DH and D"
+        },
+        {
+          "a": "soothe",
+          "b": "sued",
+          "focus": "DH and D"
+        },
+        {
+          "a": "hold",
+          "b": "hole",
+          "focus": "LD and L"
+        },
+        {
+          "a": "cold",
+          "b": "coal",
+          "focus": "LD and L"
+        },
+        {
+          "a": "bend",
+          "b": "Ben",
+          "focus": "ND and N"
+        },
+        {
+          "a": "mind",
+          "b": "mine",
+          "focus": "ND and N"
+        }
+      ]
+    },
+    {
+      "id": "a08-listen-set-chair",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-follow-teacher"
+      ],
+      "instructions": {
+        "en": "Hendra gives a short exercise class on the radio. Listen, then answer the questions.",
+        "id": "Hendra memberikan kelas olahraga singkat di radio. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning! This is Hendra, with ten quiet minutes for your legs. Take a chair and put it near a wall. First, stand behind the chair and hold it with both hands. Good. Now stand on your toes and count to four. Then put your feet down quietly, please. The people under your flat are sleeping! Next, lift your right leg behind you, and hold it there. And now change legs. Are you tired? Sit down and breathe out slowly. I always finish with a big glass of water. See you tomorrow!",
+      "replays_allowed": 3,
+      "questions": [
+        {
+          "stem": "Lift your right leg. What comes just before that?",
+          "options": [
+            "You put your feet down.",
+            "You sit on the chair.",
+            "You put the chair near a wall."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "First you stand on your toes, then you put your feet down. The right leg is next.",
+            "id": "Urutannya: berdiri di ujung kaki, turunkan kaki, lalu angkat kaki kanan. Kursi sudah diletakkan di dekat dinding sejak awal."
+          }
+        },
+        {
+          "stem": "Why do people put their feet down quietly?",
+          "options": [
+            "Their feet hurt.",
+            "It's early, and the neighbours are in bed.",
+            "Loud noises are bad for tired legs and feet."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Hendra says good morning, and the people under the flat are sleeping.",
+            "id": "Hendra mengucapkan 'Good morning' dan berkata bahwa penghuni di lantai bawah masih tidur."
+          }
+        },
+        {
+          "stem": "Hendra says 'Now change legs.' What do you do?",
+          "options": [
+            "You sit down and relax your legs for a minute.",
+            "You lift your two legs together.",
+            "You do the same with your left leg."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The right leg was first. 'Change legs' means the other leg.",
+            "id": "Tadi kaki kanan. 'Change legs' berarti ganti dengan kaki yang satu lagi, yaitu kaki kiri."
+          }
+        },
+        {
+          "stem": "What do you need for all of this class?",
+          "options": [
+            "a mat and a chair",
+            "a chair and some water",
+            "a mat and some water"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "You need a chair at the start and a glass of water at the end. Hendra doesn't talk about a mat.",
+            "id": "Di awal kamu perlu kursi, dan di akhir segelas air. Hendra tidak menyebut matras."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a09-say-it-hurts",
+      "type": "mcq",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-join-class"
+      ],
+      "instructions": {
+        "en": "You are in an exercise class. Choose the right answer.",
+        "id": "Kamu sedang ikut kelas olahraga. Pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Teacher: \"Now lift your arms over your head.\"\nYou: \"Excuse me, ___ Can I stop for a minute?\"",
+      "options": [
+        "my shoulders are pain.",
+        "my shoulders hurt.",
+        "my shoulders hurts."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'Hurt' is a verb, but 'pain' is a noun, so 'are pain' is wrong. Two shoulders: 'hurt', without -s.",
+        "id": "'Hurt' adalah kata kerja. Untuk dua bahu, bentuknya 'hurt' tanpa -s. 'Pain' adalah kata benda, jadi 'my shoulders are pain' berarti 'bahuku adalah rasa sakit'."
+      }
+    },
+    {
+      "id": "a10-gap-it-them",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-join-class",
+        "o2-lead-exercise"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'her', 'it', 'me', 'them' or 'us'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'her', 'it', 'me', 'them', atau 'us'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "1. Lift your shoulders and hold ___ there.\n2. Take my mat and put ___ under the tree.\n3. Grandma can't see the teacher. Please take ___ to the front.\n4. I'm the teacher today, so please look at ___.\n5. We exercise here every Friday. Come and join ___!",
+      "answers": [
+        [
+          "them"
+        ],
+        [
+          "it"
+        ],
+        [
+          "her"
+        ],
+        [
+          "me"
+        ],
+        [
+          "us"
+        ]
+      ],
+      "explanation": {
+        "en": "Two shoulders: them. One mat: it. After a verb and after 'at', say 'her' and 'me', not 'she' and 'I'.",
+        "id": "Dua bahu: 'them'. Satu matras: 'it'. Setelah kata kerja dan setelah 'at', pakai 'her', 'me', 'us', bukan 'she', 'I', 'we'."
+      }
+    },
+    {
+      "id": "a11-read-aloud-breathe",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-ld-nd",
+        "o2-lead-exercise"
+      ],
+      "instructions": {
+        "en": "Read the instructions aloud, slowly. Say the soft 'th' in 'breathe', and say every last 'd'.",
+        "id": "Baca petunjuk ini dengan suara keras dan pelan. Ucapkan 'th' yang bergetar dalam 'breathe', dan ucapkan setiap bunyi 'd' di akhir kata."
+      },
+      "scoring": "pron",
+      "text": "Stand on the mat and breathe in. Bend your knees and hold my hand. Now breathe out and find your chair.",
+      "focus_phonemes": [
+        "DH",
+        "L",
+        "N",
+        "D"
+      ]
+    },
+    {
+      "id": "a12-read-wet-grass",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-poster"
+      ],
+      "instructions": {
+        "en": "Read Yuni's message to her class. Then answer the question.",
+        "id": "Baca pesan Yuni untuk kelasnya. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Good evening, everybody!\nThe grass in the park is very wet, so tomorrow our class is in the school hall. It's upstairs. Please bring your mat, because the floor there is cold. We start at half past six, but come ten minutes early and put your shoes by the door. And please walk quietly on the stairs. The school guard lives on the ground floor, and he has a new baby!\nYuni",
+      "stem": "Who is doing everything right?",
+      "options": [
+        "Lukas is in the hall at 6.20. His mat is on the floor, and his shoes are by the door.",
+        "Rahma is running up the stairs with her mat at 6.20, because she's never late.",
+        "Pak Darto is in the park with his mat at 6.30, and he's waiting for the others."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "The class is in the hall, not in the park. Lukas is ten minutes early. Rahma has her mat, but running isn't quiet.",
+        "id": "Kelasnya di aula, bukan di taman, dan Lukas datang sepuluh menit lebih awal. Rahma membawa matras, tetapi berlari di tangga tentu berisik."
+      }
+    },
+    {
+      "id": "a13-shadow-office",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-ld-nd",
+        "o1-join-class"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Copy the slow and friendly voice.",
+        "id": "Dengarkan setiap baris lalu tirukan. Ikuti nada bicaranya yang pelan dan ramah."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-office-neck"
+    },
+    {
+      "id": "a14-roleplay-class",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-join-class"
+      ],
+      "instructions": {
+        "en": "Join Arman's exercise class.",
+        "id": "Ikutlah kelas olahraga Arman."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It's your first time in Arman's exercise class. Follow his instructions, ask how to do a movement, and tell him about a part of your body that hurts.",
+        "id": "Kamu baru pertama kali ikut kelas olahraga Arman. Ikuti petunjuknya, tanyakan cara melakukan sebuah gerakan, dan beri tahu dia bagian tubuhmu yang terasa sakit."
+      },
+      "tutor_role": "Arman, a cheerful teacher of a small exercise class. He speaks slowly, in short sentences, and gives one instruction at a time: breathe in, lift your arms, bend your knees, turn your head. After each instruction he waits and asks 'How is it?' or 'Is that easy?' He explains a movement again in other words when the learner asks. When something hurts, he says 'Stop, please. Don't do it' and gives an easier movement on a chair. He never gives medical advice. If the pain is strong, he says 'Sit down and rest today'. Small surprise: near the end he has to drink some water and asks the learner to lead the class: 'Can you give us one exercise? How do we do it?' He follows the learner's instruction and asks one question about it.",
+      "learner_role": {
+        "en": "Yourself, new in the class",
+        "id": "Dirimu sendiri, peserta baru di kelas itu"
+      },
+      "goals": [
+        {
+          "en": "Say hello and say that you're new: 'Hello, I'm new here.'",
+          "id": "Sapa Arman dan katakan bahwa kamu baru: 'Hello, I'm new here.'"
+        },
+        {
+          "en": "Ask how to do a movement: 'How do I do it?'",
+          "id": "Tanyakan cara melakukan gerakan: 'How do I do it?'"
+        },
+        {
+          "en": "Say what hurts: 'My shoulder hurts.'",
+          "id": "Katakan bagian yang sakit: 'My shoulder hurts.'"
+        },
+        {
+          "en": "Ask for something easier: 'Can I do it on a chair?'",
+          "id": "Minta gerakan yang lebih mudah: 'Can I do it on a chair?'"
+        },
+        {
+          "en": "Give the class one exercise and say how: 'Lift your arms slowly.'",
+          "id": "Berikan satu gerakan untuk kelas dan jelaskan caranya: 'Lift your arms slowly.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-adverbs-manner",
+        "g-imperatives",
+        "g-object-pronouns"
+      ],
+      "target_vocab_ids": [
+        "v-bend",
+        "v-lift",
+        "v-slowly",
+        "v-gently",
+        "v-does-it-hurt"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a15-read-set-poster",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-poster"
+      ],
+      "instructions": {
+        "en": "This poster is on the wall of an office. Read it. Then answer the questions.",
+        "id": "Poster ini ada di dinding sebuah kantor. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "DO YOU SIT ALL DAY?\nStand up and move with us at eleven and at three. It only takes five minutes!\n\n1. SHOULDERS: Breathe in and lift your shoulders to your ears. Breathe out and put them down slowly. Do this five times.\n\n2. NECK: Look at the window, and then look at the door. Turn your head gently. Don't turn your shoulders with it.\n\n3. BACK: Stand behind your chair and hold it. Walk back two steps, bend, and stretch your arms. Is your chair on wheels (roda)? Use a table!\n\n4. FEET: Sit down and take off your shoes. Lift your feet and move your toes up and down. Clean socks, please!\n\nBE CAREFUL\nDo everything slowly. Does something hurt? Stop and rest. Do you often have pain in your back or neck? Talk to a doctor first, and start after that.\n\nSee you by the coffee machine!",
+      "questions": [
+        {
+          "stem": "How often does the group exercise?",
+          "options": [
+            "once a day",
+            "five times a day",
+            "twice a day"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "They meet at eleven and again at three. 'Five times' is only for the shoulders.",
+            "id": "Mereka berkumpul jam sebelas dan jam tiga, jadi dua kali sehari. 'Five times' hanya untuk gerakan bahu."
+          }
+        },
+        {
+          "stem": "Rian's chair moves easily on the floor. When does he need a table?",
+          "options": [
+            "in exercise 1",
+            "in exercise 3",
+            "in exercise 4"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "In exercise 3 you hold the chair and stretch. A chair on wheels moves away.",
+            "id": "Pada gerakan 3 kamu memegang kursi sambil meregangkan badan. Kursi beroda bisa bergeser, jadi Rian perlu memakai meja."
+          }
+        },
+        {
+          "stem": "In exercise 2, Dina's head and shoulders are turning together. What's the right way?",
+          "options": [
+            "Only her head turns.",
+            "Only her shoulders turn.",
+            "She's doing it well."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The poster says 'Don't turn your shoulders with it.' 'It' is the head.",
+            "id": "Poster itu berkata 'Don't turn your shoulders with it'. 'It' di sini adalah kepala, jadi hanya kepala yang berputar."
+          }
+        },
+        {
+          "stem": "Mr. Tan's back hurts nearly every week. He'd like to join the group. What's the first thing for him to do?",
+          "options": [
+            "sit down and take off his shoes",
+            "do exercise 3 slowly",
+            "talk to a doctor"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "His back hurts often, so he talks to a doctor before he starts.",
+            "id": "Punggungnya sering sakit. Menurut bagian 'BE CAREFUL', dia perlu berbicara dengan dokter dulu, baru mulai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-fix-well",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-steps"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My aunt is seventy, but she plays badminton very good.",
+      "accepted_answers": [
+        "My aunt is seventy, but she plays badminton very well."
+      ],
+      "error_category": "word_form",
+      "explanation": {
+        "en": "How does she play? Very well. Use 'good' for a person or a thing, for example 'a good player'.",
+        "id": "Untuk cara bermain, pakai 'well'. 'Good' dipakai untuk orang atau benda: 'a good player'."
+      }
+    },
+    {
+      "id": "a17-speak-lead",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-lead-exercise"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend is tired after a long day at a desk. Lead your friend through a short exercise. Give three or four steps, say how to do each step ('slowly', 'gently'), and say one thing that is not a good idea ('Don't ...' or 'Never ...'). At the end, ask your friend a question.",
+        "id": "Temanmu lelah setelah seharian duduk di meja kerja. Pandu dia melakukan olahraga singkat. Berikan tiga atau empat langkah, jelaskan cara melakukan setiap langkah ('slowly', 'gently'), dan sebutkan satu hal yang sebaiknya tidak dilakukan ('Don't ...' atau 'Never ...'). Terakhir, ajukan satu pertanyaan kepada temanmu."
+      },
+      "content_points": [
+        "three or four steps in a clear order",
+        "how to do the steps, with adverbs such as 'slowly' and 'gently'",
+        "one thing not to do, with 'don't' or 'never'",
+        "a question to the friend at the end"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Stand. Hands up. Slow, slow. You bend knee. No quick. Finish. Good?"
+        },
+        {
+          "band": "at",
+          "text": "OK, stand up, please. First, breathe in slowly. Then lift your arms and hold them there. Count to five. Now put them down gently and breathe out. After that, turn your head to the left and to the right. Don't turn it quickly. Do it three times. How do you feel now?"
+        },
+        {
+          "band": "above",
+          "text": "Come on, stand up and leave your phone on the desk! Let's start with your shoulders, because you sit all day. Breathe in, lift them slowly to your ears, and hold them there for a moment. Now breathe out and relax. Lovely! Next, stand behind your chair and hold it carefully. Bend your knees a little, but always keep your back straight. Never go down quickly, because that isn't good for your knees. We usually do this five times, but three times is fine today. Does anything hurt? No? Then let's do it again, and this time you can count."
+        }
+      ],
+      "min_words": 35,
+      "max_words": 140
+    },
+    {
+      "id": "a18-write-grandparent",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-steps"
+      ],
+      "instructions": {
+        "en": "Write a note of 35 to 80 words.",
+        "id": "Tulislah catatan sepanjang 35 sampai 80 kata."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "An older person in your family sits in a chair for most of the day. Write a note to this person with an easy exercise. Say hello. Write three steps and say how to do them. Write one thing not to do. Say when or how often to do the exercise, and end in a friendly way.",
+        "id": "Seorang anggota keluargamu yang sudah lanjut usia duduk di kursi hampir sepanjang hari. Tulis catatan untuknya berisi olahraga yang mudah. Sapa dia. Tulis tiga langkah dan jelaskan cara melakukannya. Tulis satu hal yang jangan dilakukan. Sebutkan kapan atau seberapa sering olahraga itu dilakukan, lalu tutup dengan ramah."
+      },
+      "content_points": [
+        "a greeting to an older person in the family",
+        "three easy steps in order",
+        "how to do the steps, with adverbs",
+        "one thing not to do",
+        "when or how often, and a friendly ending"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Grandma, you sit. Hands up slow. Foot up. Hand down. Every day. Not fast."
+        },
+        {
+          "band": "at",
+          "text": "Dear Grandma,\nHere is an easy exercise for you. Sit on your chair and breathe in slowly. Lift your arms gently and hold them there. Count to three. Then put them down and breathe out. Do it every morning before breakfast. Don't stand up quickly after the exercise. Does your shoulder hurt? Then stop and rest.\nLove,\nDewi"
+        },
+        {
+          "band": "above",
+          "text": "Dear Grandpa,\nMum says you sit by the window all day, so here is something new for you! First, put your feet on the floor and keep your back straight. Next, lift your left foot slowly and move your toes. Then do the same with your right foot. Do it carefully, and never hurry. I usually do this after lunch, because I'm always sleepy then. Call me on Sunday and tell me about it!\nLots of love,\nReno"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 95
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-how",
+      "a10-gap-it-them",
+      "a08-listen-set-chair",
+      "a15-read-set-poster",
+      "a16-fix-well",
+      "a17-speak-lead",
+      "a18-write-grandparent"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-adverbs-manner",
+      "g-imperatives",
+      "g-imperatives-dont",
+      "g-frequency-adverbs",
+      "g-object-pronouns"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-stretch"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bend"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lift"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hold"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-breathe-in"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-breathe-out"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-shoulder"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-slowly"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-gently"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-carefully"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-well"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-adverbs-manner"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-frequency-adverbs"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-dh-breathe"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ld-nd"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. 'Would like to' (A2 unit 11) is used once in a reading question. 'Like this?' and 'Can you show me again?' are taught as whole phrases. The unit gives no medical advice; pain always leads to stopping, resting or a doctor."
+  }
+}
