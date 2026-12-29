@@ -1,0 +1,1291 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u22",
+  "level": "A1",
+  "sequence": 22,
+  "title": {
+    "en": "Turn left at the bank",
+    "id": "Sampai di bank, belok kiri"
+  },
+  "theme": "places_and_directions",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u21"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-the-way",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can stop someone politely, ask for a place and check the directions.",
+        "id": "Saya bisa menyapa orang dengan sopan, menanyakan suatu tempat, dan memastikan arahnya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-explain-way",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can explain the way from one place to another in three or four steps.",
+        "id": "Saya bisa menjelaskan jalan dari satu tempat ke tempat lain dalam tiga atau empat langkah."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-follow-directions",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can follow spoken directions and know which place they lead to.",
+        "id": "Saya bisa mengikuti petunjuk arah lisan dan tahu tempat yang dituju."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-bank-left-the",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowels in 'bank' and 'left', and say the 'th' sound in 'the' and 'there'.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'bank' dan 'left', serta mengucapkan bunyi 'th' dalam 'the' dan 'there'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-office-email",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read an email with directions to an office and put the steps in order.",
+        "id": "Saya bisa membaca email berisi petunjuk arah ke sebuah kantor dan mengurutkan langkahnya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-visitor",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to a visitor with the way to my home.",
+        "id": "Saya bisa menulis pesan kepada tamu tentang jalan menuju rumah saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-turn-left",
+        "lemma": "turn left",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "belok kiri"
+        },
+        "example": "Turn left at the school."
+      },
+      {
+        "id": "v-turn-right",
+        "lemma": "turn right",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "belok kanan"
+        },
+        "example": "Turn right at the market."
+      },
+      {
+        "id": "v-go-straight-on",
+        "lemma": "go straight on",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jalan terus, lurus saja"
+        },
+        "example": "Go straight on to the park."
+      },
+      {
+        "id": "v-go-past",
+        "lemma": "go past",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "melewati"
+        },
+        "example": "Go past the mosque and turn left."
+      },
+      {
+        "id": "v-cross",
+        "lemma": "cross",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menyeberang, menyeberangi"
+        },
+        "example": "Cross the road at the bus stop."
+      },
+      {
+        "id": "v-corner",
+        "lemma": "corner",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sudut jalan, pojok"
+        },
+        "example": "There is a small cafe on the corner."
+      },
+      {
+        "id": "v-traffic-lights",
+        "lemma": "traffic lights",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lampu lalu lintas"
+        },
+        "example": "The traffic lights are red."
+      },
+      {
+        "id": "v-road",
+        "lemma": "road",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jalan"
+        },
+        "example": "Our school is on a big road."
+      },
+      {
+        "id": "v-bridge",
+        "lemma": "bridge",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jembatan"
+        },
+        "example": "The bridge is old but beautiful."
+      },
+      {
+        "id": "v-on-the-left",
+        "lemma": "on the left",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di sebelah kiri"
+        },
+        "example": "The pharmacy is on the left."
+      },
+      {
+        "id": "v-on-the-right",
+        "lemma": "on the right",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di sebelah kanan"
+        },
+        "example": "The hotel is on the right."
+      },
+      {
+        "id": "v-next",
+        "lemma": "next",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berikutnya"
+        },
+        "example": "Turn right at the next corner."
+      },
+      {
+        "id": "v-station",
+        "lemma": "station",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "stasiun"
+        },
+        "example": "There is a bakery opposite the station."
+      },
+      {
+        "id": "v-post-office",
+        "lemma": "post office",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kantor pos"
+        },
+        "example": "The post office is next to the bank."
+      },
+      {
+        "id": "v-library",
+        "lemma": "library",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "perpustakaan"
+        },
+        "example": "I read and study in the library."
+      },
+      {
+        "id": "v-map",
+        "lemma": "map",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "peta"
+        },
+        "example": "There is a map on my phone."
+      },
+      {
+        "id": "v-lost",
+        "lemma": "lost",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tersesat"
+        },
+        "example": "Excuse me, I am lost."
+      },
+      {
+        "id": "v-step",
+        "lemma": "step",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "langkah"
+        },
+        "example": "Say the next step again, please."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-imperatives",
+        "name": "Turn left. Cross the road.",
+        "pattern": "verb + place: Turn left at the bank. Go past the school. Cross the bridge. No 'you' and no -s.",
+        "note": {
+          "en": "Use the verb first: Turn left. Go straight on.",
+          "id": "Untuk memberi petunjuk, mulailah langsung dengan kata kerja tanpa tambahan apa pun."
+        }
+      },
+      {
+        "id": "g-there-is-questions",
+        "name": "Is there a ... near here? How do I get to ...?",
+        "pattern": "Is there a + place + near here? Yes, there is. / No, there isn't. Fixed phrase: How do I get to the + place?",
+        "note": {
+          "en": "Learn 'How do I get to the station?' as one phrase.",
+          "id": "Hafalkan 'How do I get to ...?' sebagai frasa utuh. Artinya 'Bagaimana cara ke ...?'"
+        }
+      },
+      {
+        "id": "g-prepositions-place",
+        "name": "at the corner, on the left",
+        "pattern": "Turn left / right + at + the + place. The + place + is + on the left / on the right / on the corner. next to, opposite, between, near + place.",
+        "note": {
+          "en": "Turn 'at' a place. A building is 'on the left' or 'on the right'.",
+          "id": "Belok 'at' suatu tempat. Letak bangunan memakai 'on the left' atau 'on the right'."
+        }
+      },
+      {
+        "id": "g-article-the",
+        "name": "a bank, the bank",
+        "pattern": "First: There's a bank on this road. Then: Turn left at the bank. Always 'the': on the left, on the right, at the traffic lights.",
+        "note": {
+          "en": "Say 'a bank' first. Then say 'the bank'.",
+          "id": "Awalnya 'a bank'. Saat disebut lagi, pakai 'the bank'."
+        }
+      }
+    ],
+    "functions": [
+      "asking_for_directions",
+      "giving_directions"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ae-eh-bank-left",
+        "focus": "The open sound in 'bank' and the sound in 'left'",
+        "phonemes": [
+          "AE",
+          "EH"
+        ],
+        "examples": [
+          "bank",
+          "map",
+          "left",
+          "next"
+        ]
+      },
+      {
+        "id": "p-dh-the-there",
+        "focus": "The voiced 'th' sound in 'the' and 'there', not 'd'",
+        "phonemes": [
+          "DH"
+        ],
+        "examples": [
+          "the",
+          "there",
+          "then"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-directions",
+      "kind": "explanation",
+      "text": {
+        "en": "Start with the verb: Turn left. Go straight on. Cross the road. Do not say 'you turn' or 'turn to left'.",
+        "id": "Untuk memberi petunjuk arah, langsung pakai kata kerjanya, seperti 'Belok kiri'. 'Belok ke kiri' juga cukup 'turn left', tanpa 'to'. Kalimat ini tetap sopan."
+      },
+      "examples": [
+        {
+          "en": "Turn right at the bank.",
+          "id": "Belok kanan di bank."
+        },
+        {
+          "en": "Go straight on.",
+          "id": "Jalan terus."
+        },
+        {
+          "en": "Cross the road.",
+          "id": "Seberangi jalannya."
+        }
+      ]
+    },
+    {
+      "id": "pr-go-past",
+      "kind": "explanation",
+      "text": {
+        "en": "'Go past the bank': you see the bank, but you do not stop there. 'Cross the road': the shop is opposite your house, and you go to the shop.",
+        "id": "'Go past' berarti melewati: kamu melihat tempatnya, tetapi terus berjalan. 'Cross' berarti menyeberangi, misalnya jalan atau jembatan."
+      },
+      "examples": [
+        {
+          "en": "Go past the library.",
+          "id": "Lewati perpustakaan."
+        },
+        {
+          "en": "Cross the bridge, and then turn left.",
+          "id": "Seberangi jembatan, lalu belok kiri."
+        }
+      ]
+    },
+    {
+      "id": "pr-left-on-the-left",
+      "kind": "explanation",
+      "text": {
+        "en": "'Turn left' is what you do. 'On the left' is where a place is.",
+        "id": "'Turn left' berarti belok kiri. 'On the left' menyatakan letak: di sebelah kiri. Jangan lupakan 'on the'."
+      },
+      "examples": [
+        {
+          "en": "Turn left. The hotel is on the left.",
+          "id": "Belok kiri. Hotelnya di sebelah kiri."
+        }
+      ]
+    },
+    {
+      "id": "pr-at-the-corner",
+      "kind": "explanation",
+      "text": {
+        "en": "Say where to turn with 'at': at the corner, at the traffic lights. A building is 'on the corner'.",
+        "id": "Tempat berbelok memakai 'at'. Untuk bangunan yang ada di sudut jalan, pakai 'on the corner'. 'Traffic lights' selalu memakai -s."
+      },
+      "examples": [
+        {
+          "en": "Turn left at the traffic lights.",
+          "id": "Belok kiri di lampu lalu lintas."
+        },
+        {
+          "en": "My shop is on the corner.",
+          "id": "Toko saya ada di sudut jalan."
+        }
+      ]
+    },
+    {
+      "id": "pr-ask-the-way",
+      "kind": "explanation",
+      "text": {
+        "en": "You do not know if there is a library: 'Is there a library near here?' You know there is a library: 'How do I get to the library?'",
+        "id": "Kalau belum tahu tempat itu ada atau tidak, pakai 'Is there a ...?' Kalau sudah tahu dan ingin tahu jalannya, pakai 'How do I get to the ...?'"
+      },
+      "examples": [
+        {
+          "en": "Is there a post office near here?",
+          "id": "Ada kantor pos di dekat sini?"
+        },
+        {
+          "en": "How do I get to the station?",
+          "id": "Bagaimana cara ke stasiun?"
+        }
+      ]
+    },
+    {
+      "id": "pr-a-the",
+      "kind": "explanation",
+      "text": {
+        "en": "First say 'a bank'. Now we both know which bank, so say 'the bank'.",
+        "id": "Bahasa Indonesia sering memakai 'itu' atau '-nya' untuk tempat yang sudah disebut. Bahasa Inggris memakai 'the'."
+      },
+      "examples": [
+        {
+          "en": "There's a school on this road. Go past the school.",
+          "id": "Ada sekolah di jalan ini. Lewati sekolah itu."
+        }
+      ]
+    },
+    {
+      "id": "pr-next",
+      "kind": "tip",
+      "text": {
+        "en": "'The next corner' is the first corner after this place. 'Next to the corner' is a different phrase.",
+        "id": "'Next' berarti berikutnya. Jangan tertukar dengan 'next to', yang berarti di sebelah."
+      },
+      "examples": [
+        {
+          "en": "Turn right at the next corner.",
+          "id": "Belok kanan di sudut jalan berikutnya."
+        },
+        {
+          "en": "The cafe is next to the bank.",
+          "id": "Kafenya di sebelah bank."
+        }
+      ]
+    },
+    {
+      "id": "pr-check",
+      "kind": "tip",
+      "text": {
+        "en": "Say 'Excuse me' first. Then say each step again: 'Left at the bank. And then?'",
+        "id": "Awali dengan 'Excuse me'. Ulangi setiap langkah dengan singkat supaya kamu yakin tidak salah dengar."
+      },
+      "examples": [
+        {
+          "en": "Sorry, left or right?",
+          "id": "Maaf, kiri atau kanan?"
+        },
+        {
+          "en": "Right at the school. And then?",
+          "id": "Kanan di sekolah. Lalu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "For 'bank' and 'map', open your mouth. For 'left' and 'next', open it a little. For 'the' and 'there', put your tongue between your teeth and use your voice.",
+        "id": "Buka mulut lebar untuk 'bank' dan 'map'. Vokal 'left' dan 'next' mirip e pada 'bebek'. Untuk 'the' dan 'there', letakkan ujung lidah di antara gigi dan bunyikan suaramu. Jangan menggantinya dengan d."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-lost-in-the-city",
+      "title": "Left or right?",
+      "context": {
+        "en": "Bram is new in this city. He is lost, and he asks Winda for help.",
+        "id": "Bram baru datang di kota ini. Dia tersesat, lalu meminta bantuan Winda di jalan."
+      },
+      "turns": [
+        {
+          "speaker": "Bram",
+          "text": "Excuse me. Is there a post office near here?"
+        },
+        {
+          "speaker": "Winda",
+          "text": "Yes, there is. It's opposite the station."
+        },
+        {
+          "speaker": "Bram",
+          "text": "Sorry, I'm lost. How do I get to the station?"
+        },
+        {
+          "speaker": "Winda",
+          "text": "Go straight on and cross the bridge."
+        },
+        {
+          "speaker": "Bram",
+          "text": "OK, the bridge. And then?"
+        },
+        {
+          "speaker": "Winda",
+          "text": "Turn left at the traffic lights. Then go past the library."
+        },
+        {
+          "speaker": "Bram",
+          "text": "Sorry, left or right at the traffic lights?"
+        },
+        {
+          "speaker": "Winda",
+          "text": "Left. The station is on the right, next to a hotel."
+        },
+        {
+          "speaker": "Bram",
+          "text": "And the post office is on the left."
+        },
+        {
+          "speaker": "Winda",
+          "text": "Yes, it is! Do you have a map?"
+        },
+        {
+          "speaker": "Bram",
+          "text": "Yes, I do, but it's very old. The bridge isn't there!"
+        },
+        {
+          "speaker": "Winda",
+          "text": "Oh! The bridge is new."
+        },
+        {
+          "speaker": "Bram",
+          "text": "Thank you very much!"
+        },
+        {
+          "speaker": "Winda",
+          "text": "That's OK. Goodbye!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-directions",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-explain-way"
+      ],
+      "instructions": {
+        "en": "Match each phrase with its meaning.",
+        "id": "Pasangkan setiap kata atau frasa dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "turn left",
+          "right": "belok kiri"
+        },
+        {
+          "left": "turn right",
+          "right": "belok kanan"
+        },
+        {
+          "left": "go straight on",
+          "right": "jalan terus"
+        },
+        {
+          "left": "go past",
+          "right": "melewati"
+        },
+        {
+          "left": "cross",
+          "right": "menyeberangi"
+        },
+        {
+          "left": "corner",
+          "right": "sudut jalan"
+        },
+        {
+          "left": "step",
+          "right": "langkah"
+        },
+        {
+          "left": "next",
+          "right": "berikutnya"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-ask-the-way",
+        "o3-follow-directions"
+      ],
+      "instructions": {
+        "en": "Olivia asks you a question. Listen and choose a good answer.",
+        "id": "Olivia bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Excuse me. I'm lost. How do I get to the pharmacy?",
+      "stem": "You: \"___\"",
+      "options": [
+        "Go past the bank and turn right.",
+        "Yes, there is. It's a big pharmacy.",
+        "Yes, it is. It's very clean."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Olivia asks 'How do I get to ...?', so tell her the steps. 'Yes, there is' answers 'Is there ...?'.",
+        "id": "Olivia menanyakan jalan ke apotek, jadi jawablah dengan langkah-langkahnya. 'Yes, there is' adalah jawaban untuk 'Is there ...?'."
+      }
+    },
+    {
+      "id": "a03-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-office-email"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "There are many books here, and people read them.",
+          "right": "library"
+        },
+        {
+          "left": "They're red, yellow and green.",
+          "right": "traffic lights"
+        },
+        {
+          "left": "There's water under it, and people cross it.",
+          "right": "bridge"
+        },
+        {
+          "left": "It's small, but all the streets of a city are on it.",
+          "right": "map"
+        },
+        {
+          "left": "Two streets meet here.",
+          "right": "corner"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-direction-words",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-explain-way"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'cross', 'go', 'past' or 'turn'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'cross', 'go', 'past', atau 'turn'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Winda: \"___ straight on to the church, and ___ the bridge. Then ___ right at the bank. Go ___ the school. My house is next to the park.\"",
+      "answers": [
+        [
+          "Go"
+        ],
+        [
+          "cross"
+        ],
+        [
+          "turn"
+        ],
+        [
+          "past"
+        ]
+      ],
+      "explanation": {
+        "en": "Learn the phrases: go straight on, cross the bridge, turn right, go past the school.",
+        "id": "Hafalkan pasangannya: 'go straight on', 'cross the bridge', 'turn right', dan 'go past the school'. 'Turn' hanya untuk berbelok."
+      }
+    },
+    {
+      "id": "a05-gap-imperative-or-s",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-way"
+      ],
+      "instructions": {
+        "en": "Type the verb in brackets. Add -s or -es where you need it.",
+        "id": "Ketik kata kerja dalam kurung. Tambahkan -s atau -es jika perlu."
+      },
+      "scoring": "deterministic",
+      "text": "Bram: \"How do I get to your office?\"\nWinda: \"___ (go) past the hospital and ___ (cross) the road. The office is on the left. My brother works there too, but he ___ (cross) the bridge every morning, and then he ___ (turn) right.\"",
+      "answers": [
+        [
+          "Go"
+        ],
+        [
+          "cross"
+        ],
+        [
+          "crosses"
+        ],
+        [
+          "turns"
+        ]
+      ],
+      "explanation": {
+        "en": "For directions, use the verb only: 'Go', 'cross'. With 'he', add -s or -es.",
+        "id": "Untuk petunjuk arah, pakai kata kerja tanpa akhiran. Bagian tentang saudara Winda memakai 'he', jadi pakai 'crosses' dan 'turns'."
+      }
+    },
+    {
+      "id": "a06-gap-a-the",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-the-way",
+        "o2-explain-way"
+      ],
+      "instructions": {
+        "en": "Type 'a' or 'the'.",
+        "id": "Ketik 'a' atau 'the'."
+      },
+      "scoring": "deterministic",
+      "text": "Olivia: \"Is there ___ pharmacy near here?\"\nBram: \"Yes, there is. There's ___ big school on this road. Go past ___ school. The pharmacy is on ___ left.\"",
+      "answers": [
+        [
+          "a"
+        ],
+        [
+          "a"
+        ],
+        [
+          "the"
+        ],
+        [
+          "the"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'a' for a new place in the talk. The second time, use 'the'. Say 'on the left' every time.",
+        "id": "Tempat yang baru disebut memakai 'a'. Saat sekolah itu disebut lagi, pakai 'the'. 'On the left' selalu memakai 'the'."
+      }
+    },
+    {
+      "id": "a07-gap-at-on-to",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-the-way",
+        "o2-explain-way"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'at', 'between', 'on' or 'to'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'at', 'between', 'on', atau 'to'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Olivia: \"How do I get ___ the bank?\"\nSlamet: \"Go straight on and turn right ___ the traffic lights. The bank is ___ the left, ___ the library and the hotel.\"",
+      "answers": [
+        [
+          "to"
+        ],
+        [
+          "at"
+        ],
+        [
+          "on"
+        ],
+        [
+          "between"
+        ]
+      ],
+      "explanation": {
+        "en": "Get 'to' a place. Turn 'at' a place. A building is 'on' the left. 'Between' is for two places.",
+        "id": "Tujuan memakai 'get to', tempat berbelok memakai 'at', dan letak memakai 'on the left'. 'Between' dipakai karena ada dua tempat: perpustakaan dan hotel."
+      }
+    },
+    {
+      "id": "a08-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-the-way"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "the",
+        "get",
+        "office",
+        "I",
+        "How",
+        "to",
+        "post",
+        "do"
+      ],
+      "answer": "How do I get to the post office",
+      "explanation": {
+        "en": "Learn it as one phrase: 'How do I get to' and then the place.",
+        "id": "Hafalkan 'How do I get to' sebagai satu frasa, lalu tambahkan nama tempatnya dengan 'the'."
+      }
+    },
+    {
+      "id": "a09-pairs-ae-eh",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-bank-left-the"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "bag",
+          "b": "beg",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "had",
+          "b": "head",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sat",
+          "b": "set",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "land",
+          "b": "lend",
+          "focus": "AE and EH"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-bank-left",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-bank-left-the"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Open your mouth for 'bank' and 'map'. Say 'th' in 'the', 'there' and 'then'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Buka mulutmu untuk 'bank' dan 'map'. Ucapkan bunyi 'th' dalam 'the', 'there', dan 'then'."
+      },
+      "scoring": "pron",
+      "text": "The bank is on the map. It's there, on the left. Go past the bank, and then turn left at the next corner.",
+      "focus_phonemes": [
+        "AE",
+        "EH",
+        "DH"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-the-way",
+        "o4-bank-left-the"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-lost-in-the-city"
+    },
+    {
+      "id": "a12-speak-the-way",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-explain-way"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A guest is at a place near your home, such as a bus stop, a market or a school. Tell the guest the way to your home. Say where to start. Then give three or four steps, such as 'Turn left at the bank'. At the end, say where your home is, with 'on the left' or 'on the right'.",
+        "id": "Seorang tamu ada di suatu tempat dekat rumahmu, misalnya halte, pasar, atau sekolah. Jelaskan jalan ke rumahmu. Sebutkan tempat mulainya, lalu berikan tiga atau empat langkah, misalnya 'Turn left at the bank'. Terakhir, sebutkan letak rumahmu dengan 'on the left' atau 'on the right'."
+      },
+      "content_points": [
+        "the place where the guest starts",
+        "three or four steps, with verbs such as go, turn and cross",
+        "where the home is, with on the left or on the right"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Bus stop. You left. Mosque, and right. My house."
+        },
+        {
+          "band": "at",
+          "text": "You're at the bus stop. Go straight on and turn left at the mosque. Then go past the school. My house is on the right."
+        },
+        {
+          "band": "above",
+          "text": "Hello! You're at the market now. First, cross the road at the traffic lights. Then go straight on, and go past the church and the pharmacy. There's a small bridge near the pharmacy. Cross the bridge, and turn right at the next corner. My home is on the left, between a bakery and a park. The door is blue. Are you lost? Call me!"
+        }
+      ],
+      "min_words": 15,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-library",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-the-way"
+      ],
+      "instructions": {
+        "en": "Talk with Slamet on the street.",
+        "id": "Berbicaralah dengan Slamet di jalan."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You are new in this city, and you are lost. You are at a bus stop. Slamet is there too. Is there a library near here? Ask him. Then ask him the way, and say every step again.",
+        "id": "Kamu baru datang di kota ini dan tersesat. Kamu ada di halte bus, dan Slamet juga ada di sana. Tanyakan apakah ada perpustakaan di dekat sini dan bagaimana jalan ke sana, lalu ulangi setiap langkahnya."
+      },
+      "tutor_role": "Slamet, a friendly man who lives near the bus stop, speaks slowly and uses short sentences. There is a library near here. The way from the bus stop has three steps: go straight on and cross the bridge; turn left at the traffic lights; go past the post office. The library is on the right, opposite a school. Slamet gives the way only when the learner asks for it, and he says one step at a time. He waits for the learner to say the step again. If the learner says a step wrong, he says it again slowly. After the last step he asks one question: 'Do you have a map?'",
+      "learner_role": {
+        "en": "Yourself, new in the city and lost",
+        "id": "Dirimu sendiri, pendatang yang sedang tersesat"
+      },
+      "goals": [
+        {
+          "en": "Start politely: 'Excuse me. I'm lost.'",
+          "id": "Mulailah dengan sopan: 'Excuse me. I'm lost.'"
+        },
+        {
+          "en": "Ask about a library: 'Is there a library near here?'",
+          "id": "Tanyakan apakah ada perpustakaan: 'Is there a library near here?'"
+        },
+        {
+          "en": "Ask the way: 'How do I get to the library?'",
+          "id": "Tanyakan jalannya: 'How do I get to the library?'"
+        },
+        {
+          "en": "Say a step again: 'Left at the traffic lights. And then?'",
+          "id": "Pastikan satu langkah: 'Left at the traffic lights. And then?'"
+        },
+        {
+          "en": "Answer his question about a map",
+          "id": "Jawab pertanyaannya tentang peta"
+        },
+        {
+          "en": "Say thank you and goodbye",
+          "id": "Ucapkan terima kasih dan salam perpisahan"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-there-is-questions",
+        "g-imperatives",
+        "g-prepositions-place"
+      ],
+      "target_vocab_ids": [
+        "v-lost",
+        "v-library",
+        "v-turn-left",
+        "v-traffic-lights",
+        "v-map"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-steps",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-office-email"
+      ],
+      "instructions": {
+        "en": "Read Winda's message to Bram. What are his steps?",
+        "id": "Bacalah pesan Winda untuk Bram. Bagaimana urutan jalannya?"
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Bram!\nYou're at the bus stop, and my home is near you. Turn left at the traffic lights, but first cross the bridge. After the traffic lights there's a small road on the right. My home is on that road, opposite a park.\nWinda",
+      "stem": "Bram's way is: the bus stop, ___, Winda's home.",
+      "options": [
+        "the traffic lights, the bridge, the small road",
+        "the small road, the traffic lights, the bridge",
+        "the bridge, the traffic lights, the small road"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'But first cross the bridge': the bridge is before the traffic lights. The small road is after the traffic lights.",
+        "id": "'But first' berarti jembatan dilewati sebelum lampu lalu lintas, meskipun ditulis belakangan. Jalan kecilnya ada setelah lampu lalu lintas."
+      }
+    },
+    {
+      "id": "a15-read-set-office",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-office-email"
+      ],
+      "instructions": {
+        "en": "This is an email from Olivia to Winda. Read it. Then answer the questions.",
+        "id": "Ini email dari Olivia untuk Winda. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "To: winda@example.com\nSubject: Our new office\n\nHello, Winda!\n\nOur meeting on Thursday isn't in the old building. It's in our new office, near the station. Here are the steps from the station:\n\n- Go straight on and cross the bridge.\n- Turn right at the traffic lights.\n- Go past the library to the next corner.\n- There's a cafe on the corner. Turn left there.\n\nThe office is on the right, between a bank and a pharmacy. The door is green.\n\nAre you lost? Call me: 555 0118.\n\nOlivia",
+      "questions": [
+        {
+          "stem": "It's Thursday, and the meeting starts now. Olivia is ___.",
+          "options": [
+            "in the old building",
+            "in the new office",
+            "at the station"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The meeting is in the new office, not in the old building.",
+            "id": "Rapatnya diadakan di kantor baru, bukan di gedung lama. Stasiun hanya tempat mulai berjalan."
+          }
+        },
+        {
+          "stem": "Winda is on the bridge. Her next step is: ___",
+          "options": [
+            "Turn right at the traffic lights.",
+            "Turn left at the cafe.",
+            "Go past the library."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The bridge is in step one. Step two is the traffic lights.",
+            "id": "Jembatan ada di langkah pertama. Langkah berikutnya adalah belok kanan di lampu lalu lintas."
+          }
+        },
+        {
+          "stem": "Winda is at the cafe on the corner. The library is ___.",
+          "options": [
+            "on the next corner",
+            "opposite the station",
+            "behind her"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She goes past the library first, and then she is at the cafe. So the library is behind her.",
+            "id": "Winda melewati perpustakaan dulu, baru sampai di kafe. Jadi, perpustakaan sudah ada di belakangnya."
+          }
+        },
+        {
+          "stem": "Winda: \"I'm at the bank, but I don't see a green door.\" Olivia: \"The office is ___.\"",
+          "options": [
+            "opposite the bank",
+            "next to the bank",
+            "behind the station"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The office is between a bank and a pharmacy, so it's next to the bank.",
+            "id": "Kantornya ada di antara bank dan apotek, jadi letaknya di sebelah bank."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-shop",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-follow-directions"
+      ],
+      "instructions": {
+        "en": "This is a voice message from Slamet to Bram. Bram is at the station. Listen, then answer the questions.",
+        "id": "Ini pesan suara dari Slamet untuk Bram. Bram ada di stasiun. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Bram! It's Slamet. Here's the way from the station to my shop. Go straight on and cross the road at the school. Then turn right at the hospital. Go past the park. You see two shops there. The clothes shop on the left isn't my shop. My shop is on the right. The door is yellow. See you!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Bram is at the hospital. He ___.",
+          "options": [
+            "turns left",
+            "goes straight on",
+            "turns right"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Slamet says 'Turn right at the hospital'. Bram goes straight on only from the station.",
+            "id": "Slamet berkata 'Turn right at the hospital'. Jalan terus hanya untuk langkah pertama dari stasiun."
+          }
+        },
+        {
+          "stem": "Bram's way is: ___",
+          "options": [
+            "the school, the hospital, the park",
+            "the hospital, the school, the park",
+            "the park, the school, the hospital"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He crosses the road at the school, turns at the hospital, and then goes past the park.",
+            "id": "Bram menyeberang di dekat sekolah, berbelok di rumah sakit, lalu melewati taman."
+          }
+        },
+        {
+          "stem": "Bram sees two shops. Slamet's shop is ___.",
+          "options": [
+            "the shop with clothes",
+            "the shop on the right",
+            "the shop on the left"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The clothes shop is on the left, and it isn't Slamet's shop. His shop is on the right.",
+            "id": "Toko pakaian di sebelah kiri bukan toko Slamet. Tokonya ada di sebelah kanan, dengan pintu kuning."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-the-way",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-visitor"
+      ],
+      "instructions": {
+        "en": "Write a message to Olivia.",
+        "id": "Tulislah pesan untuk Olivia."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Olivia visits you on Saturday, but she is new in your city. Write her a message with the way to your home. Say hello. Write where she starts, such as the station or a bus stop. Write three steps. Then write where your home is, with 'on the left' or 'on the right'. End with your name.",
+        "id": "Olivia akan berkunjung hari Sabtu, tetapi dia belum mengenal kotamu. Tulis pesan untuknya tentang jalan ke rumahmu. Sapa dia, lalu tulis tempat mulainya, misalnya stasiun atau halte. Tulis tiga langkah. Setelah itu, tulis letak rumahmu dengan 'on the left' atau 'on the right'. Tutup dengan namamu."
+      },
+      "content_points": [
+        "a greeting to Olivia",
+        "the place where she starts",
+        "three steps with verbs such as go, turn and cross",
+        "where the home is, with on the left or on the right",
+        "the writer's name"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "olivia you go station. left bank. my house right"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Olivia! Start at the bus stop. Go straight on and turn left at the bank. Then cross the road. My home is on the right. Dewi"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Olivia! Here's the way from the station to our flat. First, go past the post office and turn right at the traffic lights. There's a small bridge on that road. Cross the bridge, and go straight on to the next corner. Then turn left at the bakery. Our building is on the left, opposite the library. We're upstairs, in flat six. Are you lost? Call me! See you on Saturday! Arif"
+        }
+      ],
+      "min_words": 20,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-turn-to",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-visitor"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Turn to left at the station.",
+      "accepted_answers": [
+        "Turn left at the station.",
+        "Turn to the left at the station."
+      ],
+      "error_category": "extra_word",
+      "explanation": {
+        "en": "Say 'turn left', without 'to'.",
+        "id": "'Belok ke kiri' cukup menjadi 'turn left', tanpa 'to'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-imperative-or-s",
+      "a07-gap-at-on-to",
+      "a16-listen-set-shop",
+      "a15-read-set-office",
+      "a12-speak-the-way",
+      "a17-write-the-way",
+      "a18-fix-turn-to"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-imperatives",
+      "g-there-is-questions",
+      "g-prepositions-place",
+      "g-article-the"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-turn-left"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-go-straight-on"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-go-past"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cross"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-traffic-lights"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-corner"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-on-the-right"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-next"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lost"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-imperatives"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-there-is-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-place"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ae-eh-bank-left"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-dh-the-there"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
