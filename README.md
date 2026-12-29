@@ -59,12 +59,12 @@ Lessons, the writing workshop, graded reading, text chat, the progress screen
 and the settings work in the desktop app and are tested in the engine. Listening
 and speaking are in the release builds; nobody has tried them with a real
 microphone yet. The three models they need (about 307 MB) are downloaded from
-inside the app, after their licences are shown. The course has 15 of the 180 units
-that are planned, all A1, and the owner has not reviewed them.
+inside the app, after their licences are shown. The course has 30 of the 180 units
+that are planned, the whole of A1, and the owner has not reviewed them.
 
-`.github/workflows/release.yml` builds the app for Windows, macOS and Linux. It has
-never run. So far the app was opened on Ubuntu, under a virtual display, and on
-Windows 11, from builds made on Ubuntu. Nobody has opened it on a Mac.
+`.github/workflows/release.yml` builds the app for Windows, macOS and Linux on
+GitHub's machines and opens each zip there for 25 seconds. It was also opened
+on Windows 11 and on Ubuntu, from builds made on Ubuntu. Nobody has used it on a Mac.
 `docs/LIMITATIONS.md` has the full list of what is missing or unmeasured.
 `docs/ENVIRONMENT.md` records what has been built and tested on which machine,
 and each crate README states its own UNVERIFIED list.
@@ -138,7 +138,7 @@ once the manifest names a real file. See `docs/MODELS.md`.
 | `crates/storage` | SQLite through sqlx, migrations, repositories |
 | `crates/curriculum`, `crates/game`, `crates/model-manager` | Unit schema and validators, the game layer, model downloads |
 | `tools/tutor-cli`, `tools/content-cli`, `tools/bench` | Command-line tutor, content validator, benchmarks |
-| `curriculum/` | The unit schema, the catalogs, the A1 syllabus, the first fifteen units and the rules for writing more |
+| `curriculum/` | The unit schema, the catalogs, the syllabuses of all six levels, the units of A1 and the rules for writing more |
 | `contracts/` | JSON Schemas every model output is validated against |
 
 ## Privacy, in one table

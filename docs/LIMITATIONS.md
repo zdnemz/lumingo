@@ -76,11 +76,12 @@ puts it.
 A release is three zips, for Windows x64, macOS (both chips) and Linux x64, with a
 `checksums.txt` next to them. The program opens in its own window.
 
-- **The pipeline is unproven.** `.github/workflows/release.yml` has never run. The
-  Windows app was opened on Windows 11 from a build made on Linux. The Linux zip
-  was opened on Ubuntu, under a virtual X11 display with a software renderer.
-  **Nobody has built or opened the macOS app.** Wayland and a screen reader are
-  untested.
+- **The zips are hardly tried.** `.github/workflows/release.yml` builds the three
+  zips and opens each on GitHub's machines for 25 seconds, but nothing is clicked
+  there. The Windows app was used on Windows 11 from a build made on Linux. The
+  Linux zip was opened on Ubuntu, under a virtual X11 display with a software
+  renderer. **Nobody has used the macOS app or seen its window.** Wayland and a
+  screen reader are untested.
 - **Three things the old web interface had are not in the app.** They are the
   screen that shows the last requests to the AI, the diagnostics screen and
   the recordings switch. The engine still has all three.

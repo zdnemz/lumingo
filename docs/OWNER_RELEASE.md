@@ -3,7 +3,7 @@
 `.github/workflows/release.yml` builds the app for Windows, macOS and Linux and
 makes one zip for each. Before a zip is uploaded, the workflow unpacks it on its
 own system, opens the program, and checks that it stays open and finds every
-lesson. It has never run yet, so the first run may need fixes.
+lesson. All three builds passed on 30 December 2026. No release has been made yet.
 
 ## Try the builds without a release
 

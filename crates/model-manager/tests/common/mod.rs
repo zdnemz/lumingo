@@ -137,6 +137,9 @@ impl Drop for TestServer {
 }
 
 fn serve(mut stream: TcpStream, state: &Mutex<State>, stop: &AtomicBool) -> std::io::Result<()> {
+    // On Windows an accepted socket inherits the listener's non-blocking mode,
+    // and a write to a full buffer would then end the response early.
+    stream.set_nonblocking(false)?;
     stream.set_read_timeout(Some(Duration::from_secs(5)))?;
     let mut raw = Vec::new();
     let mut byte = [0_u8; 1];

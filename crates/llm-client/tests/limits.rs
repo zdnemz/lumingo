@@ -242,6 +242,7 @@ async fn a_server_that_is_not_there_is_a_transport_error_after_one_retry() {
     // Windows takes about two seconds to say that nobody listens on a port.
     let mut options = quick_options();
     options.tutor.connect = Duration::from_secs(10);
+    options.tutor.first_token = Some(Duration::from_secs(30));
     options.tutor.total = Duration::from_secs(30);
     let factory = HttpClientFactory::new(&url, options.tutor.connect).expect("factory");
     let adapter = OpenAiChat::new(AdapterConfig {

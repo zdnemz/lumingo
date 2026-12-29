@@ -718,7 +718,8 @@ mod tests {
         assert_eq!(again, profile);
     }
 
-    /// A workload whose first `free_calls` calls return at once and whose later
+    /// A workload whose first `free_calls` calls take a moment (a clock may be
+    /// too coarse to see less than that, and zero is refused) and whose later
     /// calls wait until the other workload has also started. It can only
     /// succeed if the two really run at the same time.
     fn meets(
@@ -731,6 +732,7 @@ mod tests {
         move |_| {
             calls += 1;
             if calls <= free_calls {
+                std::thread::sleep(Duration::from_millis(1));
                 return Ok(());
             }
             mine.store(true, SeqCst);

@@ -3,6 +3,13 @@
 The version of the curriculum as a whole. Each unit also has a `content_version`
 of its own.
 
+## 0.5.0 (2026-12-30)
+
+- Units a1-u16 to a1-u30, content version 0.2.0: A1 now has all of its 30 units.
+  A critic who did not write them passed them. The owner has not reviewed them yet.
+- The syllabuses and rubrics of A2, B1, B2, C1 and C2: 30 entries each. The owner
+  has not reviewed them yet.
+
 ## 0.4.0 (2026-12-29)
 
 - The unit schema changed: the `learner_role` and `goals` of a `roleplay` now have
