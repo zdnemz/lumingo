@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-c1-spoken-production",
+  "version": 1,
+  "level": "C1",
+  "task_family": "spoken_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is said about the task, or the talk is about something else." } },
+      { "band": 1, "description": { "en": "The subject is named, but the talk stays on the surface. Most of the points asked for are missing." } },
+      { "band": 2, "description": { "en": "Most points are covered, but an important one is only mentioned, or the talk does not suit its listeners." } },
+      { "band": 3, "description": { "en": "All the points are covered with reasons, examples or details, and the talk suits its listeners and its purpose." } },
+      { "band": 4, "description": { "en": "All the points are covered in depth. The speaker chooses what matters most to these listeners and deals with a doubt they might have." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only a few loose words." } },
+      { "band": 1, "description": { "en": "Everyday words only, with long searches for words. Difficult ideas are left out or named in a very general way." } },
+      { "band": 2, "description": { "en": "Good general vocabulary, but exact words are missing at key points, and the same sentence patterns come back." } },
+      { "band": 3, "description": { "en": "Exact words for the subject, natural word partners and varied sentence patterns, with a tone that fits the occasion." } },
+      { "band": 4, "description": { "en": "A wide choice of words and patterns used for effect: to stress, to soften, to surprise or to move from a serious tone to a light one." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Frequent mistakes, also in ordinary sentences. The listener often has to guess." } },
+      { "band": 2, "description": { "en": "Ordinary sentences are right, but the longer or more formal patterns of the unit break down in about half of the attempts." } },
+      { "band": 3, "description": { "en": "Long and formal sentences are mostly right, the unit's patterns among them. The few slips do not disturb the listener." } },
+      { "band": 4, "description": { "en": "Hardly any slips from beginning to end, even in long sentences that the speaker builds while speaking." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "A list of remarks without an order that the listener could follow." } },
+      { "band": 2, "description": { "en": "There is a beginning, a middle and an end, but some steps are missing, or the links are mechanical." } },
+      { "band": 3, "description": { "en": "A clear structure. The listener always knows where the talk is, how a detail supports the main point and why the talk ends where it does." } },
+      { "band": 4, "description": { "en": "A structure that works on the listener: the points build on one another, side remarks lead back to the main line, and the ending answers the beginning." } }
+    ]
+  }
+}

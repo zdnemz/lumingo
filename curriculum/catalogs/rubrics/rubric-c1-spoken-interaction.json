@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-c1-spoken-interaction",
+  "version": 1,
+  "level": "C1",
+  "task_family": "spoken_interaction",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing in the conversation serves its purpose, or the learner talks about something else." } },
+      { "band": 1, "description": { "en": "The purpose is touched on, but the other speaker has to do almost all the work. The difficult part, such as the objection or the request, is never faced." } },
+      { "band": 2, "description": { "en": "Some goals are reached. At least one important goal is dropped or settled too quickly when the other speaker pushes back." } },
+      { "band": 3, "description": { "en": "All the goals are reached, including the difficult one. Positions are explained with reasons and details, and the result is clear to both sides." } },
+      { "band": 4, "description": { "en": "All the goals are reached under pressure, and the learner finds a solution or an angle that the task did not suggest." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only a few loose words." } },
+      { "band": 1, "description": { "en": "Everyday words only. The learner cannot name the finer points of the subject and falls back on very general words." } },
+      { "band": 2, "description": { "en": "Good general vocabulary, but the same phrases return, the tone stays the same for every listener, and set expressions sound learned by heart." } },
+      { "band": 3, "description": { "en": "The words fit the subject and the person. The learner uses natural word partners and some idiom, and finds another way to say something without a visible break." } },
+      { "band": 4, "description": { "en": "Wide and well-chosen language. The tone moves between formal and relaxed on purpose, and small differences in meaning are put into words." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Frequent mistakes, also in ordinary sentences. The listener often has to guess." } },
+      { "band": 2, "description": { "en": "Ordinary sentences are right, but the longer or more formal patterns of the unit break down in about half of the attempts." } },
+      { "band": 3, "description": { "en": "Long and formal sentences are mostly right, the unit's patterns among them. Slips are few, and the learner often corrects them at once." } },
+      { "band": 4, "description": { "en": "Hardly any slips, even in long sentences and in quick replies. The unit's patterns come without effort." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No reply follows from the one before it." } },
+      { "band": 1, "description": { "en": "Replies stand alone. The listener cannot see how they belong to the argument." } },
+      { "band": 2, "description": { "en": "Replies follow the topic, but longer turns lose their thread or lean on the same few linking words." } },
+      { "band": 3, "description": { "en": "Longer turns have a clear line. The learner signals a new point, an exception or a return to an earlier point in varied ways." } },
+      { "band": 4, "description": { "en": "The whole conversation has a line that is easy to follow. Earlier remarks are picked up and used, and few linking words are needed." } }
+    ],
+    "interaction": [
+      { "band": 0, "description": { "en": "The learner does not reply to the other speaker." } },
+      { "band": 1, "description": { "en": "Replies only when asked and does not notice when the other speaker is annoyed, joking or hinting." } },
+      { "band": 2, "description": { "en": "Keeps the exchange going, but misses hints, repeats the same position or interrupts at the wrong moment." } },
+      { "band": 3, "description": { "en": "Reacts to what is said and to what is only hinted at, takes and gives the turn politely, and disagrees without harming the relationship." } },
+      { "band": 4, "description": { "en": "Steers the exchange with tact: brings the other speaker in, eases tension, and changes approach when the first one does not work." } }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-c1-mediation",
+  "version": 1,
+  "level": "C1",
+  "task_family": "mediation",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing from the source reaches the other person, or the answer is about something else." } },
+      { "band": 1, "description": { "en": "One or two loose facts are passed on. The main point is missing or wrong." } },
+      { "band": 2, "description": { "en": "The main point is passed on, but an important detail is lost or twisted, or much is included that this person does not need." } },
+      { "band": 3, "description": { "en": "The main point and the details that matter to this person are passed on correctly, and the rest is left out. Nothing is added as if it stood in the source." } },
+      { "band": 4, "description": { "en": "The person gets exactly what they need to understand or act. Doubts, limits and differences of opinion in the source are kept, and the learner's own view is marked as such." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only copied words." } },
+      { "band": 1, "description": { "en": "Copies phrases from the source, also where this person will not understand them." } },
+      { "band": 2, "description": { "en": "Puts some of the source into other words, but technical or sharp phrases slip through unchanged, or the simple version loses the meaning." } },
+      { "band": 3, "description": { "en": "Puts the source into words that suit this person: explains terms, finds an everyday comparison, and softens or tightens the tone where needed." } },
+      { "band": 4, "description": { "en": "Moves freely between the language of the source and the language of the person, and finds words for things that have no direct match." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Frequent mistakes, also in ordinary sentences, so that the person could misunderstand the message." } },
+      { "band": 2, "description": { "en": "Ordinary sentences are right, but mistakes in longer sentences sometimes blur who said, did or wants what." } },
+      { "band": 3, "description": { "en": "Long sentences are mostly right, those that report other people's words among them. The few slips do not change the message." } },
+      { "band": 4, "description": { "en": "Hardly any slips, even where several people's views are reported in one sentence." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "Pieces of the source appear in no useful order." } },
+      { "band": 2, "description": { "en": "Follows the order of the source step by step, even where another order would help this person." } },
+      { "band": 3, "description": { "en": "The information is put in a new order that suits this person, with the most important point easy to find and clear links between the points." } },
+      { "band": 4, "description": { "en": "Several pieces of information become one clear whole. The person can see at once how the points hang together and what follows from them." } }
+    ]
+  }
+}

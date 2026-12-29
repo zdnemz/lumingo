@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-c1-written-production",
+  "version": 1,
+  "level": "C1",
+  "task_family": "written_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is written about the task, or the text is about something else." } },
+      { "band": 1, "description": { "en": "The subject is named, but most of the points asked for are missing, and it is not clear who the text is for." } },
+      { "band": 2, "description": { "en": "Most points are covered, but an important one is only mentioned, or the text does not do what this reader needs." } },
+      { "band": 3, "description": { "en": "All the points are developed with reasons, examples or details. The text looks and sounds like its kind and suits its reader." } },
+      { "band": 4, "description": { "en": "All the points are developed, the weight lies where this reader needs it, and a likely question or objection is answered in advance." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only a few loose words." } },
+      { "band": 1, "description": { "en": "Everyday words and short patterns only. Difficult ideas are left out or named in a very general way." } },
+      { "band": 2, "description": { "en": "Good general vocabulary, but words are repeated, some word partners sound translated, and formal and informal language are mixed by accident." } },
+      { "band": 3, "description": { "en": "Exact words, natural word partners and varied sentence patterns. The tone is kept from beginning to end." } },
+      { "band": 4, "description": { "en": "A wide choice of words and patterns that serves a purpose: dense where the text must be brief, light where the reader needs air, with fine differences in meaning." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Frequent mistakes in grammar, spelling and punctuation, also in ordinary sentences. The reader often has to guess." } },
+      { "band": 2, "description": { "en": "Ordinary sentences are right, but the longer or more formal patterns of the unit go wrong in about half of the attempts, or punctuation makes long sentences hard to read." } },
+      { "band": 3, "description": { "en": "Long and formal sentences are mostly right, the unit's patterns among them. Spelling and punctuation help the reader, and slips are few." } },
+      { "band": 4, "description": { "en": "Hardly any slips. The text could be sent or printed after a quick read-through." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "A list of statements without an order that the reader could follow." } },
+      { "band": 2, "description": { "en": "The text has paragraphs, but some have no main point, or the same linking words are used to join everything." } },
+      { "band": 3, "description": { "en": "Each paragraph has one job, and the order makes sense. Links, reference words and summary nouns carry the reader from one point to the next." } },
+      { "band": 4, "description": { "en": "The line of thought carries the reader without effort. Paragraphs prepare one another, and the ending adds something and does not only repeat." } }
+    ]
+  }
+}
