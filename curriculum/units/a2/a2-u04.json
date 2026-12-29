@@ -1,0 +1,1352 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u04",
+  "level": "A2",
+  "sequence": 4,
+  "title": {
+    "en": "I left my phone on the train",
+    "id": "Ponsel saya ketinggalan di kereta"
+  },
+  "theme": "lost_and_found",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u03"
+  ],
+  "objectives": [
+    {
+      "id": "o1-report-lost-thing",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can report a lost thing at a station office and describe it.",
+        "id": "Saya bisa melaporkan barang hilang di kantor stasiun dan menyebutkan ciri-cirinya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-explain-before",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can explain where I went and what I did before I lost something.",
+        "id": "Saya bisa menjelaskan ke mana saya pergi dan apa yang saya lakukan sebelum kehilangan sesuatu."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-office-message",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand a voice message from an office that has my lost bag.",
+        "id": "Saya bisa memahami pesan suara dari kantor yang menemukan tas saya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-st-ft-ae-eh",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the last two sounds in 'lost' and 'left', and hear the different vowels in 'bag' and 'left'.",
+        "id": "Saya bisa mengucapkan dua bunyi terakhir dalam 'lost' dan 'left', serta membedakan bunyi vokal dalam 'bag' dan 'left'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-notices",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read notices about lost and found things and match a thing with its owner.",
+        "id": "Saya bisa membaca pengumuman barang hilang dan barang temuan, lalu mencocokkan barang dengan pemiliknya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-notice",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a notice about something I lost, with the place, the time and a clear description.",
+        "id": "Saya bisa menulis pengumuman tentang barang saya yang hilang, lengkap dengan tempat, waktu, dan ciri-cirinya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-lose",
+        "lemma": "lose",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kehilangan"
+        },
+        "example": "I lost my keys at the market yesterday."
+      },
+      {
+        "id": "v-find",
+        "lemma": "find",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menemukan"
+        },
+        "example": "My daughter found some money in an old coat."
+      },
+      {
+        "id": "v-leave",
+        "lemma": "leave",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "meninggalkan (barang), ketinggalan"
+        },
+        "example": "Galuh left her glasses at the restaurant."
+      },
+      {
+        "id": "v-forget",
+        "lemma": "forget",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lupa, lupa membawa"
+        },
+        "example": "It's raining, and I forgot my umbrella!"
+      },
+      {
+        "id": "v-put",
+        "lemma": "put",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menaruh, meletakkan"
+        },
+        "example": "He put his ticket in his shoe."
+      },
+      {
+        "id": "v-earphones",
+        "lemma": "earphones",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penyuara telinga, earphone"
+        },
+        "example": "I listen to podcasts with my earphones."
+      },
+      {
+        "id": "v-phone-case",
+        "lemma": "phone case",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sarung ponsel, casing HP"
+        },
+        "example": "Her phone case is pink."
+      },
+      {
+        "id": "v-pocket",
+        "lemma": "pocket",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "saku, kantong"
+        },
+        "example": "The tickets are in my pocket."
+      },
+      {
+        "id": "v-handle",
+        "lemma": "handle",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "gagang, pegangan"
+        },
+        "example": "The handle of this cup is hot."
+      },
+      {
+        "id": "v-sticker",
+        "lemma": "sticker",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "stiker"
+        },
+        "example": "There's a sticker on my laptop."
+      },
+      {
+        "id": "v-leather",
+        "lemma": "leather",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kulit (bahan tas atau sepatu)"
+        },
+        "example": "These leather shoes are very expensive."
+      },
+      {
+        "id": "v-plastic",
+        "lemma": "plastic",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "plastik"
+        },
+        "example": "The chairs in the cafe are plastic."
+      },
+      {
+        "id": "v-wooden",
+        "lemma": "wooden",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dari kayu"
+        },
+        "example": "We have a big wooden table."
+      },
+      {
+        "id": "v-round",
+        "lemma": "round",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bulat, bundar"
+        },
+        "example": "My grandmother has round glasses."
+      },
+      {
+        "id": "v-brown",
+        "lemma": "brown",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "cokelat (warna)"
+        },
+        "example": "He has brown eyes."
+      },
+      {
+        "id": "v-grey",
+        "lemma": "grey",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "abu-abu"
+        },
+        "example": "The sky is grey this morning."
+      },
+      {
+        "id": "v-dark-blue",
+        "lemma": "dark blue",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "biru tua"
+        },
+        "example": "Our uniform is dark blue."
+      },
+      {
+        "id": "v-owner",
+        "lemma": "owner",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pemilik"
+        },
+        "example": "Who's the owner of this car?"
+      },
+      {
+        "id": "v-passenger",
+        "lemma": "passenger",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penumpang"
+        },
+        "example": "There were only six passengers on the bus."
+      },
+      {
+        "id": "v-notice",
+        "lemma": "notice",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pengumuman"
+        },
+        "example": "There's a notice on the door of the library."
+      },
+      {
+        "id": "v-lost-property-office",
+        "lemma": "lost property office",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "kantor barang hilang"
+        },
+        "example": "The lost property office is behind the station."
+      },
+      {
+        "id": "v-what-look-like",
+        "lemma": "What does it look like?",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Seperti apa bentuknya?"
+        },
+        "example": "You lost a bag? What does it look like?"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-past-simple-irregular",
+        "name": "I left, I lost, I found",
+        "pattern": "I / you / he / she / we / they + past verb: leave > left, lose > lost, find > found, take > took, see > saw, go > went, get > got, have > had, forget > forgot, put > put. The form is the same for every person.",
+        "note": {
+          "en": "These verbs have no -ed. Learn the past form with the verb: take, took.",
+          "id": "Kata kerja ini tidak memakai -ed. Hafalkan bentuk lampaunya berpasangan: 'take, took'. Bentuknya sama untuk semua orang."
+        }
+      },
+      {
+        "id": "g-past-simple-negative",
+        "name": "I didn't see it",
+        "pattern": "I / you / he / she / we / they + didn't + verb: I didn't see it. She didn't take her bag.",
+        "note": {
+          "en": "After 'didn't', use the verb from the dictionary: didn't take, not 'didn't took'.",
+          "id": "Setelah 'didn't', pakai kata kerja bentuk dasar. 'Didn't' sudah menunjukkan masa lalu, jadi 'didn't take', bukan 'didn't took'."
+        }
+      },
+      {
+        "id": "g-past-simple-be",
+        "name": "It was on the seat",
+        "pattern": "I / he / she / it + was / wasn't: It was in my bag. you / we / they + were / weren't: They were on the table. Where was it? Was it black?",
+        "note": {
+          "en": "Use 'was' for one thing and 'were' for two or more things.",
+          "id": "Pakai 'was' untuk satu benda dan 'were' untuk lebih dari satu. 'Earphones' selalu jamak, jadi 'They were in my bag'."
+        }
+      },
+      {
+        "id": "g-article-the",
+        "name": "a wallet, then the wallet",
+        "pattern": "The first time: a / an + thing: I found a wallet. After that: the + thing: The wallet was brown.",
+        "note": {
+          "en": "Use 'a' for a new thing. Use 'the' when we both know the thing.",
+          "id": "Pakai 'a' saat benda baru disebut, lalu 'the' saat pendengar sudah tahu benda mana yang dimaksud, seperti '-nya' atau 'itu'."
+        }
+      },
+      {
+        "id": "g-prepositions-place",
+        "name": "on the train, in a taxi, under the seat",
+        "pattern": "on + the train / the bus / the seat. in + a taxi / my bag / my pocket. under, behind, next to, between + the + thing.",
+        "note": {
+          "en": "Say 'on the bus' and 'on the train', but 'in a taxi' and 'in the car'.",
+          "id": "Untuk bus dan kereta pakai 'on', tetapi untuk taksi dan mobil pakai 'in'. Dalam bahasa Indonesia semuanya 'di'."
+        }
+      }
+    ],
+    "functions": [
+      "reporting_a_lost_thing",
+      "describing_an_object"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-final-st-ft",
+        "focus": "The last two sounds in 'lost' and 'left'",
+        "phonemes": [
+          "S",
+          "F",
+          "T"
+        ],
+        "examples": [
+          "lost",
+          "left",
+          "best",
+          "gift"
+        ]
+      },
+      {
+        "id": "p-ae-eh",
+        "focus": "The vowel in 'bag' and the vowel in 'left'",
+        "phonemes": [
+          "AE",
+          "EH"
+        ],
+        "examples": [
+          "bag",
+          "black",
+          "left",
+          "red"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-irregular",
+      "kind": "explanation",
+      "text": {
+        "en": "Many common verbs have a special past form. There is no rule. Learn them in pairs: lose, lost; find, found; see, saw.",
+        "id": "Banyak kata kerja yang sering dipakai punya bentuk lampau khusus, tanpa -ed. Tidak ada rumusnya, jadi hafalkan berpasangan: 'lose, lost', 'find, found', 'see, saw'."
+      },
+      "examples": [
+        {
+          "en": "I went to the bank and then took a bus.",
+          "id": "Saya pergi ke bank, lalu naik bus."
+        },
+        {
+          "en": "She saw a phone under the chair.",
+          "id": "Dia melihat sebuah ponsel di bawah kursi."
+        }
+      ]
+    },
+    {
+      "id": "pr-didnt",
+      "kind": "explanation",
+      "text": {
+        "en": "For 'not' in the past, say 'didn't' and the short verb: I didn't see it. With 'was' and 'were', say 'wasn't' and 'weren't'.",
+        "id": "Untuk 'tidak' di masa lalu, pakai 'didn't' dan kata kerja bentuk dasar. Tetapi kalau kalimatnya memakai 'was' atau 'were', cukup 'wasn't' atau 'weren't', tanpa 'didn't'."
+      },
+      "examples": [
+        {
+          "en": "I didn't take your keys.",
+          "id": "Saya tidak mengambil kuncimu."
+        },
+        {
+          "en": "My wallet wasn't in my bag.",
+          "id": "Dompet saya tidak ada di tas."
+        }
+      ]
+    },
+    {
+      "id": "pr-lose-leave-forget",
+      "kind": "explanation",
+      "text": {
+        "en": "With a place, say 'left': I left my phone on the train. 'I lost my phone' means: I don't know where it is. 'I forgot my phone' often means: it's still at home.",
+        "id": "Kita berkata 'HP saya ketinggalan di kereta', tetapi dalam bahasa Inggris orangnya yang menjadi subjek: 'I left my phone on the train'. Kalau tempatnya disebut, pakai 'left', bukan 'forgot'. 'Lost' berarti hilang dan kamu tidak tahu di mana."
+      },
+      "examples": [
+        {
+          "en": "I left my jacket at your house.",
+          "id": "Jaket saya ketinggalan di rumahmu."
+        },
+        {
+          "en": "Yoga lost his wallet last week.",
+          "id": "Dompet Yoga hilang minggu lalu."
+        }
+      ]
+    },
+    {
+      "id": "pr-the",
+      "kind": "explanation",
+      "text": {
+        "en": "The first time, say 'a': I found a bag. The second time, say 'the': The bag was on a chair.",
+        "id": "Saat pertama kali menyebut benda, pakai 'a' atau 'an'. Setelah itu pakai 'the', karena pendengar sudah tahu benda yang mana. Kira-kira seperti 'sebuah tas', lalu 'tas itu'."
+      },
+      "examples": [
+        {
+          "en": "I saw a man with an umbrella. The umbrella was red.",
+          "id": "Saya melihat seorang pria membawa payung. Payung itu merah."
+        }
+      ]
+    },
+    {
+      "id": "pr-on-in-under",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'on the train' and 'on the bus', but 'in a taxi'. For a small place, say 'on the seat', 'under the seat' or 'in my pocket'.",
+        "id": "Kata 'di' punya banyak padanan. Untuk kendaraan besar seperti bus dan kereta pakai 'on', untuk mobil dan taksi pakai 'in'. Setelah itu sebutkan tempat pastinya, misalnya 'under the seat'."
+      },
+      "examples": [
+        {
+          "en": "My bag was on the bus, behind the driver.",
+          "id": "Tas saya ada di bus, di belakang sopir."
+        },
+        {
+          "en": "He left his hat in a taxi.",
+          "id": "Topinya ketinggalan di taksi."
+        }
+      ]
+    },
+    {
+      "id": "pr-describe",
+      "kind": "explanation",
+      "text": {
+        "en": "The order is size, colour, material: a small brown leather wallet. Then add one special thing: It has a red pocket. There's a sticker on it.",
+        "id": "Dalam bahasa Indonesia sifat ada di belakang benda, tetapi dalam bahasa Inggris di depan: ukuran, warna, lalu bahan. Setelah itu tambahkan satu ciri khusus supaya petugas mudah mengenalinya."
+      },
+      "examples": [
+        {
+          "en": "It's a big grey plastic box.",
+          "id": "Itu kotak plastik besar berwarna abu-abu."
+        },
+        {
+          "en": "They're white earphones in a round case.",
+          "id": "Itu earphone putih dalam wadah bulat."
+        }
+      ]
+    },
+    {
+      "id": "pr-look-like",
+      "kind": "tip",
+      "text": {
+        "en": "At the office, people ask 'What does it look like?' Don't answer with 'It looks like black'. Say 'It's black' or 'It has a wooden handle'.",
+        "id": "Pertanyaan 'What does it look like?' menanyakan ciri-ciri barang. Jawab langsung dengan 'It's ...' atau 'It has ...', bukan 'It looks like black'."
+      },
+      "examples": [
+        {
+          "en": "What does your umbrella look like? It's long and dark blue.",
+          "id": "Payungmu seperti apa? Panjang dan biru tua."
+        }
+      ]
+    },
+    {
+      "id": "pr-office",
+      "kind": "culture_note",
+      "text": {
+        "en": "In Britain, the place for lost things at a station is the 'lost property office'. In many other countries, the sign says 'Lost and Found'.",
+        "id": "Di Inggris, tempat mengurus barang hilang di stasiun disebut 'lost property office'. Di banyak negara lain, tulisannya 'Lost and Found'. Artinya sama."
+      }
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "Say both sounds at the end: los-t, lef-t. Open your mouth wide for 'bag'. Open it only a little for 'left'.",
+        "id": "Ucapkan kedua bunyi di akhir kata: s lalu t dalam 'lost', f lalu t dalam 'left'. Jangan berhenti di 'los' atau 'lef'. Untuk 'bag', buka mulut lebar. Untuk 'left', bunyinya seperti e dalam 'bebek'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-green-case",
+      "title": "The phone in the green case",
+      "context": {
+        "en": "Laras got off the train from Solo in Yogyakarta. Now she's at the lost property office at the station.",
+        "id": "Laras baru tiba di Yogyakarta naik kereta dari Solo. Sekarang dia ada di kantor barang hilang di stasiun."
+      },
+      "turns": [
+        {
+          "speaker": "Officer",
+          "text": "Good afternoon. Can I help you?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "Yes, please. I left my phone on the train from Solo."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Oh, I'm sorry. Which train were you on?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "The eleven o'clock train. I got off here at quarter past twelve."
+        },
+        {
+          "speaker": "Officer",
+          "text": "And where was your phone?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "I put it on the seat next to me. Then I took my bag and got off, but I didn't take the phone."
+        },
+        {
+          "speaker": "Officer",
+          "text": "What does it look like?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "It's black, and it's in a green plastic case. There's a sticker on the case, a fat white cat."
+        },
+        {
+          "speaker": "Officer",
+          "text": "A fat white cat? One moment, please."
+        },
+        {
+          "speaker": "Laras",
+          "text": "I called my number, but nobody answered."
+        },
+        {
+          "speaker": "Officer",
+          "text": "A passenger found a phone under a seat and gave it to the driver. Is this your phone?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "Yes! That's my phone, and that's my cat! Thank you so much!"
+        },
+        {
+          "speaker": "Officer",
+          "text": "You're welcome. And is this your umbrella too?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "Oh no. Yes, it is. I didn't know that was on the train too!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-report-lost-thing",
+        "o5-read-notices"
+      ],
+      "instructions": {
+        "en": "What is it? Match each sentence with the right word.",
+        "id": "Benda atau orang apa ini? Pasangkan setiap kalimat dengan kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It's part of your jacket or your trousers. You put small things in it.",
+          "right": "pocket"
+        },
+        {
+          "left": "You listen to music with them.",
+          "right": "earphones"
+        },
+        {
+          "left": "It's like a jacket for your phone.",
+          "right": "phone case"
+        },
+        {
+          "left": "You hold this part of an umbrella in your hand.",
+          "right": "handle"
+        },
+        {
+          "left": "This person is on the bus, but isn't the driver.",
+          "right": "passenger"
+        },
+        {
+          "left": "You found a bag. It's this person's bag.",
+          "right": "owner"
+        },
+        {
+          "left": "You read it on a wall or a door.",
+          "right": "notice"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-bag",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-report-lost-thing",
+        "o3-office-message"
+      ],
+      "instructions": {
+        "en": "A woman talks to a waiter in a cafe. Listen. Which bag is it?",
+        "id": "Seorang perempuan berbicara dengan pelayan di kafe. Dengarkan. Tas yang mana?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "Excuse me. I had lunch here today, and I left my bag under the table. No, it wasn't a big bag. It's small and black, but the pocket is red. My glasses are in it.",
+      "stem": "The woman's bag is ___.",
+      "options": [
+        "small and red, with a black pocket",
+        "big and black, with a red pocket",
+        "small and black, with a red pocket"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "She says it wasn't a big bag. The bag is black, and only the pocket is red.",
+        "id": "Dia berkata tasnya bukan tas besar. Tasnya hitam, dan yang merah hanya sakunya."
+      }
+    },
+    {
+      "id": "a03-match-past",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-before"
+      ],
+      "instructions": {
+        "en": "Match each verb with its past form.",
+        "id": "Pasangkan setiap kata kerja dengan bentuk lampaunya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "leave",
+          "right": "left"
+        },
+        {
+          "left": "lose",
+          "right": "lost"
+        },
+        {
+          "left": "find",
+          "right": "found"
+        },
+        {
+          "left": "take",
+          "right": "took"
+        },
+        {
+          "left": "see",
+          "right": "saw"
+        },
+        {
+          "left": "go",
+          "right": "went"
+        },
+        {
+          "left": "get",
+          "right": "got"
+        },
+        {
+          "left": "forget",
+          "right": "forgot"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-jacket",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-before"
+      ],
+      "instructions": {
+        "en": "Read about Bagus and his jacket. Type the verb in brackets in the past. For 'not', use 'didn't'.",
+        "id": "Baca cerita Bagus dan jaketnya. Ketik kata kerja dalam kurung dalam bentuk lampau. Untuk 'not', pakai 'didn't'."
+      },
+      "scoring": "deterministic",
+      "text": "Yesterday Bagus ___ (go) to the airport by train. It was hot, and he ___ (put) his jacket under his seat. At the airport he ___ (take) his bag and got off, but he ___ (not take) his jacket. On the plane it was very cold! He ___ (see) a woman with two jackets, but he ___ (not ask) her for help.",
+      "answers": [
+        [
+          "went"
+        ],
+        [
+          "put"
+        ],
+        [
+          "took"
+        ],
+        [
+          "didn't take",
+          "did not take"
+        ],
+        [
+          "saw"
+        ],
+        [
+          "didn't ask",
+          "did not ask"
+        ]
+      ],
+      "explanation": {
+        "en": "'Go', 'put', 'take' and 'see' have special past forms. After 'didn't', use the short verb: didn't take.",
+        "id": "'Go', 'put', 'take', dan 'see' punya bentuk lampau khusus, dan 'put' tidak berubah. Setelah 'didn't', kata kerjanya kembali ke bentuk dasar: 'took', tetapi 'didn't take'."
+      }
+    },
+    {
+      "id": "a05-read-keys",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-notices",
+        "o2-explain-before"
+      ],
+      "instructions": {
+        "en": "Nadia writes to her friend Bayu. Read her message. Where are the keys?",
+        "id": "Nadia menulis pesan kepada temannya, Bayu. Bacalah pesannya. Di mana kuncinya?"
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Bayu! Thanks for dinner. It was great! But I have a problem. I can't find my keys. I put my keys and my phone on the table next to your sofa. Later I took my phone and my jacket and walked home. My sister opened the door for me. I looked in my jacket, but the pockets were empty. I looked in the street too. Can you help me?\nNadia",
+      "stem": "Bayu reads the message and thinks: \"I know! The keys are ___.\"",
+      "options": [
+        "in Nadia's jacket",
+        "on my table",
+        "in the street"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Nadia put the keys and the phone on the table. She took the phone and the jacket, but not the keys.",
+        "id": "Nadia menaruh kunci dan ponselnya di atas meja. Saat pulang dia hanya mengambil ponsel dan jaket, jadi kuncinya masih di rumah Bayu."
+      }
+    },
+    {
+      "id": "a06-gap-a-an-the",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-report-lost-thing",
+        "o6-write-notice"
+      ],
+      "instructions": {
+        "en": "Type 'a', 'an' or 'the'.",
+        "id": "Ketik 'a', 'an', atau 'the'."
+      },
+      "scoring": "deterministic",
+      "text": "Bus driver: \"Good evening. I found two things on my bus today: ___ umbrella and ___ wallet. ___ umbrella was behind my seat, and ___ wallet was on the floor.\"",
+      "answers": [
+        [
+          "an"
+        ],
+        [
+          "a"
+        ],
+        [
+          "The"
+        ],
+        [
+          "the"
+        ]
+      ],
+      "explanation": {
+        "en": "The first time, the things are new: an umbrella, a wallet. Then we know them: the umbrella, the wallet.",
+        "id": "Pertama kali disebut, bendanya masih baru: 'an umbrella' (diawali bunyi vokal) dan 'a wallet'. Setelah itu kita sudah tahu benda yang mana, jadi pakai 'the'."
+      }
+    },
+    {
+      "id": "a07-shadow",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-report-lost-thing",
+        "o4-st-ft-ae-eh"
+      ],
+      "instructions": {
+        "en": "Listen to Laras and the officer. Say each line after them.",
+        "id": "Dengarkan Laras dan petugas, lalu tirukan setiap baris."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-green-case"
+    },
+    {
+      "id": "a08-pairs-bag-beg",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-st-ft-ae-eh"
+      ],
+      "instructions": {
+        "en": "Listen and choose the word you hear. The meanings are not important here.",
+        "id": "Dengarkan, lalu pilih kata yang kamu dengar. Arti kata-katanya tidak penting di sini."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "bag",
+          "b": "beg",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sand",
+          "b": "send",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "had",
+          "b": "head",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "land",
+          "b": "lend",
+          "focus": "AE and EH"
+        }
+      ]
+    },
+    {
+      "id": "a09-reorder-didnt",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-before"
+      ],
+      "instructions": {
+        "en": "Your brother can't find his wallet. Put the words in order and answer him.",
+        "id": "Adikmu mencari dompetnya. Susun kata-kata berikut untuk menjawabnya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "bed",
+        "under",
+        "I",
+        "see",
+        "the",
+        "it",
+        "didn't"
+      ],
+      "answer": "I didn't see it under the bed",
+      "explanation": {
+        "en": "Say 'didn't' and then 'see'. The place is at the end.",
+        "id": "Setelah 'I' ada 'didn't', lalu kata kerja dasar 'see'. Keterangan tempat ada di akhir."
+      }
+    },
+    {
+      "id": "a10-gap-describe",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-report-lost-thing",
+        "o6-write-notice"
+      ],
+      "instructions": {
+        "en": "Read about a lost bag. Type one word in each gap: 'dark', 'handle', 'leather', 'pocket', 'round' or 'sticker'. Use each word one time.",
+        "id": "Baca ciri-ciri tas yang hilang. Ketik satu kata di setiap bagian kosong: 'dark', 'handle', 'leather', 'pocket', 'round', atau 'sticker'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "My bag isn't black. It's ___ blue. It isn't plastic. It's real ___. It's ___, like a big plate, and you can carry it by the wooden ___. There's a small ___ inside for a phone. On the front there's a yellow ___ of a bird.",
+      "answers": [
+        [
+          "dark"
+        ],
+        [
+          "leather"
+        ],
+        [
+          "round"
+        ],
+        [
+          "handle"
+        ],
+        [
+          "pocket"
+        ],
+        [
+          "sticker"
+        ]
+      ],
+      "explanation": {
+        "en": "'Dark' goes with a colour. 'Leather' and 'plastic' are materials. A plate is round.",
+        "id": "'Dark blue' berarti biru tua. 'Leather' dan 'plastic' menyebutkan bahan. Bentuk piring adalah 'round'. Tas dibawa dengan memegang 'handle'."
+      }
+    },
+    {
+      "id": "a11-speak-before",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-explain-before"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a friend about a day when you lost something or left it in a place. The story can be true or invented. Say where you went and what you did before that. Say what you lost and what it looks like. At the end, say if you found it.",
+        "id": "Ceritakan kepada teman tentang hari ketika barangmu hilang atau ketinggalan. Ceritanya boleh nyata, boleh karangan. Sebutkan ke mana kamu pergi dan apa yang kamu lakukan sebelumnya. Sebutkan barangnya dan ciri-cirinya. Terakhir, katakan apakah barang itu ketemu."
+      },
+      "content_points": [
+        "where the speaker went, in the past",
+        "two things the speaker did before the thing was lost",
+        "what the thing is and what it looks like",
+        "if the speaker found it or not"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Yesterday I go market. I lost umbrella. Umbrella red. I not found."
+        },
+        {
+          "band": "at",
+          "text": "Last Saturday I went to the market with my mother. We bought some fruit, and then we had coffee. I put my umbrella under the table. We took a bus home, but I didn't have my umbrella. My umbrella is dark blue, and it has a wooden handle. I went back to the cafe on Sunday, and it was still there!"
+        },
+        {
+          "band": "above",
+          "text": "Last month I lost my favourite wallet. It was a small brown leather wallet, a present from my wife. I got up late that day, and I was very tired. First I took a taxi to the office. I paid the driver and put the wallet on the seat, not in my pocket. Then I wanted some breakfast, but I didn't have any money! I called the taxi company, and a kind woman answered. The driver found my wallet behind the seat, and he brought it to my office at lunchtime. I gave him a big box of cakes."
+        }
+      ],
+      "min_words": 30,
+      "max_words": 120
+    },
+    {
+      "id": "a12-read-set-board",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-notices"
+      ],
+      "instructions": {
+        "en": "These notices are on a wall at a bus station. Read them and find the owners.",
+        "id": "Pengumuman ini ada di dinding terminal bus. Bacalah dan temukan para pemilik barangnya."
+      },
+      "scoring": "deterministic",
+      "passage": "LOST AND FOUND\n\n1. FOUND: a small brown wallet, under a chair near the ticket office, on Monday evening. There was no money in it, but there was a photo of two children. Ask at the information desk.\n\n2. LOST: I left my black umbrella on the number 7 bus on Tuesday morning. It's long, and it has a wooden handle. It was my grandfather's. Please call Arif, 555 0134.\n\n3. FOUND: a long black umbrella with a plastic handle, on the number 7 bus, on Tuesday evening. Call Mei, 555 0178.\n\n4. LOST: white earphones in a round blue case. There's a star sticker on the case. I had them at lunch in the cafe on Wednesday, but they weren't in my bag on the bus home. Ratna, 555 0162.\n\n5. FOUND: a round case with a star on it, under a table. The earphones are inside. Ask at the cafe.",
+      "questions": [
+        {
+          "stem": "Mei found an umbrella, but it isn't Arif's umbrella. The ___ is different.",
+          "options": [
+            "colour",
+            "handle",
+            "bus number"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Arif's umbrella has a wooden handle. Mei's notice says a plastic handle. The colour and the bus are the same.",
+            "id": "Gagang payung Arif dari kayu, sedangkan payung yang ditemukan Mei bergagang plastik. Warna dan nomor busnya sama."
+          }
+        },
+        {
+          "stem": "Ratna reads all the notices. Then she goes to ___.",
+          "options": [
+            "the cafe",
+            "the information desk",
+            "the number 7 bus"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Notice 5 is about her earphones: a round case with a star. The notice says 'Ask at the cafe'.",
+            "id": "Pengumuman 5 cocok dengan barang Ratna: wadah bulat dengan bintang. Di situ tertulis bahwa barangnya bisa ditanyakan di kafe."
+          }
+        },
+        {
+          "stem": "Hana: \"I was at the station on Monday, and now I don't have the picture of my son and daughter!\" Hana lost ___.",
+          "options": [
+            "her phone",
+            "her bag",
+            "her wallet"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "There was a photo of two children in the wallet, and a person found it on Monday.",
+            "id": "Di dalam dompet yang ditemukan hari Senin ada foto dua anak. Jadi, Hana adalah pemilik dompet itu."
+          }
+        },
+        {
+          "stem": "___ people wrote a notice about their own things.",
+          "options": [
+            "Two",
+            "Three",
+            "Five"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Only Arif and Ratna wrote 'LOST'. The other three notices are about things from other people.",
+            "id": "Hanya Arif dan Ratna yang menulis 'LOST' tentang barangnya sendiri. Tiga pengumuman lain ditulis untuk barang temuan milik orang lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13-listen-set-backpack",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-office-message"
+      ],
+      "instructions": {
+        "en": "Dewi lost her backpack at a station. Now there's a voice message on her phone. Listen, then answer the questions.",
+        "id": "Ransel Dewi hilang di stasiun. Sekarang ada pesan suara di ponselnya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning. This is a message for Dewi. My name is Tom, and I work at the lost property office at Central Station. Last night a passenger found a grey backpack on platform four and gave it to us. There was a notebook inside with your name and phone number in it. There were some keys too, but we didn't find a wallet. The office is behind the ticket machines. We open at nine every day and close at five, but on Saturday we close at one. Please bring your passport. Thank you, and goodbye.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "A passenger found the backpack ___.",
+          "options": [
+            "on a platform",
+            "on a train",
+            "behind the ticket machines"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "It was on platform four. The office is behind the ticket machines.",
+            "id": "Seorang penumpang menemukannya di peron empat. Yang ada di belakang mesin tiket adalah kantornya."
+          }
+        },
+        {
+          "stem": "Tom has Dewi's phone number. It was ___.",
+          "options": [
+            "on her keys",
+            "in her wallet",
+            "in her notebook"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Her name and number were in the notebook. Tom didn't find a wallet.",
+            "id": "Nama dan nomor teleponnya tertulis di buku catatan. Tom tidak menemukan dompet."
+          }
+        },
+        {
+          "stem": "Dewi listens to the message on Saturday at two o'clock. The office is ___.",
+          "options": [
+            "open until five",
+            "closed",
+            "open for one more hour"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The office closes at five on other days, but at one on Saturday.",
+            "id": "Pada hari lain kantornya tutup jam lima, tetapi hari Sabtu tutup jam satu. Jam dua sudah tutup."
+          }
+        },
+        {
+          "stem": "Dewi goes to the office on Monday. She takes ___ with her.",
+          "options": [
+            "her notebook",
+            "her passport",
+            "her keys"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Tom says 'Please bring your passport'. Her notebook and keys are in the backpack.",
+            "id": "Tom meminta Dewi membawa paspor. Buku catatan dan kuncinya masih ada di dalam ransel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a14-roleplay-office",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-report-lost-thing"
+      ],
+      "instructions": {
+        "en": "Talk to the officer and get your bag back.",
+        "id": "Berbicaralah dengan petugas dan dapatkan kembali tasmu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You left your bag on a train this morning. Now you're at the lost property office at the station. Tell the officer about the bag. You can choose the bag and the things in it.",
+        "id": "Tasmu ketinggalan di kereta tadi pagi. Sekarang kamu ada di kantor barang hilang di stasiun. Jelaskan tas itu kepada petugas. Kamu bebas menentukan seperti apa tasnya dan apa isinya."
+      },
+      "tutor_role": "Carmen, a kind and careful officer at a lost property office. She speaks slowly, in short sentences, and asks one question at a time: 'Which train were you on?', 'Where was the bag?', 'What does it look like?', 'What was in it?' She doesn't show a bag before the learner says its colour, its size and one special thing. The small surprise: there are two bags, and they look the same, like the learner's bag. One has a sticker of a banana on it. The other has a train ticket in the pocket. Carmen asks a question about each bag, and then she gives the right bag to the learner. If the learner makes a mistake with a past verb, she says the right form in her answer, such as 'Ah, you left it on the seat.' At the end she says goodbye.",
+      "learner_role": {
+        "en": "Yourself, a passenger with a lost bag",
+        "id": "Dirimu sendiri, penumpang yang kehilangan tas"
+      },
+      "goals": [
+        {
+          "en": "Say what the problem is: 'I left my bag on the train.'",
+          "id": "Sebutkan masalahnya: 'I left my bag on the train.'"
+        },
+        {
+          "en": "Say where the bag was: 'It was under my seat.'",
+          "id": "Sebutkan letak tasnya: 'It was under my seat.'"
+        },
+        {
+          "en": "Say what it looks like: 'It's small and dark blue.'",
+          "id": "Sebutkan ciri-cirinya: 'It's small and dark blue.'"
+        },
+        {
+          "en": "Say what was in the bag: 'There was a book in it.'",
+          "id": "Sebutkan satu benda di dalam tas: 'There was a book in it.'"
+        },
+        {
+          "en": "Listen to the officer and choose the right bag",
+          "id": "Dengarkan petugas dan pilih tas yang benar"
+        },
+        {
+          "en": "Thank the officer and say goodbye",
+          "id": "Ucapkan terima kasih dan salam perpisahan"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-past-simple-irregular",
+        "g-past-simple-negative",
+        "g-past-simple-be",
+        "g-prepositions-place"
+      ],
+      "target_vocab_ids": [
+        "v-leave",
+        "v-what-look-like",
+        "v-dark-blue",
+        "v-sticker",
+        "v-pocket"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a15-read-aloud",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-st-ft-ae-eh"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say the 't' at the end of 'left', 'best', 'last' and 'lost'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi t di akhir 'left', 'best', 'last', dan 'lost'."
+      },
+      "scoring": "pron",
+      "text": "I left my best black bag on the last train. My red hat was in it. I lost my ticket too!",
+      "focus_phonemes": [
+        "S",
+        "F",
+        "T",
+        "AE",
+        "EH"
+      ]
+    },
+    {
+      "id": "a16-fix-didnt",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-notice",
+        "o2-explain-before"
+      ],
+      "instructions": {
+        "en": "There is one mistake here. Write the sentence again without it.",
+        "id": "Ada satu kesalahan di sini. Tulis ulang kalimatnya tanpa kesalahan itu."
+      },
+      "scoring": "deterministic",
+      "sentence": "I looked in my bag, but I didn't found my keys.",
+      "accepted_answers": [
+        "I looked in my bag, but I didn't find my keys.",
+        "I looked in my bag but I didn't find my keys.",
+        "I looked in my bag, but I did not find my keys.",
+        "I looked in my bag but I did not find my keys.",
+        "I looked in my bag, but I couldn't find my keys.",
+        "I looked in my bag but I couldn't find my keys.",
+        "I looked in my bag, but I could not find my keys.",
+        "I looked in my bag but I could not find my keys.",
+        "I looked in my bag, but I can't find my keys.",
+        "I looked in my bag but I can't find my keys.",
+        "I looked in my bag, but I cannot find my keys.",
+        "I looked in my bag but I cannot find my keys."
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "'Didn't' is already past. The next verb is short: 'find', not 'found'.",
+        "id": "'Didn't' sudah menunjukkan masa lalu, jadi kata kerja setelahnya kembali ke bentuk dasar: 'find', bukan 'found'."
+      }
+    },
+    {
+      "id": "a17-write-notice",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-notice"
+      ],
+      "instructions": {
+        "en": "Write a notice for the wall of your office, school or neighbourhood.",
+        "id": "Tulislah pengumuman untuk dinding kantor, sekolah, atau lingkunganmu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You lost something yesterday. Write a notice. People in the building read it, and maybe one of them has your thing. Write what you lost, where you were and at what time. Write what it looks like, with one special thing about it. End with your name and a phone number, such as 555 0123.",
+        "id": "Kemarin barangmu hilang. Tulislah sebuah pengumuman. Orang-orang di gedung itu akan membacanya, dan mungkin salah satu dari mereka menemukan barangmu. Tulis apa yang hilang, di mana kamu berada, dan jam berapa. Jelaskan ciri-cirinya, termasuk satu ciri khusus. Tutup dengan namamu dan nomor telepon, misalnya 555 0123."
+      },
+      "content_points": [
+        "what the writer lost",
+        "the place and the time",
+        "size, colour or material, and one special thing",
+        "a name and a phone number"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "LOST. I lost wallet yesterday in canteen. Colour brown. Please call me. Agus"
+        },
+        {
+          "band": "at",
+          "text": "LOST: a small brown leather wallet. I left it in the canteen yesterday at about half past twelve. I think it was on the table next to the window. There's a bus card in it and a photo of my wife. There wasn't any money in it. Please call Agus, 555 0123. Thank you!"
+        },
+        {
+          "band": "above",
+          "text": "HELP! WHERE'S MY UMBRELLA? Yesterday it rained all morning, and I came to work with my favourite umbrella. At eight o'clock I put it behind the door on the second floor, next to the lift. At five o'clock it wasn't there, and I went home very wet! It's long and dark blue, and it has a round wooden handle with a small yellow sticker on it. It isn't expensive, but it was a present from my mother. Do you have two umbrellas at home now? Please look again! You can call me on 555 0147 or come to the kitchen and find me. I have cake for you. Thank you, Tari"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-jacket",
+      "a06-gap-a-an-the",
+      "a13-listen-set-backpack",
+      "a12-read-set-board",
+      "a11-speak-before",
+      "a17-write-notice",
+      "a16-fix-didnt"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-past-simple-irregular",
+      "g-past-simple-negative",
+      "g-past-simple-be",
+      "g-article-the",
+      "g-prepositions-place"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-lose"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-find"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-leave"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-forget"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-pocket"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-handle"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-leather"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-dark-blue"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-owner"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-what-look-like"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-irregular"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-negative"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-article-the"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-st-ft"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ae-eh"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
