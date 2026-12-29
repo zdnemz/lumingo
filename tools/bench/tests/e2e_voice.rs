@@ -7,7 +7,7 @@
 //! built with `--features test-support`, and the command and the reading are
 //! checked on their own.
 
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 
 use bench::e2e_voice::{VoiceOptions, check_exit, child_env, parse_result, voice_argv};
 use bench::stub_provider::{STUB_KEY, STUB_MODEL, stub_env};
@@ -65,7 +65,7 @@ fn the_command_runs_the_fake_backend_with_the_script_the_turns_and_its_own_folde
     // The scenario the voice loop plays.
     let scenario = value_of(&argv, "--scenario").expect("a scenario");
     assert!(
-        scenario.ends_with("curriculum/examples/a1-u01.example.json"),
+        Path::new(scenario).ends_with("curriculum/examples/a1-u01.example.json"),
         "{scenario}"
     );
     // Every flag stands alone: no flag is given without its value.
