@@ -1,0 +1,1305 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u21",
+  "level": "A2",
+  "sequence": 21,
+  "title": {
+    "en": "What do I have to bring?",
+    "id": "Saya harus bawa apa saja?"
+  },
+  "theme": "getting_a_passport",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u20"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-at-counter",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask at the counter what I have to bring and check that I understood.",
+        "id": "Saya bisa bertanya di loket apa saja yang harus saya bawa dan memastikan bahwa saya tidak salah paham."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-explain-steps",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can explain to a relative how to get a passport, step by step.",
+        "id": "Saya bisa menjelaskan kepada saudara cara mengurus paspor langkah demi langkah."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-have-to-or-not",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand what I have to do and what I don't have to do at an office.",
+        "id": "Saya bisa memahami apa yang harus dan apa yang tidak perlu saya lakukan di sebuah kantor."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-ae-eh",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowel in 'stamp' and the vowel in 'pen'.",
+        "id": "Saya bisa membedakan dan mengucapkan vokal dalam 'stamp' dan vokal dalam 'pen'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-official-answers",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a list of questions and answers on an official website and find the answers that I need.",
+        "id": "Saya bisa membaca daftar tanya jawab di situs resmi dan menemukan jawaban yang saya perlukan."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-checklist-note",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a checklist and a short note for a person who is going to an office for the first time.",
+        "id": "Saya bisa menulis daftar periksa dan catatan singkat untuk orang yang baru pertama kali mengurus dokumen."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-passport",
+        "lemma": "passport",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "paspor"
+        },
+        "example": "My passport is in the top drawer."
+      },
+      {
+        "id": "v-counter",
+        "lemma": "counter",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "loket, meja layanan"
+        },
+        "example": "Please go to counter five."
+      },
+      {
+        "id": "v-queue-number",
+        "lemma": "queue number",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "nomor antrean"
+        },
+        "example": "My queue number is 82."
+      },
+      {
+        "id": "v-queue",
+        "lemma": "queue",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "antrean"
+        },
+        "example": "There was a long queue at the bank."
+      },
+      {
+        "id": "v-id-card",
+        "lemma": "ID card",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kartu identitas, KTP"
+        },
+        "example": "Can I see your ID card, please?"
+      },
+      {
+        "id": "v-birth-certificate",
+        "lemma": "birth certificate",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "akta kelahiran"
+        },
+        "example": "My birth certificate is thirty years old."
+      },
+      {
+        "id": "v-document",
+        "lemma": "document",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dokumen, surat resmi"
+        },
+        "example": "Keep your documents in one folder."
+      },
+      {
+        "id": "v-make-a-copy",
+        "lemma": "make a copy",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "membuat fotokopi"
+        },
+        "example": "Can I make a copy here?"
+      },
+      {
+        "id": "v-original",
+        "lemma": "original",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "asli"
+        },
+        "example": "They need to see the original card."
+      },
+      {
+        "id": "v-fill-in-a-form",
+        "lemma": "fill in a form",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengisi formulir"
+        },
+        "example": "I filled in a form with my name and address."
+      },
+      {
+        "id": "v-sign",
+        "lemma": "sign",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menandatangani"
+        },
+        "example": "Please sign here."
+      },
+      {
+        "id": "v-signature",
+        "lemma": "signature",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "tanda tangan"
+        },
+        "example": "My signature is very short."
+      },
+      {
+        "id": "v-passport-photo",
+        "lemma": "passport photo",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pas foto"
+        },
+        "example": "Nobody looks good in a passport photo!"
+      },
+      {
+        "id": "v-fingerprint",
+        "lemma": "fingerprint",
+        "pos": "noun",
+        "level_tag": "B2",
+        "gloss": {
+          "id": "sidik jari"
+        },
+        "example": "The officer took my fingerprints."
+      },
+      {
+        "id": "v-renew",
+        "lemma": "renew",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "memperpanjang, memperbarui"
+        },
+        "example": "I need to renew my library card."
+      },
+      {
+        "id": "v-expire",
+        "lemma": "expire",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "habis masa berlakunya"
+        },
+        "example": "My passport expires in March."
+      },
+      {
+        "id": "v-fee",
+        "lemma": "fee",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "biaya (layanan)"
+        },
+        "example": "The fee is twenty dollars."
+      },
+      {
+        "id": "v-receipt",
+        "lemma": "receipt",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kuitansi, bukti pembayaran"
+        },
+        "example": "Don't lose the receipt!"
+      },
+      {
+        "id": "v-collect",
+        "lemma": "collect",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengambil (yang sudah jadi)"
+        },
+        "example": "I'm going to collect my new card on Monday."
+      },
+      {
+        "id": "v-officer",
+        "lemma": "officer",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "petugas"
+        },
+        "example": "The officer at the counter was very helpful."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-have-to",
+        "name": "have to and has to",
+        "pattern": "I / you / we / they have to + verb. he / she / it has to + verb. Do I have to ...? Does she have to ...? What do I have to bring?",
+        "note": {
+          "en": "Use 'have to' when something is necessary. In a question, use 'do' or 'does', and then 'have to'.",
+          "id": "'Have to' berarti 'harus'. Untuk 'he' dan 'she', pakai 'has to'. Pertanyaannya memakai 'do' atau 'does': 'Do I have to ...?', bukan 'Have I to ...?'"
+        }
+      },
+      {
+        "id": "g-dont-have-to",
+        "name": "don't have to and doesn't have to",
+        "pattern": "I / you / we / they don't have to + verb. he / she / it doesn't have to + verb: You don't have to pay today. Short answer: No, you don't.",
+        "note": {
+          "en": "'You don't have to' means 'it isn't necessary'. You can do it, or not.",
+          "id": "Artinya 'tidak perlu' atau 'tidak harus', bukan 'tidak boleh'. Kamu bebas memilih. Untuk 'tidak boleh', pakai 'You can't'."
+        }
+      },
+      {
+        "id": "g-when-while",
+        "name": "when and while in instructions",
+        "pattern": "When + present, instruction: When you see your number, go to the counter. while + -ing: Fill in the form while you're waiting.",
+        "note": {
+          "en": "After 'when', use the present for the next step too. Don't use 'will' there.",
+          "id": "Untuk langkah yang belum terjadi pun, sesudah 'when' tetap pakai bentuk 'present': 'when you arrive', bukan 'when you will arrive'."
+        }
+      },
+      {
+        "id": "g-would-like",
+        "name": "I'd like to ...",
+        "pattern": "I'd like + noun: I'd like a receipt, please. I'd like to + verb: I'd like to renew my passport.",
+        "note": {
+          "en": "At a counter, start with 'I'd like to'. It's more polite than 'I want to'.",
+          "id": "Di loket, sampaikan keperluanmu dengan 'I'd like to ...' (Saya ingin ...). Ini lebih sopan daripada 'I want'."
+        }
+      },
+      {
+        "id": "g-could-requests",
+        "name": "Could you ...?",
+        "pattern": "Could you + verb, please? Could you say that again, please? Could you write it down?",
+        "note": {
+          "en": "Use 'Could you' to ask for help. It isn't about the past here.",
+          "id": "Pakai 'Could you ...?' untuk meminta bantuan dengan sopan, seperti 'Bisa tolong ...?'. Di sini artinya bukan masa lampau."
+        }
+      }
+    ],
+    "functions": [
+      "asking_what_is_necessary",
+      "checking_information"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ae-eh-stamp",
+        "focus": "The open vowel in 'stamp' and 'bag', and the vowel in 'pen'",
+        "phonemes": [
+          "AE",
+          "EH"
+        ],
+        "examples": [
+          "stamp",
+          "bag",
+          "pen",
+          "ten"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-have-to",
+      "kind": "explanation",
+      "text": {
+        "en": "'You have to sign here.' It's necessary, and there's no choice. Say 'he has to' and 'she has to'.",
+        "id": "'Have to' berarti 'harus', biasanya karena aturan. Sesudahnya langsung kata kerja tanpa akhiran. Bentuk 'have' yang berubah: 'my brother has to', bukan 'my brother have to'."
+      },
+      "examples": [
+        {
+          "en": "We have to be there at eight.",
+          "id": "Kami harus sampai di sana jam delapan."
+        },
+        {
+          "en": "My daughter has to come with me.",
+          "id": "Anak saya harus ikut dengan saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-dont-have-to",
+      "kind": "explanation",
+      "text": {
+        "en": "'You don't have to wait here' means: it isn't necessary, but you can. 'You can't wait here' means: no!",
+        "id": "Hati-hati, 'don't have to' bukan larangan. Artinya 'tidak perlu'. Untuk larangan ('tidak boleh'), pakai 'You can't'. Salah paham di sini bisa membuatmu bolak-balik ke kantor."
+      },
+      "examples": [
+        {
+          "en": "You don't have to bring a photo.",
+          "id": "Kamu tidak perlu membawa foto."
+        },
+        {
+          "en": "She doesn't have to pay again.",
+          "id": "Dia tidak perlu membayar lagi."
+        }
+      ]
+    },
+    {
+      "id": "pr-ask-what",
+      "kind": "explanation",
+      "text": {
+        "en": "At the counter, ask: 'What do I have to bring?' and 'Do I have to come back?' For another person, use 'does': 'Does my son have to sign?'",
+        "id": "Tambahkan 'do' atau 'does' untuk bertanya. Sesudah 'does', kata 'has' kembali menjadi 'have': 'Does she have to ...?', bukan 'Does she has to ...?'"
+      },
+      "examples": [
+        {
+          "en": "Where do I have to wait?",
+          "id": "Saya harus menunggu di mana?"
+        },
+        {
+          "en": "Do we have to make an appointment?",
+          "id": "Apakah kami harus membuat janji?"
+        }
+      ]
+    },
+    {
+      "id": "pr-check",
+      "kind": "tip",
+      "text": {
+        "en": "Did you understand? Say it again in your words: 'So I have to bring a copy. Is that right?' You can also ask 'Could you say that again, please?'",
+        "id": "Jangan malu memastikan. Ulangi informasinya dengan kata-katamu, lalu tanyakan 'Is that right?' (Benar begitu?). Petugas lebih suka ditanya dua kali daripada kamu salah membawa dokumen."
+      },
+      "examples": [
+        {
+          "en": "Sorry, could you write that down for me?",
+          "id": "Maaf, bisa tolong tuliskan untuk saya?"
+        },
+        {
+          "en": "So we don't have to pay today. Is that right?",
+          "id": "Jadi kami tidak perlu membayar hari ini. Benar begitu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-when-while",
+      "kind": "explanation",
+      "text": {
+        "en": "'When' gives the next step: 'When you're finished, go to counter two.' 'While' is for the same time: 'Read this while you're waiting.'",
+        "id": "Dalam petunjuk, 'when' menunjukkan kapan langkah berikutnya dilakukan. 'While' berarti 'sambil' atau 'selama', biasanya dengan -ing. Sesudah 'when', jangan memakai 'will'."
+      },
+      "examples": [
+        {
+          "en": "When you get your card, check your name.",
+          "id": "Saat menerima kartumu, periksa namamu."
+        }
+      ]
+    },
+    {
+      "id": "pr-office-words",
+      "kind": "tip",
+      "text": {
+        "en": "You 'fill in' a form with a pen. You 'sign' it, and then your 'signature' is on it. When a passport 'expires', you can't use it, so you 'renew' it.",
+        "id": "'Sign' adalah kata kerja (menandatangani), sedangkan 'signature' kata benda (tanda tangan). Huruf g dalam 'sign' tidak dibaca. 'Copy' berarti fotokopi atau salinan, dan 'original' berarti yang asli."
+      },
+      "examples": [
+        {
+          "en": "My ID card is the original, and this is the copy.",
+          "id": "KTP saya ini yang asli, dan ini fotokopinya."
+        }
+      ]
+    },
+    {
+      "id": "pr-story-rules",
+      "kind": "culture_note",
+      "text": {
+        "en": "Every country has its own rules for passports, and they change. The rules, fees and days in this unit are only for the stories. For a real passport, look at the official website.",
+        "id": "Aturan, biaya, dan jumlah hari dalam unit ini hanya bagian dari cerita. Setiap negara punya aturan sendiri, dan aturan itu bisa berubah. Untuk mengurus paspor sungguhan, periksa situs resminya."
+      }
+    },
+    {
+      "id": "pr-ae-eh",
+      "kind": "tip",
+      "text": {
+        "en": "Open your mouth wide for 'stamp', 'bag' and 'man'. Open it less for 'pen' and 'ten'. Many people say 'passport' with the vowel in 'stamp'. In the south of England, many say a long 'ah'. Both are right, so here you practise with 'stamp'.",
+        "id": "Bahasa Indonesia tidak punya bunyi vokal dalam 'stamp'. Buka mulut lebih lebar daripada saat mengucapkan e dalam 'pen'. Suku pertama 'passport' bisa memakai bunyi itu, bisa juga 'ah' yang panjang seperti di Inggris selatan. Keduanya benar, jadi di sini kita berlatih dengan 'stamp', bukan 'passport'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-counter-four",
+      "title": "One letter wrong",
+      "context": {
+        "en": "Wahyu is nineteen. He wants his first passport, because his aunt lives in Malaysia. He's at counter four.",
+        "id": "Wahyu berumur sembilan belas tahun. Dia ingin membuat paspor pertamanya karena bibinya tinggal di Malaysia. Dia sedang di loket empat."
+      },
+      "turns": [
+        {
+          "speaker": "Officer",
+          "text": "Number 47, please! Good morning. How can I help you?"
+        },
+        {
+          "speaker": "Wahyu",
+          "text": "Good morning. I'd like to get my first passport. What do I have to bring?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "You have to bring your ID card, your birth certificate and a copy of each one."
+        },
+        {
+          "speaker": "Wahyu",
+          "text": "Do I have to bring passport photos too?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "No, you don't. We take your photo and your fingerprints here."
+        },
+        {
+          "speaker": "Wahyu",
+          "text": "Sorry, could you say the documents again, please? I'd like to write them down."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Of course. Your ID card, your birth certificate and the copies."
+        },
+        {
+          "speaker": "Wahyu",
+          "text": "So I have to make copies, but I don't have to bring photos. Is that right?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "That's right. And your name has to be the same on every document."
+        },
+        {
+          "speaker": "Wahyu",
+          "text": "Oh. There's one letter wrong on my ID card. It says Wahyo, with an O."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Then you have to get a new ID card first. That office is across the road."
+        },
+        {
+          "speaker": "Wahyu",
+          "text": "Do I have to go there today?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "No, you don't have to hurry. When your new card is ready, come back here."
+        },
+        {
+          "speaker": "Wahyu",
+          "text": "Thank you! My aunt has to wait a little longer, but she never worries."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-announcement",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-have-to-or-not"
+      ],
+      "instructions": {
+        "en": "You're at a passport office, and you're waiting for counter three. Listen to the announcement and choose the right answer.",
+        "id": "Kamu berada di kantor paspor dan sedang menunggu loket tiga. Dengarkan pengumumannya, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning, everyone. We're sorry, but the computer at counter three isn't working. Are you waiting for counter three? Please go to counter eight, next to the stairs. You don't have to take a new number.",
+      "stem": "What do you have to do?",
+      "options": [
+        "Take a new number and wait here.",
+        "Go to counter eight with your old number.",
+        "Wait until counter three opens again."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Counter three has a problem, so people have to go to counter eight. 'You don't have to take a new number' means the old one is still good.",
+        "id": "Loket tiga bermasalah, jadi orang-orang harus pindah ke loket delapan. 'You don't have to take a new number' berarti nomor lamamu masih berlaku."
+      }
+    },
+    {
+      "id": "a02-match-office-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-official-answers"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "counter",
+          "right": "loket"
+        },
+        {
+          "left": "ID card",
+          "right": "kartu identitas"
+        },
+        {
+          "left": "birth certificate",
+          "right": "akta kelahiran"
+        },
+        {
+          "left": "fee",
+          "right": "biaya"
+        },
+        {
+          "left": "receipt",
+          "right": "bukti pembayaran"
+        },
+        {
+          "left": "renew",
+          "right": "memperpanjang"
+        },
+        {
+          "left": "expire",
+          "right": "habis masa berlakunya"
+        },
+        {
+          "left": "collect",
+          "right": "mengambil yang sudah jadi"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-visit",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-explain-steps"
+      ],
+      "instructions": {
+        "en": "Mei tells her sister about her visit to the passport office. Type one word in each gap: 'copy', 'fingerprints', 'form', 'number', 'receipt' or 'signature'. Use each word one time.",
+        "id": "Mei bercerita kepada kakaknya tentang kunjungannya ke kantor paspor. Ketik satu kata di setiap bagian kosong: 'copy', 'fingerprints', 'form', 'number', 'receipt', atau 'signature'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "First I took a queue ___ from the machine and sat down. Then I filled in a long blue ___. At the counter the officer said, \"There's no name at the bottom. I need your ___ here.\" Next, she took my ___, one finger after another! I gave her my ID card and a ___ of it. At the end I paid, and she gave me a ___.",
+      "answers": [
+        [
+          "number"
+        ],
+        [
+          "form"
+        ],
+        [
+          "signature"
+        ],
+        [
+          "fingerprints"
+        ],
+        [
+          "copy"
+        ],
+        [
+          "receipt"
+        ]
+      ],
+      "explanation": {
+        "en": "You fill in a form and write your signature at the bottom. You get a receipt after you pay.",
+        "id": "Yang diisi adalah 'form', dan tanda tangan ('signature') ada di bagian bawahnya. Sesudah membayar, kamu mendapat 'receipt'."
+      }
+    },
+    {
+      "id": "a04-read-notice",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-official-answers",
+        "o3-have-to-or-not"
+      ],
+      "instructions": {
+        "en": "Read the notice at the door of an office. Then answer the question.",
+        "id": "Bacalah pengumuman di pintu sebuah kantor. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "PASSPORT OFFICE: SATURDAY OPENING\n\nThis Saturday we're open from 8.00 to 12.00, but only for renewals (new passports for people with an old one).\nYou don't have to book. Just take a number at the door.\nYou have to bring your old passport and a copy of your ID card.\nWe can't take cash on Saturday. Please pay by card.",
+      "stem": "Three people go to the office on Saturday morning. Who can get help?",
+      "options": [
+        "Paulus has his old passport, a copy of his ID card and a lot of cash, but no bank card.",
+        "Intan has her ID card, a copy and a bank card. She wants her first passport.",
+        "Samuel has his old passport, a copy of his ID card and a bank card. He has no booking."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'You don't have to book' means a booking isn't necessary, so Samuel is fine. Paulus can't pay with cash, and Intan needs a first passport, not a renewal.",
+        "id": "'You don't have to book' berarti tidak perlu mendaftar dulu, jadi Samuel bisa dilayani. Paulus tidak bisa membayar tunai, dan Intan ingin paspor pertama, bukan perpanjangan."
+      }
+    },
+    {
+      "id": "a05-gap-have-to",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o3-have-to-or-not"
+      ],
+      "instructions": {
+        "en": "Tari is going to the passport office with her family. She talks to her mother. Type 'have to', 'has to', 'don't have to' or 'doesn't have to'.",
+        "id": "Tari akan pergi ke kantor paspor bersama keluarganya. Dia berbicara dengan ibunya. Ketik 'have to', 'has to', 'don't have to', atau 'doesn't have to'."
+      },
+      "scoring": "deterministic",
+      "text": "Tari: \"Mum, you ___ bring your ID card. They always ask for it.\"\nMum: \"It's in my bag. And your father?\"\nTari: \"He ___ come. His passport is still good for five years, so he can stay at home.\"\nMum: \"And little Dimas?\"\nTari: \"Dimas ___ be there, because they need his photo.\"\nMum: \"What about money?\"\nTari: \"We ___ pay today. We can do it next week.\"",
+      "answers": [
+        [
+          "have to"
+        ],
+        [
+          "doesn't have to",
+          "does not have to"
+        ],
+        [
+          "has to"
+        ],
+        [
+          "don't have to",
+          "do not have to"
+        ]
+      ],
+      "explanation": {
+        "en": "They always ask for the card, so it's necessary. Father can stay at home, so it isn't necessary for him. With 'he' and 'Dimas', use 'has to' or 'doesn't have to'.",
+        "id": "KTP selalu diminta, jadi harus dibawa: 'have to'. Ayah boleh tinggal di rumah, jadi dia tidak perlu ikut: 'doesn't have to'. Untuk satu orang seperti Dimas, pakai 'has to'."
+      }
+    },
+    {
+      "id": "a06-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-at-counter",
+        "o4-ae-eh"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. In fast speech, 'have to' sounds like 'hafta'.",
+        "id": "Dengarkan setiap baris lalu tirukan. Dalam percakapan cepat, 'have to' terdengar seperti 'hafta'."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-counter-four"
+    },
+    {
+      "id": "a07-pairs-ae-eh",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ae-eh"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You don't need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "pan",
+          "b": "pen",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "man",
+          "b": "men",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sand",
+          "b": "send",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "tan",
+          "b": "ten",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "bag",
+          "b": "beg",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sat",
+          "b": "set",
+          "focus": "AE and EH"
+        }
+      ]
+    },
+    {
+      "id": "a08-reorder-what-bring",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-at-counter"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question for the officer.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan untuk petugas."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "have",
+        "brother",
+        "What",
+        "to",
+        "does",
+        "bring",
+        "documents",
+        "my"
+      ],
+      "answer": "What documents does my brother have to bring",
+      "explanation": {
+        "en": "The order is: 'What documents', 'does', 'my brother', and then 'have to' and the verb. After 'does', say 'have', not 'has'.",
+        "id": "Urutannya: 'What documents', 'does', 'my brother', lalu 'have to' dan kata kerja. Jangan lupa 'does', meskipun pertanyaan dalam bahasa Indonesia tidak memerlukannya. Sesudah 'does', pakai 'have', bukan 'has'."
+      }
+    },
+    {
+      "id": "a09-match-counter-talk",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-at-counter"
+      ],
+      "instructions": {
+        "en": "Match each question with the officer's answer.",
+        "id": "Pasangkan setiap pertanyaan dengan jawaban petugas."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Do I have to pay in cash?",
+          "right": "No, you don't. You can use your card."
+        },
+        {
+          "left": "Does my son have to sign the form?",
+          "right": "No, he doesn't. He's only six, so you sign it."
+        },
+        {
+          "left": "Could you say the fee again, please?",
+          "right": "Of course. It's forty-five dollars."
+        },
+        {
+          "left": "Where do I have to wait?",
+          "right": "On the blue chairs, near counter two."
+        },
+        {
+          "left": "When can I collect my passport?",
+          "right": "Next Wednesday, after ten o'clock."
+        },
+        {
+          "left": "So I need two copies. Is that right?",
+          "right": "Yes, two. One is for us, and one is for you."
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-stamp",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ae-eh"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Open your mouth wide for 'man', 'stamp', 'back' and 'bank'. Open it less for 'pen', 'red' and 'ten'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Buka mulut lebar-lebar untuk 'man', 'stamp', 'back', dan 'bank'. Buka lebih sempit untuk 'pen', 'red', dan 'ten'."
+      },
+      "scoring": "pron",
+      "text": "The man at the counter has a red pen and a big stamp. You have to come back with your bank card at ten.",
+      "focus_phonemes": [
+        "AE",
+        "EH"
+      ]
+    },
+    {
+      "id": "a11-listen-set-welcome",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-have-to-or-not"
+      ],
+      "instructions": {
+        "en": "Grace works at a passport office. She talks to new visitors at the door. Listen, then answer the questions.",
+        "id": "Grace bekerja di kantor paspor. Dia berbicara kepada pengunjung baru di pintu masuk. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, and welcome. I'm Grace. First, take a number from the machine. You don't have to stand in a queue. Sit down, and fill in the white form while you're waiting. You have to use a black pen. But please don't sign the form there. You have to do that in front of the officer. You don't have to give us a photo, because we take one here. When you're finished, pay at counter nine, with cash or a card. And you don't have to come back for your passport. We send it to your home.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "What should visitors do in their seats?",
+          "options": [
+            "Fill in the form, but not sign it.",
+            "Fill in the form and sign it.",
+            "Wait, because the officer fills in the form."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They fill in the form while they're waiting, but they have to sign it in front of the officer.",
+            "id": "Formulir diisi sambil menunggu, tetapi tanda tangannya harus dibuat di depan petugas."
+          }
+        },
+        {
+          "stem": "Stefan left three things at home. Which one isn't a problem?",
+          "options": [
+            "his money",
+            "his black pen",
+            "his passport photo"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "They take a photo at the office. Visitors have to use a black pen, and they have to pay.",
+            "id": "Foto diambil di kantor itu. Bolpoin hitam wajib dipakai, dan pengunjung harus membayar."
+          }
+        },
+        {
+          "stem": "Lucia has a bank card with her, but no cash. Can she pay?",
+          "options": [
+            "No, because they only take cash.",
+            "Yes, at counter nine.",
+            "Yes, but only on the website."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "At counter nine you can pay with cash or a card, so her bank card is enough.",
+            "id": "Di loket sembilan, pengunjung bisa membayar tunai atau dengan kartu. Jadi, kartu bank Lucia sudah cukup."
+          }
+        },
+        {
+          "stem": "How many times does a visitor have to go to this office?",
+          "options": [
+            "once",
+            "twice",
+            "three times"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They do everything on one day, and the office sends the passport to their home.",
+            "id": "Semuanya selesai dalam satu hari, dan paspornya dikirim ke rumah. Jadi, cukup datang satu kali."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a12-gap-at-the-counter",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-at-counter"
+      ],
+      "instructions": {
+        "en": "A father is at the counter. Type one word in each gap: 'could', 'do', 'does', 'when', 'while' or 'would'. Use each word one time.",
+        "id": "Seorang ayah sedang di loket. Ketik satu kata di setiap bagian kosong: 'could', 'do', 'does', 'when', 'while', atau 'would'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Father: \"Good morning. I ___ like to renew my daughter's passport. ___ she have to be here with me?\"\nOfficer: \"Yes, she does. ___ you write her full name on this paper, please?\"\nFather: \"Of course. ___ I have to wait in this queue?\"\nOfficer: \"No. Please sit down, and fill in this form ___ you're waiting. ___ you see your number on the screen, go to counter two.\"",
+      "answers": [
+        [
+          "would"
+        ],
+        [
+          "Does"
+        ],
+        [
+          "Could"
+        ],
+        [
+          "Do"
+        ],
+        [
+          "while"
+        ],
+        [
+          "When"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'I would like to' and 'Could you' to be polite. Use 'does' with 'she' and 'do' with 'I'. 'While' is for the same time, and 'when' is for the next step.",
+        "id": "'I would like to' dan 'Could you' membuat kalimatmu sopan. Pakai 'does' untuk 'she' dan 'do' untuk 'I'. 'While' untuk dua hal bersamaan, sedangkan 'when' untuk langkah berikutnya."
+      }
+    },
+    {
+      "id": "a13-roleplay-counter",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-at-counter"
+      ],
+      "instructions": {
+        "en": "Talk with the officer at the counter.",
+        "id": "Berbicaralah dengan petugas di loket."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Your passport expires next month. You live and work in another city, and it's your first time at the passport office there. Ask what you have to bring, and check that you understood.",
+        "id": "Paspormu habis masa berlakunya bulan depan. Kamu tinggal dan bekerja di kota lain, dan ini pertama kalinya kamu datang ke kantor paspor di sana. Tanyakan apa saja yang harus kamu bawa, dan pastikan kamu tidak salah paham."
+      },
+      "tutor_role": "Mrs Hartono, a kind but busy officer at counter four. She speaks slowly and clearly and uses short sentences. She starts with 'Good morning. How can I help you?' The facts of this office, and she gives them only when the learner asks: the learner has to bring the old passport, the ID card and one copy of each. The learner doesn't have to bring a photo, because they take it at the office. The fee is thirty-five dollars, and people have to pay by card. The new passport is ready after five days, and the learner has to collect it. She says one thing quickly, 'One copy of each, and the originals too', so that the learner can ask 'Could you say that again, please?' When the learner repeats something wrong, she corrects it in a friendly way. Near the end she has a small surprise: the office closes at twelve today, and it's already half past eleven. She asks 'Would you like to come back today or tomorrow?' She asks one question at a time.",
+      "learner_role": {
+        "en": "Yourself, at the counter with your old passport",
+        "id": "Dirimu sendiri, di loket dengan paspor lamamu"
+      },
+      "goals": [
+        {
+          "en": "Say what you want: 'I'd like to renew my passport.'",
+          "id": "Sampaikan keperluanmu: 'I'd like to renew my passport.'"
+        },
+        {
+          "en": "Ask what is necessary: 'What do I have to bring?'",
+          "id": "Tanyakan apa yang diperlukan: 'What do I have to bring?'"
+        },
+        {
+          "en": "Ask about a photo or the fee: 'Do I have to ...?'",
+          "id": "Tanyakan soal foto atau biaya: 'Do I have to ...?'"
+        },
+        {
+          "en": "Ask her to repeat: 'Could you say that again, please?'",
+          "id": "Minta dia mengulang: 'Could you say that again, please?'"
+        },
+        {
+          "en": "Check it: 'So I have to ..., but I don't have to ... Is that right?'",
+          "id": "Pastikan: 'So I have to ..., but I don't have to ... Is that right?'"
+        },
+        {
+          "en": "Say when you can come back, and thank her",
+          "id": "Katakan kapan kamu bisa kembali, dan ucapkan terima kasih"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-have-to",
+        "g-dont-have-to",
+        "g-would-like",
+        "g-could-requests"
+      ],
+      "target_vocab_ids": [
+        "v-renew",
+        "v-make-a-copy",
+        "v-passport-photo",
+        "v-fee"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-fix-doesnt-has",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-checklist-note"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My grandmother doesn't has to fill in the form.",
+      "accepted_answers": [
+        "My grandmother doesn't have to fill in the form.",
+        "My grandmother does not have to fill in the form."
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "'Doesn't' already has the -s for 'she'. After it, use 'have': 'doesn't have to'.",
+        "id": "Tanda untuk 'she' sudah ada pada 'doesn't'. Sesudahnya, 'has' kembali menjadi 'have', seperti 'doesn't work' yang tidak memakai -s."
+      }
+    },
+    {
+      "id": "a15-read-set-website",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-official-answers"
+      ],
+      "instructions": {
+        "en": "Read the questions and answers on the website of a passport office. Then answer the questions.",
+        "id": "Bacalah tanya jawab di situs web sebuah kantor paspor. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "PORT LINDEN PASSPORT OFFICE: YOUR QUESTIONS\n\nDo I have to make an appointment?\nOnly for your first passport. For a renewal, take a queue number at the door between 8.00 and 11.00.\n\nWhat do I have to bring?\nEveryone has to bring an ID card and a copy of it. For a first passport, bring your birth certificate too. You don't have to bring photos.\n\nCan another person collect my passport?\nYes. He or she has to bring an ID card and a letter with your signature.\n\nHow long do I have to wait for my passport?\nFive working days for a renewal and ten for a first passport. We don't work on Saturday and Sunday.\n\nHow can I pay?\nBy card, at counter one. We don't take cash.\n\nWhen are you open?\nMonday to Friday, 8.00 to 3.00.",
+      "questions": [
+        {
+          "stem": "Halim is getting his first passport. What does he have to bring?",
+          "options": [
+            "his ID card, a copy of it and two photos",
+            "his birth certificate and a letter with his signature",
+            "his ID card, a copy of it and his birth certificate"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Everyone needs an ID card and a copy. For a first passport, the birth certificate is necessary too, but photos aren't.",
+            "id": "Semua orang harus membawa KTP dan fotokopinya. Untuk paspor pertama, akta kelahiran juga wajib, tetapi foto tidak perlu."
+          }
+        },
+        {
+          "stem": "It's one o'clock on Tuesday. Vera arrives and wants to renew her passport. What's the problem?",
+          "options": [
+            "The office is closed.",
+            "She's late for a queue number.",
+            "She doesn't have an appointment."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The office is open until three, but the numbers for renewals are only from 8.00 to 11.00. An appointment is for a first passport.",
+            "id": "Kantor buka sampai jam tiga, tetapi nomor antrean untuk perpanjangan hanya diberikan jam 8.00 sampai 11.00. Janji hanya diperlukan untuk paspor pertama."
+          }
+        },
+        {
+          "stem": "Marta is going to collect her brother's passport. What does her brother have to do?",
+          "options": [
+            "sign a letter for her",
+            "come to the office with her",
+            "give her his bank card"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Marta has to bring a letter with her brother's signature. Her brother doesn't have to come.",
+            "id": "Marta harus membawa surat dengan tanda tangan saudaranya. Saudaranya tidak perlu ikut datang."
+          }
+        },
+        {
+          "stem": "Halim has his appointment on Monday 3 June. On which day is his passport ready?",
+          "options": [
+            "Monday 10 June",
+            "Thursday 13 June",
+            "Monday 17 June"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "A first passport takes ten working days, and Saturdays and Sundays don't count. That's two weeks.",
+            "id": "Paspor pertama memerlukan sepuluh hari kerja, dan Sabtu serta Minggu tidak dihitung. Jadi, tepat dua minggu kemudian."
+          }
+        },
+        {
+          "stem": "Which person has to change a plan?",
+          "options": [
+            "Oscar wants to pay with cash.",
+            "Yanti wants to come at nine o'clock on Friday and renew her passport.",
+            "Darto wants to go there with no photos."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The office only takes cards. Yanti's time is fine, and photos aren't necessary.",
+            "id": "Kantor itu hanya menerima kartu. Waktu Yanti sudah tepat, dan foto memang tidak diperlukan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-write-checklist",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-checklist-note"
+      ],
+      "instructions": {
+        "en": "Write a checklist and a short note.",
+        "id": "Tulislah daftar periksa dan catatan singkat."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your cousin is eighteen and is going to an office alone for the first time. Choose the office: a passport office, a bank or a school office. First, write a checklist with three things that your cousin has to bring. Then write a short note. Say what your cousin has to do when he or she arrives, and one thing that he or she doesn't have to do or bring. End with a kind sentence.",
+        "id": "Sepupumu berumur delapan belas tahun dan baru pertama kali pergi sendiri ke sebuah kantor. Pilih kantornya: kantor paspor, bank, atau tata usaha sekolah. Pertama, tulis daftar periksa berisi tiga hal yang harus dibawa sepupumu. Lalu tulis catatan singkat. Sebutkan apa yang harus dilakukan sepupumu ketika tiba, dan satu hal yang tidak perlu dia lakukan atau bawa. Tutup dengan kalimat yang ramah."
+      },
+      "content_points": [
+        "a checklist with three things to bring",
+        "what the cousin has to do on arrival, with 'when' or 'first'",
+        "one thing the cousin doesn't have to do or bring",
+        "a kind sentence at the end"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "List: ID card, photo, money. You must queue. You not have to bring pen. Dont forget sign. Good luck."
+        },
+        {
+          "band": "at",
+          "text": "Checklist for the bank:\n- your ID card\n- a copy of your ID card\n- some money\n\nHi, Raka! When you arrive, you have to take a queue number and wait. Then you have to fill in a form and sign it. You don't have to bring a photo. Don't worry, the people there are very kind! Lia"
+        },
+        {
+          "band": "above",
+          "text": "CHECKLIST: PASSPORT OFFICE\n- ID card and birth certificate (the originals!)\n- one copy of each document\n- a black pen\n- your bank card\n\nDear Nia,\nTomorrow is your big day! You have to be there before nine, because the queue gets very long. When you arrive, take a number and find a seat near the counters. You can read a book while you're waiting. The officer has to see your documents, and then she takes your fingerprints. You don't have to bring passport photos, and your father doesn't have to go with you. When you don't understand something, just ask, \"Could you say that again, please?\" I was nervous too on my first visit, but it was easy. Call me when you're finished!\nBudi"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 140
+    },
+    {
+      "id": "a17-speak-explain-steps",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-explain-steps"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your uncle wants to get his first passport, and he asks you for help. Explain it to him step by step with these notes. Before: make an appointment online. Bring: ID card, birth certificate, copies. Photos: not necessary. At the office: queue number, form, signature, fingerprints. Pay: by card. Collect: after ten days. Use 'first', 'then' and 'when', and say what he doesn't have to do.",
+        "id": "Pamanmu ingin membuat paspor pertamanya dan meminta bantuanmu. Jelaskan langkah demi langkah dengan catatan ini. Sebelumnya: buat janji secara online. Bawa: KTP, akta kelahiran, fotokopi. Foto: tidak perlu. Di kantor: nomor antrean, formulir, tanda tangan, sidik jari. Bayar: dengan kartu. Ambil: setelah sepuluh hari. Pakai 'first', 'then', dan 'when', dan sebutkan apa yang tidak perlu dia lakukan."
+      },
+      "content_points": [
+        "the appointment",
+        "the documents to bring",
+        "two things to do at the office",
+        "one thing that isn't necessary, with 'don't have to'",
+        "how to pay or when to collect the passport"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Uncle, you bring ID card, birth certificate, copy. No photo. Take number, write form. Pay card. Ten day, finish."
+        },
+        {
+          "band": "at",
+          "text": "First, you have to make an appointment online. You have to bring your ID card, your birth certificate and the copies. You don't have to bring photos. When you arrive, take a queue number. Then you have to fill in a form and sign it. You pay by card, and you can collect your passport after ten days."
+        },
+        {
+          "band": "above",
+          "text": "It's easy, Uncle, so don't worry! First, we have to make an appointment online. I can do that with you tonight. Then you have to find your ID card and your birth certificate, and make a copy of each one. You don't have to go to a photo shop, because they take your photo there. When you get to the office, take a queue number, and fill in the form while you're waiting. An officer checks everything and takes your fingerprints. You can't pay with cash, so you have to bring your bank card. And keep the receipt! You need it when you collect your passport ten days later. Would you like to practise the questions with me?"
+        }
+      ],
+      "min_words": 40,
+      "max_words": 140
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-have-to",
+      "a12-gap-at-the-counter",
+      "a11-listen-set-welcome",
+      "a15-read-set-website",
+      "a17-speak-explain-steps",
+      "a16-write-checklist",
+      "a14-fix-doesnt-has"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-have-to",
+      "g-dont-have-to",
+      "g-when-while",
+      "g-would-like",
+      "g-could-requests"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-counter"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-queue-number"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-queue"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-id-card"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-make-a-copy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fill-in-a-form"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sign"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-signature"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-renew"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-expire"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fee"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-receipt"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-collect"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-have-to"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-dont-have-to"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ae-eh-stamp"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The rules, fees and waiting times belong to the stories and do not describe a real passport office. The unit says so to the learner. The syllabus names the first vowel of passport for AE, but southern British English often has a long vowel there. The drills use stamp, man, back and bank, and a presentation block says that both ways of saying passport are right."
+  }
+}
