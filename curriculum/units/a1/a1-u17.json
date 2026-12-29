@@ -1,0 +1,1312 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u17",
+  "level": "A1",
+  "sequence": 17,
+  "title": {
+    "en": "How much are these shoes?",
+    "id": "Sepatu ini berapa harganya?"
+  },
+  "theme": "shopping_and_prices",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u16"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-prices",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a seller for prices and say which thing I want to buy.",
+        "id": "Saya bisa menanyakan harga kepada penjual dan menyebutkan barang mana yang ingin saya beli."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-describe-things",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe two or three things in a shop and say their prices.",
+        "id": "Saya bisa menggambarkan dua atau tiga barang di toko dan menyebutkan harganya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-prices-colours",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand prices and colours when a customer and a seller talk.",
+        "id": "Saya bisa memahami harga dan warna saat pembeli dan penjual berbicara."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-sh-th-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'sh' sound in 'shirt' and 'shoes', and the 'th' sound in 'thousand'.",
+        "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'shirt' dan 'shoes', serta bunyi 'th' dalam 'thousand'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-advert",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read an advert from a clothes shop and find what I can buy with my money.",
+        "id": "Saya bisa membaca iklan toko pakaian dan menemukan barang yang cukup dengan uang saya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-seller",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to an online seller to ask about a thing and its price.",
+        "id": "Saya bisa menulis pesan kepada penjual online untuk menanyakan barang dan harganya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-clothes",
+        "lemma": "clothes",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pakaian (selalu jamak)"
+        },
+        "example": "My clothes are in the cupboard."
+      },
+      {
+        "id": "v-shirt",
+        "lemma": "shirt",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kemeja"
+        },
+        "example": "He has a white shirt for work."
+      },
+      {
+        "id": "v-t-shirt",
+        "lemma": "T-shirt",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kaus, kaos"
+        },
+        "example": "This T-shirt is very big."
+      },
+      {
+        "id": "v-dress",
+        "lemma": "dress",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "gaun, terusan"
+        },
+        "example": "My sister has a beautiful yellow dress."
+      },
+      {
+        "id": "v-trousers",
+        "lemma": "trousers",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "celana panjang (selalu jamak)"
+        },
+        "example": "These trousers are new."
+      },
+      {
+        "id": "v-jacket",
+        "lemma": "jacket",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jaket"
+        },
+        "example": "Where's my jacket?"
+      },
+      {
+        "id": "v-colour",
+        "lemma": "colour",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "warna"
+        },
+        "example": "What colour is your bag?"
+      },
+      {
+        "id": "v-red",
+        "lemma": "red",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "merah"
+        },
+        "example": "Our door is red."
+      },
+      {
+        "id": "v-blue",
+        "lemma": "blue",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "biru"
+        },
+        "example": "I have a blue pen."
+      },
+      {
+        "id": "v-green",
+        "lemma": "green",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hijau"
+        },
+        "example": "The green book is on the shelf."
+      },
+      {
+        "id": "v-yellow",
+        "lemma": "yellow",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kuning"
+        },
+        "example": "There are two yellow chairs in the kitchen."
+      },
+      {
+        "id": "v-black",
+        "lemma": "black",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hitam"
+        },
+        "example": "I like black coffee."
+      },
+      {
+        "id": "v-white",
+        "lemma": "white",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "putih"
+        },
+        "example": "The walls are white."
+      },
+      {
+        "id": "v-size",
+        "lemma": "size",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ukuran"
+        },
+        "example": "What size are these shoes?"
+      },
+      {
+        "id": "v-large",
+        "lemma": "large",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "besar (untuk ukuran pakaian)"
+        },
+        "example": "This jacket is large."
+      },
+      {
+        "id": "v-price",
+        "lemma": "price",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "harga"
+        },
+        "example": "That's a good price!"
+      },
+      {
+        "id": "v-cheap",
+        "lemma": "cheap",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "murah"
+        },
+        "example": "The bananas are cheap today."
+      },
+      {
+        "id": "v-expensive",
+        "lemma": "expensive",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mahal"
+        },
+        "example": "That watch is very expensive."
+      },
+      {
+        "id": "v-thousand",
+        "lemma": "thousand",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ribu"
+        },
+        "example": "The book is eighty thousand rupiah."
+      },
+      {
+        "id": "v-buy",
+        "lemma": "buy",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membeli"
+        },
+        "example": "I buy my shoes at the market."
+      },
+      {
+        "id": "v-how-much",
+        "lemma": "how much",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berapa (untuk harga)"
+        },
+        "example": "How much is this umbrella?"
+      },
+      {
+        "id": "v-this-one",
+        "lemma": "this one",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "yang ini"
+        },
+        "example": "I like this one."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-how-much-is",
+        "name": "How much is ...? How much are ...?",
+        "pattern": "How much is + this / that / the + one thing? It's + price. How much are + these / those / the + things? They're + price. Price: fifty thousand rupiah, one hundred and fifty thousand rupiah.",
+        "note": {
+          "en": "One thing: 'How much is ...?' Two or more things, trousers and shoes: 'How much are ...?'",
+          "id": "Satu barang: 'How much is ...?'. Lebih dari satu barang, juga 'trousers' dan 'shoes': 'How much are ...?'."
+        }
+      },
+      {
+        "id": "g-this-that-these-those",
+        "name": "this, that, these, those in a shop",
+        "pattern": "Near you: this shirt, these shoes. Not near you: that shirt, those shoes. Fixed phrase: this one.",
+        "note": {
+          "en": "'This' and 'that' are for one thing. 'These' and 'those' are for two or more things.",
+          "id": "'This' dan 'that' untuk satu barang, 'these' dan 'those' untuk lebih dari satu barang."
+        }
+      },
+      {
+        "id": "g-adjective-noun",
+        "name": "Colour and size before the noun",
+        "pattern": "a blue shirt, a large jacket, a large blue shirt, black shoes. The shirt is blue. Fixed phrases: in blue, in size large.",
+        "note": {
+          "en": "The colour is before the noun: 'a blue shirt'. No -s on the colour: 'black shoes'.",
+          "id": "Warna ada di depan benda: 'a blue shirt' untuk 'kemeja biru'. Warna tidak pernah ditambah -s."
+        }
+      },
+      {
+        "id": "g-plural-s",
+        "name": "Plural clothes",
+        "pattern": "one shirt, two shirts. one dress, two dresses. Two or more, every time: clothes, trousers. These trousers are ...",
+        "note": {
+          "en": "'Trousers' and 'clothes' have -s every time: these trousers, my clothes.",
+          "id": "'Trousers' dan 'clothes' selalu berakhiran -s, jadi pakai 'these' dan 'are'."
+        }
+      }
+    ],
+    "functions": [
+      "asking_for_prices",
+      "buying_things"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-sh-shirt",
+        "focus": "The 'sh' sound in 'shirt' and 'shoes', not 's'",
+        "phonemes": [
+          "SH"
+        ],
+        "examples": [
+          "shirt",
+          "shoes",
+          "shop"
+        ]
+      },
+      {
+        "id": "p-th-thousand",
+        "focus": "The 'th' sound in 'thousand', not 't'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "thousand",
+          "three",
+          "thirty"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-clothes",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'a shirt', 'a T-shirt', 'a dress' and 'a jacket'. But 'trousers' and 'clothes' are plural. Do not say 'a trousers'. Say 'these trousers'.",
+        "id": "'Shirt' adalah kemeja, sedangkan 'T-shirt' adalah kaus. Satu helai celana pun disebut 'trousers' dan dianggap jamak, jadi katakan 'these trousers are ...'."
+      },
+      "examples": [
+        {
+          "en": "These trousers are for my father.",
+          "id": "Celana ini untuk ayah saya."
+        },
+        {
+          "en": "She has three dresses in her bag.",
+          "id": "Ada tiga gaun di dalam tasnya."
+        }
+      ]
+    },
+    {
+      "id": "pr-colours",
+      "kind": "explanation",
+      "text": {
+        "en": "The colour is before the noun: a blue shirt, black shoes. With 'is' and 'are', it is after: The shirt is blue. Size first, then colour: a large blue shirt.",
+        "id": "Urutannya terbalik dari bahasa Indonesia: 'kemeja biru' menjadi 'a blue shirt'. Untuk benda jamak pun warnanya tetap tanpa -s: 'black shoes', bukan 'blacks shoes'."
+      },
+      "examples": [
+        {
+          "en": "I like the small green bag.",
+          "id": "Saya suka tas hijau yang kecil itu."
+        },
+        {
+          "en": "What colour is your jacket? It's red.",
+          "id": "Apa warna jaketmu? Merah."
+        }
+      ]
+    },
+    {
+      "id": "pr-how-much",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask for a price with 'How much'. One thing: 'How much is it?' Two or more things: 'How much are they?' Answer with 'It's' or 'They're'.",
+        "id": "'Berapa harganya?' menjadi 'How much is ...?' untuk satu barang dan 'How much are ...?' untuk barang jamak. Kata 'price' tidak perlu disebut dalam pertanyaan ini."
+      },
+      "examples": [
+        {
+          "en": "How much is the red dress? It's ninety thousand rupiah.",
+          "id": "Berapa harga gaun merah itu? Sembilan puluh ribu rupiah."
+        },
+        {
+          "en": "How much are the shoes? They're two hundred thousand rupiah.",
+          "id": "Berapa harga sepatu itu? Dua ratus ribu rupiah."
+        }
+      ]
+    },
+    {
+      "id": "pr-this-those",
+      "kind": "explanation",
+      "text": {
+        "en": "Near you: 'this shirt', 'these shoes'. Not near you: 'that shirt', 'those shoes'. For one thing, 'I like this one' is OK too.",
+        "id": "'This' dan 'these' untuk barang yang dekat, 'that' dan 'those' untuk yang jauh. Setelah barangnya jelas, cukup ucapkan 'this one' (yang ini)."
+      },
+      "examples": [
+        {
+          "en": "How much are those trousers, behind you?",
+          "id": "Berapa harga celana di belakangmu itu?"
+        },
+        {
+          "en": "That jacket is expensive, but this one is cheap.",
+          "id": "Jaket itu mahal, tetapi yang ini murah."
+        }
+      ]
+    },
+    {
+      "id": "pr-thousands",
+      "kind": "explanation",
+      "text": {
+        "en": "Say the number, then 'thousand': fifty thousand. No -s on 'thousand'. Say 'and' in 'one hundred and fifty thousand', but not in 'two hundred thousand'.",
+        "id": "Susunannya sama dengan bahasa Indonesia: 'lima puluh ribu' menjadi 'fifty thousand'. Bedanya, ada 'and' jika 'hundred' diikuti puluhan atau satuan: 'one hundred and fifty thousand', tetapi 'two hundred thousand'. 'Thousand' di sini tanpa -s."
+      },
+      "examples": [
+        {
+          "en": "This T-shirt is seventy-five thousand rupiah.",
+          "id": "Kaus ini tujuh puluh lima ribu rupiah."
+        },
+        {
+          "en": "Those shoes are three hundred and twenty thousand rupiah.",
+          "id": "Sepatu itu tiga ratus dua puluh ribu rupiah."
+        }
+      ]
+    },
+    {
+      "id": "pr-comma",
+      "kind": "tip",
+      "text": {
+        "en": "In English, write a price with a comma: 150,000 rupiah, not 150.000 rupiah.",
+        "id": "Di Indonesia kita menulis 150.000 dengan titik. Dalam bahasa Inggris, pakai koma: 150,000."
+      }
+    },
+    {
+      "id": "pr-buy",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask for a colour or a size: 'Do you have it in blue?' Then say the thing and 'please': 'The blue shirt, please.' It's short and polite.",
+        "id": "Tanyakan warna atau ukuran lain dengan 'Do you have it in ...?'. Saat sudah memilih, cukup sebutkan barangnya, lalu 'please'. Itu sudah sopan."
+      },
+      "examples": [
+        {
+          "en": "Do you have this shirt in size large?",
+          "id": "Apakah kemeja ini ada dalam ukuran besar?"
+        },
+        {
+          "en": "The white shoes, please.",
+          "id": "Saya mau sepatu yang putih."
+        }
+      ]
+    },
+    {
+      "id": "pr-sh-th",
+      "kind": "tip",
+      "text": {
+        "en": "For 'sh' in 'shirt' and 'shoes', say 'shhh': your lips are round. For 'th' in 'thousand', put your tongue between your teeth. Do not say 'tousand'.",
+        "id": "Bunyi 'sh' dalam 'shirt' dan 'shoes' mirip 'sy' dalam 'syarat', dengan bibir membulat. Untuk 'th' dalam 'thousand', letakkan ujung lidah di antara gigi dan embuskan udara, jangan menggantinya dengan t."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-joko-shop",
+      "title": "A shirt for my husband",
+      "context": {
+        "en": "Mega is in Joko's clothes shop at the market.",
+        "id": "Mega ada di toko pakaian Joko di pasar."
+      },
+      "turns": [
+        {
+          "speaker": "Joko",
+          "text": "Good morning! Welcome to my shop."
+        },
+        {
+          "speaker": "Mega",
+          "text": "Good morning. How much is this white shirt?"
+        },
+        {
+          "speaker": "Joko",
+          "text": "It's one hundred and fifty thousand rupiah."
+        },
+        {
+          "speaker": "Mega",
+          "text": "That's a good price. Do you have it in blue?"
+        },
+        {
+          "speaker": "Joko",
+          "text": "Yes, I do. What size?"
+        },
+        {
+          "speaker": "Mega",
+          "text": "Large, please. It's for my husband."
+        },
+        {
+          "speaker": "Joko",
+          "text": "Here you are. A large blue shirt."
+        },
+        {
+          "speaker": "Mega",
+          "text": "Lovely! And how much are those black shoes, behind you?"
+        },
+        {
+          "speaker": "Joko",
+          "text": "These shoes? They're four hundred thousand rupiah."
+        },
+        {
+          "speaker": "Mega",
+          "text": "Oh, they're very expensive! How much are the white shoes?"
+        },
+        {
+          "speaker": "Joko",
+          "text": "They're two hundred thousand rupiah."
+        },
+        {
+          "speaker": "Mega",
+          "text": "What size are they?"
+        },
+        {
+          "speaker": "Joko",
+          "text": "They're size thirty-eight."
+        },
+        {
+          "speaker": "Mega",
+          "text": "That's my size! The blue shirt and the white shoes, please."
+        },
+        {
+          "speaker": "Joko",
+          "text": "That's three hundred and fifty thousand rupiah."
+        },
+        {
+          "speaker": "Mega",
+          "text": "Here you are. Thank you, and goodbye!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-jackets",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-prices-colours"
+      ],
+      "instructions": {
+        "en": "This is a voice message from Salsa. She has a clothes shop. Listen, then complete the sentence.",
+        "id": "Ini pesan suara dari Salsa, pemilik toko pakaian. Dengarkan, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Mega! It's Salsa. I have two jackets in your size. The blue jacket is four hundred thousand rupiah. The red jacket is three hundred thousand rupiah. They're both lovely!",
+      "stem": "Mega has 350,000 rupiah. She buys ___.",
+      "options": [
+        "the blue jacket",
+        "the red jacket",
+        "both jackets"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The red jacket is 300,000 rupiah. The blue jacket is 400,000 rupiah, and Mega has 350,000.",
+        "id": "Uang Mega 350.000 rupiah. Harga jaket merah 300.000, jadi cukup. Harga jaket biru 400.000, jadi tidak cukup."
+      }
+    },
+    {
+      "id": "a02-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-describe-things",
+        "o5-read-advert"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "shirt",
+          "right": "kemeja"
+        },
+        {
+          "left": "trousers",
+          "right": "celana panjang"
+        },
+        {
+          "left": "dress",
+          "right": "gaun"
+        },
+        {
+          "left": "size",
+          "right": "ukuran"
+        },
+        {
+          "left": "price",
+          "right": "harga"
+        },
+        {
+          "left": "cheap",
+          "right": "murah"
+        },
+        {
+          "left": "expensive",
+          "right": "mahal"
+        },
+        {
+          "left": "buy",
+          "right": "membeli"
+        }
+      ]
+    },
+    {
+      "id": "a03-match-colours",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-describe-things"
+      ],
+      "instructions": {
+        "en": "What colour is it? Match the sentence with the colour.",
+        "id": "Warna apa ini? Pasangkan kalimat dengan warnanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Milk is this colour.",
+          "right": "white"
+        },
+        {
+          "left": "Coffee with no milk is this colour.",
+          "right": "black"
+        },
+        {
+          "left": "An egg is white and this colour.",
+          "right": "yellow"
+        },
+        {
+          "left": "Blue and yellow make this colour.",
+          "right": "green"
+        },
+        {
+          "left": "Indonesia's colours are white and this colour.",
+          "right": "red"
+        }
+      ]
+    },
+    {
+      "id": "a04-match-prices",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-prices",
+        "o3-prices-colours"
+      ],
+      "instructions": {
+        "en": "Match the words with the price.",
+        "id": "Pasangkan kata-kata dengan harganya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "fifteen thousand rupiah",
+          "right": "15,000"
+        },
+        {
+          "left": "fifty thousand rupiah",
+          "right": "50,000"
+        },
+        {
+          "left": "one hundred and five thousand rupiah",
+          "right": "105,000"
+        },
+        {
+          "left": "one hundred and fifteen thousand rupiah",
+          "right": "115,000"
+        },
+        {
+          "left": "one hundred and fifty thousand rupiah",
+          "right": "150,000"
+        },
+        {
+          "left": "five hundred thousand rupiah",
+          "right": "500,000"
+        }
+      ]
+    },
+    {
+      "id": "a05-gap-this-those",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-prices"
+      ],
+      "instructions": {
+        "en": "Rudi is in Salsa's shop. The things on the table are near Rudi. The things on the wall are near Salsa. Type 'this', 'that', 'these' or 'those'. Use each word one time.",
+        "id": "Rudi ada di toko Salsa. Barang di atas meja dekat dengan Rudi. Barang di dinding dekat dengan Salsa. Ketik 'this', 'that', 'these', atau 'those'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Rudi: \"How much is ___ shirt, here on the table?\"\nSalsa: \"It's ninety thousand rupiah.\"\nRudi: \"And ___ trousers, here on the table?\"\nSalsa: \"They're one hundred thousand.\"\nRudi: \"I like ___ jacket on the wall, behind you.\"\nSalsa: \"Thank you! It's new.\"\nRudi: \"And how much are ___ T-shirts on the wall?\"\nSalsa: \"They're fifty thousand rupiah.\"",
+      "answers": [
+        [
+          "this"
+        ],
+        [
+          "these"
+        ],
+        [
+          "that"
+        ],
+        [
+          "those"
+        ]
+      ],
+      "explanation": {
+        "en": "The table is near Rudi: 'this shirt', 'these trousers'. The wall isn't near Rudi: 'that jacket', 'those T-shirts'.",
+        "id": "Meja itu dekat dengan Rudi, jadi 'this' dan 'these'. Dinding itu jauh dari Rudi, jadi 'that' dan 'those'. 'Trousers' dan 'T-shirts' jamak, jadi 'these' dan 'those'."
+      }
+    },
+    {
+      "id": "a06-gap-how-much",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-prices"
+      ],
+      "instructions": {
+        "en": "Mega asks for prices. Type 'How much is', 'How much are', 'It's' or 'They're'.",
+        "id": "Mega menanyakan harga. Ketik 'How much is', 'How much are', 'It's', atau 'They're'."
+      },
+      "scoring": "deterministic",
+      "text": "Mega: \"___ this yellow dress?\"\nJoko: \"___ two hundred and twenty-five thousand rupiah.\"\nMega: \"And the red shoes? ___ they?\"\nJoko: \"___ three hundred thousand rupiah.\"\nMega: \"Oh! ___ those black trousers?\"\nJoko: \"Two hundred thousand rupiah.\"",
+      "answers": [
+        [
+          "How much is"
+        ],
+        [
+          "It's",
+          "It is"
+        ],
+        [
+          "How much are"
+        ],
+        [
+          "They're",
+          "They are"
+        ],
+        [
+          "How much are"
+        ]
+      ],
+      "explanation": {
+        "en": "'This dress' is one thing: 'is' and 'it's'. 'Shoes' and 'trousers' are plural: 'are' and 'they're'.",
+        "id": "'This dress' satu barang, jadi 'is' dan 'it's'. 'Shoes' dan 'trousers' jamak, jadi 'are' dan 'they're', walaupun celananya hanya satu helai."
+      }
+    },
+    {
+      "id": "a07-reorder-size",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-prices",
+        "o6-write-seller"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "trousers",
+        "in",
+        "have",
+        "black",
+        "Do",
+        "size",
+        "these",
+        "you",
+        "my"
+      ],
+      "answer": "Do you have these black trousers in my size",
+      "explanation": {
+        "en": "Start with 'Do you have'. The colour is before the noun, and 'in my size' is at the end.",
+        "id": "Mulai dengan 'Do you have'. Warna ada di depan bendanya: 'black trousers'. 'In my size' (dalam ukuran saya) ada di akhir."
+      }
+    },
+    {
+      "id": "a08-fix-jacket-blue",
+      "type": "error_correction",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-things"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Rudi has a jacket blue.",
+      "accepted_answers": [
+        "Rudi has a blue jacket."
+      ],
+      "error_category": "word_order",
+      "explanation": {
+        "en": "The colour is before the noun: 'a blue jacket'.",
+        "id": "Dalam bahasa Inggris, warna ada di depan bendanya: 'a blue jacket'."
+      }
+    },
+    {
+      "id": "a09-pairs-sh-s",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-th-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to the first sound. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan bunyi pertamanya. Kata mana yang kamu dengar? Arti kata-katanya belum perlu kamu ketahui."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "ship",
+          "b": "sip",
+          "focus": "SH and S"
+        },
+        {
+          "a": "sheet",
+          "b": "seat",
+          "focus": "SH and S"
+        },
+        {
+          "a": "shell",
+          "b": "sell",
+          "focus": "SH and S"
+        },
+        {
+          "a": "shock",
+          "b": "sock",
+          "focus": "SH and S"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-shop",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-th-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'sh' in 'shirt' and 'shoes', and 'th' in 'thirty', 'thousand' and 'three'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'sh' dalam 'shirt' dan 'shoes', serta bunyi 'th' dalam 'thirty', 'thousand', dan 'three'."
+      },
+      "scoring": "pron",
+      "text": "This shirt is one hundred and thirty thousand rupiah. Those shoes are three hundred thousand rupiah.",
+      "focus_phonemes": [
+        "SH",
+        "TH"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-prices",
+        "o4-sh-th-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-joko-shop"
+    },
+    {
+      "id": "a12-speak-shop",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-describe-things"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're in a clothes shop, and you call a friend. Tell your friend about three things in the shop. Say the colour and the price of each thing. Then say which thing is cheap or expensive.",
+        "id": "Kamu sedang di toko pakaian dan menelepon teman. Ceritakan tiga barang di toko itu. Sebutkan warna dan harga setiap barang. Lalu sebutkan barang mana yang murah atau mahal."
+      },
+      "content_points": [
+        "three things in the shop, each with a colour",
+        "the price of each thing, with 'thousand rupiah'",
+        "which thing is cheap or expensive"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Shirt blue, fifty. Shoes black. Trousers expensive."
+        },
+        {
+          "band": "at",
+          "text": "There's a blue shirt. It's one hundred thousand rupiah. The black trousers are two hundred thousand. The white shoes are five hundred thousand rupiah. They're very expensive!"
+        },
+        {
+          "band": "above",
+          "text": "Hi! I'm in a new clothes shop near my office, and it's lovely. There's a beautiful yellow dress for your daughter. It's one hundred and twenty thousand rupiah. There are two green jackets, one small and one large, and they're both three hundred thousand rupiah. I like the black shoes too, but they're six hundred thousand rupiah! That's very expensive. The T-shirts are cheap. They have white and red T-shirts, and the price is fifty thousand rupiah."
+        }
+      ],
+      "min_words": 15,
+      "max_words": 85
+    },
+    {
+      "id": "a13-roleplay-joko",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-prices"
+      ],
+      "instructions": {
+        "en": "Talk with Joko and buy clothes.",
+        "id": "Berbicaralah dengan Joko dan belilah pakaian."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're in Joko's shop at the market. There are white shirts, red T-shirts, black trousers and green jackets. Ask for prices, ask about a colour or a size, and buy one or two things.",
+        "id": "Kamu ada di toko Joko di pasar. Di sana ada kemeja putih, kaus merah, celana hitam, dan jaket hijau. Tanyakan harga, tanyakan warna atau ukuran, lalu beli satu atau dua barang."
+      },
+      "tutor_role": "Joko, a friendly seller who speaks slowly and uses short sentences. He says 'Good morning! Welcome to my shop.' and waits for the learner's questions. His prices: a shirt is one hundred and fifty thousand rupiah, a T-shirt is sixty thousand, trousers are two hundred thousand and a jacket is three hundred and fifty thousand. The shirts are white and blue, the T-shirts are red and black, the trousers are black, the jackets are green. Every thing is in size small and size large. He gives a price only when the learner asks. He asks one short question at a time, such as 'What size?' and 'What colour?'. When the learner says what he or she buys, he says the thing, the size and the price again; for two things he adds the prices correctly. The prices do not change. He speaks without 'can', 'would' or 'want'",
+      "learner_role": {
+        "en": "Yourself, a customer in the shop",
+        "id": "Dirimu sendiri, pembeli di toko itu"
+      },
+      "goals": [
+        {
+          "en": "Ask for the price of one thing: 'How much is this shirt?'",
+          "id": "Tanyakan harga satu barang: 'How much is this shirt?'"
+        },
+        {
+          "en": "Ask for the price of the trousers: 'How much are those trousers?'",
+          "id": "Tanyakan harga celana: 'How much are those trousers?'"
+        },
+        {
+          "en": "Ask about a colour or a size: 'Do you have it in blue?'",
+          "id": "Tanyakan warna atau ukuran: 'Do you have it in blue?'"
+        },
+        {
+          "en": "Say what you think: 'That's a good price.'",
+          "id": "Beri pendapatmu tentang harganya: 'That's a good price.'"
+        },
+        {
+          "en": "Say what you buy: 'This one, please.' or 'The blue shirt, please.'",
+          "id": "Sebutkan barang yang kamu beli: 'This one, please.' atau 'The blue shirt, please.'"
+        },
+        {
+          "en": "Say thank you and goodbye.",
+          "id": "Ucapkan terima kasih dan salam perpisahan."
+        }
+      ],
+      "target_grammar_ids": [
+        "g-how-much-is",
+        "g-this-that-these-those",
+        "g-adjective-noun"
+      ],
+      "target_vocab_ids": [
+        "v-how-much",
+        "v-this-one",
+        "v-price",
+        "v-size",
+        "v-colour"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-advert",
+        "o6-write-seller"
+      ],
+      "instructions": {
+        "en": "Salsa has photos of her clothes on her phone, and people buy the clothes with a message. Read Mega's message. Then choose a good answer.",
+        "id": "Salsa menjual pakaian lewat foto di ponselnya, dan pembeli memesan lewat pesan. Bacalah pesan Mega, lalu pilih balasan yang tepat."
+      },
+      "scoring": "deterministic",
+      "passage": "Hello, Salsa! I like the yellow dress in your photo, but it's for my daughter. She's seven years old. Do you have it in a small size? And how much is it? Thank you!\nMega",
+      "stem": "Salsa: \"Hello, Mega! ___\"",
+      "options": [
+        "Yes, I do. It's in size large.",
+        "Yes, it is. I like yellow too.",
+        "Yes, I do. It's 90,000 rupiah."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Mega has two questions: the size and the price. 'Yes, I do' is the answer to 'Do you have ...?', and 90,000 rupiah is the price.",
+        "id": "Mega menanyakan ukuran kecil dan harga. 'Yes, I do' menjawab 'Do you have ...?', lalu harganya disebutkan. Ukuran besar tidak cocok untuk anak tujuh tahun."
+      }
+    },
+    {
+      "id": "a15-read-set-advert",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-advert"
+      ],
+      "instructions": {
+        "en": "This is an advert from Joko's shop. Read it. Then answer the questions.",
+        "id": "Ini iklan dari toko Joko. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "JOKO'S CLOTHES\nGood clothes and good prices, opposite the bank!\n\nT-shirts (red, green, black): 60,000 rupiah\nChildren's T-shirts (white, yellow): 40,000 rupiah\nShirts (white, blue): 150,000 rupiah\nDresses (yellow, blue): 225,000 rupiah\nTrousers (black): 200,000 rupiah\nJackets (green, black): 350,000 rupiah\n\nSizes: small and large\n\nMONDAY IS SHIRT DAY!\nOn Monday, every white shirt and every blue shirt is 100,000 rupiah.\n\nWe're here from 9.00 to 5.00 every day.\nPhone: 555 0142",
+      "questions": [
+        {
+          "stem": "It's Friday, and you have 100,000 rupiah. You buy ___.",
+          "options": [
+            "a white shirt",
+            "a red T-shirt",
+            "black trousers"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "A red T-shirt is 60,000 rupiah. On Friday a shirt is 150,000 rupiah, and trousers are 200,000.",
+            "id": "Harga kaus merah 60.000 rupiah. Kemeja putih 100.000 rupiah hanya pada hari Senin. Hari Jumat harganya 150.000."
+          }
+        },
+        {
+          "stem": "On Monday, Rudi buys two blue shirts. The price is ___.",
+          "options": [
+            "200,000 rupiah",
+            "300,000 rupiah",
+            "150,000 rupiah"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "On Monday a blue shirt is 100,000 rupiah, so two shirts are 200,000 rupiah.",
+            "id": "Hari Senin harga satu kemeja biru 100.000 rupiah, jadi dua kemeja 200.000 rupiah."
+          }
+        },
+        {
+          "stem": "Mega: \"Do you have this dress in green?\" Joko: \"___\"",
+          "options": [
+            "Yes, I do. It's 225,000 rupiah.",
+            "No, I don't. I have it in red and black.",
+            "No, I don't. I have it in yellow and blue."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The dresses are yellow and blue. There isn't a green dress.",
+            "id": "Dalam iklan, gaunnya hanya kuning dan biru, jadi tidak ada yang hijau."
+          }
+        },
+        {
+          "stem": "Mega buys a T-shirt for her son. He's five. The price is ___.",
+          "options": [
+            "60,000 rupiah",
+            "40,000 rupiah",
+            "100,000 rupiah"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Her son is a child, and children's T-shirts are 40,000 rupiah.",
+            "id": "Anaknya berumur lima tahun, jadi Mega membeli kaus anak-anak seharga 40.000 rupiah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-rudi",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-prices-colours"
+      ],
+      "instructions": {
+        "en": "Rudi buys clothes in Salsa's shop. Listen to Salsa, then answer the questions.",
+        "id": "Rudi membeli pakaian di toko Salsa. Dengarkan apa yang Salsa katakan kepada Rudi, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, Rudi! This green T-shirt? It's eighty thousand rupiah. The yellow T-shirt is sixty thousand. Oh, you don't like yellow. That's OK! And these black trousers are two hundred thousand rupiah. The green T-shirt and the trousers? Good! Here you are, Rudi. Thank you, and see you!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "The green T-shirt is ___.",
+          "options": [
+            "80,000 rupiah",
+            "18,000 rupiah",
+            "60,000 rupiah"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Salsa says 'eighty thousand', not 'eighteen thousand'. The yellow T-shirt is 60,000 rupiah.",
+            "id": "Salsa menyebut 'eighty thousand' (delapan puluh ribu), bukan 'eighteen thousand' (delapan belas ribu). Kaus kuninglah yang harganya 60.000."
+          }
+        },
+        {
+          "stem": "Rudi buys ___.",
+          "options": [
+            "two T-shirts",
+            "a yellow T-shirt and black trousers",
+            "a green T-shirt and black trousers"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He doesn't like yellow, so he buys the green T-shirt. He buys the trousers too.",
+            "id": "Rudi tidak suka warna kuning, jadi dia memilih kaus hijau. Dia juga membeli celana hitam."
+          }
+        },
+        {
+          "stem": "The price of Rudi's clothes is ___.",
+          "options": [
+            "260,000 rupiah",
+            "280,000 rupiah",
+            "200,000 rupiah"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The T-shirt is 80,000 rupiah, and the trousers are 200,000 rupiah. That is 280,000 rupiah.",
+            "id": "Kausnya 80.000 rupiah dan celananya 200.000 rupiah, jadi semuanya 280.000 rupiah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-seller",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-seller"
+      ],
+      "instructions": {
+        "en": "Write a short message to Salsa.",
+        "id": "Tulislah pesan singkat untuk Salsa."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Salsa sells clothes, and there are photos of her clothes on your phone. You like one thing in the photos, such as a jacket or a dress. Write a message to Salsa. Say hello. Say what you like, with its colour. Ask for the price with 'How much'. Ask one question about the size or another colour. Say thank you at the end.",
+        "id": "Salsa menjual pakaian secara online, dan fotonya ada di ponselmu. Kamu suka satu barang, misalnya jaket atau gaun. Tulis pesan untuk Salsa. Sapa dia, lalu sebutkan barang yang kamu suka beserta warnanya. Tanyakan harganya dengan 'How much'. Ajukan satu pertanyaan tentang ukuran atau warna lain. Tutup dengan ucapan terima kasih."
+      },
+      "content_points": [
+        "a greeting to Salsa",
+        "the thing the writer likes, with its colour",
+        "a question about the price, with How much",
+        "a question about the size or another colour",
+        "thank you at the end"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "hello i like jacket green. how much? size large?"
+        },
+        {
+          "band": "at",
+          "text": "Hello, Salsa! I like the green jacket in your photo. How much is it? Do you have it in size large? Thank you! Rudi"
+        },
+        {
+          "band": "above",
+          "text": "Good evening, Salsa! Your clothes are beautiful. I like the blue dress and the white shoes in your photos. How much is the dress, and how much are the shoes? The dress is for my sister, and she's size small. Do you have it in yellow too? The shoes are for my mother. What size are they? Thank you, and have a good evening! Mega"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-how-much-are",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-seller",
+        "o1-ask-prices"
+      ],
+      "instructions": {
+        "en": "This question has one mistake. Write it correctly.",
+        "id": "Pertanyaan ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "How much is the black trousers in your photo?",
+      "accepted_answers": [
+        "How much are the black trousers in your photo?"
+      ],
+      "error_category": "subject_verb_agreement",
+      "explanation": {
+        "en": "'Trousers' is plural, so say 'How much are ...?'",
+        "id": "'Trousers' selalu jamak, jadi pakai 'are', walaupun yang ditanyakan hanya satu celana."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-this-those",
+      "a06-gap-how-much",
+      "a16-listen-set-rudi",
+      "a15-read-set-advert",
+      "a12-speak-shop",
+      "a17-write-seller",
+      "a18-fix-how-much-are"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-how-much-is",
+      "g-this-that-these-those",
+      "g-adjective-noun",
+      "g-plural-s"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-trousers"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-clothes"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-size"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-price"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cheap"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-expensive"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-thousand"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-buy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-how-much"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-how-much-is"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-adjective-noun"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-sh-shirt"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th-thousand"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
