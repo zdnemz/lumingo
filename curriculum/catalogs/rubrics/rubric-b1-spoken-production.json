@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-b1-spoken-production",
+  "version": 1,
+  "level": "B1",
+  "task_family": "spoken_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is said about the task, or the talk is about something else." } },
+      { "band": 1, "description": { "en": "The topic is named, but there is hardly any story, description or opinion for a listener to follow." } },
+      { "band": 2, "description": { "en": "The main point is made, but an important part is left out, such as the ending of a story or the reason for an opinion." } },
+      { "band": 3, "description": { "en": "Every part of the task is covered, with enough detail or reasons for a listener who doesn't know the situation." } },
+      { "band": 4, "description": { "en": "Every part is covered, and the speaker picks details, examples or feelings that make the talk interesting for this listener." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only words repeated from the task." } },
+      { "band": 1, "description": { "en": "Only very common words and short set phrases. The speaker often stops because a word is missing, and the idea is dropped." } },
+      { "band": 2, "description": { "en": "Enough words for the simple parts of the topic, but the same few words and sentence types return. Ideas that need more are left vague." } },
+      { "band": 3, "description": { "en": "Enough words to talk about the topic with some detail. When a word is missing, the speaker explains it another way. Longer sentences with words such as if, who, although or because appear next to short ones." } },
+      { "band": 4, "description": { "en": "Words are chosen to fit the topic, with little repeating and some natural word partners. Different kinds of longer sentences are used without much effort." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Mistakes in simple sentences, for example in past forms and in questions, are so frequent that a listener often has to guess." } },
+      { "band": 2, "description": { "en": "Simple sentences are mostly right, but the unit's own patterns fail in about half of the places where they are needed. A patient listener understands the main message." } },
+      { "band": 3, "description": { "en": "Simple sentences are right, and the unit's own patterns work most of the time. Mistakes appear in longer sentences, but the listener doesn't have to guess." } },
+      { "band": 4, "description": { "en": "The unit's patterns and earlier ones are right almost every time, in longer sentences too. The speaker notices and repairs some slips." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "Single points in no clear order. The listener can't tell what comes first or what caused what." } },
+      { "band": 2, "description": { "en": "The order can be followed, but the talk is a list of short points joined mostly with and, but or then." } },
+      { "band": 3, "description": { "en": "The talk has a beginning, a middle and an end. Time, cause and contrast are shown with links such as while, after that, so or although." } },
+      { "band": 4, "description": { "en": "The talk leads the listener from one part to the next, with varied links, and the end comes back to the main point." } }
+    ]
+  }
+}

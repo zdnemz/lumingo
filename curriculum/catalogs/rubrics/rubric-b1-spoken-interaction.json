@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-b1-spoken-interaction",
+  "version": 1,
+  "level": "B1",
+  "task_family": "spoken_interaction",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "None of the goals of the conversation is reached, or the learner talks about something else." } },
+      { "band": 1, "description": { "en": "One goal is started, but the other speaker still doesn't know what the learner wants or what happened." } },
+      { "band": 2, "description": { "en": "Some goals are reached. At least one important goal is missed, or an answer has no reason or detail where the task needs one." } },
+      { "band": 3, "description": { "en": "All the goals are reached. The learner explains the situation or the opinion with reasons or details, and the exchange has a clear result." } },
+      { "band": 4, "description": { "en": "All the goals are reached with well chosen details, and the learner also deals with something that wasn't planned, such as an objection or a new problem." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only words repeated from the task." } },
+      { "band": 1, "description": { "en": "Only very common words and short set phrases. The speaker often stops because a word is missing, and the idea is dropped." } },
+      { "band": 2, "description": { "en": "Enough words for the simple parts of the topic, but the same few words and sentence types return. Ideas that need more are left vague." } },
+      { "band": 3, "description": { "en": "Enough words to talk about the topic with some detail. When a word is missing, the speaker explains it another way. Longer sentences with words such as if, who, although or because appear next to short ones." } },
+      { "band": 4, "description": { "en": "Words are chosen to fit the topic, with little repeating and some natural word partners. Different kinds of longer sentences are used without much effort." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Mistakes in simple sentences, for example in past forms and in questions, are so frequent that a listener often has to guess." } },
+      { "band": 2, "description": { "en": "Simple sentences are mostly right, but the unit's own patterns fail in about half of the places where they are needed. A patient listener understands the main message." } },
+      { "band": 3, "description": { "en": "Simple sentences are right, and the unit's own patterns work most of the time. Mistakes appear in longer sentences, but the listener doesn't have to guess." } },
+      { "band": 4, "description": { "en": "The unit's patterns and earlier ones are right almost every time, in longer sentences too. The speaker notices and repairs some slips." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No reply follows from the one before it." } },
+      { "band": 1, "description": { "en": "Replies are single points. The listener can't see how they belong to what was said before." } },
+      { "band": 2, "description": { "en": "Replies fit the last question, but longer turns are a list of points joined with and, but or then." } },
+      { "band": 3, "description": { "en": "Longer turns have an order that is easy to follow, for example what happened, why and what now, with links such as so, because, when or although." } },
+      { "band": 4, "description": { "en": "Longer turns are well ordered, and the learner clearly links them to earlier points in the talk, for example by coming back to something the other speaker said." } }
+    ],
+    "interaction": [
+      { "band": 0, "description": { "en": "The learner does not reply to the other speaker." } },
+      { "band": 1, "description": { "en": "Replies are very short, and the other speaker has to do nearly all the work to keep the talk alive." } },
+      { "band": 2, "description": { "en": "Answers questions, but seldom asks any or adds anything. When something isn't understood, the learner goes silent or changes the subject." } },
+      { "band": 3, "description": { "en": "Starts, continues and closes the talk, asks follow-up questions, reacts to what was said, and asks for help or checks when something isn't clear." } },
+      { "band": 4, "description": { "en": "Shares the lead: brings in new points, invites the other speaker's view, disagrees politely and finds a way forward when the talk gets stuck." } }
+    ]
+  }
+}
