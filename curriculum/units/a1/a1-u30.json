@@ -1,0 +1,1237 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u30",
+  "level": "A1",
+  "sequence": 30,
+  "title": {
+    "en": "Tell me about yourself",
+    "id": "Ceritakan tentang dirimu"
+  },
+  "theme": "an_online_language_club",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u29"
+  ],
+  "objectives": [
+    {
+      "id": "o1-first-talk",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can have a short first talk with a new club member and keep it going with my own questions.",
+        "id": "Saya bisa mengobrol singkat dengan anggota klub yang baru dikenal dan menjaga obrolan dengan pertanyaan saya sendiri."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-about-myself",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can talk about myself for about a minute: where I am from, my days, my skills and my life now.",
+        "id": "Saya bisa bercerita tentang diri saya selama kira-kira satu menit: asal, keseharian, kemampuan, dan kegiatan saya saat ini."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-new-member-call",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand the main facts when a new member introduces themselves on a video call.",
+        "id": "Saya bisa memahami hal-hal utama saat anggota baru memperkenalkan diri dalam panggilan video."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-final-b-d-g",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the last sound in 'job', 'read' and 'big' clearly when I talk about myself.",
+        "id": "Saya bisa mengucapkan bunyi terakhir dalam 'job', 'read', dan 'big' dengan jelas saat bercerita tentang diri saya."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-choose-partner",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read the online profiles of club members and choose a good partner to practise with.",
+        "id": "Saya bisa membaca profil online anggota klub dan memilih teman latihan yang cocok."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-to-partner",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write an email to a new practice partner to introduce myself and ask two questions.",
+        "id": "Saya bisa menulis email kepada teman latihan baru untuk memperkenalkan diri dan mengajukan dua pertanyaan."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-club",
+        "lemma": "club",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "klub, perkumpulan"
+        },
+        "example": "We have a music club at school."
+      },
+      {
+        "id": "v-online",
+        "lemma": "online",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "daring, lewat internet"
+        },
+        "example": "My English class is online."
+      },
+      {
+        "id": "v-member",
+        "lemma": "member",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "anggota"
+        },
+        "example": "The club has forty members."
+      },
+      {
+        "id": "v-favourite",
+        "lemma": "favourite",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "favorit, yang paling disukai"
+        },
+        "example": "My favourite food is fried rice."
+      },
+      {
+        "id": "v-because",
+        "lemma": "because",
+        "pos": "conjunction",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "karena"
+        },
+        "example": "I like this club because the members are kind."
+      },
+      {
+        "id": "v-why",
+        "lemma": "why",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mengapa, kenapa"
+        },
+        "example": "Why do you like this song?"
+      },
+      {
+        "id": "v-learn",
+        "lemma": "learn",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "belajar, mempelajari"
+        },
+        "example": "I'm learning a new language."
+      },
+      {
+        "id": "v-english",
+        "lemma": "English",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bahasa Inggris"
+        },
+        "example": "My neighbour can speak English well."
+      },
+      {
+        "id": "v-country",
+        "lemma": "country",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "negara"
+        },
+        "example": "Indonesia is a big country."
+      },
+      {
+        "id": "v-world",
+        "lemma": "world",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dunia"
+        },
+        "example": "People in different countries of the world speak English."
+      },
+      {
+        "id": "v-join",
+        "lemma": "join",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bergabung dengan, ikut"
+        },
+        "example": "Can I join your club?"
+      },
+      {
+        "id": "v-profile",
+        "lemma": "profile",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "profil"
+        },
+        "example": "There's a photo of my family in my profile."
+      },
+      {
+        "id": "v-chat",
+        "lemma": "chat",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mengobrol"
+        },
+        "example": "We chat online every Friday."
+      },
+      {
+        "id": "v-interested-in",
+        "lemma": "interested in",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tertarik pada"
+        },
+        "example": "I'm interested in music."
+      },
+      {
+        "id": "v-other",
+        "lemma": "other",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lain"
+        },
+        "example": "The other members are from Japan and Kenya."
+      },
+      {
+        "id": "v-partner",
+        "lemma": "partner",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "teman latihan"
+        },
+        "example": "My partner and I practise together on Sundays."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-be-i-am",
+        "name": "I'm + name, job, interested in",
+        "pattern": "I'm + name / a + job / interested in + thing: I'm Anisa. I'm a nurse. I'm interested in films.",
+        "note": {
+          "en": "Keep 'am' in every sentence: 'I'm interested in music', not 'I interested in music'.",
+          "id": "Jangan lupakan 'am': 'I'm interested in music', bukan 'I interested in music'."
+        }
+      },
+      {
+        "id": "g-be-from",
+        "name": "be + from",
+        "pattern": "I'm from + city / country. She's from Japan. Where are you from?",
+        "note": {
+          "en": "Say 'I'm from Bogor', but 'I live in Bogor'. Your home town and your home now can be different.",
+          "id": "'I'm from Bogor' menyebutkan asalmu, sedangkan 'I live in Bogor' menyebutkan tempat tinggalmu sekarang."
+        }
+      },
+      {
+        "id": "g-present-simple-wh",
+        "name": "What, where, when, why + do / does",
+        "pattern": "What do you do? Where do you live? When does she start work? Why do you like it? Because it's funny. Fixed phrase: Tell me about yourself.",
+        "note": {
+          "en": "Put the question word first, then 'do' or 'does'. Answer 'why' with 'because'.",
+          "id": "Kata tanya ada di depan, lalu 'do' atau 'does'. Jawab pertanyaan 'why' dengan 'because'."
+        }
+      },
+      {
+        "id": "g-can-ability",
+        "name": "can, can't: what I can do",
+        "pattern": "I can / can't + verb: I can speak English a little. She can play the piano. Can you ...? Yes, I can. / No, I can't.",
+        "note": {
+          "en": "No -s after 'can': 'She can speak three languages.'",
+          "id": "Setelah 'can', kata kerjanya tanpa -s: 'She can speak three languages.'"
+        }
+      },
+      {
+        "id": "g-present-continuous",
+        "name": "am, is, are + -ing: my life now",
+        "pattern": "I'm / He's / She's / They're + verb + -ing: I'm learning English. She's reading a long novel this month. Why are you learning English?",
+        "note": {
+          "en": "Use it for a thing in your life now, this week or this month, too: 'I'm learning English.'",
+          "id": "Bentuk ini juga dipakai untuk hal yang sedang kamu jalani minggu ini atau bulan ini: 'I'm learning English.'"
+        }
+      }
+    ],
+    "functions": [
+      "introducing_oneself",
+      "keeping_a_conversation_going"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-final-b-d-g",
+        "focus": "The last sounds B, D and G, as in 'job', 'read' and 'big'",
+        "phonemes": [
+          "B",
+          "D",
+          "G"
+        ],
+        "examples": [
+          "job",
+          "club",
+          "read",
+          "big"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-about-yourself",
+      "kind": "explanation",
+      "text": {
+        "en": "In a first talk, people say 'Tell me about yourself'. Start with your name, your city or country, and your job or school.",
+        "id": "'Tell me about yourself' berarti 'Ceritakan tentang dirimu'. Mulailah dengan nama, asal, lalu pekerjaan atau sekolahmu. Kamu sudah bisa mengucapkan semuanya!"
+      },
+      "examples": [
+        {
+          "en": "I'm Anisa, and I'm from Makassar.",
+          "id": "Saya Anisa, dan saya berasal dari Makassar."
+        },
+        {
+          "en": "I'm a teacher, and I live in Bogor.",
+          "id": "Saya seorang guru, dan saya tinggal di Bogor."
+        }
+      ]
+    },
+    {
+      "id": "pr-days-skills-now",
+      "kind": "explanation",
+      "text": {
+        "en": "Then say more. Every day: 'I work in a bank.' Things you can do: 'I can play the guitar.' Your life now: 'I'm learning English this year.'",
+        "id": "Pakai tiga bentuk. Kebiasaan: 'I work'. Kemampuan: 'I can play'. Hal yang sedang kamu jalani: 'I'm learning'. Yang terakhir tidak harus terjadi tepat saat kamu berbicara."
+      },
+      "examples": [
+        {
+          "en": "I get up early because I work in a bakery.",
+          "id": "Saya bangun pagi-pagi karena bekerja di toko roti."
+        },
+        {
+          "en": "I'm reading an English novel this month.",
+          "id": "Bulan ini saya sedang membaca novel berbahasa Inggris."
+        }
+      ]
+    },
+    {
+      "id": "pr-learn-study",
+      "kind": "tip",
+      "text": {
+        "en": "'I'm learning the guitar': I can't play it well now, but I practise. 'I study every evening': I read my books and do my homework.",
+        "id": "Bahasa Indonesia memakai 'belajar' untuk keduanya. 'Learn' berarti mempelajari sesuatu supaya bisa, sedangkan 'study' berarti belajar dengan buku atau kuliah."
+      },
+      "examples": [
+        {
+          "en": "My son is learning the piano.",
+          "id": "Anak saya sedang belajar piano."
+        },
+        {
+          "en": "I study at a university in Solo.",
+          "id": "Saya kuliah di sebuah universitas di Solo."
+        }
+      ]
+    },
+    {
+      "id": "pr-why-because",
+      "kind": "explanation",
+      "text": {
+        "en": "'Why' asks, and 'because' answers. After 'because', write a person and a verb: 'because I like films'.",
+        "id": "'Why' berarti 'mengapa', dan 'because' berarti 'karena'. Setelah 'because', tetap sebutkan orangnya: 'because I like films', bukan 'because like films'."
+      },
+      "examples": [
+        {
+          "en": "Why are you learning English? Because I work in a hotel.",
+          "id": "Mengapa kamu belajar bahasa Inggris? Karena saya bekerja di hotel."
+        },
+        {
+          "en": "Why does she get up at four? Because she's a farmer.",
+          "id": "Mengapa dia bangun jam empat? Karena dia petani."
+        }
+      ]
+    },
+    {
+      "id": "pr-interested-favourite",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I'm interested in animals'. The small word is 'in'. Say 'my favourite film', not 'my film favourite'.",
+        "id": "'Tertarik dengan' menjadi 'interested in', bukan 'interested with'. 'Favourite' terletak sebelum bendanya: 'film favorit saya' menjadi 'my favourite film'."
+      },
+      "examples": [
+        {
+          "en": "I'm interested in old films.",
+          "id": "Saya tertarik pada film lama."
+        },
+        {
+          "en": "Saturday is my favourite day.",
+          "id": "Sabtu adalah hari favorit saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-keep-going",
+      "kind": "explanation",
+      "text": {
+        "en": "Answer with one more sentence. Then ask a question: 'I'm a cook. I work in a small cafe. What about you? What do you do?'",
+        "id": "Jawaban satu kata membuat obrolan cepat berhenti. Pakai tiga langkah: jawab, tambahkan satu kalimat, lalu ajukan pertanyaanmu sendiri."
+      },
+      "examples": [
+        {
+          "en": "I'm from Medan. It's a big city. Where are you from?",
+          "id": "Saya dari Medan. Kotanya besar. Kamu dari mana?"
+        },
+        {
+          "en": "I love films. My favourite film is very old. What about you?",
+          "id": "Saya suka sekali film. Film favorit saya film lama. Kalau kamu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-first-talk",
+      "kind": "culture_note",
+      "text": {
+        "en": "In a first talk, ask about a person's city, job, food or hobbies. In many countries, 'How old are you?' and 'Are you married?' are not good questions for a first talk.",
+        "id": "Di Indonesia, 'Umurnya berapa?' atau 'Sudah menikah?' sering terdengar biasa. Di banyak negara lain, pertanyaan itu terasa terlalu pribadi untuk obrolan pertama. Pilih topik yang ringan dulu."
+      }
+    },
+    {
+      "id": "pr-first-email",
+      "kind": "tip",
+      "text": {
+        "en": "In a first email, write your name, your city and one or two things about you. Then ask two questions, and your partner can answer them.",
+        "id": "Email pertama tidak perlu panjang. Perkenalkan dirimu, lalu ajukan dua pertanyaan. Dengan begitu, teman barumu mudah membalasnya."
+      },
+      "examples": [
+        {
+          "en": "Hi, Grace! I'm your new partner.",
+          "id": "Hai, Grace! Saya teman latihanmu yang baru."
+        }
+      ]
+    },
+    {
+      "id": "pr-final-b-d-g",
+      "kind": "tip",
+      "text": {
+        "en": "Say the last sound in 'job', 'read' and 'big'. Use your voice. 'Job' does not end with 'p', and 'big' does not end with 'k'.",
+        "id": "Dalam bahasa Indonesia, huruf b, d, dan g di akhir kata sering terdengar seperti p, t, dan k. Dalam bahasa Inggris, suaramu harus tetap bergetar sampai akhir: 'job', 'read', 'big'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-a-new-member",
+      "title": "A new member",
+      "context": {
+        "en": "Anisa and Mateo are members of an online language club. It's their first video call, and Mateo is new.",
+        "id": "Anisa dan Mateo adalah anggota klub bahasa daring. Ini panggilan video pertama mereka, dan Mateo anggota baru."
+      },
+      "turns": [
+        {
+          "speaker": "Anisa",
+          "text": "Hi, Mateo! Welcome to our club. I'm Anisa."
+        },
+        {
+          "speaker": "Mateo",
+          "text": "Hi, Anisa! Nice to meet you."
+        },
+        {
+          "speaker": "Anisa",
+          "text": "Nice to meet you too. Tell me about yourself!"
+        },
+        {
+          "speaker": "Mateo",
+          "text": "I'm from Mexico, but I live in Bali now."
+        },
+        {
+          "speaker": "Anisa",
+          "text": "I love Bali! What do you do there?"
+        },
+        {
+          "speaker": "Mateo",
+          "text": "I'm a cook in a small hotel. And you?"
+        },
+        {
+          "speaker": "Anisa",
+          "text": "I'm a teacher in Makassar. Why are you learning English?"
+        },
+        {
+          "speaker": "Mateo",
+          "text": "Because our guests are from different countries."
+        },
+        {
+          "speaker": "Anisa",
+          "text": "Can you speak Indonesian too?"
+        },
+        {
+          "speaker": "Mateo",
+          "text": "A little. My colleagues are teaching me. What are you interested in?"
+        },
+        {
+          "speaker": "Anisa",
+          "text": "Music! I'm learning the guitar, but I can't play well."
+        },
+        {
+          "speaker": "Mateo",
+          "text": "I can play the guitar! I can help you."
+        },
+        {
+          "speaker": "Anisa",
+          "text": "Great! Are you free on Fridays?"
+        },
+        {
+          "speaker": "Mateo",
+          "text": "Yes, I am. Let's chat on Friday at four."
+        },
+        {
+          "speaker": "Anisa",
+          "text": "Good idea. See you on Friday, Mateo!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-choose-partner"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "member",
+          "right": "anggota"
+        },
+        {
+          "left": "country",
+          "right": "negara"
+        },
+        {
+          "left": "world",
+          "right": "dunia"
+        },
+        {
+          "left": "learn",
+          "right": "belajar"
+        },
+        {
+          "left": "join",
+          "right": "bergabung"
+        },
+        {
+          "left": "chat",
+          "right": "mengobrol"
+        },
+        {
+          "left": "partner",
+          "right": "teman latihan"
+        },
+        {
+          "left": "because",
+          "right": "karena"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-reply",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-first-talk",
+        "o3-new-member-call"
+      ],
+      "instructions": {
+        "en": "Yuki is a new club member. She talks to you on a video call. Listen and choose a good answer.",
+        "id": "Yuki anggota baru klub. Dia berbicara denganmu lewat panggilan video. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! I'm Yuki. I'm a farmer in Japan, and I get up at four every day. What about you? What do you do?",
+      "stem": "You: \"___\"",
+      "options": [
+        "I'm fine, thank you. How are you?",
+        "I'm a student. Do you like your job?",
+        "I'm talking to you. Where are you?"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'What do you do?' asks about your job or school. A good answer has a question for Yuki too.",
+        "id": "'What do you do?' menanyakan pekerjaan atau kegiatanmu, bukan kabar atau hal yang sedang kamu lakukan. Jawaban ini juga menjaga obrolan dengan pertanyaan balik."
+      }
+    },
+    {
+      "id": "a03-match-question-answer",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-first-talk"
+      ],
+      "instructions": {
+        "en": "Match each question with its answer.",
+        "id": "Pasangkan setiap pertanyaan dengan jawabannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Where are you from?",
+          "right": "A small city in Mexico."
+        },
+        {
+          "left": "What do you do?",
+          "right": "I'm a cook in a hotel."
+        },
+        {
+          "left": "When do you start work?",
+          "right": "At six in the morning."
+        },
+        {
+          "left": "Why are you learning English?",
+          "right": "Because our guests speak it."
+        },
+        {
+          "left": "What are you interested in?",
+          "right": "Films and music."
+        },
+        {
+          "left": "Can you play the piano?",
+          "right": "No, but I'm learning."
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-words",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-about-myself"
+      ],
+      "instructions": {
+        "en": "Grace is writing in the group chat. Type 'because', 'favourite', 'interested' or 'other'. Use each word one time.",
+        "id": "Grace sedang menulis di obrolan grup. Ketik 'because', 'favourite', 'interested', atau 'other'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Grace: \"Hi! I'm ___ in books, and I read every evening. My ___ novel is about two friends in Bogor. I love it ___ it's very funny. What about the ___ members? What do you like?\"",
+      "answers": [
+        [
+          "interested"
+        ],
+        [
+          "favourite"
+        ],
+        [
+          "because"
+        ],
+        [
+          "other"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'interested in'. 'Favourite' and 'other' come before a noun, and after 'because' there is a sentence.",
+        "id": "'Interested' selalu diikuti 'in'. 'Favourite' dan 'other' terletak sebelum benda atau orang, sedangkan setelah 'because' ada kalimat yang menyebutkan alasannya."
+      }
+    },
+    {
+      "id": "a05-gap-question-words",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-first-talk"
+      ],
+      "instructions": {
+        "en": "Rio asks a new member some questions. Look at the answers. Then type 'What', 'When', 'Where' or 'Why'. Use each word one time.",
+        "id": "Rio mengajukan beberapa pertanyaan kepada anggota baru. Lihat jawabannya, lalu ketik 'What', 'When', 'Where', atau 'Why'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Rio: \"___ do you live?\"\nGrace: \"In Kenya, near a lake.\"\nRio: \"___ do you do?\"\nGrace: \"I'm an engineer.\"\nRio: \"___ do you chat with your partner?\"\nGrace: \"On Saturdays, in the morning.\"\nRio: \"___ do you like our club?\"\nGrace: \"Because the members are funny!\"",
+      "answers": [
+        [
+          "Where"
+        ],
+        [
+          "What"
+        ],
+        [
+          "When"
+        ],
+        [
+          "Why"
+        ]
+      ],
+      "explanation": {
+        "en": "A place: where. A job: what. A day: when. An answer with 'because': why.",
+        "id": "Tempat: 'where'. Pekerjaan: 'what'. Hari: 'when'. Jawaban dengan 'because' memberi alasan, jadi tanyakan dengan 'why'."
+      }
+    },
+    {
+      "id": "a06-gap-about-yuki",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-about-myself"
+      ],
+      "instructions": {
+        "en": "Anisa writes about Yuki. Type the verb in brackets in the right form, such as 'works', 'is working' or 'work'.",
+        "id": "Anisa menulis tentang Yuki. Ketik kata kerja dalam kurung dalam bentuk yang tepat, misalnya 'works', 'is working', atau 'work'."
+      },
+      "scoring": "deterministic",
+      "text": "Yuki ___ (be) from Japan. She ___ (get) up at four every day because she's a farmer. She can ___ (drive) a big car, but she can't ___ (swim). It's four o'clock in the afternoon now, and she ___ (talk) to her new partner on a video call.",
+      "answers": [
+        [
+          "is"
+        ],
+        [
+          "gets"
+        ],
+        [
+          "drive"
+        ],
+        [
+          "swim"
+        ],
+        [
+          "is talking"
+        ]
+      ],
+      "explanation": {
+        "en": "Every day: 'gets'. After 'can' and 'can't': no -s. Now: 'is talking'.",
+        "id": "Kebiasaan satu orang lain memakai -s: 'gets'. Setelah 'can' dan 'can't', kata kerjanya tanpa akhiran. Untuk saat ini, pakai 'is' dan -ing."
+      }
+    },
+    {
+      "id": "a07-reorder-why",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-first-talk"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "learning",
+        "you",
+        "a",
+        "Why",
+        "language",
+        "are",
+        "new"
+      ],
+      "answer": "Why are you learning a new language",
+      "explanation": {
+        "en": "'Why' is first, then 'are you' and 'learning'. 'New' comes before 'language'.",
+        "id": "'Why' ada di depan, lalu 'are you' dan 'learning'. 'Bahasa baru' menjadi 'a new language'."
+      }
+    },
+    {
+      "id": "a08-pairs-final",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-final-b-d-g"
+      ],
+      "instructions": {
+        "en": "Listen to the last sound. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan bunyi terakhirnya. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "rib",
+          "b": "rip",
+          "focus": "B and P"
+        },
+        {
+          "a": "tab",
+          "b": "tap",
+          "focus": "B and P"
+        },
+        {
+          "a": "code",
+          "b": "coat",
+          "focus": "D and T"
+        },
+        {
+          "a": "log",
+          "b": "lock",
+          "focus": "G and K"
+        }
+      ]
+    },
+    {
+      "id": "a09-read-aloud-job",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-final-b-d-g"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say the last sound in 'job', 'big', 'club', 'read' and 'good' clearly.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan dengan jelas bunyi terakhir dalam 'job', 'big', 'club', 'read', dan 'good'."
+      },
+      "scoring": "pron",
+      "text": "I have a job in a big hotel. I'm in an English club, and I read a good book every month.",
+      "focus_phonemes": [
+        "B",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "id": "a10-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-first-talk",
+        "o4-final-b-d-g"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-a-new-member"
+    },
+    {
+      "id": "a11-speak-about-me",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-about-myself"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "It's your first video call with the club, and Rio says 'Tell me about yourself!' Say your name and where you're from. Say one or two things you do every day or every week. Say one thing you can do and one thing you can't do. Then say one thing in your life now, such as 'I'm learning the guitar'.",
+        "id": "Ini panggilan video pertamamu dengan klub, dan Rio berkata 'Tell me about yourself!'. Sebutkan nama dan asalmu. Sebutkan satu atau dua kegiatanmu setiap hari atau setiap minggu. Sebutkan satu hal yang bisa dan satu hal yang tidak bisa kamu lakukan. Lalu sebutkan satu hal yang sedang kamu jalani sekarang, misalnya 'I'm learning the guitar'."
+      },
+      "content_points": [
+        "the speaker's name and where they are from",
+        "one or two things they do every day or every week",
+        "one thing they can do and one thing they can't do",
+        "one thing in their life now, with am and -ing"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My name Dewi. I from Solo. I work bank. I can cook. I learn English now."
+        },
+        {
+          "band": "at",
+          "text": "Hello! I'm Dewi, and I'm from Solo. I work in a bank from Monday to Friday, and I go to the gym on Saturdays. I can cook well, but I can't swim. I'm learning English this year. I like films and music."
+        },
+        {
+          "band": "above",
+          "text": "Hi, Rio! I'm Dewi. I'm from Solo, but I live in Surabaya because my job is here. I'm a nurse in a big hospital. I start work at seven, and in the evening I cook with my husband. He can make lovely soup, and I can bake bread, but we can't make good fried rice! I'm interested in other countries, and I'm learning English this year because I love films. Right now I'm reading my first English novel. It's about a farmer and his family, and it's very funny. What about you, Rio? What's your favourite film?"
+        }
+      ],
+      "min_words": 25,
+      "max_words": 130
+    },
+    {
+      "id": "a12-roleplay-new-member",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-first-talk"
+      ],
+      "instructions": {
+        "en": "Talk with Grace, a new club member.",
+        "id": "Berbicaralah dengan Grace, anggota baru klub."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're a member of an online language club. Today you have your first video call with Grace. She's new. Answer her questions, say one more thing every time, and ask her your own questions.",
+        "id": "Kamu anggota klub bahasa daring. Hari ini kamu melakukan panggilan video pertama dengan Grace, anggota baru. Jawab pertanyaannya, tambahkan satu hal setiap kali menjawab, lalu ajukan pertanyaanmu sendiri."
+      },
+      "tutor_role": "Grace, a friendly new club member from Kenya who speaks slowly and uses short sentences. She is an engineer, and she lives near a lake. She works from Monday to Friday. She can swim and speak English well, but she can't cook. She is learning Indonesian this year because she loves Indonesian films. She is interested in books and animals. She starts with 'Hi! I'm Grace. Nice to meet you! Where are you from?' She asks one question at a time, such as 'What do you do?', 'Why are you learning English?' and 'What are you interested in?' After two questions she waits, so the learner can ask. She talks about herself only when the learner asks, in one or two sentences. If the learner is quiet, she says 'And do you have a question for me?' She never asks about age, marriage, religion or money.",
+      "learner_role": {
+        "en": "Yourself, a member of the club",
+        "id": "Dirimu sendiri, sebagai anggota klub"
+      },
+      "goals": [
+        {
+          "en": "Say hello and your name: 'Nice to meet you, Grace. I'm ...'",
+          "id": "Sapa Grace dan sebutkan namamu: 'Nice to meet you, Grace. I'm ...'"
+        },
+        {
+          "en": "Say where you're from and what you do: 'I'm from Bogor, and I'm a student.'",
+          "id": "Sebutkan asal dan kegiatanmu: 'I'm from Bogor, and I'm a student.'"
+        },
+        {
+          "en": "Say why: 'I'm learning English because I like films.'",
+          "id": "Sebutkan alasanmu: 'I'm learning English because I like films.'"
+        },
+        {
+          "en": "Ask about her life: 'What do you do, Grace?'",
+          "id": "Tanyakan kehidupannya: 'What do you do, Grace?'"
+        },
+        {
+          "en": "Ask one more question: 'What are you interested in?'",
+          "id": "Ajukan satu pertanyaan lagi: 'What are you interested in?'"
+        },
+        {
+          "en": "Say goodbye: 'See you on Friday, Grace!'",
+          "id": "Ucapkan salam perpisahan: 'See you on Friday, Grace!'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-be-from",
+        "g-present-simple-wh",
+        "g-present-continuous"
+      ],
+      "target_vocab_ids": [
+        "v-because",
+        "v-why",
+        "v-learn",
+        "v-interested-in"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-read-join-club",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-choose-partner"
+      ],
+      "instructions": {
+        "en": "Read this page from the club. Then complete the sentence.",
+        "id": "Bacalah halaman dari klub ini. Lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "WORLD CHAT: AN ONLINE LANGUAGE CLUB\nOur members are from twelve countries, and we chat every Friday.\n\nHow do I join?\nStep 1: Write a short profile with your name, your country and a photo.\nStep 2: Email it to Rio: rio@example.com.\nStep 3: Rio reads it and calls you. Then you can chat with the other members.",
+      "stem": "Anisa's profile has her name, her country and a photo. It's on her computer, but Rio doesn't have it. Now she ___.",
+      "options": [
+        "writes an email to Rio",
+        "chats with the members",
+        "waits for a call from Rio"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Her profile has a name, a country and a photo, so Step 1 is OK. Step 2 is an email to Rio. He reads the profile, and then he calls.",
+        "id": "Langkah 1 sudah selesai karena profilnya lengkap. Berikutnya, dia mengirim profil itu kepada Rio lewat email. Rio baru menelepon setelah membacanya."
+      }
+    },
+    {
+      "id": "a14-read-set-profiles",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-choose-partner"
+      ],
+      "instructions": {
+        "en": "Read the profiles of three club members. Then answer the questions.",
+        "id": "Bacalah profil tiga anggota klub. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "YUKI, JAPAN\nI'm a farmer. I get up at four and go to bed at eight. I love animals and the mountains. I'm free on Mondays.\n\nMATEO, MEXICO\nI'm a cook, and I live in Bali. I can play the guitar and the piano. My favourite day is Friday because I don't work!\n\nGRACE, KENYA\nI'm an engineer. I speak English at work every day, and I'm learning Indonesian. I read two novels every month. I'm free at the weekend.",
+      "questions": [
+        {
+          "stem": "Rio is interested in music, and he's free on Fridays. A good partner for him is ___.",
+          "options": [
+            "Yuki",
+            "Mateo",
+            "Grace"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Mateo can play the guitar and the piano, and he doesn't work on Fridays.",
+            "id": "Mateo bisa bermain gitar dan piano, dan dia tidak bekerja setiap Jumat. Jadi, minat dan harinya cocok dengan Rio."
+          }
+        },
+        {
+          "stem": "A new member says: \"I'm from Bogor. I love books, and I work from Monday to Friday.\" A good partner for this member is ___.",
+          "options": [
+            "Yuki",
+            "Mateo",
+            "Grace"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Grace reads two novels every month, and she's free at the weekend. She's learning Indonesian too.",
+            "id": "Grace membaca dua novel setiap bulan dan punya waktu luang pada akhir pekan. Dia juga sedang belajar bahasa Indonesia."
+          }
+        },
+        {
+          "stem": "Yuki can't chat at nine in the evening because ___.",
+          "options": [
+            "she's in bed",
+            "she's at work",
+            "she has a class"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She goes to bed at eight, so at nine she's sleeping.",
+            "id": "Dia tidur jam delapan malam, jadi jam sembilan dia sudah di tempat tidur."
+          }
+        },
+        {
+          "stem": "Which sentence is right?",
+          "options": [
+            "Yuki doesn't like animals.",
+            "Mateo works on Fridays.",
+            "Grace can speak English."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Grace speaks English at work every day, so she can speak it. Yuki loves animals, and Mateo is free on Fridays.",
+            "id": "Grace memakai bahasa Inggris di tempat kerja setiap hari, jadi dia pasti bisa. Yuki suka sekali binatang, dan Mateo libur setiap Jumat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-listen-set-paula",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-new-member-call"
+      ],
+      "instructions": {
+        "en": "Paula is a new member. She talks about herself on a video call. Listen, then answer the questions.",
+        "id": "Paula anggota baru. Dia memperkenalkan diri dalam panggilan video. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello! My name's Paula, and I'm from Brazil. I'm an artist. I speak English at work, but I can't speak Indonesian well. I'm learning it because my new neighbours are from Jakarta. They're very kind! On Saturdays I swim with my two sons. I'm interested in food too. Tell me, what's your favourite Indonesian food?",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Paula is in the club because she's learning ___.",
+          "options": [
+            "English",
+            "Indonesian",
+            "a new job"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She speaks English at work. She can't speak Indonesian well, so she's learning it.",
+            "id": "Dia sudah memakai bahasa Inggris di tempat kerja. Yang sedang dia pelajari adalah bahasa Indonesia."
+          }
+        },
+        {
+          "stem": "Who's from Indonesia?",
+          "options": [
+            "Paula's colleagues",
+            "Paula's sons",
+            "Paula's neighbours"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Her new neighbours are from Jakarta, and Jakarta is in Indonesia.",
+            "id": "Tetangga barunya berasal dari Jakarta. Tentang rekan kerjanya, dia tidak bercerita."
+          }
+        },
+        {
+          "stem": "At the weekend Paula ___.",
+          "options": [
+            "swims with her children",
+            "works in an office",
+            "cooks for her neighbours"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She swims with her two sons on Saturdays, and Saturday is at the weekend.",
+            "id": "Setiap Sabtu dia berenang bersama kedua anak laki-lakinya, dan Sabtu termasuk akhir pekan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-write-partner",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-to-partner"
+      ],
+      "instructions": {
+        "en": "Write a first email to your new practice partner.",
+        "id": "Tulislah email pertama untuk teman latihanmu yang baru."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Mateo is your new partner in the online club. Write an email to him. Say hello. Write your name and where you're from. Write one thing you do, can do or like, and one thing you're learning or doing now. Then ask Mateo two questions about his life. Write your name at the end.",
+        "id": "Mateo adalah teman latihanmu yang baru di klub daring. Tulis email untuknya. Sapa dia. Tulis nama dan asalmu. Tulis satu hal yang kamu lakukan, bisa kamu lakukan, atau kamu sukai, dan satu hal yang sedang kamu pelajari atau jalani. Lalu ajukan dua pertanyaan tentang kehidupan Mateo. Tulis namamu di akhir."
+      },
+      "content_points": [
+        "a greeting to Mateo",
+        "the writer's name and where they are from",
+        "one thing the writer does, can do or likes",
+        "one thing the writer is learning or doing now, with am and -ing",
+        "two questions for Mateo",
+        "a name at the end"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "hello mateo. my name ika from padang. i like music. you like music? you work where"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Mateo! I'm Ika, and I'm from Padang. I work in a pharmacy, and I'm learning English. I can sing a little. What do you cook in your hotel? Do you like Indonesian food? Ika"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Mateo! Nice to meet you. My name's Ika, and I'm your new partner. I'm from Padang, but I live in Jakarta because I study at a university here. I'm interested in music, and I'm learning the piano this year. I can't play it well! I can speak English a little, and I practise with my sister every evening. What do you do on Fridays? Why do you live in Bali? Let's chat online on Friday. I'm free from four o'clock. See you! Ika"
+        }
+      ],
+      "min_words": 20,
+      "max_words": 110
+    },
+    {
+      "id": "a17-fix-interested",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-to-partner"
+      ],
+      "instructions": {
+        "en": "This sentence is from an email. It has one mistake. Write it correctly.",
+        "id": "Kalimat ini diambil dari sebuah email dan memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I'm interested with other countries.",
+      "accepted_answers": [
+        "I'm interested in other countries.",
+        "I am interested in other countries."
+      ],
+      "error_category": "preposition",
+      "explanation": {
+        "en": "Learn 'interested in' as one phrase. Do not use 'with' here.",
+        "id": "'Tertarik dengan' tidak diterjemahkan dengan 'with'. Hafalkan 'interested in' sebagai satu frasa."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-question-words",
+      "a06-gap-about-yuki",
+      "a15-listen-set-paula",
+      "a14-read-set-profiles",
+      "a11-speak-about-me",
+      "a16-write-partner",
+      "a17-fix-interested"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-be-i-am",
+      "g-be-from",
+      "g-present-simple-wh",
+      "g-can-ability",
+      "g-present-continuous"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-club"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-member"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-favourite"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-because"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-why"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-learn"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-country"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-join"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-interested-in"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-other"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-wh"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-can-ability"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-continuous"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-b-d-g"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
