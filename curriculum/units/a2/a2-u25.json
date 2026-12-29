@@ -1,0 +1,1387 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u25",
+  "level": "A2",
+  "sequence": 25,
+  "title": {
+    "en": "I could climb any tree",
+    "id": "Dulu saya jago memanjat pohon"
+  },
+  "theme": "when_i_was_a_child",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u24"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-memories",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a friend what they could and couldn't do as a child, and share my own memories.",
+        "id": "Saya bisa menanyakan apa yang bisa dan tidak bisa dilakukan teman saat kecil, dan berbagi kenangan saya sendiri."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-me-as-a-child",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe what I was like as a child: what I could do, what I loved doing and what I was afraid of.",
+        "id": "Saya bisa menggambarkan masa kecil saya: apa yang bisa saya lakukan, apa yang saya sukai, dan apa yang saya takuti."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-abilities-at-ages",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand what a person could do at different ages.",
+        "id": "Saya bisa memahami apa yang bisa dilakukan seseorang pada umur yang berbeda-beda."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-could-couldnt",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can make 'could' and 'couldn't' sound different, and hear the different vowels in 'could' and 'school'.",
+        "id": "Saya bisa membuat 'could' dan 'couldn't' terdengar berbeda, serta membedakan bunyi vokal dalam 'could' dan 'school'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-memory",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short childhood memory and understand how the writer felt then and feels now.",
+        "id": "Saya bisa membaca kenangan masa kecil yang singkat dan memahami perasaan penulisnya dulu dan sekarang."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-memory",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write about one childhood memory for my children, my family or my friends.",
+        "id": "Saya bisa menulis satu kenangan masa kecil untuk anak, keluarga, atau teman saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-climb",
+        "lemma": "climb",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memanjat, mendaki"
+        },
+        "example": "I could climb any tree in our street."
+      },
+      {
+        "id": "v-fly-a-kite",
+        "lemma": "fly a kite",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bermain layang-layang"
+        },
+        "example": "We flew our kites on the beach."
+      },
+      {
+        "id": "v-marbles",
+        "lemma": "marbles",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "kelereng"
+        },
+        "example": "My cousin won all my marbles."
+      },
+      {
+        "id": "v-hide-and-seek",
+        "lemma": "hide and seek",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "petak umpet"
+        },
+        "example": "Let's play hide and seek in the garden."
+      },
+      {
+        "id": "v-hide",
+        "lemma": "hide",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bersembunyi, menyembunyikan"
+        },
+        "example": "The cat hid under my bed."
+      },
+      {
+        "id": "v-count",
+        "lemma": "count",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menghitung, berhitung"
+        },
+        "example": "Close your eyes and count to twenty."
+      },
+      {
+        "id": "v-catch",
+        "lemma": "catch",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menangkap"
+        },
+        "example": "Eko could catch a fish with his hands."
+      },
+      {
+        "id": "v-whistle",
+        "lemma": "whistle",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "bersiul"
+        },
+        "example": "My uncle whistles when he cooks."
+      },
+      {
+        "id": "v-barefoot",
+        "lemma": "barefoot",
+        "pos": "adverb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "tanpa alas kaki, bertelanjang kaki"
+        },
+        "example": "The children ran barefoot on the sand."
+      },
+      {
+        "id": "v-brave",
+        "lemma": "brave",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berani"
+        },
+        "example": "You were very brave at the dentist."
+      },
+      {
+        "id": "v-afraid-of",
+        "lemma": "afraid of",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "takut pada, takut akan"
+        },
+        "example": "I was afraid of big dogs."
+      },
+      {
+        "id": "v-the-dark",
+        "lemma": "the dark",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kegelapan, tempat gelap"
+        },
+        "example": "My son doesn't like the dark."
+      },
+      {
+        "id": "v-ghost",
+        "lemma": "ghost",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "hantu"
+        },
+        "example": "There's no ghost in the bathroom!"
+      },
+      {
+        "id": "v-thunder",
+        "lemma": "thunder",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "guntur, guruh"
+        },
+        "example": "The thunder was very loud last night."
+      },
+      {
+        "id": "v-cry",
+        "lemma": "cry",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menangis"
+        },
+        "example": "She cried on her first day at school."
+      },
+      {
+        "id": "v-childhood",
+        "lemma": "childhood",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "masa kecil"
+        },
+        "example": "I had a happy childhood in Makassar."
+      },
+      {
+        "id": "v-memory",
+        "lemma": "memory",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kenangan, ingatan"
+        },
+        "example": "This photo brings back a good memory."
+      },
+      {
+        "id": "v-as-a-child",
+        "lemma": "as a child",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "waktu kecil, semasa kecil"
+        },
+        "example": "As a child, I hated vegetables."
+      },
+      {
+        "id": "v-grow-up",
+        "lemma": "grow up",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tumbuh besar, menjadi dewasa"
+        },
+        "example": "I grew up near the harbour."
+      },
+      {
+        "id": "v-miss",
+        "lemma": "miss",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "merindukan, kangen"
+        },
+        "example": "I miss my grandfather's stories."
+      },
+      {
+        "id": "v-not-any-more",
+        "lemma": "not ... any more",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tidak ... lagi"
+        },
+        "example": "I'm not afraid of the dark any more."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-could-past",
+        "name": "could and couldn't for past abilities",
+        "pattern": "could / couldn't + verb: I could climb. She couldn't swim. Questions: Could you swim at that age? Yes, I could. / No, I couldn't. What could you do? One good result on one day: I climbed the tall tree yesterday.",
+        "note": {
+          "en": "'Could' is the past of 'can'. It is the same for every person, and the verb after it does not change.",
+          "id": "'Could' adalah bentuk lampau dari 'can'. Bentuknya sama untuk semua orang, dan kata kerja setelahnya tetap bentuk dasar: 'could climb', bukan 'could climbed'."
+        }
+      },
+      {
+        "id": "g-when-while",
+        "name": "When I was seven, ...",
+        "pattern": "When I was + age: When I was seven, I couldn't swim. While + sentence: My father whistled while he worked.",
+        "note": {
+          "en": "Use 'when' for a time in your life and 'while' for two things at the same time. Don't forget 'was': when I was seven.",
+          "id": "Pakai 'when' untuk suatu masa dalam hidupmu dan 'while' untuk dua hal yang terjadi bersamaan. Jangan lupa 'was': 'when I was seven', bukan 'when I seven'."
+        }
+      },
+      {
+        "id": "g-as-as",
+        "name": "as ... as",
+        "pattern": "as + adjective or adverb + as: as brave as my sister, as high as a house. not as ... as: I wasn't as fast as Rudi.",
+        "note": {
+          "en": "Use 'as ... as' for two people or things on the same level.",
+          "id": "Pakai 'as ... as' untuk dua hal yang setara, seperti 'seberani' atau 'setinggi'. Kata di tengahnya tidak memakai -er."
+        }
+      },
+      {
+        "id": "g-past-simple-negative",
+        "name": "didn't + verb",
+        "pattern": "didn't + verb: I didn't like the dark. With 'be': I wasn't afraid.",
+        "note": {
+          "en": "After 'didn't', use the basic verb. With 'afraid' and 'brave', use 'wasn't'.",
+          "id": "Setelah 'didn't', pakai kata kerja dasar. 'Afraid' dan 'brave' adalah kata sifat, jadi bentuk negatifnya memakai 'wasn't', bukan 'didn't'."
+        }
+      },
+      {
+        "id": "g-verb-to-or-ing",
+        "name": "loved climbing, wanted to climb",
+        "pattern": "enjoyed + verb + -ing: I enjoyed flying kites. loved / hated + verb + -ing: She loved climbing. wanted + to + verb: He wanted to win.",
+        "note": {
+          "en": "Say 'enjoyed playing', but 'wanted to play'. 'Loved' and 'hated' can take both.",
+          "id": "Setelah 'enjoy' pakai -ing, sedangkan setelah 'want' pakai 'to'. Setelah 'love' dan 'hate' keduanya boleh, tetapi di unit ini kita berlatih dengan -ing."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_past_abilities",
+      "sharing_memories"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-nt-couldnt",
+        "focus": "The end of 'couldn't': say 'n' and stop with 't'. 'Could' ends in 'd'.",
+        "phonemes": [
+          "N",
+          "T",
+          "D"
+        ],
+        "examples": [
+          "could",
+          "couldn't",
+          "didn't"
+        ]
+      },
+      {
+        "id": "p-uh-uw",
+        "focus": "The short vowel in 'could' and the long vowel in 'school'",
+        "phonemes": [
+          "UH",
+          "UW"
+        ],
+        "examples": [
+          "could",
+          "good",
+          "school",
+          "pool"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-games",
+      "kind": "explanation",
+      "text": {
+        "en": "Children play marbles and play hide and seek, but they fly a kite. In the past: played, flew, hid, caught, climbed.",
+        "id": "Untuk kelereng dan petak umpet, pakai 'play' tanpa 'the'. Untuk layang-layang, pakai 'fly a kite', bukan 'play kite'. Bentuk lampau yang perlu dihafal: 'flew', 'hid', dan 'caught'."
+      },
+      "examples": [
+        {
+          "en": "We played marbles after school.",
+          "id": "Kami bermain kelereng sepulang sekolah."
+        },
+        {
+          "en": "I hid behind the door, and nobody found me.",
+          "id": "Saya bersembunyi di balik pintu, dan tidak ada yang menemukan saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-could",
+      "kind": "explanation",
+      "text": {
+        "en": "'Could' is 'can' in the past. After 'could' and 'couldn't', use the basic verb: could swim, couldn't read. Don't add -s or -ed.",
+        "id": "Dalam bahasa Indonesia, 'bisa' dipakai untuk sekarang dan dulu. Dalam bahasa Inggris, 'can' untuk sekarang dan 'could' untuk dulu. Kata kerja setelahnya tetap bentuk dasar, karena 'could' sudah menunjukkan masa lampau."
+      },
+      "examples": [
+        {
+          "en": "My sister could read when she was four.",
+          "id": "Kakak saya sudah bisa membaca waktu berumur empat tahun."
+        },
+        {
+          "en": "I couldn't tie my shoes.",
+          "id": "Saya belum bisa mengikat tali sepatu."
+        },
+        {
+          "en": "I can't climb trees now, but I could then.",
+          "id": "Sekarang saya tidak bisa memanjat pohon, tetapi dulu bisa."
+        }
+      ]
+    },
+    {
+      "id": "pr-could-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "Could you swim at that age? Yes, I could. This is a question about the past. 'Could you help me?' is different: it asks for help now.",
+        "id": "Pertanyaan dimulai dengan 'Could you', tanpa 'did'. Kalimat 'Could you ...?' juga dipakai untuk meminta tolong. Keterangan seperti 'at that age' atau 'when you were small' menunjukkan bahwa yang ditanyakan adalah kemampuan dulu."
+      },
+      "examples": [
+        {
+          "en": "Could you cook when you were ten?",
+          "id": "Apa kamu sudah bisa memasak waktu berumur sepuluh tahun?"
+        },
+        {
+          "en": "What could your brother do at that age?",
+          "id": "Apa yang bisa dilakukan adikmu pada umur itu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-one-day",
+      "kind": "explanation",
+      "text": {
+        "en": "'I could climb' is about many days. For one good result on one day, use the past simple: Yesterday I climbed the wall. 'Couldn't' is fine for one day too.",
+        "id": "'Could' dipakai untuk kemampuan umum pada masa lampau. Untuk satu kejadian yang berhasil, pakai past simple. Jadi, 'Kemarin saya bisa menangkap ikan' menjadi 'Yesterday I caught a fish'. Untuk yang gagal, 'couldn't' tetap benar."
+      },
+      "examples": [
+        {
+          "en": "I caught a big fish yesterday.",
+          "id": "Kemarin saya berhasil menangkap ikan besar."
+        },
+        {
+          "en": "I couldn't find my marbles last night.",
+          "id": "Tadi malam saya tidak bisa menemukan kelereng saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-when-i-was",
+      "kind": "explanation",
+      "text": {
+        "en": "Say your age with 'was': when I was seven. You can also say 'at the age of seven' or 'as a child'.",
+        "id": "Kita bisa berkata 'waktu saya tujuh tahun' tanpa kata kerja, tetapi bahasa Inggris memerlukan 'was'. Ucapkan 'when I was seven' atau 'when I was seven years old', bukan 'when I was seven years'."
+      },
+      "examples": [
+        {
+          "en": "When I was seven, I hated milk.",
+          "id": "Waktu berumur tujuh tahun, saya benci susu."
+        },
+        {
+          "en": "As a child, she was very shy.",
+          "id": "Waktu kecil, dia sangat pemalu."
+        }
+      ]
+    },
+    {
+      "id": "pr-afraid",
+      "kind": "explanation",
+      "text": {
+        "en": "'Afraid' is an adjective, so use 'be': I was afraid of dogs. For a change, say 'not any more'.",
+        "id": "'Afraid' adalah kata sifat, jadi perlu 'was' atau 'were', lalu 'of'. Untuk perasaan yang sudah hilang, letakkan 'any more' di akhir kalimat. Artinya 'tidak lagi'."
+      },
+      "examples": [
+        {
+          "en": "Were you afraid of thunder?",
+          "id": "Apa dulu kamu takut guntur?"
+        },
+        {
+          "en": "I'm not afraid of it any more.",
+          "id": "Sekarang saya tidak takut lagi."
+        }
+      ]
+    },
+    {
+      "id": "pr-loved-climbing",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I enjoyed climbing trees', but 'I wanted to climb that tree'. For two people on the same level, use 'as ... as'.",
+        "id": "Setelah 'enjoyed' pakai -ing, dan setelah 'wanted' pakai 'to'. Untuk membandingkan dua orang yang setara, pakai 'as ... as'. 'I was as brave as my brother' berarti 'saya seberani kakak saya'."
+      },
+      "examples": [
+        {
+          "en": "I loved running in the rain.",
+          "id": "Saya suka sekali berlari di tengah hujan."
+        },
+        {
+          "en": "He wasn't as tall as me then.",
+          "id": "Dulu dia tidak setinggi saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "'Could' has a short vowel, and you don't say the 'l'. 'School' has a long vowel. At the end of 'couldn't', say 'n' and stop with a small 't'.",
+        "id": "Huruf l dalam 'could' tidak dibaca. Vokalnya pendek, sedangkan vokal dalam 'school' panjang dan bibirmu lebih maju. Akhir 'couldn't' harus terdengar. Kalau n dan t hilang, temanmu mendengar 'could', dan artinya menjadi kebalikannya."
+      },
+      "examples": [
+        {
+          "en": "I could swim, but I couldn't dive.",
+          "id": "Saya bisa berenang, tetapi tidak bisa menyelam."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-mango-tree",
+      "title": "At the top of the mango tree",
+      "context": {
+        "en": "Fiona, from Scotland, is visiting her friend Lukman near Malang. Lukman's grandson is in a tree in the garden.",
+        "id": "Fiona dari Skotlandia sedang berkunjung ke rumah temannya, Lukman, di dekat Malang. Cucu Lukman sedang ada di atas pohon di kebun."
+      },
+      "turns": [
+        {
+          "speaker": "Fiona",
+          "text": "Lukman, look! Your grandson is at the top of the mango tree!"
+        },
+        {
+          "speaker": "Lukman",
+          "text": "Don't worry about him. I was the same at his age."
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Really? Could you climb that tree?"
+        },
+        {
+          "speaker": "Lukman",
+          "text": "I could climb any tree in this village. And I always did it barefoot."
+        },
+        {
+          "speaker": "Fiona",
+          "text": "I couldn't climb at all. But I could whistle very loudly. My brothers hated it!"
+        },
+        {
+          "speaker": "Lukman",
+          "text": "Can you still do it?"
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Let me try. No! Not any more. Oh, I miss that."
+        },
+        {
+          "speaker": "Lukman",
+          "text": "What games did you play as a child?"
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Hide and seek. But my brother could count to fifty in ten seconds, so I never had time to hide."
+        },
+        {
+          "speaker": "Lukman",
+          "text": "Ha! We played marbles, and we flew kites in the dry season."
+        },
+        {
+          "speaker": "Fiona",
+          "text": "And were you afraid of anything?"
+        },
+        {
+          "speaker": "Lukman",
+          "text": "The dark. When I was seven, I saw a ghost in our kitchen. I couldn't sleep for three nights."
+        },
+        {
+          "speaker": "Fiona",
+          "text": "A ghost? What was it?"
+        },
+        {
+          "speaker": "Lukman",
+          "text": "It was my father's white shirt."
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Oh, Lukman! And your grandson? Is he as brave as he looks?"
+        },
+        {
+          "speaker": "Lukman",
+          "text": "Oh yes. He's only afraid of my cooking."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-me-as-a-child"
+      ],
+      "instructions": {
+        "en": "What are the children doing? Match each sentence with the right words.",
+        "id": "Apa yang dilakukan anak-anak itu? Pasangkan setiap kalimat dengan kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You close your eyes, count, and then look for your friends.",
+          "right": "play hide and seek"
+        },
+        {
+          "left": "You need a lot of wind, and you look up all the time.",
+          "right": "fly a kite"
+        },
+        {
+          "left": "You play with small glass balls on the ground.",
+          "right": "play marbles"
+        },
+        {
+          "left": "You make music with your mouth, but you don't sing.",
+          "right": "whistle"
+        },
+        {
+          "left": "You use your hands and feet and go up a tree.",
+          "right": "climb"
+        },
+        {
+          "left": "You take off your shoes and socks before you run.",
+          "right": "go barefoot"
+        }
+      ]
+    },
+    {
+      "id": "a02-gap-small-fears",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-me-as-a-child",
+        "o5-read-memory"
+      ],
+      "instructions": {
+        "en": "Read about Ayu. Type one word in each gap: 'brave', 'cry', 'dark', 'ghost' or 'thunder'. Use each word one time.",
+        "id": "Bacalah cerita tentang Ayu. Ketik satu kata di setiap bagian kosong: 'brave', 'cry', 'dark', 'ghost', atau 'thunder'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "My little sister Ayu was afraid of two things. The first was the ___, so she always slept with a light on. The second was ___. One night it was very loud, and Ayu started to ___. \"There's a ___ in the sky!\" she said. But our grandmother was very ___. She opened the window and shouted, \"Go home, please! It's late!\"",
+      "answers": [
+        [
+          "dark"
+        ],
+        [
+          "thunder"
+        ],
+        [
+          "cry"
+        ],
+        [
+          "ghost"
+        ],
+        [
+          "brave"
+        ]
+      ],
+      "explanation": {
+        "en": "Ayu needed a light, so she was afraid of the dark. The loud thing was thunder. Her grandmother wasn't afraid, so she was brave.",
+        "id": "Ayu tidur dengan lampu menyala, jadi dia takut gelap ('the dark'). Yang bunyinya keras adalah guntur ('thunder'). Neneknya tidak takut, jadi dia berani ('brave')."
+      }
+    },
+    {
+      "id": "a03-shadow-mango-tree",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-memories",
+        "o4-could-couldnt"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Listen well to 'could' and 'couldn't'.",
+        "id": "Dengarkan setiap baris lalu tirukan. Perhatikan 'could' dan 'couldn't'."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-mango-tree"
+    },
+    {
+      "id": "a04-gap-could-couldnt",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-me-as-a-child",
+        "o3-abilities-at-ages"
+      ],
+      "instructions": {
+        "en": "Farah talks about her twin brother, Fajar. Type 'could' or 'couldn't'.",
+        "id": "Farah bercerita tentang saudara kembarnya, Fajar. Ketik 'could' atau 'couldn't'."
+      },
+      "scoring": "deterministic",
+      "text": "\"Fajar and I were very different at the age of six. He ___ swim really well, so he was in the river every afternoon. I ___ swim, so I sat on the grass with a book. I ___ read quite long stories, but Fajar ___ read his own name! What ___ we both do? Eat six bananas a day!\"",
+      "answers": [
+        [
+          "could"
+        ],
+        [
+          "couldn't",
+          "could not"
+        ],
+        [
+          "could"
+        ],
+        [
+          "couldn't",
+          "could not"
+        ],
+        [
+          "could"
+        ]
+      ],
+      "explanation": {
+        "en": "Look at the words after 'so' and 'but'. Fajar was in the river every day, so he could swim. Farah sat on the grass, so she couldn't.",
+        "id": "Perhatikan bagian setelah 'so' dan 'but'. Fajar setiap hari ada di sungai, jadi dia bisa berenang. Farah hanya duduk di rumput, jadi dia tidak bisa. Kata 'but' menunjukkan kebalikannya."
+      }
+    },
+    {
+      "id": "a05-listen-photo",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-abilities-at-ages"
+      ],
+      "instructions": {
+        "en": "Pieter is looking at an old photo. Listen, then complete the sentence.",
+        "id": "Pieter sedang melihat foto lama. Dengarkan, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "I'm Pieter, and this is a photo of me at the age of five. I'm standing next to a very big dog. My sister is laughing, but look at my face! I loved cats. But dogs? When a dog came into our garden, I ran to my mother and hid behind her.",
+      "stem": "In the photo, Pieter isn't laughing because ___.",
+      "options": [
+        "he wanted a cat",
+        "he can't see his mother",
+        "he's afraid of the dog"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "When a dog came, Pieter ran and hid behind his mother. So he was afraid of dogs.",
+        "id": "Setiap kali ada anjing, Pieter lari dan bersembunyi di belakang ibunya. Artinya, dia takut anjing. Dia memang suka kucing, tetapi bukan itu alasannya."
+      }
+    },
+    {
+      "id": "a06-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-memories"
+      ],
+      "instructions": {
+        "en": "Your friend was afraid of the dark as a child. Put the words in order and ask why.",
+        "id": "Waktu kecil temanmu takut gelap. Susun kata-kata berikut untuk menanyakan alasannya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "sleep",
+        "couldn't",
+        "a",
+        "Why",
+        "without",
+        "you",
+        "light"
+      ],
+      "answer": "Why couldn't you sleep without a light",
+      "explanation": {
+        "en": "The question word is first, then 'couldn't', then 'you'. There is no 'did'.",
+        "id": "Kata tanya ada di depan, diikuti 'couldn't', lalu 'you'. Tidak perlu 'did', karena 'could' sudah menunjukkan masa lampau."
+      }
+    },
+    {
+      "id": "a07-pairs-sounds",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-could-couldnt"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti semua katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "could",
+          "b": "couldn't",
+          "focus": "D and NT"
+        },
+        {
+          "a": "wouldn't",
+          "b": "would",
+          "focus": "NT and D"
+        },
+        {
+          "a": "full",
+          "b": "fool",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "pool",
+          "b": "pull",
+          "focus": "UW and UH"
+        },
+        {
+          "a": "look",
+          "b": "Luke",
+          "focus": "UH and UW"
+        }
+      ]
+    },
+    {
+      "id": "a08-read-notice",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-memory"
+      ],
+      "instructions": {
+        "en": "Read the notice. Then complete the sentence.",
+        "id": "Bacalah pengumuman ini, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "OLD GAMES MORNING\nSunday, 8.00 to 11.00, in the field behind the library\n\nGrandparents! What games did you play before there were phones? Come and show us. We have two hundred marbles, ten kites and a lot of places to hide.\n\nChildren! Leave your phones at home, and don't wear your best shoes. Most of these games are better barefoot.",
+      "stem": "On Sunday morning, the children can ___.",
+      "options": [
+        "learn games from older people",
+        "show their grandparents a phone game",
+        "buy some marbles and kites"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "The grandparents come and show their old games. The children leave their phones at home.",
+        "id": "Kakek dan nenek diminta datang untuk menunjukkan permainan masa kecil mereka. Jadi, anak-anaklah yang belajar. Ponsel ditinggal di rumah, dan tidak ada yang dijual."
+      }
+    },
+    {
+      "id": "a09-choose-answer",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-memories"
+      ],
+      "instructions": {
+        "en": "Choose the best answer.",
+        "id": "Pilih jawaban yang paling tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Fiona: \"Could you swim when you were five?\" Lukman: \"___\"",
+      "options": [
+        "Yes, of course. Wait a minute.",
+        "Yes, I could. My aunt taught me.",
+        "Yes, I can. I swim every day."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'When you were five' is in the past, so Fiona asks about an old ability. She isn't asking for help.",
+        "id": "'When you were five' menunjukkan masa lampau, jadi Fiona menanyakan kemampuan Lukman dulu, bukan meminta tolong. Jawabannya memakai 'could', bukan 'can'."
+      }
+    },
+    {
+      "id": "a10-fix-could",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-memory"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "When I was small, I could climbed that wall.",
+      "accepted_answers": [
+        "When I was small, I could climb that wall.",
+        "When I was small I could climb that wall.",
+        "When I was small, I climbed that wall.",
+        "When I was small I climbed that wall."
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "After 'could', use the basic verb: 'could climb'. Don't add -ed.",
+        "id": "Setelah 'could', pakai kata kerja dasar: 'could climb'. Masa lampau cukup ditunjukkan satu kali, yaitu oleh 'could'."
+      }
+    },
+    {
+      "id": "a11-speak-as-a-child",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-me-as-a-child"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're having lunch with a new colleague. \"What were you like as a child?\" they ask. Say how old you were and where you lived. Say what you could do and what you couldn't do. Then say what you loved doing and what you were afraid of. Are you still afraid of it?",
+        "id": "Kamu sedang makan siang dengan rekan kerja baru. 'What were you like as a child?' tanyanya. Sebutkan umurmu saat itu dan tempat tinggalmu. Ceritakan apa yang bisa dan tidak bisa kamu lakukan. Lalu ceritakan apa yang paling kamu sukai dan apa yang kamu takuti. Apa sekarang kamu masih takut?"
+      },
+      "content_points": [
+        "the speaker's age and home at that time",
+        "one thing the speaker could do and one thing the speaker couldn't do",
+        "something the speaker loved or enjoyed doing",
+        "something the speaker was afraid of, then and now"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I child, I live in village. I can climb tree, can't swim. I like play marble. I afraid dog. Now not afraid."
+        },
+        {
+          "band": "at",
+          "text": "When I was eight, I lived in a village near Garut. I could climb trees, but I couldn't swim. I loved playing marbles with my cousins. I was afraid of thunder. When it was loud, I hid under the table. I'm not afraid of it any more."
+        },
+        {
+          "band": "above",
+          "text": "I was a very noisy child! I grew up in Pontianak, near the river, and at the age of nine I could swim as well as my older brothers. We jumped off the wooden bridge every afternoon and came home for dinner barefoot and very hungry. But I couldn't ride a bike, and my friends thought that was funny. I also enjoyed catching frogs. My mother didn't enjoy finding them in the kitchen! I was only afraid of one thing, and that was my neighbour's goose. I'm forty now, and to be honest, I still don't like walking past a goose."
+        }
+      ],
+      "min_words": 25,
+      "max_words": 130
+    },
+    {
+      "id": "a12-read-set-twenty-metres",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-memory"
+      ],
+      "instructions": {
+        "en": "Yohana wrote this memory for a family book. Read it, then answer the questions.",
+        "id": "Yohana menulis kenangan ini untuk buku keluarganya. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "TWENTY METRES IN THE DARK\n\nWhen I was six, we lived in a small house near Ende, in Flores. The toilet was at the end of the garden, only twenty metres away. In the daytime I could run there in a few seconds. At night, those twenty metres were as long as a football field. I was sure there was a ghost in the banana trees.\n\nMy brother Markus was nine. He always stood at the kitchen door and whistled while I walked. I could hear him all the way there and all the way back, so I didn't cry. For me, he was the bravest boy in Flores.\n\nLast year, at my birthday dinner, I thanked him. Markus laughed. \"I was as afraid as you!\" he said. \"I whistled because I couldn't stand there in the quiet.\"\n\nI'm forty-one now, and I love sitting in the garden at night. But when the lights go out at home (mati lampu), I still call my brother. He doesn't say hello. He just whistles.",
+      "questions": [
+        {
+          "stem": "Why were the twenty metres \"as long as a football field\" at night?",
+          "options": [
+            "The toilet was a long way from the house.",
+            "Yohana was afraid, so the walk felt long.",
+            "Yohana walked round the banana trees."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "It was only twenty metres. But she was sure there was a ghost, so the walk felt very long.",
+            "id": "Jaraknya hanya dua puluh meter, dan siang hari dia bisa berlari ke sana dalam beberapa detik. Malam hari terasa jauh karena dia takut hantu."
+          }
+        },
+        {
+          "stem": "Why didn't Yohana cry?",
+          "options": [
+            "Markus walked next to her.",
+            "She could see the kitchen light.",
+            "She knew that Markus was near."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Markus stayed at the kitchen door, but she could hear him all the time.",
+            "id": "Markus tetap berdiri di pintu dapur, tidak ikut berjalan. Yohana terus mendengar siulannya, jadi dia tahu kakaknya ada di dekatnya."
+          }
+        },
+        {
+          "stem": "What was new for Yohana at the birthday dinner?",
+          "options": [
+            "Markus was also afraid as a boy.",
+            "Markus was the ghost in the trees.",
+            "Markus didn't like waiting for her."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "As a girl she thought he was very brave. At the dinner he said 'I was as afraid as you!'",
+            "id": "Waktu kecil, Yohana menganggap Markus anak paling berani. Saat makan malam itu, barulah dia tahu bahwa Markus dulu sama takutnya."
+          }
+        },
+        {
+          "stem": "What is true about Yohana and the garden at night?",
+          "options": [
+            "She liked the garden then, and she likes it now.",
+            "She was afraid then, and she still is.",
+            "She was afraid then, but she enjoys it now."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "As a girl, she was afraid of a ghost in the garden. Now she loves sitting there at night.",
+            "id": "Dulu dia takut hantu di kebun itu, sekarang dia suka sekali duduk di kebun pada malam hari. Dia menelepon Markus saat lampu mati, tetapi itu soal lain."
+          }
+        },
+        {
+          "stem": "Why does Markus whistle on the phone?",
+          "options": [
+            "It's their old way to say 'I'm here'.",
+            "He can't hear Yohana very well.",
+            "He's afraid of the dark again."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He whistled for her in the garden, and now he does it again when it is dark at her home.",
+            "id": "Dulu dia bersiul untuk menemani Yohana di kebun. Sekarang dia melakukan hal yang sama saat rumah Yohana gelap. Dengan bersiul, dia seolah berkata 'aku di sini'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13-gap-verbs",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-me-as-a-child",
+        "o6-write-memory"
+      ],
+      "instructions": {
+        "en": "Bayu writes about his childhood. Type the verb in brackets in the right form. You sometimes need two words, such as 'to play' or 'didn't play'.",
+        "id": "Bayu menulis tentang masa kecilnya. Ketik kata kerja dalam kurung dalam bentuk yang tepat. Kadang kamu memerlukan dua kata, misalnya 'to play' atau 'didn't play'."
+      },
+      "scoring": "deterministic",
+      "text": "As a child I enjoyed ___ (fly) kites with my father. His kite could ___ (go) as high as the birds. When I was ten, I ___ (make) my first kite from an old newspaper. I wanted ___ (show) it to all my friends. But that day there ___ (not be) any wind!",
+      "answers": [
+        [
+          "flying"
+        ],
+        [
+          "go"
+        ],
+        [
+          "made"
+        ],
+        [
+          "to show"
+        ],
+        [
+          "wasn't",
+          "was not"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'enjoyed flying' but 'wanted to show'. After 'could', use the basic verb. 'When I was ten' is in the past, so use 'made'.",
+        "id": "Setelah 'enjoyed' pakai -ing, setelah 'wanted' pakai 'to', dan setelah 'could' pakai kata kerja dasar. 'Make' menjadi 'made'. 'Wind' tidak dapat dihitung, jadi pakai 'there wasn't'."
+      }
+    },
+    {
+      "id": "a14-match-so",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-me-as-a-child",
+        "o3-abilities-at-ages"
+      ],
+      "instructions": {
+        "en": "Match the two halves. What happened because of each ability?",
+        "id": "Pasangkan kedua bagian kalimat. Apa akibat dari setiap kemampuan itu?"
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "I could run very fast,",
+          "right": "so nobody could catch me."
+        },
+        {
+          "left": "I couldn't swim,",
+          "right": "so I never went into the river."
+        },
+        {
+          "left": "I couldn't read yet,",
+          "right": "so my sister told me the stories in my books."
+        },
+        {
+          "left": "I couldn't climb our mango tree,",
+          "right": "so my brother threw the fruit down to me."
+        },
+        {
+          "left": "I could whistle loudly,",
+          "right": "so my friends could hear me from the next street."
+        },
+        {
+          "left": "I couldn't sleep without a light,",
+          "right": "so we had a small lamp in our bedroom."
+        }
+      ]
+    },
+    {
+      "id": "a15-read-aloud-school",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-could-couldnt"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Make the end of 'couldn't' clear. Use a short vowel in 'could' and 'look', and a long vowel in 'school' and 'pool'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan akhir 'couldn't' dengan jelas. Vokal dalam 'could' dan 'look' pendek, sedangkan dalam 'school' dan 'pool' panjang."
+      },
+      "scoring": "pron",
+      "text": "I could climb the wall at school, but I couldn't look down. My brother couldn't swim, so he never went into the pool.",
+      "focus_phonemes": [
+        "UH",
+        "UW",
+        "N",
+        "T",
+        "D"
+      ]
+    },
+    {
+      "id": "a16-listen-set-sipho",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-abilities-at-ages"
+      ],
+      "instructions": {
+        "en": "Sipho is a swimming teacher. Listen to his story, then answer the questions.",
+        "id": "Sipho adalah guru renang. Dengarkan ceritanya, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "My name is Sipho. I'm from South Africa, and I teach swimming in Denpasar. At the age of seven, I was afraid of water. I could run fast, and I could catch a ball with one hand, but I never went near a pool. When I was ten, we moved to a house near the sea. My aunt could swim like a fish, and she took me to the beach every Sunday. The first time, I just sat on the sand. One year later, I could swim to the old boat and back. My aunt still laughs about my job!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "What could Sipho do when he was seven?",
+          "options": [
+            "Swim, but only near the beach",
+            "Run fast, but not swim",
+            "Catch fish with one hand"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He could run fast and catch a ball, not fish. He was afraid of water, so he couldn't swim.",
+            "id": "Pada umur tujuh tahun dia bisa berlari cepat dan menangkap bola, bukan ikan. Dia takut air dan tidak pernah mendekati kolam renang, jadi dia belum bisa berenang."
+          }
+        },
+        {
+          "stem": "How old was Sipho when he could swim to the old boat?",
+          "options": [
+            "Seven",
+            "Ten",
+            "Eleven"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He moved to the sea at the age of ten. One year later he could swim to the boat.",
+            "id": "Dia pindah ke dekat laut pada umur sepuluh tahun. Setahun kemudian dia bisa berenang ke perahu itu, jadi umurnya sebelas tahun."
+          }
+        },
+        {
+          "stem": "What did Sipho do on his first Sunday at the beach?",
+          "options": [
+            "He didn't go into the water.",
+            "He swam for an hour with his aunt.",
+            "He played with a ball."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The first time, he just sat on the sand.",
+            "id": "Dia hanya duduk di pasir, jadi dia belum masuk ke air."
+          }
+        },
+        {
+          "stem": "Why does his aunt laugh about his job?",
+          "options": [
+            "He can't swim as well as she can.",
+            "She wanted to be a swimming teacher too.",
+            "He was afraid of water as a child."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The boy was afraid of water, and now he is a swimming teacher.",
+            "id": "Dulu Sipho takut air, tetapi sekarang dia menjadi guru renang. Itulah yang lucu bagi bibinya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-roleplay-old-photos",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-memories"
+      ],
+      "instructions": {
+        "en": "Talk with Tessa about when you were children.",
+        "id": "Mengobrollah dengan Tessa tentang masa kecil kalian."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Tessa work together. It's raining, so you're both having lunch inside. Tessa shows you a photo of a small girl in a tree. Ask about her childhood, and tell her about yours.",
+        "id": "Kamu dan Tessa bekerja di tempat yang sama. Di luar hujan, jadi kalian makan siang di dalam. Tessa menunjukkan foto seorang anak perempuan di atas pohon. Tanyakan masa kecilnya, lalu ceritakan masa kecilmu."
+      },
+      "tutor_role": "Tessa, a cheerful colleague from Australia. She speaks clearly and uses short sentences at A2. She grew up on a farm. As a child she could climb trees and ride a horse, but she couldn't swim, because there was no water near the farm. She loved hiding from her brothers, and she was afraid of thunder. She starts with 'Look at this photo! That's me at the age of eight.' She answers the learner's questions with one or two facts and then asks one question back, such as 'What about you? Could you swim at that age?', 'What games did you play?' or 'Were you afraid of anything?' Small surprise: if the learner asks what she is afraid of now, she says it is frogs, and that there is one next to the learner's chair, and then that it is only a green sock. If the learner says 'I can' about the past, she repeats the idea with 'could' and goes on.",
+      "learner_role": {
+        "en": "Yourself, with your own childhood memories",
+        "id": "Dirimu sendiri, dengan kenangan masa kecilmu sendiri"
+      },
+      "goals": [
+        {
+          "en": "Ask Tessa about an ability: 'Could you swim at that age?'",
+          "id": "Tanyakan kemampuan Tessa dulu: 'Could you swim at that age?'"
+        },
+        {
+          "en": "Ask about a game or a fear: 'Were you afraid of anything?'",
+          "id": "Tanyakan permainan atau hal yang ditakuti: 'Were you afraid of anything?'"
+        },
+        {
+          "en": "Say one thing you could do and one thing you couldn't do",
+          "id": "Sebutkan satu hal yang bisa kamu lakukan dan satu yang tidak bisa"
+        },
+        {
+          "en": "Tell her one memory: 'When I was seven, ...'",
+          "id": "Ceritakan satu kenangan: 'When I was seven, ...'"
+        },
+        {
+          "en": "Say what is different now: 'I'm not afraid of it any more.'",
+          "id": "Sebutkan apa yang berbeda sekarang: 'I'm not afraid of it any more.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-could-past",
+        "g-when-while",
+        "g-past-simple-negative"
+      ],
+      "target_vocab_ids": [
+        "v-afraid-of",
+        "v-as-a-child",
+        "v-climb",
+        "v-not-any-more"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a18-write-family-book",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-memory"
+      ],
+      "instructions": {
+        "en": "Write a short text for a family book.",
+        "id": "Tulislah teks pendek untuk buku keluarga."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your family is making a small book of memories for the youngest children. Write about one memory from your childhood. How old were you, and where were you? What could you do then, or what couldn't you do? What happened? How did you feel then, and how do you feel about it now?",
+        "id": "Keluargamu sedang membuat buku kecil berisi kenangan untuk anak-anak yang paling muda. Tulislah satu kenangan dari masa kecilmu. Berapa umurmu dan di mana kamu waktu itu? Apa yang bisa atau tidak bisa kamu lakukan saat itu? Apa yang terjadi? Bagaimana perasaanmu dulu, dan bagaimana perasaanmu sekarang?"
+      },
+      "content_points": [
+        "the writer's age and the place",
+        "something the writer could or couldn't do then",
+        "what happened",
+        "how the writer felt then and feels now"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "When I child I play hide and seek with my cousin. I hide in the big box. Nobody can find me. I sleep. My mother cry. Now I happy."
+        },
+        {
+          "band": "at",
+          "text": "When I was seven, I played hide and seek at my grandmother's house in Tegal. I could hide very well. That day I hid in a big rice basket, and nobody could find me. Then I fell asleep! My mother was afraid, and she cried. I was sorry about that. Now I laugh about it, but I don't hide in baskets any more."
+        },
+        {
+          "band": "above",
+          "text": "Dear little cousins, this is a true story about your Uncle Hendra and me. In 1998 I was nine, and Hendra was eleven. He could climb the tall coconut tree behind the house, and I couldn't. I wanted to be as brave as him, so one morning I started climbing while everyone was at the market. The first three metres were easy. Then I looked down, and I couldn't move! I sat there barefoot and cried for an hour. Hendra came home first. He didn't laugh. He climbed up, sat below me and told me funny stories, and slowly we went down together. At that time I felt very small. Now it's one of my best memories. You don't have to be brave every day, but it's good to have a kind brother."
+        }
+      ],
+      "min_words": 30,
+      "max_words": 150
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-could-couldnt",
+      "a13-gap-verbs",
+      "a16-listen-set-sipho",
+      "a12-read-set-twenty-metres",
+      "a11-speak-as-a-child",
+      "a18-write-family-book",
+      "a10-fix-could"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-could-past",
+      "g-when-while",
+      "g-as-as",
+      "g-past-simple-negative",
+      "g-verb-to-or-ing"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-climb"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fly-a-kite"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hide"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-count"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-catch"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-brave"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-afraid-of"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-the-dark"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cry"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-memory"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-as-a-child"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-grow-up"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-miss"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-not-any-more"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-could-past"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-when-while"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-as-as"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-nt-couldnt"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-uh-uw"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The new point is could and couldn't for past abilities; the other four points come back from earlier units. Indonesian leads the learner wrong in five places: 'bisa' has no past form, so learners say 'can' about the past; they add -ed after 'could'; they drop 'was' in 'when I seven'; they drop 'be' before 'afraid'; and they use 'could' for one success ('kemarin saya bisa menangkap ikan')."
+  }
+}
