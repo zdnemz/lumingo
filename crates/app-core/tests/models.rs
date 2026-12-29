@@ -13,6 +13,7 @@ use std::time::Duration;
 use app_core::api::{
     DownloadRequest, DownloadState, Downloadable, ErrorCode, Feature, ModelList, ServerEvent,
 };
+use app_core::engines::file;
 use app_core::error::CoreError;
 use app_core::{AppCore, SessionManager};
 use axum::Router;
@@ -213,7 +214,7 @@ async fn without_a_manifest_models_are_not_available_and_the_snapshot_says_so() 
 }
 
 #[tokio::test(flavor = "multi_thread")]
-async fn the_shipped_manifest_lists_every_model_as_not_downloadable_with_the_reason() {
+async fn the_shipped_manifest_says_why_a_model_cannot_be_downloaded() {
     let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../models/manifest.toml");
     let dir = tempfile::tempdir().unwrap();
     let clock = ManualClock::new("2026-10-05T08:00:00.000Z", "2026-10-05");
@@ -230,13 +231,9 @@ async fn the_shipped_manifest_lists_every_model_as_not_downloadable_with_the_rea
         assert!(!model.licence.license.is_empty(), "{}", model.id);
         assert!(model.installed.is_none());
         assert!(!model.downloading);
-        let Downloadable::No { reason } = &model.downloadable else {
-            panic!(
-                "{} is downloadable although its checksums are empty",
-                model.id
-            );
-        };
-        assert!(!reason.is_empty());
+        if let Downloadable::No { reason } = &model.downloadable {
+            assert!(!reason.is_empty());
+        }
     }
     assert!(
         !core.snapshot().unavailable.contains(&Feature::Models),
@@ -244,15 +241,15 @@ async fn the_shipped_manifest_lists_every_model_as_not_downloadable_with_the_rea
     );
 
     // Nothing is fetched for a candidate: the refusal comes before any request.
-    let first = &models[0];
-    let refused = core
-        .download_model(
-            &first.id,
-            accept(&first.licence.license, &first.licence.license_url),
-        )
-        .await
-        .unwrap_err();
-    assert!(matches!(refused, CoreError::Conflict(_)), "{refused:?}");
+    let candidate = models.iter().find(|m| m.downloadable != Downloadable::Yes);
+    if let Some(candidate) = candidate {
+        let licence = accept(&candidate.licence.license, &candidate.licence.license_url);
+        let refused = core.download_model(&candidate.id, licence).await;
+        assert!(
+            matches!(refused, Err(CoreError::Conflict(_))),
+            "{refused:?}"
+        );
+    }
     let unknown = core
         .download_model("no-such-model", accept(LICENCE, LICENCE_URL))
         .await
@@ -304,6 +301,75 @@ async fn a_download_needs_the_licence_that_was_shown_and_nothing_is_fetched_with
     assert!(list.models[0].installed.is_none());
     assert_eq!(list.models[0].licence.license, LICENCE);
     assert!(list.models[0].licence.text.is_some());
+}
+
+/// What the engines file needs to load an entry that can be downloaded, checked
+/// against the files the entry lists. This is what catches a wrong name in the
+/// manifest before a learner downloads the model.
+#[test]
+fn every_downloadable_model_of_the_shipped_manifest_can_be_loaded_from_its_files() {
+    let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../models/manifest.toml");
+    let manifest: toml::Table = std::fs::read_to_string(path).unwrap().parse().unwrap();
+    let dir = tempfile::tempdir().unwrap();
+    for model in manifest["model"].as_array().unwrap() {
+        let (id, role) = (
+            model["id"].as_str().unwrap(),
+            model["role"].as_str().unwrap(),
+        );
+        let files = model["files"].as_array().unwrap();
+        let setup = model.get("setup").and_then(toml::Value::as_table);
+        if (files.is_empty() && setup.is_none()) || role == "pron" {
+            continue;
+        }
+        for file in files {
+            let path = dir.path().join(id).join(file["path"].as_str().unwrap());
+            std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+            std::fs::write(path, "x").unwrap();
+        }
+        let setup = setup.unwrap_or_else(|| panic!("{id} has files but no [model.setup]"));
+        let mut section = toml::Table::new();
+        section.insert(role.to_owned(), toml::Value::Table(setup.clone()));
+        let named = file::parse(&toml::to_string(&section).unwrap(), Some(dir.path()))
+            .unwrap_or_else(|error| panic!("{id}: {error}"));
+        // The files of a candidate are not known yet.
+        if files.is_empty() {
+            continue;
+        }
+        let checked = match role {
+            "vad" => named.vad.unwrap().validate(),
+            "stt" => named.stt.unwrap().validate(),
+            _ => named.tts.unwrap().validate(),
+        };
+        checked.unwrap_or_else(|error| panic!("{id}: {error}"));
+    }
+}
+
+#[tokio::test(flavor = "multi_thread")]
+async fn an_installed_model_gets_its_section_in_the_engines_file_and_the_others_stay() {
+    let bytes = body(10_000);
+    let host = host(vec![("m.onnx", bytes.clone())]).await;
+    let listed = entry("stt-test", &host.base, &[("m.onnx", &sha256(&bytes))]);
+    let (t, events) = core_with(&format!(
+        "{listed}[model.setup]\nfamily = \"whisper\"\nencoder = \"stt-test/m.onnx\"\n"
+    ))
+    .await;
+    let path = t.dir.path().join("data").join(file::ENGINES_FILE);
+    std::fs::write(
+        &path,
+        "[vad]\nmodel = \"mine.onnx\"\n[stt]\nfamily = \"old\"\n",
+    )
+    .unwrap();
+
+    t.core
+        .download_model("stt-test", accept(LICENCE, LICENCE_URL))
+        .await
+        .unwrap();
+    let ended = finished(&events, "stt-test").await;
+    assert_eq!(ended.last().unwrap().0, DownloadState::Done);
+    let written: toml::Table = std::fs::read_to_string(&path).unwrap().parse().unwrap();
+    assert_eq!(written["vad"]["model"].as_str(), Some("mine.onnx"));
+    assert_eq!(written["stt"]["family"].as_str(), Some("whisper"));
+    assert_eq!(written["stt"]["encoder"].as_str(), Some("stt-test/m.onnx"));
 }
 
 #[tokio::test(flavor = "multi_thread")]

@@ -46,7 +46,7 @@ enum Command {
     },
     /// Validate result files, or every `.json` file in a folder.
     Check { paths: Vec<PathBuf> },
-    /// Drive the real server for a long time and measure whether its working
+    /// Drive the learning engine for a long time and measure whether its working
     /// set grows.
     Soak {
         /// How long the session runs, in minutes.
@@ -55,9 +55,9 @@ enum Command {
         /// Where the result file is written.
         #[arg(long, default_value = "benchmarks/results")]
         out: PathBuf,
-        /// The server to drive.
-        #[arg(long, default_value = "target/release/tutor-server")]
-        server_bin: PathBuf,
+        /// The engine to drive.
+        #[arg(long, default_value = "target/release/examples/session_host")]
+        engine_bin: PathBuf,
         /// The tag the result carries.
         #[arg(long, value_enum, default_value = "dev")]
         profile: ProfileArg,
@@ -72,7 +72,7 @@ enum Command {
         #[arg(long)]
         work_dir: Option<PathBuf>,
     },
-    /// Drive the real server and the voice loop, and measure both.
+    /// Drive the learning engine and the voice loop, and measure both.
     #[command(name = "e2e")]
     E2e {
         /// The tag the result carries.
@@ -81,9 +81,9 @@ enum Command {
         /// Where the result file is written.
         #[arg(long, default_value = "benchmarks/results")]
         out: PathBuf,
-        /// The server the first phase drives.
-        #[arg(long, default_value = "target/release/tutor-server")]
-        server_bin: PathBuf,
+        /// The engine the first phase drives.
+        #[arg(long, default_value = "target/release/examples/session_host")]
+        engine_bin: PathBuf,
         /// The `tutor-cli` the second phase runs, built with `--features
         /// test-support`.
         #[arg(long, default_value = "target/release/tutor-cli")]
@@ -167,7 +167,7 @@ fn main() -> Result<()> {
         Command::Soak {
             minutes,
             out,
-            server_bin,
+            engine_bin,
             profile,
             pace_seconds,
             turns_file,
@@ -176,7 +176,7 @@ fn main() -> Result<()> {
             let options = SoakOptions {
                 minutes,
                 out,
-                server_bin,
+                engine_bin,
                 profile: profile.into(),
                 pace_seconds,
                 turns_file,
@@ -189,7 +189,7 @@ fn main() -> Result<()> {
         Command::E2e {
             profile,
             out,
-            server_bin,
+            engine_bin,
             voice_bin,
             script,
             turns,
@@ -199,7 +199,7 @@ fn main() -> Result<()> {
             let options = E2eOptions {
                 profile: profile.into(),
                 out,
-                server_bin,
+                engine_bin,
                 voice_bin,
                 script,
                 turns,

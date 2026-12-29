@@ -44,7 +44,7 @@ fn engine_level(level: storage::Level) -> Level {
 }
 
 /// The stored level for an estimated one. `pre-A1` is how the progress screen
-/// shows "working towards A1" (`apps/web/src/progress/model.ts`), so it is the
+/// shows "working towards A1", so it is the
 /// stored form of the engine's `WorkingTowardsA1`; storage has no status for it.
 fn stored_level(level: Level) -> EstimateLevel {
     match level {

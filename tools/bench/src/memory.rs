@@ -13,7 +13,7 @@ const POLL: Duration = Duration::from_millis(10);
 /// The unit every reading here is reported in.
 const BYTES_PER_MB: f64 = 1024.0 * 1024.0;
 
-/// How often the soak driver samples the working set of the server it runs.
+/// How often the soak driver samples the working set of the engine it runs.
 pub const WORKING_SET_INTERVAL: Duration = Duration::from_secs(5);
 
 /// The minute the baseline is taken from, when a run reaches it.
@@ -78,7 +78,7 @@ impl Drop for PeakMemorySampler {
     }
 }
 
-/// Reads the resident set of another process — the server the soak driver runs
+/// Reads the resident set of another process — the engine the soak driver runs
 /// — on demand, and keeps every reading it took.
 pub struct WorkingSetSampler {
     pid: Pid,
@@ -100,7 +100,7 @@ impl WorkingSetSampler {
     }
 
     /// Reads the child's resident set right now, in MB. `None` once the child
-    /// is gone, so a run that outlives its server still finishes.
+    /// is gone, so a run that outlives its engine still finishes.
     pub fn sample(&mut self) -> Option<f64> {
         self.system
             .refresh_processes(ProcessesToUpdate::Some(&[self.pid]), true);

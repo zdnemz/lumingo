@@ -1,12 +1,11 @@
-//! The end-to-end harness: the real server, the voice phase, one result file.
+//! The end-to-end harness: the engine, the voice phase, one result file.
 //!
-//! The run has two phases. The first drives the real `tutor-server` over its
-//! own HTTP with a scripted text session, and counts the turns the server ran
-//! to the end. The second runs the voice loop through the `tutor-cli` seam
+//! The run has two phases. The first drives the learning engine in a process of
+//! its own with a scripted text session, and counts the turns it ran to the end. The second runs the voice loop through the `tutor-cli` seam
 //! with fake speech engines and the loopback stub provider, and reads the
 //! latency parts of every turn.
 //!
-//! What this measures is the harness, over the real server, with fake speech
+//! What this measures is the harness, over the real engine, with fake speech
 //! engines. It is not a measurement of NFR-P1: that number needs the owner's
 //! own audio, the real speech engines and the owner's provider. The engine
 //! record of the result says which engine produced the numbers, so a reader
@@ -15,25 +14,23 @@
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 
-use serde_json::json;
 use time::OffsetDateTime;
 
 use crate::e2e_voice;
 use crate::e2e_voice::{TurnMeasurement, VoiceError, VoiceMeasurement, VoiceOptions};
-use crate::http_client::HttpError;
 use crate::machine::MachineInfo;
 use crate::profile::{GuardError, Profile, check_profile};
 use crate::result::run_id as result_run_id;
 use crate::result::{BenchResult, EngineRecord, Metric, ResultError, RunState};
-use crate::soak::{self, SoakError};
+use crate::soak::{self, EngineProcess, SoakError};
 use crate::stats::summarize;
-use crate::stub_provider::{StubProvider, stub_env};
+use crate::stub_provider::{StubError, StubProvider, stub_env};
 
 /// The suite the result file names.
 const SUITE: &str = "e2e";
 
-/// The questions the server phase asks. The same list for every run, so two
-/// runs ask the same thing, and every line is short enough for the server.
+/// The questions the engine phase asks. The same list for every run, so two
+/// runs ask the same thing, and every line is short enough for the engine.
 const PROMPTS: [&str; 4] = [
     "Hello! How are you today?",
     "Can you tell me about your morning?",
@@ -48,8 +45,8 @@ pub struct E2eOptions {
     pub profile: Profile,
     /// Where the result file is written.
     pub out: PathBuf,
-    /// The server the first phase drives.
-    pub server_bin: PathBuf,
+    /// The engine the first phase drives.
+    pub engine_bin: PathBuf,
     /// The `tutor-cli` the second phase runs, built with `--features
     /// test-support`.
     pub voice_bin: PathBuf,
@@ -69,9 +66,9 @@ pub struct E2eOptions {
 pub struct E2eMeasurement {
     /// What the voice phase measured.
     pub voice: VoiceMeasurement,
-    /// The scripted turns the server ran to the end.
+    /// The scripted turns the engine ran to the end.
     pub server_turns_completed: u64,
-    /// The scripted turns the server did not run to the end.
+    /// The scripted turns the engine did not run to the end.
     pub server_turn_failures: u64,
 }
 
@@ -92,10 +89,10 @@ pub enum E2eError {
         path: PathBuf,
         source: std::io::Error,
     },
-    #[error("the server phase failed: {0}")]
-    Server(#[from] SoakError),
+    #[error("the engine phase failed: {0}")]
+    Engine(#[from] SoakError),
     #[error("the stub provider could not start: {0}")]
-    Stub(#[from] HttpError),
+    Stub(#[from] StubError),
     #[error("the voice phase failed: {0}")]
     Voice(#[from] VoiceError),
     #[error("the result is not valid: {0}")]
@@ -221,7 +218,7 @@ pub fn build_result(
     })
 }
 
-/// Runs the end-to-end harness: the server phase, the voice phase, the file.
+/// Runs the end-to-end harness: the engine phase, the voice phase, the file.
 pub fn run(options: &E2eOptions) -> Result<E2eOutcome, E2eError> {
     let machine = MachineInfo::detect();
     // A `floor` tag on an uncapped machine is refused before anything is run.
@@ -243,13 +240,13 @@ pub fn run(options: &E2eOptions) -> Result<E2eOutcome, E2eError> {
     })?;
     println!("e2e: work directory {}", work_dir.display());
 
-    let server = drive_server(options, &work_dir)?;
+    let engine = drive_engine(options, &work_dir)?;
     let voice = drive_voice(options, &work_dir)?;
 
     let measurement = E2eMeasurement {
         voice,
-        server_turns_completed: server.completed,
-        server_turn_failures: server.failures,
+        server_turns_completed: engine.completed,
+        server_turn_failures: engine.failures,
     };
     let threads = machine.logical_processors;
     let result = build_result(
@@ -272,22 +269,22 @@ pub fn run(options: &E2eOptions) -> Result<E2eOutcome, E2eError> {
     })
 }
 
-/// What the server phase counted.
+/// What the engine phase counted.
 #[derive(Debug, Clone, Copy, Default)]
-struct ServerPhase {
-    /// The scripted turns the server ran to the end.
+struct EnginePhase {
+    /// The scripted turns the engine ran to the end.
     completed: u64,
-    /// The scripted turns the server did not run to the end.
+    /// The scripted turns the engine did not run to the end.
     failures: u64,
 }
 
-/// The first phase: the real server, its own folders, a scripted session.
+/// The first phase: the engine, its own folders, a scripted session.
 ///
-/// The server gets its own `.env` and its own data folder inside the run's
+/// The engine gets its own `.env` and its own data folder inside the run's
 /// work directory, so the owner's per-user folder, `.env` and `providers.toml`
 /// are never touched.
-fn drive_server(options: &E2eOptions, work_dir: &Path) -> Result<ServerPhase, E2eError> {
-    let run_dir = work_dir.join("server");
+fn drive_engine(options: &E2eOptions, work_dir: &Path) -> Result<EnginePhase, E2eError> {
+    let run_dir = work_dir.join("engine");
     let data_dir = work_dir.join("data");
     std::fs::create_dir_all(&run_dir).map_err(|source| E2eError::Io {
         path: run_dir.clone(),
@@ -305,48 +302,32 @@ fn drive_server(options: &E2eOptions, work_dir: &Path) -> Result<ServerPhase, E2
     soak::write_env(&run_dir.join(".env"), &env)?;
     println!("e2e: the stub provider is on {}", stub.base_url());
 
-    let mut server = soak::start_server(
-        &options.server_bin,
+    let mut engine = EngineProcess::start(
+        &options.engine_bin,
         &run_dir,
         &data_dir,
         &repository_root(),
         &env,
     )?;
-    let port = server.port()?;
-    let cookie = soak::session_cookie(port)?;
-    let session = soak::start_session(port, &cookie)?;
-    println!(
-        "e2e: the server is running on port {port}, session {}",
-        session.id
-    );
+    let session = engine.start_session()?;
+    println!("e2e: the engine is running, session {session}");
 
     // The tutor speaks first: that opening turn has to end before the session
     // may take a turn of its own. It is a precondition of the scripted turns,
     // not one of them.
-    let opening = soak::wait_for_turn(port, &cookie, 1, 0)?;
+    let opening = engine.wait_for_turn(1, 0)?;
     if !opening.completed {
-        return Err(E2eError::Server(SoakError::Run(format!(
+        return Err(E2eError::Engine(SoakError::Run(format!(
             "the opening turn did not complete: {}",
             opening.reason.unwrap_or_default()
         ))));
     }
 
-    let mut phase = ServerPhase::default();
+    let mut phase = EnginePhase::default();
     let mut before = opening.turns_completed;
     for index in 0..options.turns {
         let prompt = PROMPTS[index as usize % PROMPTS.len()];
-        let body = json!({ "text": prompt }).to_string();
-        let accepted: soak::TurnAccepted = soak::decode(
-            &soak::call(
-                port,
-                "POST",
-                &format!("/api/sessions/{}/text", session.id),
-                Some(&body),
-                Some(&cookie),
-            )?,
-            "POST /api/sessions/{id}/text",
-        )?;
-        let outcome = soak::wait_for_turn(port, &cookie, accepted.turn, before)?;
+        let outcome = engine.turn(session, prompt, before)?;
         if outcome.completed {
             phase.completed += 1;
         } else {
@@ -355,26 +336,16 @@ fn drive_server(options: &E2eOptions, work_dir: &Path) -> Result<ServerPhase, E2
                 "e2e: a turn did not complete: {}",
                 outcome.reason.unwrap_or_default()
             );
-            soak::resume(port, &cookie, session.id)?;
+            engine.resume(session)?;
         }
         before = outcome.turns_completed;
     }
 
-    // The session ends before the server does, so the server is still there
-    // when the result file is written.
-    let stop_body = json!({ "cancel": false }).to_string();
-    if let Err(error) = soak::call(
-        port,
-        "POST",
-        &format!("/api/sessions/{}/stop", session.id),
-        Some(&stop_body),
-        Some(&cookie),
-    ) {
+    if let Err(error) = engine.stop_session(session) {
         println!("e2e: the session was not stopped cleanly: {error}");
     }
-    server.stop();
     println!(
-        "e2e: the server phase ran {} turns, {} of them complete",
+        "e2e: the engine phase ran {} turns, {} of them complete",
         phase.completed + phase.failures,
         phase.completed
     );

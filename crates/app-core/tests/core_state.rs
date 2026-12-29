@@ -38,7 +38,6 @@ async fn the_snapshot_reports_hardware_and_every_missing_feature() {
     let snapshot = t.core.snapshot();
     assert_eq!(snapshot.hardware, common::fixed_hardware());
     assert_eq!(snapshot.unavailable, Feature::ALL.to_vec());
-    assert!(!snapshot.dev_mode);
 }
 
 #[tokio::test]

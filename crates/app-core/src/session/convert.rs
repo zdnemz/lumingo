@@ -1,7 +1,7 @@
 //! Engine types to API types.
 //!
 //! The engines' own types derive `Serialize` at most, and the API must not hand
-//! the browser a shape that a refactor of an engine would silently change, so
+//! the screen a shape that a refactor of an engine would silently change, so
 //! every type that crosses is copied field by field here. Matches over engine
 //! enums are exhaustive: a variant added to an engine stops the build here.
 

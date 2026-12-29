@@ -1,30 +1,24 @@
-//! Types shared by several route groups.
+//! Types shared by several groups of commands.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::mirror::api_enum;
 
 /// The body of every error answer. `error` is the code the UI switches on and
-/// `message` is a sentence in English for logs and for the "details" line. The
-/// field is called `error` because the request guard of `apps/server` already
-/// answers `{"error":"host_not_allowed"}` and the UI reads the same field.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `message` is a sentence in English for logs and for the "details" line.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ApiErrorBody {
     pub error: ErrorCode,
     pub message: String,
     /// For `not_available`: the part of the program that is missing, so the UI
     /// can show the matching note. The message names what exactly.
     #[serde(default, skip_serializing_if = "Option::is_none")]
-    #[ts(optional)]
     pub feature: Option<Feature>,
 }
 
 /// Why a request failed, as a closed list.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum ErrorCode {
     NotFound,
     InvalidInput,
@@ -44,9 +38,8 @@ pub enum ErrorCode {
 /// A part of the program that this executable does not contain (yet). The
 /// snapshot lists them, so the UI can say so instead of showing a button that
 /// fails.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum Feature {
     /// Starting, pausing and stopping lessons, conversations and drills.
     Sessions,
@@ -94,8 +87,7 @@ api_enum! {
 
 /// What this machine has, as measured. A value is `None` when the operating
 /// system did not give it, and nothing is guessed in its place.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct HardwareProfile {
     /// Installed physical memory in bytes.
     pub ram_total_bytes: Option<u64>,

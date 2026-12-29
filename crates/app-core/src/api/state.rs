@@ -1,7 +1,6 @@
-//! `GET /api/state` and the first WebSocket message.
+//! The state of the whole program at one moment.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::common::{Feature, HardwareProfile};
 use super::engines::EngineView;
@@ -10,11 +9,9 @@ use super::sessions::ActiveSessionView;
 use super::settings::Settings;
 
 /// Full picture of the program at one moment.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct StateSnapshot {
     pub server_version: String,
-    pub dev_mode: bool,
     pub uptime_ms: u64,
     pub settings: Settings,
     /// The active provider, or `None` when none is configured.

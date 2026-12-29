@@ -4,37 +4,32 @@
 
 use curriculum::{ActivityType, Localized, Skill};
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::feedback::ActivityResultView;
 
 /// One line for speech output. A dialogue has a speaker per line.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct AudioLineView {
     pub speaker: Option<String>,
     pub text: String,
 }
 
 /// A question of a reading or listening set, without its answer.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct QuestionPrompt {
     pub stem: String,
     pub options: Vec<String>,
 }
 
 /// One item of a listening minimal-pairs activity.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct PairChoice {
     pub options: Vec<String>,
     pub audio: AudioLineView,
 }
 
 /// One pair of a say-mode minimal-pairs drill.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct PairPrompt {
     pub a: String,
     pub b: String,
@@ -42,13 +37,12 @@ pub struct PairPrompt {
 }
 
 /// The content of an activity by type, with every answer left out.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
-#[ts(export)]
 pub enum ActivityBody {
     Mcq {
         passage: Option<String>,
-        /// A listening item: played by the server, not shown.
+        /// A listening item: played by the program, not shown.
         audio: Option<Vec<AudioLineView>>,
         stem: String,
         options: Vec<String>,
@@ -107,15 +101,14 @@ pub enum ActivityBody {
     Roleplay {
         scenario: Localized,
         tutor_role: String,
-        learner_role: String,
-        goals: Vec<String>,
+        learner_role: Localized,
+        goals: Vec<Localized>,
         max_turns: u32,
     },
 }
 
 /// What the learner is shown for one activity.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ActivityPresentation {
     pub id: String,
     pub activity_type: ActivityType,
@@ -125,18 +118,18 @@ pub struct ActivityPresentation {
 }
 
 /// An activity of the run that cannot be done here, and why.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ActivityUnavailable {
     pub activity_id: String,
     /// A sentence: what this program lacks to run the activity.
     pub reason: String,
+    /// Speech output is all it lacks.
+    pub needs_speech: bool,
 }
 
-/// `GET /api/sessions/{id}/next-activity`: the first activity of the run that has
+/// `AppCore::next_activity`: the first activity of the run that has
 /// no answer yet and can be done here.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct NextActivity {
     pub session_id: i64,
     /// Activities answered so far.
@@ -152,9 +145,8 @@ pub struct NextActivity {
 }
 
 /// What the learner hands in.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
-#[ts(export)]
 pub enum ActivityAnswer {
     /// The chosen option of a multiple-choice item.
     Choice { index: u32 },
@@ -170,15 +162,14 @@ pub enum ActivityAnswer {
     /// The learner went through a practice drill that has nothing to score.
     Done,
     /// Start a roleplay activity: the tutor speaks first, the learner's lines go
-    /// to `POST /api/sessions/{id}/text`.
+    /// to `AppCore::send_text`.
     RoleplayStart,
     /// End the roleplay and score it when the activity has a rubric.
     RoleplayFinish,
 }
 
-/// `POST /api/activities/submit`.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::submit_activity`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SubmitActivityRequest {
     pub session_id: i64,
     pub activity_id: String,
@@ -186,8 +177,7 @@ pub struct SubmitActivityRequest {
 }
 
 /// The answer to a submit.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct SubmitActivityResponse {
     /// `None` for `roleplay_start`, which has no result yet.
     pub result: Option<ActivityResultView>,

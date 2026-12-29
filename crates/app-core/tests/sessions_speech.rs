@@ -155,6 +155,7 @@ async fn only_text_the_server_stored_can_be_spoken() {
         .speak(SpeakRequest::Activity {
             session_id: id,
             activity_id: "a06-dictation-from".to_owned(),
+            line: None,
         })
         .await
         .unwrap_err();
@@ -199,6 +200,29 @@ async fn a_second_request_while_speaking_is_refused_and_stop_speaking_frees_the_
     }
     assert!(taken, "after a stop the output takes a new text");
     r.core().stop_speaking().await.unwrap();
+    // The screen follows it: a start and an end for each of the two.
+    let heard = r
+        .events
+        .wait("the second end", |events| played(events).len() >= 4)
+        .await;
+    assert!(
+        played(&heard).starts_with(&[true, false, true, false]),
+        "{:?}",
+        played(&heard)
+    );
+}
+
+/// When a text started and stopped sounding, in order.
+fn played(events: &[ServerEvent]) -> Vec<bool> {
+    let mut sounds: Vec<bool> = events
+        .iter()
+        .filter_map(|event| match event {
+            ServerEvent::Playing { playing, .. } => Some(*playing),
+            _ => None,
+        })
+        .collect();
+    sounds.dedup();
+    sounds
 }
 
 #[tokio::test(flavor = "multi_thread")]
@@ -262,6 +286,7 @@ async fn the_audio_of_a_listening_item_is_read_from_the_run_and_each_request_cou
     let item = SpeakRequest::Activity {
         session_id: view.id,
         activity_id: "a15-listen-set-putu".to_owned(),
+        line: None,
     };
     // Two replays are allowed after the first play.
     let mut plays = 0;
@@ -276,6 +301,9 @@ async fn the_audio_of_a_listening_item_is_read_from_the_run_and_each_request_cou
                 Err(other) => panic!("a play within the allowance: {other:?}"),
             }
         }
+        // A stop that comes before the synthesiser has the text leaves no trace
+        // of what was said.
+        spoken(&r, 1).await;
         r.core().stop_speaking().await.unwrap();
     }
     assert_eq!(plays, 3, "a busy refusal did not count as a play");
@@ -301,6 +329,7 @@ async fn the_audio_of_a_listening_item_is_read_from_the_run_and_each_request_cou
         .speak(SpeakRequest::Activity {
             session_id: view.id,
             activity_id: "a02-greeting-by-time".to_owned(),
+            line: None,
         })
         .await
         .unwrap_err();
@@ -536,4 +565,27 @@ async fn the_microphone_test_checks_its_length_its_devices_and_runs_alone() {
         .unwrap_err();
     assert!(matches!(second, CoreError::Busy), "{second:?}");
     first.await.unwrap().expect("the first test finishes");
+}
+
+#[tokio::test(flavor = "multi_thread")]
+async fn one_line_of_an_activity_can_be_played_alone() {
+    let r = rig(Setup {
+        speech: Some(Vec::new()),
+        ..Setup::default()
+    })
+    .await;
+    let view = r.start(unit_request(SessionKind::Lesson, "a1-u01")).await;
+    let line = |line| SpeakRequest::Activity {
+        session_id: view.id,
+        activity_id: "a09-shadow-dialogue".to_owned(),
+        line: Some(line),
+    };
+    let missing = r.core().speak(line(99)).await.unwrap_err();
+    assert!(matches!(missing, CoreError::InvalidInput(_)), "{missing:?}");
+    r.core().speak(line(1)).await.unwrap();
+    let said = spoken(&r, 1).await;
+    assert!(
+        !said[0].starts_with("Hello!"),
+        "not the first line: {said:?}"
+    );
 }

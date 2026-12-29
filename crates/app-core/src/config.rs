@@ -37,11 +37,6 @@ pub struct CoreConfig {
     /// A word list that gives each word a level, for the vocabulary checks of
     /// generated texts. Optional: without it those checks are skipped and say so.
     pub word_list: Option<PathBuf>,
-    /// Development mode of the server, reported in the snapshot.
-    pub dev_mode: bool,
-    /// The address the server listens on, for the diagnostics page. The core
-    /// does not bind anything; the server tells it.
-    pub server_address: Option<String>,
     /// Where `.env` files are looked for.
     pub env_profiles: EnvProfileLoader,
     /// The process environment the `env` provider profile is read from.
@@ -63,8 +58,6 @@ impl CoreConfig {
             curriculum_dir,
             models_manifest: default_models_manifest(),
             word_list: None,
-            dev_mode: false,
-            server_address: None,
             env_profiles: EnvProfileLoader::with_default_paths(),
             env_lookup: Arc::new(|name| std::env::var(name).ok()),
             clock: Arc::new(SystemClock),
@@ -95,8 +88,6 @@ impl fmt::Debug for CoreConfig {
             .field("curriculum_dir", &self.curriculum_dir)
             .field("catalogs_dir", &self.catalogs_dir)
             .field("models_manifest", &self.models_manifest)
-            .field("dev_mode", &self.dev_mode)
-            .field("server_address", &self.server_address)
             .finish_non_exhaustive()
     }
 }
@@ -143,31 +134,31 @@ pub fn default_data_dir() -> Option<PathBuf> {
     data_dir_for(Platform::current(), |name| std::env::var_os(name))
 }
 
-/// The unit folder that ships with the program: `curriculum/units` next to the
-/// executable when it exists, otherwise the one in the working directory (a
+/// A file or folder that ships with the program: next to the executable, or in
+/// `Contents/Resources` of a macOS app, otherwise in the working directory (a
 /// source checkout).
-pub fn default_curriculum_dir() -> PathBuf {
-    let next_to_exe = std::env::current_exe()
+fn shipped(path: &str) -> PathBuf {
+    std::env::current_exe()
         .ok()
-        .and_then(|exe| exe.parent().map(|dir| dir.join("curriculum").join("units")));
-    match next_to_exe {
-        Some(dir) if Path::new(&dir).is_dir() => dir,
-        _ => PathBuf::from("curriculum").join("units"),
-    }
+        .and_then(|exe| shipped_with(&exe, path))
+        .unwrap_or_else(|| PathBuf::from(path))
 }
 
-/// The model manifest that ships with the program: `models/manifest.toml` next
-/// to the executable when it exists, otherwise the one in the working directory
-/// (a source checkout).
+fn shipped_with(exe: &Path, path: &str) -> Option<PathBuf> {
+    let dir = exe.parent()?;
+    [dir.join(path), dir.with_file_name("Resources").join(path)]
+        .into_iter()
+        .find(|candidate| candidate.exists())
+}
+
+/// The unit folder that ships with the program.
+pub fn default_curriculum_dir() -> PathBuf {
+    shipped("curriculum/units")
+}
+
+/// The model manifest that ships with the program.
 pub fn default_models_manifest() -> PathBuf {
-    let next_to_exe = std::env::current_exe().ok().and_then(|exe| {
-        exe.parent()
-            .map(|dir| dir.join("models").join("manifest.toml"))
-    });
-    match next_to_exe {
-        Some(file) if file.is_file() => file,
-        _ => PathBuf::from("models").join("manifest.toml"),
-    }
+    shipped("models/manifest.toml")
 }
 
 #[cfg(test)]
@@ -209,6 +200,27 @@ mod tests {
         assert_eq!(xdg, Some(PathBuf::from("/x/lumingo")));
         let home = data_dir_for(Platform::Other, env(&[("HOME", "/h")]));
         assert_eq!(home, Some(PathBuf::from("/h/.local/share/lumingo")));
+    }
+
+    #[test]
+    fn shipped_files_are_next_to_the_program_or_in_the_mac_resources() {
+        let root = tempfile::tempdir().expect("a folder");
+        let contents = root.path().join("Lumingo.app/Contents");
+        let exe = contents.join("MacOS/lumingo");
+        assert_eq!(shipped_with(&exe, "models/manifest.toml"), None);
+
+        let in_resources = contents.join("Resources/models/manifest.toml");
+        std::fs::create_dir_all(in_resources.parent().unwrap()).unwrap();
+        std::fs::write(&in_resources, "").unwrap();
+        assert_eq!(
+            shipped_with(&exe, "models/manifest.toml"),
+            Some(in_resources)
+        );
+
+        let next_to_it = contents.join("MacOS/models/manifest.toml");
+        std::fs::create_dir_all(next_to_it.parent().unwrap()).unwrap();
+        std::fs::write(&next_to_it, "").unwrap();
+        assert_eq!(shipped_with(&exe, "models/manifest.toml"), Some(next_to_it));
     }
 
     #[test]

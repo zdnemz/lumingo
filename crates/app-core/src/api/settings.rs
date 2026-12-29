@@ -3,14 +3,12 @@
 //! group because they hold keys.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::common::{L1HelpMode, UiLanguage};
 
 /// How the tutor reply and the phoneme analysis are ordered (PRD FR-P3).
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Default, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum AdaptiveTiming {
     /// Wait for the analysis only on machines that measure fast enough.
     #[default]
@@ -19,9 +17,8 @@ pub enum AdaptiveTiming {
     NeverWait,
 }
 
-/// Everything the settings screen edits. `PUT /api/settings` replaces all of it.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// Everything the settings screen edits. `AppCore::update_settings` replaces all of it.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Settings {
     /// What the tutor calls the learner. 1 to 64 characters.
     pub display_name: String,

@@ -70,6 +70,11 @@ impl AppCore {
         self.session_service()?.submit_activity(request).await
     }
 
+    pub async fn skip_activity(&self, id: i64, activity_id: String) -> CoreResult<NextActivity> {
+        self.ensure_running()?;
+        self.session_service()?.skip_activity(id, activity_id).await
+    }
+
     pub async fn submit_draft(&self, id: i64, text: String) -> CoreResult<DraftAccepted> {
         self.ensure_running()?;
         self.session_service()?.submit_draft(id, text).await
@@ -92,7 +97,7 @@ impl AppCore {
         self.session_service()?.answer_reading(id, request).await
     }
 
-    /// Speaks a text the server stored. A request never carries text to speak.
+    /// Speaks a text the core stored. A request never carries text to speak.
     pub async fn speak(&self, request: SpeakRequest) -> CoreResult<SpeakAccepted> {
         self.ensure_running()?;
         self.session_service()?.speak(request).await

@@ -5,7 +5,6 @@
 
 pub mod e2e;
 pub mod e2e_voice;
-pub mod http_client;
 pub mod machine;
 pub mod memory;
 pub mod profile;

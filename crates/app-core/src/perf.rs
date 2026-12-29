@@ -32,7 +32,7 @@ impl AppCore {
     /// `session_id` and `turn` say which turn this is, and `profile_tag` is the
     /// hardware label the caller measured at startup (`dev` or `floor`). The
     /// timestamp is the core's own clock, so the rows line up with the rest of
-    /// what the server stored.
+    /// what the core stored.
     pub async fn record_turn_latency(
         &self,
         session_id: i64,

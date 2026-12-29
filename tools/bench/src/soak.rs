@@ -1,45 +1,44 @@
-//! The soak: drive the real server for a long time and watch its working set.
+//! The soak: drive the learning engine for a long time and watch its working set.
 //!
 //! Everything in the result file is measured. The driver starts the local stub
-//! provider, starts the real `tutor-server` as a child process with its own
-//! `.env` and its own data folder, holds a text-chat session open with the
-//! scripted turns of the fixture, and reads the working set of the server
-//! process every five seconds. What it measured is what the file says.
+//! provider, starts the engine (`session_host`, an example of `app-core`) as a
+//! child process with its own `.env` and its own data folder, holds a text-chat
+//! session open with the scripted turns of the fixture, and reads the working
+//! set of that process every five seconds. What it measured is what the file
+//! says: the engine without the window of the app around it.
 
 use std::collections::BTreeMap;
-use std::io::{BufRead, BufReader};
-use std::net::TcpListener;
+use std::io::{BufRead, BufReader, Write};
 use std::path::{Path, PathBuf};
-use std::process::{Child, Command, Stdio};
+use std::process::{Child, ChildStdin, Command, Stdio};
 use std::sync::atomic::{AtomicBool, Ordering};
-use std::sync::mpsc::{self, RecvTimeoutError};
+use std::sync::mpsc;
 use std::sync::{Arc, Mutex, PoisonError};
 use std::thread::{self, JoinHandle};
 use std::time::{Duration, Instant};
 
 use serde::Deserialize;
-use serde_json::json;
+use serde_json::{Value, json};
 use time::OffsetDateTime;
 
-use crate::http_client::{HttpError, HttpRequest, HttpResponse, request};
 use crate::machine::MachineInfo;
 use crate::memory::{WORKING_SET_INTERVAL, WorkingSetSampler, growth_percent};
 use crate::profile::Profile;
 use crate::result::run_id as result_run_id;
 use crate::result::{BenchResult, EngineRecord, Metric, ResultError, RunState};
 use crate::stats::summarize;
-use crate::stub_provider::{StubProvider, stub_env};
+use crate::stub_provider::{StubError, StubProvider, stub_env};
 
 /// The topic every soak run starts with: one fixed sentence, so two runs ask
-/// the same thing. The server cuts a topic to one line of at most
+/// the same thing. The engine cuts a topic to one line of at most
 /// [`MAX_TOPIC_CHARS`] characters.
 pub const SOAK_TOPIC: &str = "Everyday conversations for a beginner: one short question at a time.";
 
-/// The longest message the server accepts in one turn
+/// The longest message the engine accepts in one turn
 /// (`crates/app-core/src/session/text.rs`).
 const MAX_TURN_CHARS: usize = 2_000;
 
-/// The longest topic the server accepts (`crates/app-core/src/api/sessions.rs`).
+/// The longest topic the engine accepts (`crates/app-core/src/api/sessions.rs`).
 const MAX_TOPIC_CHARS: usize = 80;
 
 /// The minutes the run takes its checkpoint readings at.
@@ -52,19 +51,16 @@ const NFR_R2_MAX_GROWTH_PERCENT: f64 = 10.0;
 const FIXTURE_SET: &str = "soak-turns@1";
 
 /// The engine the soak drives.
-const ENGINE_ID: &str = "tutor-server";
+const ENGINE_ID: &str = "app-core";
 
 /// How long one turn may take before the soak calls it a failure.
 const TURN_TIMEOUT: Duration = Duration::from_secs(120);
 
-/// How often the driver asks the server for its state while a turn runs.
+/// How often the driver asks the engine for its state while a turn runs.
 const POLL: Duration = Duration::from_millis(200);
 
-/// How long the server may take to say which port it bound.
-const STARTUP_TIMEOUT: Duration = Duration::from_secs(60);
-
-/// The line the server prints when it has bound its port.
-const ADDRESS_LINE: &str = "Lumingo is running at ";
+/// How long the engine may take to open, or to answer one command.
+const ANSWER_TIMEOUT: Duration = Duration::from_secs(60);
 
 /// What the `soak` command was asked to do.
 #[derive(Debug, Clone)]
@@ -73,8 +69,8 @@ pub struct SoakOptions {
     pub minutes: u64,
     /// Where the result file is written.
     pub out: PathBuf,
-    /// The server to drive.
-    pub server_bin: PathBuf,
+    /// The engine to drive.
+    pub engine_bin: PathBuf,
     /// The tag the result carries.
     pub profile: Profile,
     /// The seconds between two turns.
@@ -120,23 +116,17 @@ pub enum SoakError {
         path: PathBuf,
         source: std::io::Error,
     },
-    #[error("could not use the network: {0}")]
-    Net(#[from] std::io::Error),
-    #[error("could not talk to the server: {0}")]
-    Http(#[from] HttpError),
-    #[error("the server answered {status} to {what}: {body}")]
-    Api {
-        what: String,
-        status: u16,
-        body: String,
-    },
-    #[error("the answer of the server is not usable: {0}")]
+    #[error("the stub provider could not start: {0}")]
+    Stub(#[from] StubError),
+    #[error("the engine refused {what}: {reason}")]
+    Refused { what: String, reason: String },
+    #[error("the answer of the engine is not usable: {0}")]
     Json(#[from] serde_json::Error),
-    #[error("the server did not start: {0}")]
-    Server(String),
+    #[error("the engine does not answer: {0}")]
+    Engine(String),
     #[error("the turns file {path} holds no line to send")]
     EmptyFixture { path: PathBuf },
-    #[error("the {what} is longer than the {limit} characters the server accepts")]
+    #[error("the {what} is longer than the {limit} characters the engine accepts")]
     TooLong { what: String, limit: usize },
     #[error("the soak did not finish: {0}")]
     Run(String),
@@ -238,7 +228,7 @@ pub fn build_result(
     })
 }
 
-/// Runs the soak: the server, the session, the turns, the readings, the file.
+/// Runs the soak: the engine, the session, the turns, the readings, the file.
 pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
     let id = result_run_id(OffsetDateTime::now_utc());
     let work_dir = options
@@ -271,21 +261,17 @@ pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
     println!("soak: work directory {}", work_dir.display());
     println!("soak: stub provider on {}", stub.base_url());
 
-    let mut server = start_server(&options.server_bin, &run_dir, &data_dir, &repo, &env)?;
-    let port = server.port()?;
-    println!("soak: the server is running on port {port}");
-
-    let sampler = Sampler::start(server.pid());
-    let cookie = session_cookie(port)?;
-    let session = start_session(port, &cookie)?;
-    println!("soak: session {} started", session.id);
+    let mut engine = EngineProcess::start(&options.engine_bin, &run_dir, &data_dir, &repo, &env)?;
+    let sampler = Sampler::start(engine.pid());
+    let session = engine.start_session()?;
+    println!("soak: session {session} started");
 
     let session_started = Instant::now();
     let deadline = session_started + Duration::from_secs(options.minutes.saturating_mul(60));
 
     // The tutor speaks first: that opening turn has to end before the soak
     // may send a turn of its own.
-    let opening = wait_for_turn(port, &cookie, 1, 0)?;
+    let opening = engine.wait_for_turn(1, 0)?;
     if !opening.completed {
         return Err(SoakError::Run(format!(
             "the opening turn did not complete: {}",
@@ -300,18 +286,7 @@ pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
     while Instant::now() < deadline {
         let line = turns[index % turns.len()].clone();
         index += 1;
-        let body = json!({ "text": line }).to_string();
-        let accepted: TurnAccepted = decode(
-            &call(
-                port,
-                "POST",
-                &format!("/api/sessions/{}/text", session.id),
-                Some(&body),
-                Some(&cookie),
-            )?,
-            "POST /api/sessions/{id}/text",
-        )?;
-        let outcome = wait_for_turn(port, &cookie, accepted.turn, before)?;
+        let outcome = engine.turn(session, &line, before)?;
         if outcome.completed {
             completed += 1;
         } else {
@@ -320,7 +295,7 @@ pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
                 "soak: a turn did not complete: {}",
                 outcome.reason.unwrap_or_default()
             );
-            resume(port, &cookie, session.id)?;
+            engine.resume(session)?;
         }
         before = outcome.turns_completed;
         println!(
@@ -335,20 +310,13 @@ pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
         thread::sleep(pace.min(left));
     }
 
-    // The session ends before the server does, so the last reading is of a
-    // server that is still there.
-    let stop_body = json!({ "cancel": false }).to_string();
-    if let Err(error) = call(
-        port,
-        "POST",
-        &format!("/api/sessions/{}/stop", session.id),
-        Some(&stop_body),
-        Some(&cookie),
-    ) {
+    // The session ends before the engine does, so the last reading is of an
+    // engine that is still there.
+    if let Err(error) = engine.stop_session(session) {
         println!("soak: the session was not stopped cleanly: {error}");
     }
     let readings = sampler.stop();
-    server.stop();
+    drop(engine);
 
     let session_minutes = session_started.elapsed().as_secs_f64() / 60.0;
     let measurement = SoakMeasurement {
@@ -359,8 +327,9 @@ pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
         session_minutes,
     };
     let machine = MachineInfo::detect();
-    let version = server_version(&options.server_bin);
-    let result = build_result(&measurement, machine, &id, options.profile, &version)?;
+    // The harness and the engine are built from one workspace, with one version.
+    let version = env!("CARGO_PKG_VERSION");
+    let result = build_result(&measurement, machine, &id, options.profile, version)?;
     let growth = metric_number(&result, "working_set_growth_percent").unwrap_or_default();
     let path = result.write_to(&options.out)?;
 
@@ -383,30 +352,6 @@ pub fn run(options: &SoakOptions) -> Result<SoakOutcome, SoakError> {
         growth_percent: growth,
         met,
     })
-}
-
-/// The session as the server shows it.
-#[derive(Debug, Deserialize)]
-pub(crate) struct SessionView {
-    pub(crate) id: i64,
-    #[serde(default)]
-    #[allow(dead_code)]
-    life: String,
-    #[serde(default)]
-    #[allow(dead_code)]
-    turn_state: Option<String>,
-    #[serde(default)]
-    #[allow(dead_code)]
-    turns_completed: u32,
-    #[serde(default)]
-    #[allow(dead_code)]
-    turn: u64,
-}
-
-/// The answer of a turn the server accepted.
-#[derive(Debug, Deserialize)]
-pub(crate) struct TurnAccepted {
-    pub(crate) turn: u64,
 }
 
 /// The state of the program at one moment.
@@ -439,72 +384,229 @@ pub(crate) struct TurnOutcome {
     pub(crate) turns_completed: u32,
 }
 
-/// The server the soak drives.
-pub(crate) struct ServerProcess {
+/// The engine the soak drives, over the pipes of a child process.
+pub(crate) struct EngineProcess {
     child: Child,
-    lines: mpsc::Receiver<String>,
+    commands: ChildStdin,
+    answers: mpsc::Receiver<String>,
     stderr: Arc<Mutex<Vec<String>>>,
-    port: Option<u16>,
 }
 
-impl ServerProcess {
-    /// The port the server really bound. The server walks to the next free
-    /// port when the one it was given is taken, so its own line is the truth.
-    pub(crate) fn port(&mut self) -> Result<u16, SoakError> {
-        if let Some(port) = self.port {
-            return Ok(port);
+impl EngineProcess {
+    /// Starts the engine and waits until its data folder is open.
+    ///
+    /// The binary is named, not the options of the soak, so another suite can
+    /// drive an engine of its own.
+    pub(crate) fn start(
+        engine_bin: &Path,
+        run_dir: &Path,
+        data_dir: &Path,
+        repo: &Path,
+        env: &[(String, String)],
+    ) -> Result<Self, SoakError> {
+        // The child works in its own folder, so a relative path would be looked
+        // up there. It is made absolute first.
+        let binary = repo.join(engine_bin);
+        let mut command = Command::new(&binary);
+        command
+            .arg(repo.join(data_dir))
+            .arg(repo.join("curriculum").join("examples"))
+            .arg(repo.join("models").join("manifest.toml"))
+            .current_dir(run_dir)
+            .stdin(Stdio::piped())
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped());
+        // The run's own provider settings win. The process environment beats the
+        // `.env` file, so an inherited value of the owner must not reach the
+        // engine at all.
+        for (name, value) in env {
+            command.env(name, value);
         }
-        let deadline = Instant::now() + STARTUP_TIMEOUT;
-        loop {
-            let left = deadline.saturating_duration_since(Instant::now());
-            match self.lines.recv_timeout(left) {
-                Ok(line) => {
-                    if let Some(port) = port_in_line(&line) {
-                        self.port = Some(port);
-                        return Ok(port);
-                    }
-                }
-                Err(RecvTimeoutError::Timeout) => {
-                    return Err(SoakError::Server(format!(
-                        "the server did not say which port it bound. {}",
-                        self.last_errors()
-                    )));
-                }
-                Err(RecvTimeoutError::Disconnected) => {
-                    return Err(SoakError::Server(format!(
-                        "the server stopped before it said which port it bound. {}",
-                        self.last_errors()
-                    )));
-                }
+        for (name, _) in std::env::vars() {
+            if name.starts_with("TUTOR_") && !env.iter().any(|(key, _)| key == &name) {
+                command.env_remove(name);
             }
         }
+        let mut child = command.spawn().map_err(|source| SoakError::Io {
+            path: binary,
+            source,
+        })?;
+        let (Some(commands), Some(stdout), Some(errors)) =
+            (child.stdin.take(), child.stdout.take(), child.stderr.take())
+        else {
+            return Err(SoakError::Engine("it has no pipes".to_owned()));
+        };
+
+        // Both streams are read to the end, or the engine would block on a full
+        // pipe half way through a long run.
+        let (sender, answers) = mpsc::channel();
+        thread::spawn(move || {
+            for line in BufReader::new(stdout).lines().map_while(Result::ok) {
+                if sender.send(line).is_err() {
+                    break;
+                }
+            }
+        });
+        let stderr = Arc::new(Mutex::new(Vec::new()));
+        let sink = Arc::clone(&stderr);
+        thread::spawn(move || {
+            for line in BufReader::new(errors).lines().map_while(Result::ok) {
+                let mut sink = sink.lock().unwrap_or_else(PoisonError::into_inner);
+                sink.push(line);
+                if sink.len() > 50 {
+                    sink.remove(0);
+                }
+            }
+        });
+
+        let engine = Self {
+            child,
+            commands,
+            answers,
+            stderr,
+        };
+        engine.answer("to open")?;
+        Ok(engine)
     }
 
-    /// The pid of the server process: the one whose working set is measured.
+    /// The pid of the engine: the process whose working set is measured.
     pub(crate) fn pid(&self) -> u32 {
         self.child.id()
     }
 
-    /// The last lines the server wrote to its error stream.
-    pub(crate) fn last_errors(&self) -> String {
+    /// Starts the text-chat session of the run and names it.
+    pub(crate) fn start_session(&mut self) -> Result<i64, SoakError> {
+        // The engine cuts a topic it finds too long, and the run would ask about
+        // something else than it says it does.
+        if SOAK_TOPIC.chars().count() > MAX_TOPIC_CHARS {
+            return Err(SoakError::TooLong {
+                what: "topic".to_owned(),
+                limit: MAX_TOPIC_CHARS,
+            });
+        }
+        #[derive(Deserialize)]
+        struct Started {
+            id: i64,
+        }
+        let answer = self.ask("start", json!({ "do": "start", "topic": SOAK_TOPIC }))?;
+        Ok(serde_json::from_value::<Started>(answer)?.id)
+    }
+
+    /// Sends one message of the learner and waits until its turn is over.
+    /// `before` is how many turns had finished by then.
+    pub(crate) fn turn(
+        &mut self,
+        session: i64,
+        text: &str,
+        before: u32,
+    ) -> Result<TurnOutcome, SoakError> {
+        #[derive(Deserialize)]
+        struct Accepted {
+            turn: u64,
+        }
+        let answer = self.ask("text", json!({ "do": "text", "id": session, "text": text }))?;
+        let accepted: Accepted = serde_json::from_value(answer)?;
+        self.wait_for_turn(accepted.turn, before)
+    }
+
+    /// Brings a session that failed back to life.
+    pub(crate) fn resume(&mut self, session: i64) -> Result<(), SoakError> {
+        self.ask("resume", json!({ "do": "resume", "id": session }))?;
+        Ok(())
+    }
+
+    /// Finishes the session.
+    pub(crate) fn stop_session(&mut self, session: i64) -> Result<(), SoakError> {
+        self.ask("stop", json!({ "do": "stop", "id": session }))?;
+        Ok(())
+    }
+
+    /// Waits until the turn `expected` is over.
+    ///
+    /// The turn ends when the engine has stored the reply: the turn number has
+    /// moved on and the session is waiting again. A turn that ends without the
+    /// count of finished turns moving is a turn that failed.
+    pub(crate) fn wait_for_turn(
+        &mut self,
+        expected: u64,
+        before: u32,
+    ) -> Result<TurnOutcome, SoakError> {
+        let deadline = Instant::now() + TURN_TIMEOUT;
+        loop {
+            let snapshot: Snapshot =
+                serde_json::from_value(self.ask("state", json!({ "do": "state" }))?)?;
+            let Some(session) = snapshot.active_session else {
+                return Err(SoakError::Run("the session is gone".to_owned()));
+            };
+            let failed = |reason: String| TurnOutcome {
+                completed: false,
+                reason: Some(reason),
+                turns_completed: session.turns_completed,
+            };
+            if session.life != "active" {
+                return Ok(failed(format!("the session is {}", session.life)));
+            }
+            if session.turn >= expected && session.turn_state.as_deref() == Some("waiting") {
+                if session.turns_completed <= before {
+                    return Ok(failed("the turn did not finish".to_owned()));
+                }
+                return Ok(TurnOutcome {
+                    completed: true,
+                    reason: None,
+                    turns_completed: session.turns_completed,
+                });
+            }
+            if Instant::now() >= deadline {
+                return Ok(failed("the turn did not end in time".to_owned()));
+            }
+            thread::sleep(POLL);
+        }
+    }
+
+    /// Sends one command and reads its answer.
+    fn ask(&mut self, what: &str, command: Value) -> Result<Value, SoakError> {
+        writeln!(self.commands, "{command}")
+            .and_then(|()| self.commands.flush())
+            .map_err(|error| SoakError::Engine(format!("{error}. {}", self.last_errors())))?;
+        self.answer(what)
+    }
+
+    fn answer(&self, what: &str) -> Result<Value, SoakError> {
+        let line = self
+            .answers
+            .recv_timeout(ANSWER_TIMEOUT)
+            .map_err(|error| SoakError::Engine(format!("{error}. {}", self.last_errors())))?;
+        #[derive(Deserialize)]
+        #[serde(rename_all = "snake_case")]
+        enum Answer {
+            Ok(Value),
+            Error(String),
+        }
+        match serde_json::from_str(&line)? {
+            Answer::Ok(value) => Ok(value),
+            Answer::Error(reason) => Err(SoakError::Refused {
+                what: what.to_owned(),
+                reason,
+            }),
+        }
+    }
+
+    /// The last lines the engine wrote to its error stream.
+    fn last_errors(&self) -> String {
         let lines = self.stderr.lock().unwrap_or_else(PoisonError::into_inner);
         lines.join(" | ")
     }
+}
 
-    /// Stops the server. It is stopped however the run ends.
-    pub(crate) fn stop(&mut self) {
+/// The engine is stopped however the run ends.
+impl Drop for EngineProcess {
+    fn drop(&mut self) {
         let _ = self.child.kill();
         let _ = self.child.wait();
     }
 }
 
-impl Drop for ServerProcess {
-    fn drop(&mut self) {
-        self.stop();
-    }
-}
-
-/// The working-set readings of the server, taken while it runs.
+/// The working-set readings of the engine, taken while it runs.
 struct Sampler {
     stop: Arc<AtomicBool>,
     readings: Arc<Mutex<Vec<(Duration, f64)>>>,
@@ -627,7 +729,7 @@ pub(crate) fn read_turns(path: &Path) -> Result<Vec<String>, SoakError> {
             path: path.to_owned(),
         });
     }
-    // A line the server refuses would cost a turn of the run.
+    // A line the engine refuses would cost a turn of the run.
     for line in &turns {
         if line.chars().count() > MAX_TURN_CHARS {
             return Err(SoakError::TooLong {
@@ -654,270 +756,6 @@ pub(crate) fn write_env(path: &Path, env: &[(String, String)]) -> Result<(), Soa
         path: path.to_owned(),
         source,
     })
-}
-
-/// The version the server prints, or `unknown` when it prints none.
-pub(crate) fn server_version(bin: &Path) -> String {
-    let Ok(output) = Command::new(bin).arg("--version").output() else {
-        return "unknown".to_owned();
-    };
-    let text = String::from_utf8_lossy(&output.stdout);
-    text.split_whitespace()
-        .last()
-        .map(str::to_owned)
-        .filter(|token| !token.is_empty())
-        .unwrap_or_else(|| "unknown".to_owned())
-}
-
-/// A port that is free right now: the server may walk to the next one, so
-/// this is only the first try.
-pub(crate) fn free_port() -> Result<u16, SoakError> {
-    let listener = TcpListener::bind(("127.0.0.1", 0))?;
-    let port = listener.local_addr()?.port();
-    drop(listener);
-    Ok(port)
-}
-
-/// The port the server says it bound.
-pub(crate) fn port_in_line(line: &str) -> Option<u16> {
-    let address = line.trim().strip_prefix(ADDRESS_LINE)?;
-    address
-        .trim()
-        .trim_end_matches('/')
-        .rsplit(':')
-        .next()?
-        .parse()
-        .ok()
-}
-
-/// Starts the server the soak drives.
-///
-/// The binary is named, not the options of the soak, so another suite can
-/// drive a server of its own with the same helper.
-pub(crate) fn start_server(
-    server_bin: &Path,
-    run_dir: &Path,
-    data_dir: &Path,
-    repo: &Path,
-    env: &[(String, String)],
-) -> Result<ServerProcess, SoakError> {
-    // The child works in its own folder, so a relative path to the server
-    // would be looked up there. It is made absolute first.
-    let binary = if server_bin.is_absolute() {
-        server_bin.to_owned()
-    } else {
-        repo.join(server_bin)
-    };
-    let mut command = Command::new(&binary);
-    command
-        .arg("--port")
-        .arg(free_port()?.to_string())
-        .arg("--no-open")
-        .arg("--data-dir")
-        .arg(data_dir)
-        .arg("--curriculum-dir")
-        .arg(repo.join("curriculum").join("examples"))
-        .arg("--models-manifest")
-        .arg(repo.join("models").join("manifest.toml"))
-        .current_dir(run_dir)
-        .stdout(Stdio::piped())
-        .stderr(Stdio::piped());
-    // The soak's own provider settings win. The process environment beats the
-    // `.env` file, so an inherited value of the owner must not reach the
-    // server at all.
-    for (name, value) in env {
-        command.env(name, value);
-    }
-    for (name, _) in std::env::vars() {
-        if name.starts_with("TUTOR_") && !env.iter().any(|(key, _)| key == &name) {
-            command.env_remove(name);
-        }
-    }
-
-    let mut child = command.spawn().map_err(|source| SoakError::Io {
-        path: binary,
-        source,
-    })?;
-
-    // Both streams are read to the end, or the server would block on a full
-    // pipe half way through a long run.
-    let (sender, lines) = mpsc::channel::<String>();
-    let stdout = child
-        .stdout
-        .take()
-        .ok_or_else(|| SoakError::Server("the server has no output stream".to_owned()))?;
-    thread::spawn(move || {
-        for line in BufReader::new(stdout).lines().map_while(Result::ok) {
-            if sender.send(line).is_err() {
-                break;
-            }
-        }
-    });
-
-    let stderr = Arc::new(Mutex::new(Vec::new()));
-    let error_stream = child
-        .stderr
-        .take()
-        .ok_or_else(|| SoakError::Server("the server has no error stream".to_owned()))?;
-    {
-        let sink = Arc::clone(&stderr);
-        thread::spawn(move || {
-            for line in BufReader::new(error_stream).lines().map_while(Result::ok) {
-                let mut sink = sink.lock().unwrap_or_else(PoisonError::into_inner);
-                sink.push(line);
-                if sink.len() > 50 {
-                    sink.remove(0);
-                }
-            }
-        });
-    }
-
-    Ok(ServerProcess {
-        child,
-        lines,
-        stderr,
-        port: None,
-    })
-}
-
-/// Takes the session cookie the way the web UI takes it: from the page.
-///
-/// The page answers 503 when the web UI was not built, and it still carries
-/// the cookie: no web build is needed to run the soak. The answer is the
-/// whole `name=value` pair, the way a browser sends it back.
-pub(crate) fn session_cookie(port: u16) -> Result<String, SoakError> {
-    let response = call(port, "GET", "/", None, None)?;
-    let header = response
-        .header("set-cookie")
-        .ok_or_else(|| SoakError::Server("the page carries no session cookie".to_owned()))?;
-    let pair = header.split(';').next().unwrap_or(header).trim();
-    if !pair.starts_with("tutor_session=") {
-        return Err(SoakError::Server(format!(
-            "the session cookie is not the one the server expects: {pair}"
-        )));
-    }
-    Ok(pair.to_owned())
-}
-
-/// Starts the text-chat session the soak drives.
-pub(crate) fn start_session(port: u16, cookie: &str) -> Result<SessionView, SoakError> {
-    // The server cuts a topic it finds too long, and the run would ask about
-    // something else than it says it does.
-    if SOAK_TOPIC.chars().count() > MAX_TOPIC_CHARS {
-        return Err(SoakError::TooLong {
-            what: "topic".to_owned(),
-            limit: MAX_TOPIC_CHARS,
-        });
-    }
-    let body = json!({
-        "kind": "text_chat",
-        "topic": { "kind": "typed", "text": SOAK_TOPIC },
-    })
-    .to_string();
-    decode(
-        &call(port, "POST", "/api/sessions", Some(&body), Some(cookie))?,
-        "POST /api/sessions",
-    )
-}
-
-/// Brings a session that failed back to life.
-pub(crate) fn resume(port: u16, cookie: &str, session_id: i64) -> Result<(), SoakError> {
-    decode::<SessionView>(
-        &call(
-            port,
-            "POST",
-            &format!("/api/sessions/{session_id}/resume"),
-            None,
-            Some(cookie),
-        )?,
-        "POST /api/sessions/{id}/resume",
-    )?;
-    Ok(())
-}
-
-/// Waits until the turn `expected` is over.
-///
-/// The turn ends when the server has stored the reply: the turn number has
-/// moved on and the session is waiting again. A turn that ends without the
-/// count of finished turns moving is a turn that failed.
-pub(crate) fn wait_for_turn(
-    port: u16,
-    cookie: &str,
-    expected: u64,
-    before: u32,
-) -> Result<TurnOutcome, SoakError> {
-    let deadline = Instant::now() + TURN_TIMEOUT;
-    loop {
-        let snapshot: Snapshot = decode(
-            &call(port, "GET", "/api/state", None, Some(cookie))?,
-            "GET /api/state",
-        )?;
-        let Some(session) = snapshot.active_session else {
-            return Err(SoakError::Run("the session is gone".to_owned()));
-        };
-        if session.life != "active" {
-            return Ok(TurnOutcome {
-                completed: false,
-                reason: Some(format!("the session is {}", session.life)),
-                turns_completed: session.turns_completed,
-            });
-        }
-        if session.turn >= expected && session.turn_state.as_deref() == Some("waiting") {
-            let completed = session.turns_completed > before;
-            return Ok(TurnOutcome {
-                completed,
-                reason: if completed {
-                    None
-                } else {
-                    Some("the turn did not finish".to_owned())
-                },
-                turns_completed: session.turns_completed,
-            });
-        }
-        if Instant::now() >= deadline {
-            return Ok(TurnOutcome {
-                completed: false,
-                reason: Some("the turn did not end in time".to_owned()),
-                turns_completed: session.turns_completed,
-            });
-        }
-        thread::sleep(POLL);
-    }
-}
-
-/// One request to the server, with the headers its guard asks for.
-pub(crate) fn call(
-    port: u16,
-    method: &str,
-    path: &str,
-    body: Option<&str>,
-    cookie: Option<&str>,
-) -> Result<HttpResponse, SoakError> {
-    let origin = format!("http://127.0.0.1:{port}");
-    let ask = HttpRequest {
-        method,
-        path,
-        body,
-        content_type: body.map(|_| "application/json"),
-        origin: Some(&origin),
-        cookie,
-    };
-    Ok(request(port, &ask)?)
-}
-
-/// Reads the answer of the server, or says what went wrong.
-pub(crate) fn decode<T: serde::de::DeserializeOwned>(
-    response: &HttpResponse,
-    what: &str,
-) -> Result<T, SoakError> {
-    if !(200..300).contains(&response.status) {
-        return Err(SoakError::Api {
-            what: what.to_owned(),
-            status: response.status,
-            body: response.text().chars().take(500).collect(),
-        });
-    }
-    Ok(serde_json::from_str(&response.text())?)
 }
 
 #[cfg(test)]
@@ -985,7 +823,7 @@ mod tests {
         assert_eq!(result.suite, "soak");
         assert_eq!(result.state, RunState::Warm);
         assert_eq!(result.fixture_set, "soak-turns@1");
-        assert_eq!(result.engine.id, "tutor-server");
+        assert_eq!(result.engine.id, "app-core");
         assert_eq!(result.engine.model_sha256, None);
         assert_eq!(result.engine.quantization, None);
         assert_eq!(result.engine.threads, 8);
@@ -1066,7 +904,7 @@ mod tests {
     }
 
     #[test]
-    fn the_fixture_lines_fit_the_server_limit() {
+    fn the_fixture_lines_fit_the_engine_limit() {
         let path = fixture_path();
         let text = std::fs::read_to_string(&path)
             .unwrap_or_else(|error| panic!("the fixture {} is missing: {error}", path.display()));

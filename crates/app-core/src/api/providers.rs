@@ -9,7 +9,6 @@
 use std::fmt;
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::mirror::api_enum;
 
@@ -38,6 +37,13 @@ impl SecretText {
     }
 }
 
+/// A key typed into a window of this program, which has no request to read.
+impl From<String> for SecretText {
+    fn from(key: String) -> Self {
+        Self(key)
+    }
+}
+
 impl fmt::Debug for SecretText {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         f.write_str("SecretText(<redacted>)")
@@ -45,8 +51,7 @@ impl fmt::Debug for SecretText {
 }
 
 /// What the last connection test found out about a provider.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ProviderCapabilities {
     pub probe_version: u32,
     pub auth_ok: bool,
@@ -65,10 +70,9 @@ pub struct ProviderCapabilities {
 }
 
 /// A provider profile as the UI may see it.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ProviderInfo {
-    /// The id to use in `/api/providers/{id}`. A profile that is saved again
+    /// The id the other provider commands take. A profile that is saved again
     /// with a changed address or model gets a new id.
     pub id: i64,
     pub name: String,
@@ -88,9 +92,8 @@ pub struct ProviderInfo {
     pub qualified_at: Option<String>,
 }
 
-/// `GET /api/providers`.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::list_providers`.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ProviderList {
     /// The `env` profile first when there is one, then the saved profiles.
     pub providers: Vec<ProviderInfo>,
@@ -100,10 +103,9 @@ pub struct ProviderList {
     pub problems: Vec<String>,
 }
 
-/// `POST /api/providers`: creates a saved profile or replaces the one with the
+/// `AppCore::save_provider`: creates a saved profile or replaces the one with the
 /// same name. Profiles are saved to `providers.toml`.
-#[derive(Debug, Clone, PartialEq, Eq, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Deserialize)]
 pub struct SaveProviderRequest {
     pub name: String,
     pub protocol: ProviderProtocol,
@@ -113,23 +115,19 @@ pub struct SaveProviderRequest {
     /// kept; when absent for a new profile, the profile has no key (a local
     /// server may need none).
     #[serde(default)]
-    #[ts(optional, as = "Option<String>")]
     pub api_key: Option<SecretText>,
     /// Remove the stored key. Ignored when `api_key` is given.
     #[serde(default)]
-    #[ts(optional)]
     pub clear_key: Option<bool>,
     /// Make this the active profile. The first profile ever saved becomes active
     /// regardless.
     #[serde(default)]
-    #[ts(optional)]
     pub make_active: Option<bool>,
 }
 
 /// How a connection test failed.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum ProbeFailureKind {
     /// The test was stopped, for example because the program is closing.
     Cancelled,
@@ -148,8 +146,7 @@ pub enum ProbeFailureKind {
 }
 
 /// What went wrong in a connection test.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ProbeFailure {
     pub kind: ProbeFailureKind,
     /// A sentence for the details line. Provider text in it has passed the
@@ -157,10 +154,9 @@ pub struct ProbeFailure {
     pub message: String,
 }
 
-/// `POST /api/providers/{id}/test`. A provider that cannot be reached is a
-/// normal answer with `ok: false`, not an HTTP error.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::test_provider`. A provider that cannot be reached is a
+/// normal answer with `ok: false`, not an error.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ProbeReport {
     pub provider_id: i64,
     pub ok: bool,

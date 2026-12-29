@@ -6,7 +6,6 @@
 
 use curriculum::{ActivityType, Localized};
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::mirror::api_enum;
 
@@ -20,8 +19,7 @@ api_enum! {
 }
 
 /// One error found in a learner turn. The quote is the learner's own words.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ErrorFindingView {
     /// A code of the error catalog, such as `verb_tense`.
     pub category: String,
@@ -33,9 +31,8 @@ pub struct ErrorFindingView {
 }
 
 /// How an objective was shown in a turn.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum EvidenceStatusView {
     Demonstrated,
     Partial,
@@ -43,8 +40,7 @@ pub enum EvidenceStatusView {
 }
 
 /// A can-do of the unit that the turn showed, or did not.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ObjectiveEvidenceView {
     pub objective_id: String,
     pub status: EvidenceStatusView,
@@ -52,8 +48,7 @@ pub struct ObjectiveEvidenceView {
 }
 
 /// The analysis of one learner turn (`AnalysisReady`).
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct TurnAnalysisView {
     /// The position of the analysed turn in the stored session.
     pub turn_seq: i64,
@@ -66,8 +61,7 @@ pub struct TurnAnalysisView {
 }
 
 /// One error category of the end summary, with one example.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ErrorPatternView {
     pub category: String,
     pub count: u32,
@@ -76,8 +70,7 @@ pub struct ErrorPatternView {
 }
 
 /// The end summary of a conversation: what to practise next.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ConversationSummaryView {
     pub learner_turns: u32,
     /// Most frequent first, at most five.
@@ -89,8 +82,7 @@ pub struct ConversationSummaryView {
 }
 
 /// One pronunciation word.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct PronWordView {
     pub word: String,
     /// 0 to 1, when the word was scored and a calibration curve exists.
@@ -102,8 +94,7 @@ pub struct PronWordView {
 }
 
 /// Pronunciation findings for one recording (`PronFindings`). Always experimental.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct PronFindingsView {
     /// The UI labels pronunciation feedback experimental.
     pub experimental: bool,
@@ -115,9 +106,8 @@ pub struct PronFindingsView {
 }
 
 /// The result of one item of a deterministic activity.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum ItemOutcomeView {
     Correct,
     /// One edit from an accepted answer: half credit and a spelling note.
@@ -126,8 +116,7 @@ pub enum ItemOutcomeView {
     Blank,
 }
 
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ItemFeedbackView {
     pub index: u32,
     pub outcome: ItemOutcomeView,
@@ -138,8 +127,7 @@ pub struct ItemFeedbackView {
 }
 
 /// Feedback on an objective activity: authored data, nothing a model wrote.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct DeterministicFeedbackView {
     /// 0 to 1.
     pub score: f64,
@@ -151,8 +139,7 @@ pub struct DeterministicFeedbackView {
 }
 
 /// One dimension of a rubric score.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct RubricDimensionView {
     /// `task_achievement`, `range`, `accuracy`, `coherence` or `interaction`.
     pub dimension: String,
@@ -167,8 +154,7 @@ pub struct RubricDimensionView {
     pub capped: bool,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ContentPointView {
     pub point: String,
     pub covered: bool,
@@ -177,8 +163,7 @@ pub struct ContentPointView {
 
 /// A rubric score of a written or spoken production. Bands are per dimension;
 /// no level is stated.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct RubricFeedbackView {
     pub dimensions: Vec<RubricDimensionView>,
     pub content_points: Vec<ContentPointView>,
@@ -192,9 +177,8 @@ pub struct RubricFeedbackView {
 }
 
 /// What happened to a response to an activity.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
-#[ts(export)]
 pub enum ActivityOutcomeView {
     Deterministic {
         feedback: DeterministicFeedbackView,
@@ -214,8 +198,7 @@ pub enum ActivityOutcomeView {
 }
 
 /// The result of one activity (`FeedbackReady`, and the answer to a submit).
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ActivityResultView {
     pub activity_id: String,
     pub activity_type: ActivityType,
@@ -226,8 +209,7 @@ pub struct ActivityResultView {
 }
 
 /// One checkpoint activity.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct CheckpointRowView {
     pub activity_id: String,
     pub answered: bool,
@@ -235,8 +217,7 @@ pub struct CheckpointRowView {
 }
 
 /// The end of a unit run.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct UnitSummaryView {
     pub unit_id: String,
     pub rows: Vec<CheckpointRowView>,
@@ -252,40 +233,35 @@ pub struct UnitSummaryView {
 }
 
 /// An earlier error of a writing draft and what became of it.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum DraftResolution {
     Fixed,
     Remaining,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct DraftErrorView {
     pub quote: String,
     pub category: String,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct EarlierErrorView {
     pub error: DraftErrorView,
     pub resolution: DraftResolution,
 }
 
 /// A revised draft against the one before: fixed, remaining and new errors.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct DraftComparisonView {
     pub earlier: Vec<EarlierErrorView>,
     pub new: Vec<DraftErrorView>,
 }
 
 /// How far the feedback of a draft has come.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum DraftStatusView {
     /// Errors and, when there is a rubric, bands are in.
     Analysed,
@@ -296,8 +272,7 @@ pub enum DraftStatusView {
 }
 
 /// Layers two and three of a writing draft's feedback (`FeedbackReady`).
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct DraftFeedbackView {
     pub turn_seq: i64,
     pub status: DraftStatusView,
@@ -307,8 +282,7 @@ pub struct DraftFeedbackView {
 }
 
 /// What the learner chose for one question, and how it went.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct QuestionResultView {
     pub chosen: Option<u32>,
     pub correct_index: u32,
@@ -318,8 +292,7 @@ pub struct QuestionResultView {
 }
 
 /// The score of a reading text's questions. Practice only: it never counts toward an estimate.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ReadingScoreView {
     pub correct: u32,
     pub total: u32,
@@ -328,10 +301,9 @@ pub struct ReadingScoreView {
     pub questions: Vec<QuestionResultView>,
 }
 
-/// Feedback the server pushes as an event, by what it is about.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
+/// Feedback the core pushes as an event, by what it is about.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
-#[ts(export)]
 pub enum FeedbackView {
     /// The end summary of a conversation, text or voice.
     Conversation { summary: ConversationSummaryView },

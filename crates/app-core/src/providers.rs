@@ -437,7 +437,7 @@ impl AppCore {
     /// which allows only that profile's host, so testing a profile never changes
     /// where the running tutor may connect.
     ///
-    /// Dropping the returned future, for example when the browser gives up on
+    /// Dropping the returned future, for example when the screen gives up on
     /// the request, cancels the probe. A second test while one runs is refused
     /// with `Busy`.
     pub async fn test_provider(&self, id: i64) -> CoreResult<ProbeReport> {

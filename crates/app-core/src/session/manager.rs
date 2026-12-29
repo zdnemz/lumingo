@@ -19,8 +19,8 @@
 //!   refused with `Conflict`; nothing is queued.
 //! * One turn at a time inside a session. A second turn while one runs is refused
 //!   with `Busy`.
-//! * The session lives here, not in the browser. A closed or reloaded page does
-//!   not end it, and a page that comes back reads it from the snapshot.
+//! * The session lives here, not in the screen that shows it. A screen that
+//!   opens later reads it from the snapshot.
 //! * Every task a session starts has a child of the session's cancellation token,
 //!   which is a child of the program's. Stopping the program stops them all.
 //! * No lock is held across an await that waits for the provider or an engine,
@@ -41,10 +41,11 @@ use super::emit::Emitter;
 use super::env::{Env, missing_engine};
 use crate::api::{
     Ack, ActiveSessionView, ActivityAnswer, AnswerReadingRequest, AudioDevices, AudioTestReport,
-    AudioTestRequest, DraftAccepted, EditResult, EngineId, EngineView, Feature, FeedbackView,
-    GenerateReadingRequest, NextActivity, ReadingAnswered, ReadingOutcomeView, ServerEvent,
-    SessionEnded, SessionKind, SessionLife, SpeakAccepted, SpeakRequest, StartSessionRequest,
-    StopRequest, SubmitActivityRequest, SubmitActivityResponse, TopicChoice, TurnAccepted,
+    AudioTestRequest, DraftAccepted, EditResult, EngineId, EngineState, EngineView, Feature,
+    FeedbackView, GenerateReadingRequest, NextActivity, ReadingAnswered, ReadingOutcomeView,
+    ReadingTarget, ServerEvent, SessionEnded, SessionKind, SessionLife, SpeakAccepted,
+    SpeakRequest, StartSessionRequest, StopRequest, SubmitActivityRequest, SubmitActivityResponse,
+    TopicChoice, TurnAccepted, XpSourceKind,
 };
 use crate::core::AppCore;
 use crate::engines::Engines;
@@ -119,6 +120,10 @@ pub(crate) trait Run: Send + Sync {
         unsupported("answers to activities")
     }
 
+    async fn skip_activity(&self, _activity_id: String) -> CoreResult<()> {
+        unsupported("skipping an activity")
+    }
+
     async fn submit_draft(&self, _text: String) -> CoreResult<DraftAccepted> {
         unsupported("writing drafts")
     }
@@ -133,7 +138,7 @@ pub(crate) trait Run: Send + Sync {
 
     /// The audio lines of an activity, for the speech output. Each call counts as
     /// one play of the item.
-    async fn activity_audio(&self, _activity_id: &str) -> CoreResult<String> {
+    async fn activity_audio(&self, _activity_id: &str, _line: Option<u32>) -> CoreResult<String> {
         unsupported("the audio of an activity")
     }
 
@@ -228,7 +233,7 @@ impl Shared {
     }
 }
 
-/// The session service of the server: see the module documentation.
+/// The session service of the app: see the module documentation.
 pub struct SessionManager {
     core: Weak<AppCore>,
     shared: Arc<Shared>,
@@ -275,25 +280,6 @@ impl SessionManager {
     #[cfg(feature = "test-support")]
     pub fn use_llm(&self, client: Arc<dyn LlmClient>) {
         *lock(&self.shared.override_client) = Some(client);
-    }
-
-    /// Looks at the files again to see which engines are configured. The snapshot
-    /// reads the answer from memory.
-    pub async fn refresh_engines(&self) {
-        let engines = self.shared.engines.clone();
-        let looked = tokio::task::spawn_blocking(move || {
-            let ready = engines.speech_ready();
-            (engines.views(), ready)
-        })
-        .await;
-        match looked {
-            Ok((views, ready)) => {
-                let mut book = lock(&self.shared.book);
-                book.base = views;
-                book.speech_ready = ready;
-            }
-            Err(_) => tracing::warn!("looking at the engines did not finish"),
-        }
     }
 
     fn core(&self) -> CoreResult<Arc<AppCore>> {
@@ -358,6 +344,22 @@ impl SessionManager {
         }
     }
 
+    /// Counts one finished piece of practice. The practice is stored already, so a
+    /// reward that fails is logged and never turns it into an error.
+    async fn reward(&self, kind: XpSourceKind, mut source: String) {
+        // The ledger takes ids of at most 64 characters and an activity id may be
+        // that long itself, so the end is cut. The run knows this id, so it is one
+        // from a unit file: ASCII, and different in its first characters.
+        source.truncate(64);
+        let recorded = match self.core() {
+            Ok(core) => core.record_practice(kind, &source).await.map(|_| ()),
+            Err(error) => Err(error),
+        };
+        if let Err(error) = recorded {
+            tracing::warn!(%error, "the practice could not be recorded");
+        }
+    }
+
     /// Ends the running session and gives the slot back.
     async fn end(&self, id: i64, request: StopRequest) -> CoreResult<SessionEnded> {
         // Take the session out of the slot first, so a second stop for the same
@@ -391,6 +393,15 @@ impl SessionManager {
                 }
             }
             Err(error) => tracing::warn!(%error, "the skill estimates could not be recomputed"),
+        }
+        if let Some(FeedbackView::Conversation { summary }) = &ended.feedback
+            && summary.learner_turns > 0
+        {
+            let source = match kind {
+                SessionKind::TextChat => XpSourceKind::TextChat,
+                _ => XpSourceKind::Conversation,
+            };
+            self.reward(source, format!("session:{id}")).await;
         }
         if let Some(feedback) = ended.feedback.clone() {
             emit.feedback(feedback);
@@ -445,6 +456,26 @@ impl SessionService for SessionManager {
             .iter()
             .map(|view| book.overlay.get(&view.id).unwrap_or(view).clone())
             .collect()
+    }
+
+    async fn refresh_engines(&self) {
+        let engines = self.shared.engines.clone();
+        let looked = tokio::task::spawn_blocking(move || {
+            let ready = engines.speech_ready();
+            (engines.views(), ready)
+        })
+        .await;
+        match looked {
+            Ok((views, ready)) => {
+                let mut book = lock(&self.shared.book);
+                book.base = views;
+                book.speech_ready = ready;
+                // An engine that failed may have its files by now.
+                book.overlay
+                    .retain(|_, view| view.state == EngineState::Ready);
+            }
+            Err(_) => tracing::warn!("looking at the engines did not finish"),
+        }
     }
 
     fn provides(&self, feature: Feature) -> bool {
@@ -543,13 +574,34 @@ impl SessionService for SessionManager {
         &self,
         request: SubmitActivityRequest,
     ) -> CoreResult<SubmitActivityResponse> {
-        self.current(request.session_id)?
+        let run = self.current(request.session_id)?;
+        let source = format!("session:{}/{}", request.session_id, request.activity_id);
+        let response = run
             .submit_activity(request.activity_id, request.answer)
-            .await
+            .await?;
+        if response.result.is_some() {
+            let kind = match run.emitter().view().kind {
+                SessionKind::Drill => XpSourceKind::Drill,
+                _ => XpSourceKind::Lesson,
+            };
+            // One reward per activity of a session, however often it is handed in.
+            self.reward(kind, source).await;
+        }
+        Ok(response)
+    }
+
+    async fn skip_activity(&self, id: i64, activity_id: String) -> CoreResult<NextActivity> {
+        let run = self.current(id)?;
+        run.skip_activity(activity_id).await?;
+        run.next_activity().await
     }
 
     async fn submit_draft(&self, id: i64, text: String) -> CoreResult<DraftAccepted> {
-        self.current(id)?.submit_draft(text).await
+        let accepted = self.current(id)?.submit_draft(text).await?;
+        // One reward per writing session: a second draft improves the same text.
+        self.reward(XpSourceKind::Writing, format!("session:{id}"))
+            .await;
+        Ok(accepted)
     }
 
     async fn generate_reading(
@@ -566,7 +618,20 @@ impl SessionService for SessionManager {
         id: i64,
         request: AnswerReadingRequest,
     ) -> CoreResult<ReadingAnswered> {
-        self.current(id)?.answer_reading(request).await
+        let text = match &request.target {
+            ReadingTarget::Generated { content_id } => content_id.to_string(),
+            ReadingTarget::Authored {
+                unit_id,
+                activity_id,
+            } => format!("{unit_id}/{activity_id}"),
+        };
+        let tried = request.answers.iter().any(Option::is_some);
+        let answered = self.current(id)?.answer_reading(request).await?;
+        if tried {
+            self.reward(XpSourceKind::Reading, format!("session:{id}/{text}"))
+                .await;
+        }
+        Ok(answered)
     }
 
     async fn speak(&self, request: SpeakRequest) -> CoreResult<SpeakAccepted> {
@@ -595,9 +660,13 @@ impl SessionService for SessionManager {
         };
         let fetch = async {
             match (&request, activity_run, stored) {
-                (SpeakRequest::Activity { activity_id, .. }, Some(run), _) => {
-                    run.activity_audio(activity_id).await
-                }
+                (
+                    SpeakRequest::Activity {
+                        activity_id, line, ..
+                    },
+                    Some(run),
+                    _,
+                ) => run.activity_audio(activity_id, *line).await,
                 (_, _, Some(text)) => Ok(text),
                 _ => Err(CoreError::NotFound { what: "activity" }),
             }

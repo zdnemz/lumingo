@@ -1,13 +1,11 @@
-//! The core of Lumingo: everything `apps/server` exposes, without HTTP.
+//! The core of Lumingo: everything `apps/desktop` shows, without a window.
 //!
-//! `apps/server` parses a request, checks it, calls one method here and
-//! serialises the answer. Everything the server can do is therefore also
-//! reachable from a test or a command-line tool without a socket.
+//! The app calls one method here for each thing the learner does. Everything it
+//! can do is therefore also reachable from a test or a command-line tool.
 //!
 //! # What lives here
 //!
-//! - [`api`]: every request, response and event type. They are exported to
-//!   TypeScript from here and nowhere else.
+//! - [`api`]: every request, response and event type.
 //! - [`hardware`]: memory and logical processors, as measured.
 //! - [`events`]: the event bus.
 //! - [`session`]: the boundary to session orchestration, which is not built in.

@@ -200,6 +200,46 @@ async fn an_activity_that_cannot_be_done_here_is_refused_with_its_reason() {
 }
 
 #[tokio::test(flavor = "multi_thread")]
+async fn a_skipped_activity_is_not_offered_again_and_an_answer_is_rewarded_once() {
+    let r = rig(Setup::default()).await;
+    let view = r.start(unit_request(SessionKind::Lesson, UNIT)).await;
+    let next = r
+        .core()
+        .skip_activity(view.id, "a02-greeting-by-time".to_owned())
+        .await
+        .unwrap();
+    assert_eq!(next.activity.unwrap().id, "a03-gap-am");
+    assert_eq!(
+        next.answered, 0,
+        "a skipped activity is not an answered one"
+    );
+    assert!(
+        next.unavailable
+            .iter()
+            .any(|u| u.activity_id == "a02-greeting-by-time")
+    );
+    r.core()
+        .skip_activity(view.id, "no-such-activity".to_owned())
+        .await
+        .unwrap_err();
+    assert_eq!(r.core().game_state().await.unwrap().xp_total, 0);
+
+    // Handing the same activity in twice, right or wrong, is one reward.
+    for word in ["is", "am"] {
+        let answers = vec![word.to_owned(), "from".to_owned()];
+        let _ = r
+            .core()
+            .submit_activity(submit(
+                view.id,
+                "a03-gap-am",
+                ActivityAnswer::Gaps { answers },
+            ))
+            .await;
+    }
+    assert_eq!(r.core().game_state().await.unwrap().xp_total, 5);
+}
+
+#[tokio::test(flavor = "multi_thread")]
 async fn with_speech_output_the_activities_played_aloud_are_offered() {
     let r = rig(Setup {
         speech: Some(Vec::new()),
@@ -218,7 +258,7 @@ async fn with_speech_output_the_activities_played_aloud_are_offered() {
     assert_eq!(
         ids,
         ["a07-read-aloud-thanks", "a10-speak-introduce"],
-        "a scored pronunciation drill and a spoken answer still need what this server lacks"
+        "a scored pronunciation drill and a spoken answer still need what this program lacks"
     );
 }
 

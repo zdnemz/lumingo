@@ -1,6 +1,6 @@
 //! Text turns: the text chat, and the roleplay inside a lesson.
 //!
-//! [`TextDriver`] runs one turn at a time as a task of its own, so the HTTP
+//! [`TextDriver`] runs one turn at a time as a task of its own, so the app's
 //! request that started it returns at once and a closed tab does not stop it. It
 //! turns what the engine does into events in a fixed order:
 //!

@@ -1,4 +1,4 @@
-//! The one error type of the core, and how it reaches the browser.
+//! The one error type of the core, and how it reaches the screen.
 //!
 //! Every message that leaves the core through [`CoreError::body`] is written
 //! here or comes from a crate that promises key-free, value-free messages
@@ -52,7 +52,7 @@ pub enum CoreError {
     #[error(transparent)]
     Storage(#[from] storage::StorageError),
     /// Anything else, such as a failed file operation. The text is for the log
-    /// only; the browser gets a fixed sentence.
+    /// only; the screen gets a fixed sentence.
     #[error("{0}")]
     Internal(String),
 }

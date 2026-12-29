@@ -2,7 +2,7 @@
 //! devices, and the microphone test of the first-run wizard.
 //!
 //! A request never carries text to speak. [`speak`] takes a reference to
-//! something the server stored (a tutor turn, a generated reading text, the audio
+//! something the core stored (a tutor turn, a generated reading text, the audio
 //! lines of an activity of the running unit) and reads the text from there.
 //!
 //! The speech output is a [`crate::voice::VoiceLoop`] without a microphone: the
@@ -164,6 +164,11 @@ impl StandaloneSpeaker {
             while let Ok(event) = events.recv().await {
                 match event {
                     VoiceEvent::Closed => return,
+                    VoiceEvent::State(phase) => {
+                        let playing =
+                            matches!(phase, Phase::Active { turn } if turn != TurnState::Listening);
+                        bus.publish(|seq| ServerEvent::Playing { seq, playing });
+                    }
                     VoiceEvent::EngineError { message, .. } => {
                         bus.publish(|seq| ServerEvent::Error {
                             seq,

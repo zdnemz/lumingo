@@ -178,8 +178,7 @@ fn speech_engines(
     _settings: &Settings<'_>,
 ) -> Result<(Option<ListenParts>, Option<TtsLoad>), Problem> {
     Err(Problem(
-        "speech models need the sherpa feature (UNVERIFIED): build with --features sherpa"
-            .to_owned(),
+        "speech models need the sherpa feature: build with --features sherpa".to_owned(),
     ))
 }
 

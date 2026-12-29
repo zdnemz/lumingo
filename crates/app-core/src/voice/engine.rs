@@ -555,6 +555,7 @@ impl VoiceLoop {
             pending_stt: None,
             queued: VecDeque::new(),
             active: None,
+            stopped: Vec::new(),
             recorder,
             recording,
             latencies: Vec::new(),
@@ -722,6 +723,8 @@ struct Orchestrator {
     pending_stt: Option<PendingStt>,
     queued: VecDeque<Queued>,
     active: Option<Active>,
+    /// Turns that were stopped and whose report has not come yet.
+    stopped: Vec<Active>,
     recorder: Option<Recorder>,
     recording: Option<Recording>,
     latencies: Vec<TurnLatency>,
@@ -1312,10 +1315,21 @@ impl Orchestrator {
     async fn on_report(&mut self, report: TurnReport) {
         let current = self.cell().epoch();
         if report.epoch != current {
-            // A turn that was cancelled earlier. Its text so far still belongs
-            // to the conversation.
-            if report.outcome == TurnOutcome::Stopped && !report.reply.is_empty() {
-                self.push_history(ChatMessage::assistant(report.reply));
+            // A turn that was cancelled earlier. What the learner said and the
+            // text so far still belong to the conversation.
+            let Some(at) = self.stopped.iter().position(|a| a.epoch == report.epoch) else {
+                return;
+            };
+            let active = self.stopped.swap_remove(at);
+            let kept = matches!(
+                report.outcome,
+                TurnOutcome::Stopped | TurnOutcome::Replied | TurnOutcome::Fallback
+            );
+            if kept && !active.say {
+                self.record(&active, &report.reply);
+                if !report.reply.is_empty() {
+                    self.push_history(ChatMessage::assistant(report.reply));
+                }
             }
             return;
         }
@@ -1382,9 +1396,11 @@ impl Orchestrator {
             return;
         };
         if active.opening {
-            recorder.push(RecordMsg::Opening {
-                tutor_text: reply.to_owned(),
-            });
+            if !reply.is_empty() {
+                recorder.push(RecordMsg::Opening {
+                    tutor_text: reply.to_owned(),
+                });
+            }
         } else if !active.canned {
             recorder.push(RecordMsg::Turn {
                 turn: active.turn,
@@ -1431,9 +1447,12 @@ impl Orchestrator {
         if let Some(speaker) = &self.speaker {
             speaker.end_turn();
         }
-        if let Some(active) = self.active.take() {
+        let turn = self.active.take().map(|active| {
             active.token.cancel();
-        }
+            let turn = active.turn;
+            self.stopped.push(active);
+            turn
+        });
         if let Some(pending) = self.pending_stt.take() {
             pending.flag.cancel();
             if let Some(stt) = self.shared_stt() {
@@ -1459,6 +1478,12 @@ impl Orchestrator {
                 let _ = self.cell().apply(Event::Resume);
             }
             _ => {}
+        }
+        if let Some(turn) = turn {
+            self.events().publish(VoiceEvent::TurnEnded {
+                turn,
+                outcome: TurnOutcome::Stopped,
+            });
         }
         if let Some(cause) = cause {
             self.events().publish(VoiceEvent::Stopped(cause));
@@ -1553,10 +1578,19 @@ impl Orchestrator {
         if let Some(speaker) = &self.speaker {
             speaker.end_turn();
         }
-        if let Some(active) = self.active.take() {
+        if let Some(mut active) = self.active.take() {
             active.token.cancel();
             // The turn cancels its speech and returns at its next wait.
-            let _ = tokio::time::timeout(Duration::from_secs(2), active.task).await;
+            let _ = tokio::time::timeout(Duration::from_secs(2), &mut active.task).await;
+            self.stopped.push(active);
+        }
+        // What was said in the turns that were just stopped is stored too.
+        while !self.stopped.is_empty()
+            && let Ok(message) = self.inbox_rx.try_recv()
+        {
+            if let Inbound::Turn(report) = message {
+                self.on_report(report).await;
+            }
         }
         if let Some(pending) = self.pending_stt.take() {
             pending.flag.cancel();

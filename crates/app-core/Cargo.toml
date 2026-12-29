@@ -13,7 +13,7 @@ assessment-engine = { version = "0.0.0", path = "../assessment-engine" }
 audio-io = { version = "0.0.0", path = "../audio-io" }
 # "clock" reads the local calendar day for streaks. storage itself takes every date from its caller.
 chrono = { version = "0.4.45", default-features = false, features = ["std", "clock"] }
-curriculum = { version = "0.0.0", path = "../curriculum", features = ["ts"] }
+curriculum = { version = "0.0.0", path = "../curriculum" }
 futures-util = "0.3.34"
 game = { version = "0.0.0", path = "../game" }
 llm-client = { version = "0.0.0", path = "../llm-client" }
@@ -31,7 +31,6 @@ toml = "1.1.6"
 tokio = { version = "1.53.2", features = ["rt", "sync", "time", "fs", "macros"] }
 tokio-util = "0.7.19"
 tracing = "0.1.44"
-ts-rs = { version = "12.0.1", features = ["serde-json-impl"] }
 tutor-engine = { version = "0.0.0", path = "../tutor-engine" }
 
 [features]
@@ -48,7 +47,7 @@ test-support = ["audio-io/test-support"]
 # hardware. See the README.
 cpal-backend = ["audio-io/cpal-backend"]
 # Real VAD, speech recognition and speech synthesis through sherpa-onnx.
-# UNVERIFIED: the build container cannot download the native library.
+# Needs `node scripts/sherpa-lib.mjs` first.
 sherpa = ["speech/sherpa"]
 
 [lints]

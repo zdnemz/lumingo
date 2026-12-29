@@ -1,12 +1,10 @@
-//! `GET /api/inspector`: the last provider requests and responses.
+//! `AppCore::inspector`: the last provider requests and responses.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 /// How a captured request ended.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum PayloadOutcomeView {
     Pending,
     Ok,
@@ -16,8 +14,7 @@ pub enum PayloadOutcomeView {
 }
 
 /// One request that was sent to the provider and what came back.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct PayloadEntryView {
     pub id: u64,
     pub started_unix_ms: u64,
@@ -36,8 +33,7 @@ pub struct PayloadEntryView {
 /// The payload inspector. It shows what left the machine, so the learner can check
 /// it. The key is removed from every entry when it is captured and headers are not
 /// kept. It is not part of the export.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct InspectorReport {
     /// Entries kept at most.
     pub capacity: u32,

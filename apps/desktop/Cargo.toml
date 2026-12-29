@@ -1,0 +1,41 @@
+[package]
+name = "lumingo-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Lumingo as a native desktop app"
+
+[[bin]]
+name = "lumingo-desktop"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.104"
+app-core = { version = "0.0.0", path = "../../crates/app-core" }
+chrono = { version = "0.4.45", default-features = false, features = ["std", "clock"] }
+clap = { version = "4.6.7", features = ["derive"] }
+curriculum = { version = "0.0.0", path = "../../crates/curriculum" }
+# GPUI and its unstyled behaviour layer (text input, focus, accessibility). The
+# styled component library is switched off: the look is this crate's own. GPUI is
+# pre-1.0, so the version is exact.
+gpui-kit = { version = "=1.2.0", default-features = false, features = ["gpui-pre", "x11"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.151"
+tokio = { version = "1.53.2", features = ["rt-multi-thread", "sync"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+
+[features]
+# The microphone, the speakers and the speech engines. Off by default, because
+# the build then fetches the native speech library from its GitHub release.
+voice = ["app-core/cpal-backend", "app-core/sherpa"]
+# Pretend sound, to try the voice screens without models. Never in a release.
+pretend-voice = ["app-core/test-support"]
+
+[build-dependencies]
+embed-resource = "3.0.12"
+
+[lints]
+workspace = true

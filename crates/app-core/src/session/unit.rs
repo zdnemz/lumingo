@@ -11,9 +11,10 @@
 //! never scores what it could not measure and never invents an answer for it.
 //!
 //! A roleplay inside a unit is a text conversation: `roleplay_start` makes the
-//! tutor speak first, the learner's lines go to the text route, and
+//! tutor speak first, the learner's lines go to `send_text`, and
 //! `roleplay_finish` ends it and scores it when the activity has a rubric.
 
+use std::collections::HashSet;
 use std::sync::Arc;
 
 use async_trait::async_trait;
@@ -27,7 +28,7 @@ use tutor_engine::{
 use super::convert::{activity_result, presentation, unit_summary};
 use super::emit::Emitter;
 use super::env::{Env, engine_error};
-use super::manager::{Ended, Run, Shared};
+use super::manager::{Ended, Run, Shared, lock};
 use super::text::{TextDriver, checked_message, recover_roleplay};
 use crate::api::{
     ActiveSessionView, ActivityAnswer, ActivityOutcomeView, ActivityUnavailable, CheckpointRowView,
@@ -44,6 +45,8 @@ pub(crate) struct UnitRun {
     player: tokio::sync::Mutex<UnitPlayer>,
     /// The activities of this run, in the order they are offered.
     ids: Vec<String>,
+    /// The activities the learner or the interface left out of this run.
+    skipped: std::sync::Mutex<HashSet<String>>,
     driver: TextDriver,
     roleplay: Arc<tokio::sync::Mutex<Option<RoleplayRun>>>,
     /// Speech output is configured, so audio items can be heard.
@@ -81,13 +84,13 @@ fn scope(kind: SessionKind, unit: &Unit) -> Vec<String> {
     }
 }
 
+const AUDIO: &str = "this activity is played aloud and needs speech output, which is not available";
+
 /// What stops this program from running an activity, if anything. A sentence for
 /// the learner.
 fn blocker(activity: &Activity, speech_out: bool) -> Option<&'static str> {
-    const PRON: &str = "a pronunciation drill that is scored needs a recording of the learner and a phoneme model; this server has neither";
-    const SPOKEN: &str = "a spoken answer needs one recording of the learner to go to the speech recogniser; this server listens only during a voice conversation";
-    const AUDIO: &str =
-        "this activity is played aloud and needs speech output, which is not available";
+    const PRON: &str = "a pronunciation drill that is scored needs a recording of the learner and a phoneme model; this program has neither";
+    const SPOKEN: &str = "a spoken answer needs one recording of the learner to go to the speech recogniser; this program listens only during a voice conversation";
     let needs_audio = match activity {
         Activity::Dictation(_) | Activity::ListeningSet(_) | Activity::Shadowing(_) => true,
         Activity::Mcq(a) => a.audio_text.is_some(),
@@ -146,7 +149,7 @@ pub(crate) async fn start(
     {
         return Err(CoreError::unavailable(
             None,
-            "the pronunciation drills of this unit are scored from a recording by a phoneme model; this server has neither a recorder for the learner's clip nor the model",
+            "the pronunciation drills of this unit are scored from a recording by a phoneme model; this program has neither a recorder for the learner's clip nor the model",
         ));
     }
 
@@ -209,6 +212,7 @@ pub(crate) async fn start(
         player: tokio::sync::Mutex::new(player),
         ids,
         driver,
+        skipped: std::sync::Mutex::default(),
         roleplay: Arc::new(tokio::sync::Mutex::new(None)),
         speech_out,
         session_token,
@@ -350,6 +354,15 @@ impl Run for UnitRun {
                 unavailable.push(ActivityUnavailable {
                     activity_id: id.clone(),
                     reason: reason.to_owned(),
+                    needs_speech: reason == AUDIO,
+                });
+                continue;
+            }
+            if lock(&self.skipped).contains(id) {
+                unavailable.push(ActivityUnavailable {
+                    activity_id: id.clone(),
+                    reason: "it was skipped in this session".to_owned(),
+                    needs_speech: false,
                 });
                 continue;
             }
@@ -398,7 +411,13 @@ impl Run for UnitRun {
         }
     }
 
-    async fn activity_audio(&self, activity_id: &str) -> CoreResult<String> {
+    async fn skip_activity(&self, activity_id: String) -> CoreResult<()> {
+        self.activity(&activity_id)?;
+        lock(&self.skipped).insert(activity_id);
+        Ok(())
+    }
+
+    async fn activity_audio(&self, activity_id: &str, line: Option<u32>) -> CoreResult<String> {
         self.activity(activity_id)?;
         let play = self
             .player
@@ -406,10 +425,22 @@ impl Run for UnitRun {
             .await
             .play_audio(activity_id)
             .map_err(engine_error)?;
-        Ok(play
-            .lines
+        let lines = match line.map(usize::try_from) {
+            None => play.lines.as_slice(),
+            Some(at) => at
+                .ok()
+                .and_then(|at| play.lines.get(at..=at))
+                .ok_or_else(|| {
+                    CoreError::InvalidInput("the activity has no such line".to_owned())
+                })?,
+        };
+        Ok(lines
             .iter()
-            .map(|line| line.text.as_str())
+            // A lone word gets a full stop, so the next one starts after a pause.
+            .map(|line| match line.text.trim_end() {
+                text if text.ends_with(['.', '!', '?']) => text.to_owned(),
+                text => format!("{text}."),
+            })
             .collect::<Vec<_>>()
             .join(" "))
     }

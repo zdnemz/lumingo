@@ -18,7 +18,7 @@ the gateway the same day (see "What is verified"). Read "What is verified" and
 |---|---|
 | default | The loop with typed input (`--text`), scripted text runs and the result file. No audio device, no speech engine, no fakes. `--backend cpal` and voice input fail with exit code 4 and name the feature to build with. |
 | `--features cpal-backend` | Microphone and speakers through cpal (`audio-io`). UNVERIFIED. |
-| `--features sherpa` | Real VAD, recogniser and synthesiser through sherpa-onnx (`speech`). UNVERIFIED. |
+| `--features sherpa` | Real VAD, recogniser and synthesiser through sherpa-onnx (`speech`). Run `node scripts/sherpa-lib.mjs` first. |
 | `--features test-support` | `--backend fake`: fake devices and fake engines. For tests only; a run says so in its result file. A default or release build does not contain them and refuses `--backend fake`. |
 
 The Windows commands below use PowerShell and forward slashes.
@@ -309,11 +309,14 @@ language = "en"
 threads = 4
 
 [tts]                         # only when the tutor speaks
-family = "kokoro"             # or "kitten", "supertonic"
-model = "models/files/..."
-voices = "models/files/..."
-tokens = "models/files/..."
-data_dir = "models/files/..."
+family = "supertonic"
+duration_predictor = "models/files/..."
+text_encoder = "models/files/..."
+vector_estimator = "models/files/..."
+vocoder = "models/files/..."
+tts_json = "models/files/..."
+unicode_indexer = "models/files/..."
+voice_style = "models/files/..."
 ```
 
 The field names of each family are those of `speech::SherpaSttModel` and
@@ -421,8 +424,7 @@ By tests that run here without hardware or network (`cargo test -p app-core -p t
   shape and that it names no level; the usage errors (no task, no draft source) exiting
   2; the real binary offline (`tests/workshop.rs`). The engine's own layers, the
   comparison and the queue drain are covered in `crates/tutor-engine/tests/workshop.rs`;
-* the sherpa feature compiles (`SHERPA_ONNX_LIB_DIR` pointing at an empty folder, so
-  nothing is linked) and the cpal device code compiles for `x86_64-pc-windows-msvc`.
+* the sherpa feature compiles, and the cpal device code compiles for `x86_64-pc-windows-msvc`.
 
 By live runs the owner did from the merged tree on 2026-10-10:
 
@@ -471,8 +473,8 @@ have. None of it has run.
 * **Microphone and speakers** (`cpal-backend`): no device has ever been opened. The
   microphone gate, the 150 ms hold and the flush on stop are tested against a fake
   backend only.
-* **Speech models** (`sherpa`): no model was loaded, no transcript or sound produced.
-  The engines file is parsed by code that has only been compiled.
+* **Speech models in this program** (`sherpa`): the adapters have run with real models
+  (`crates/speech/tests/real_models.rs`), but never inside `tutor-cli`.
 * **A real provider on a protocol other than `anthropic_messages`.** The gateway
   speaks that one; `openai_chat` is otherwise tested against recorded fixtures in
   `llm-client`. (The live runs above did make real tutor turns, analyses and rubric

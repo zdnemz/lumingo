@@ -23,7 +23,7 @@ use std::time::{Duration, Instant};
 
 use serde::Deserialize;
 
-use crate::http_client::HttpError;
+use crate::stub_provider::StubError;
 use crate::stub_provider::{StubProvider, stub_env};
 
 /// The outcome of a turn that ended in a reply. Every other outcome is a
@@ -137,7 +137,7 @@ pub enum VoiceError {
         source: std::io::Error,
     },
     #[error("the stub provider could not start: {0}")]
-    Stub(#[from] HttpError),
+    Stub(#[from] StubError),
     #[error("the result file of the voice phase is not in the expected shape: {0}")]
     Shape(String),
     #[error("the voice phase failed: the voice loop ended with exit code {code}: {errors}")]

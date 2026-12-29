@@ -1,7 +1,7 @@
 //! The voice loop: listen, transcribe, think, speak (ROADMAP S3-06).
 //!
 //! The orchestration lives here, not in a binary, so `tools/tutor-cli` and later
-//! `apps/server` (through [`crate::SessionService`]) run the same code. The loop
+//! `apps/desktop` (through [`crate::SessionService`]) run the same code. The loop
 //! is wired over trait objects only: `audio_io::AudioBackend` through a
 //! `DeviceRegistry`, `speech::Vad` with the endpointer, the STT and TTS workers
 //! over `SttEngine` and `TtsEngine`, and `Arc<dyn LlmClient>`.

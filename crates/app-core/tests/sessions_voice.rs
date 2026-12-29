@@ -582,3 +582,65 @@ async fn a_conversation_can_show_its_replies_instead_of_speaking_them() {
         .unwrap_err();
     assert!(matches!(refused, CoreError::Conflict(_)), "{refused:?}");
 }
+
+#[tokio::test(flavor = "multi_thread")]
+async fn a_skipped_reply_keeps_what_the_learner_said_and_does_not_run_into_the_next_reply() {
+    let r = rig(Setup {
+        steps: vec![
+            reply("Hello."),
+            reply("That sounds good. Where do you buy your fish and your vegetables?"),
+            reply("I see."),
+        ],
+        speech: Some(vec!["I like fish", "at the market"]),
+        ..Setup::default()
+    })
+    .await;
+    let view = r.start(conversation("food")).await;
+    r.events
+        .wait("the opening to end", |events| is_listening(events, 1))
+        .await;
+
+    let said = |events: &[ServerEvent], text: &str| {
+        events.iter().any(
+            |e| matches!(e, ServerEvent::TutorSentenceSpoken { text: said, .. } if said == text),
+        )
+    };
+    speak_one_utterance(&r).await;
+    r.events
+        .wait("the reply", |events| said(events, "That sounds good."))
+        .await;
+    let mark = r.mark().await;
+    r.core().stop_speaking().await.unwrap();
+    r.events
+        .wait("listening", |events| is_listening(events, mark))
+        .await;
+
+    speak_one_utterance(&r).await;
+    r.events
+        .wait("the next reply", |events| said(events, "I see."))
+        .await;
+    // It ends while the tutor may still be speaking: that turn counts too.
+    let recent = r.core().snapshot().active_session.unwrap();
+    let mut tutor: Vec<String> = recent
+        .recent
+        .iter()
+        .filter(|l| l.role == LineRole::Tutor)
+        .map(|l| l.text.clone())
+        .collect();
+    tutor.extend(recent.pending_reply);
+    assert_eq!(tutor.len(), 3, "{tutor:?}");
+    assert!(tutor[1].starts_with("That sounds good."), "{tutor:?}");
+    assert_eq!(tutor[2], "I see.");
+
+    r.core()
+        .stop_session(view.id, StopRequest::default())
+        .await
+        .unwrap();
+    let turns = r.core().database().turns().list(view.id).await.unwrap();
+    let stored: Vec<&str> = turns
+        .iter()
+        .filter(|t| t.role == storage::TurnRole::Learner)
+        .map(|t| t.text.as_str())
+        .collect();
+    assert_eq!(stored, ["I like fish", "at the market"]);
+}

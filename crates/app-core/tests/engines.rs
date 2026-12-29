@@ -3,8 +3,8 @@
 //! Which engines a run has, and how the program says so when it has none.
 
 use app_core::api::{EngineId, EngineState};
+use app_core::engines::Engines;
 use app_core::engines::testing::fake_engines;
-use app_core::engines::{EngineOptions, Engines};
 
 #[test]
 fn engines_that_were_not_built_say_why_for_every_engine() {
@@ -41,7 +41,7 @@ fn engines_that_were_not_built_say_why_for_every_engine() {
 #[test]
 fn detection_in_a_build_with_every_feature_off_finds_nothing_and_names_the_features() {
     let dir = tempfile::tempdir().unwrap();
-    let engines = Engines::detect(&EngineOptions {
+    let engines = Engines::detect(&app_core::engines::EngineOptions {
         data_dir: dir.path().to_owned(),
         engines_file: None,
     });

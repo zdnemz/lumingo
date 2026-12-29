@@ -28,6 +28,7 @@ use crate::api::{
     InstalledModelView, LicenceView, ModelList, ModelRoleView, ModelView, ServerEvent,
 };
 use crate::core::AppCore;
+use crate::engines::file;
 use crate::error::{CoreError, CoreResult};
 use crate::events::EventBus;
 
@@ -276,6 +277,18 @@ impl AppCore {
         let slot = Arc::clone(&hub.active);
         let bus = Arc::clone(&self.bus);
         let model_id = entry.id.clone();
+        let data_dir = self.config.data_dir.clone();
+        let sessions = self.sessions.get().cloned();
+        let setup = entry.setup.clone().and_then(|setup| {
+            let section = match entry.role {
+                ModelRole::Vad => "vad",
+                ModelRole::Stt => "stt",
+                ModelRole::Tts => "tts",
+                // The engines file has no section for it.
+                ModelRole::Pron => return None,
+            };
+            Some((section, setup))
+        });
         let shutdown = self.shutdown.clone();
         // The program is stopping: end the transfer, which keeps its partial file.
         let watcher_cancel = cancel.clone();
@@ -288,6 +301,7 @@ impl AppCore {
             }
         });
         let handle = tokio::runtime::Handle::current();
+        let runtime = handle.clone();
         let _detached = handle.spawn_blocking(move || {
             let mut reporter = Reporter {
                 bus: Arc::clone(&bus),
@@ -302,11 +316,29 @@ impl AppCore {
                     })
                     .map(|_| ())
             });
+            // The engines know the model before the last event says it is there.
+            let configured = match (&outcome, setup) {
+                (Ok(()), Some((section, setup))) => {
+                    let written = file::install(&data_dir, section, setup);
+                    if let Some(sessions) = sessions {
+                        runtime.block_on(sessions.refresh_engines());
+                    }
+                    written
+                }
+                _ => Ok(()),
+            };
             // The slot opens before the last event, so a client that sees the end
             // can start the next download at once.
             *lock(&slot) = None;
             match outcome {
-                Ok(()) => reporter.finish(DownloadState::Done, None),
+                Ok(()) => match configured {
+                    Ok(()) => reporter.finish(DownloadState::Done, None),
+                    Err(reason) => {
+                        tracing::warn!(%reason, "the engines file could not take a model");
+                        let message = format!("the engines file could not be changed: {reason}");
+                        reporter.finish(DownloadState::Failed, Some(message));
+                    }
+                },
                 Err(ModelError::Cancelled) => reporter.finish(DownloadState::Cancelled, None),
                 Err(error) => {
                     tracing::warn!(%error, "a model download failed");

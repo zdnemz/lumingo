@@ -88,9 +88,7 @@ impl AppCore {
         let units = self.list_units();
         Ok(DiagnosticsReport {
             server_version: env!("CARGO_PKG_VERSION").to_owned(),
-            dev_mode: self.config.dev_mode,
             uptime_ms: self.uptime_ms(),
-            server_address: self.config.server_address.clone(),
             data_dir: self.config.data_dir.display().to_string(),
             log_folder: None,
             curriculum_dir: self.config.curriculum_dir.display().to_string(),

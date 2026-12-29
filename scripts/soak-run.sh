@@ -11,9 +11,9 @@
 # The steps, in order:
 #   1. the work directory /var/tmp/lumingo-soak/<run_id> (on Windows the OS
 #      temporary directory) - not /tmp, which a session restart can wipe;
-#   2. cargo build --release -p tutor-server;
+#   2. cargo build --release -p app-core --example session_host;
 #   3. cargo run -p bench --release -- soak --minutes N --out benchmarks/results
-#      --server-bin target/release/tutor-server ... , in the background, with
+#      --engine-bin target/release/examples/session_host ... , in the background, with
 #      the soak's own output in <work directory>/soak.log.
 #
 # --profile TAG says which profile the result is tagged with. The default is
@@ -180,13 +180,13 @@ status_file="$work_dir/soak.status"
 
 # The two commands, as argument lists, so the printed command and the command
 # that runs cannot drift apart.
-set -- build --release -p tutor-server
+set -- build --release -p app-core --example session_host
 build_cmd="cargo $*"
 
 set -- soak \
     --minutes "$minutes" \
     --out benchmarks/results \
-    --server-bin target/release/tutor-server \
+    --engine-bin target/release/examples/session_host \
     --profile "$profile" \
     --pace-seconds 10 \
     --turns-file benchmarks/fixtures/soak/turns.txt \
@@ -203,7 +203,7 @@ printf 'soak-run: work directory: %s\n' "$work_dir"
 mkdir -p "$work_dir/data"
 rm -f "$status_file"
 
-printf 'soak-run: building the release server\n'
+printf 'soak-run: building the release engine\n'
 eval "$build_cmd"
 
 # The soak, in the background, so this script can report while it runs. Its

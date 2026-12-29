@@ -3,7 +3,6 @@
 
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
-use ts_rs::TS;
 
 use super::mirror::api_enum;
 
@@ -97,8 +96,7 @@ api_enum! {
 }
 
 /// A unit the learner has a progress row for. Units without a row are not here.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct UnitProgressView {
     pub unit_id: String,
     pub status: UnitStatus,
@@ -107,8 +105,7 @@ pub struct UnitProgressView {
     pub updated_at: String,
 }
 
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ObjectiveMasteryView {
     /// `<unit id>/<objective id>`.
     pub objective_id: String,
@@ -118,16 +115,14 @@ pub struct ObjectiveMasteryView {
     pub last_attempt_at: Option<String>,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ErrorStatView {
     pub category: String,
     pub count: i64,
     pub last_seen: Option<String>,
 }
 
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ReviewDueView {
     pub item_kind: ReviewItemKind,
     /// `<unit id>/<item id>`.
@@ -139,8 +134,7 @@ pub struct ReviewDueView {
 }
 
 /// The newest estimate of one skill.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct SkillEstimateView {
     pub skill: String,
     /// `None` while the status says there is not enough evidence.
@@ -153,8 +147,7 @@ pub struct SkillEstimateView {
     pub computed_at: String,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SessionSummary {
     pub id: i64,
     pub kind: SessionKind,
@@ -164,9 +157,8 @@ pub struct SessionSummary {
     pub ended_at: Option<String>,
 }
 
-/// `GET /api/progress`.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::progress`.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ProgressOverview {
     pub units: Vec<UnitProgressView>,
     pub objectives: Vec<ObjectiveMasteryView>,
@@ -180,8 +172,7 @@ pub struct ProgressOverview {
     pub recent_sessions: Vec<SessionSummary>,
 }
 
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct EvidenceView {
     pub id: i64,
     pub kind: EvidenceKind,
@@ -191,9 +182,8 @@ pub struct EvidenceView {
     pub created_at: String,
 }
 
-/// `GET /api/attempts/{id}/evidence`.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::attempt_evidence`.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct AttemptEvidence {
     pub attempt_id: i64,
     pub activity_id: String,
@@ -203,8 +193,7 @@ pub struct AttemptEvidence {
 }
 
 /// One counted attempt of a skill.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct AttemptRowView {
     pub id: i64,
     pub activity_id: String,
@@ -217,9 +206,8 @@ pub struct AttemptRowView {
     pub created_at: String,
 }
 
-/// `GET /api/attempts?skill=...`.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::skill_attempts`.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct AttemptList {
     pub skill: String,
     /// Newest first, at most 50.

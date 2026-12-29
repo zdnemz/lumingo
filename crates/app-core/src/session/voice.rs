@@ -4,7 +4,7 @@
 //! starts it with the engines that loaded, forwards what it says to the event bus
 //! and carries the learner's commands to it. Two small tasks belong to the run:
 //!
-//! * the forwarder turns [`VoiceEvent`]s into server events, and
+//! * the forwarder turns [`VoiceEvent`]s into core events, and
 //! * the level ticker reads the microphone level every 100 ms, so `MicLevel` is
 //!   published at most ten times a second whatever the audio rate is. It sends
 //!   nothing while the level is silent, so a conversation without a microphone
@@ -374,7 +374,7 @@ async fn level_ticker(
     }
 }
 
-/// Turns the loop's events into server events.
+/// Turns the loop's events into core events.
 async fn forward(
     mut events: tokio::sync::broadcast::Receiver<VoiceEvent>,
     handle: VoiceHandle,

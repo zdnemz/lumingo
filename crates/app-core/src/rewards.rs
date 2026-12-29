@@ -20,7 +20,7 @@ use crate::api::{
 use crate::core::AppCore;
 use crate::error::{CoreError, CoreResult};
 
-/// How many days of the streak calendar `GET /api/game` returns.
+/// How many days of the streak calendar `AppCore::game_state` returns.
 const CALENDAR_DAYS: i64 = 90;
 const PRACTICE_REASON: &str = "practice.completed";
 
@@ -181,8 +181,8 @@ impl AppCore {
 
     /// Records one finished piece of practice: XP by the kind of practice, today
     /// on the streak, and the cosmetics the new rank unlocks. Called by session
-    /// code when something completes; there is no HTTP route for it, so the
-    /// browser cannot claim XP.
+    /// code when something completes; the app has no call for it, so the
+    /// screen cannot claim XP.
     ///
     /// `source_id` is a short code such as `session:42` (letters, digits and
     /// `. _ : / -`). Recording the same practice again adds nothing.

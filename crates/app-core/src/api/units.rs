@@ -1,12 +1,10 @@
-//! Curriculum route group types.
+//! Curriculum group of commands types.
 
 use curriculum::{Level, Localized, SkillCounts, Unit};
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 /// One unit in the list: enough to draw a map, without the content.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct UnitSummary {
     pub id: String,
     pub level: Level,
@@ -21,17 +19,15 @@ pub struct UnitSummary {
 }
 
 /// A unit file that was skipped, and why.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct UnitIssue {
     /// The file name relative to the units folder, or the folder itself.
     pub file: String,
     pub message: String,
 }
 
-/// `GET /api/units`.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::list_units`.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct UnitList {
     /// Names the set of unit files that was indexed. `None` when no unit file
     /// could be read.
@@ -43,9 +39,8 @@ pub struct UnitList {
     pub issues: Vec<UnitIssue>,
 }
 
-/// `GET /api/units/{id}`.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::unit`.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct UnitDetail {
     pub unit: Unit,
 }

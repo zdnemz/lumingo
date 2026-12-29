@@ -162,9 +162,14 @@ pub fn render_presentation(shown: &Presentation, show_audio_text: bool) -> Strin
         } => {
             let _ = writeln!(
                 out,
-                "{}\nthe tutor is: {tutor_role}\nyou are: {learner_role}\ngoals: {}\n(up to {max_turns} turns; `/end` stops early)",
+                "{}\nthe tutor is: {tutor_role}\nyou are: {}\ngoals: {}\n(up to {max_turns} turns; `/end` stops early)",
                 scenario.en,
-                goals.join("; ")
+                learner_role.en,
+                goals
+                    .iter()
+                    .map(|goal| goal.en.as_str())
+                    .collect::<Vec<_>>()
+                    .join("; ")
             );
         }
     }

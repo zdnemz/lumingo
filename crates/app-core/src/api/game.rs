@@ -4,7 +4,6 @@
 //! XP; XP never reaches an estimate, and no estimate reaches XP.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::mirror::api_enum;
 
@@ -30,9 +29,8 @@ api_enum! {
 }
 
 /// Where a cosmetic is worn.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum CosmeticSlot {
     /// What Lumi wears.
     Accessory,
@@ -40,16 +38,14 @@ pub enum CosmeticSlot {
     Theme,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct XpBySourceView {
     pub source: XpSourceKind,
     pub amount: i64,
 }
 
 /// Where the learner stands on the rank ladder.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct RankView {
     /// 1 to 6.
     pub rank: u8,
@@ -59,8 +55,7 @@ pub struct RankView {
     pub next_threshold: Option<u32>,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct StreakView {
     /// Active days in the chain that practice today would extend.
     pub current: u32,
@@ -73,8 +68,7 @@ pub struct StreakView {
 }
 
 /// One day of the streak calendar.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct StreakDayView {
     /// `YYYY-MM-DD`, the learner's own calendar day.
     pub date: String,
@@ -82,8 +76,7 @@ pub struct StreakDayView {
     pub counted: bool,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct CosmeticView {
     /// For example `accessory-cap` or `theme-forest`.
     pub id: String,
@@ -96,16 +89,14 @@ pub struct CosmeticView {
 }
 
 /// What is worn now. `None` means nothing is worn in that slot.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct EquippedView {
     pub accessory: Option<String>,
     pub theme: Option<String>,
 }
 
-/// `GET /api/game`.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::game_state`.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct GameState {
     pub xp_total: i64,
     pub xp_by_source: Vec<XpBySourceView>,
@@ -118,9 +109,8 @@ pub struct GameState {
     pub equipped: EquippedView,
 }
 
-/// `POST /api/game/equip`.
-#[derive(Debug, Clone, PartialEq, Eq, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::equip`.
+#[derive(Debug, Clone, PartialEq, Eq, Deserialize)]
 pub struct EquipRequest {
     pub slot: CosmeticSlot,
     /// The cosmetic to wear, or `null` to take the slot's item off.
@@ -128,8 +118,7 @@ pub struct EquipRequest {
 }
 
 /// What recording a finished piece of practice did.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct PracticeOutcome {
     /// XP added now. 0 when the same practice was recorded before.
     pub xp_awarded: i64,

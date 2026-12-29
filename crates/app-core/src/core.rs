@@ -1,5 +1,5 @@
-//! [`AppCore`]: the object the server holds. Its methods are the typed command
-//! and query API; the route groups live in the sibling modules, each as an
+//! [`AppCore`]: the object the app holds. Its methods are the typed command
+//! and query API; the groups of commands live in the sibling modules, each as an
 //! `impl AppCore` block.
 
 use std::sync::atomic::{AtomicI64, Ordering};
@@ -25,7 +25,7 @@ use crate::{hardware, settings};
 /// The default name of the one learner profile, until the learner sets one.
 const DEFAULT_DISPLAY_NAME: &str = "Learner";
 
-/// The running core. Cheap to share: the server holds an `Arc<AppCore>`.
+/// The running core. Cheap to share: the app holds an `Arc<AppCore>`.
 pub struct AppCore {
     pub(crate) config: CoreConfig,
     pub(crate) db: Database,
@@ -114,7 +114,7 @@ impl AppCore {
     /// Tells every task that stops with the program to stop: open event
     /// streams close and provider tests are cancelled. New commands that change
     /// data are refused from now on. It does not wait for anything; call
-    /// [`AppCore::close`] when the server has finished.
+    /// [`AppCore::close`] when the app has finished.
     pub fn request_shutdown(&self) {
         self.shutdown.cancel();
     }
@@ -140,17 +140,13 @@ impl AppCore {
     }
 
     /// The database, for the crates that write learning data (the tutor engine,
-    /// the assessment code). Nothing in the HTTP layer uses it.
+    /// the assessment code). Nothing in the app uses it.
     pub fn database(&self) -> &Database {
         &self.db
     }
 
     pub fn clock(&self) -> &dyn Clock {
         self.config.clock.as_ref()
-    }
-
-    pub fn dev_mode(&self) -> bool {
-        self.config.dev_mode
     }
 
     /// The id of the learner profile.
@@ -179,7 +175,6 @@ impl AppCore {
         let service = self.sessions.get();
         StateSnapshot {
             server_version: env!("CARGO_PKG_VERSION").to_owned(),
-            dev_mode: self.config.dev_mode,
             uptime_ms: self.uptime_ms(),
             settings,
             provider: self.providers.active(),

@@ -1,11 +1,10 @@
-//! The event bus: one bounded broadcast channel for every WebSocket client.
+//! The event bus: one bounded broadcast channel for every subscriber.
 //!
 //! Capacity is [`EVENT_CAPACITY`] events. Publishing never waits and never
 //! fails because nobody listens. When a subscriber falls more than the capacity
 //! behind, the channel drops the oldest events for that subscriber only and its
-//! next receive reports `Lagged`; the transport then sends it a fresh
-//! `Snapshot` instead of the missed events. A slow browser therefore costs the
-//! core nothing.
+//! next receive reports `Lagged`; the subscriber then reads the state again
+//! instead of the missed events. A slow screen therefore costs the core nothing.
 //!
 //! Sequence numbers are assigned and sent under one lock, so subscribers see
 //! them in order. A snapshot is built under the same lock, so the sequence

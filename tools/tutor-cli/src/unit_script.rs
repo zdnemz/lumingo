@@ -338,7 +338,10 @@ mod tests {
                 id: None,
             },
             tutor_role: "t".into(),
-            learner_role: "l".into(),
+            learner_role: curriculum::Localized {
+                en: "l".into(),
+                id: None,
+            },
             goals: Vec::new(),
             max_turns: 3,
         };

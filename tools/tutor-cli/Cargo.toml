@@ -20,9 +20,9 @@ default = []
 # Real microphone and speakers through cpal. Compile-checked only, UNVERIFIED on
 # hardware. See the README.
 cpal-backend = ["audio-io/cpal-backend"]
-# Real VAD, speech recognition and speech synthesis through sherpa-onnx. UNVERIFIED:
-# the build container cannot download the native library. See the README.
-sherpa = ["speech/sherpa", "dep:toml"]
+# Real VAD, speech recognition and speech synthesis through sherpa-onnx. Needs
+# `node scripts/sherpa-lib.mjs` first. See the README.
+sherpa = ["speech/sherpa"]
 # Fakes for tests: `--backend fake` with fake engines. A default or release build
 # does not contain them, and the program says so if asked for them.
 test-support = ["app-core/test-support", "audio-io/test-support"]
@@ -42,7 +42,6 @@ speech = { version = "0.0.0", path = "../../crates/speech" }
 storage = { version = "0.0.0", path = "../../crates/storage" }
 tokio = { version = "1.53.2", features = ["rt-multi-thread", "macros", "io-std", "io-util", "signal", "time", "sync", "fs"] }
 tokio-util = "0.7.19"
-toml = { version = "1.1.6", optional = true }
 tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 tutor-engine = { version = "0.0.0", path = "../../crates/tutor-engine" }

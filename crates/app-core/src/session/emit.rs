@@ -186,6 +186,10 @@ impl Emitter {
         {
             let mut view = self.lock();
             let pending = view.pending_reply.get_or_insert_with(String::new);
+            if index == 0 {
+                // A sentence of a stopped turn can come after its end.
+                pending.clear();
+            }
             if pending.chars().count() < PENDING_REPLY_CHARS {
                 if !pending.is_empty() {
                     pending.push(' ');

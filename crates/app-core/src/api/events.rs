@@ -1,8 +1,8 @@
-//! The WebSocket event stream.
+//! The event stream.
 //!
 //! Every event carries a sequence number that grows by one per published event.
-//! The first message of a connection is a `Snapshot`; a client that falls behind
-//! is sent a new `Snapshot` and replaces its state with it. There is no replay.
+//! A subscriber that falls behind reads the state again and replaces its own with
+//! it. There is no replay.
 //!
 //! # Order of a text chat turn
 //!
@@ -20,7 +20,6 @@
 //! `TutorSentenceSpoken` and `LatencyReport` between.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::common::ErrorCode;
 use super::engines::EngineView;
@@ -32,9 +31,8 @@ use super::sessions::{EngineFaultView, SessionChannel, SessionLife, TurnPhase};
 use super::state::StateSnapshot;
 
 /// One message on the event stream.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(tag = "type")]
-#[ts(export)]
 pub enum ServerEvent {
     /// Always the first message on a connection, and sent again to a client that
     /// fell behind. A client replaces its state with it.
@@ -96,6 +94,9 @@ pub enum ServerEvent {
         index: u32,
         text: String,
     },
+    /// A text outside a conversation started or stopped sounding
+    /// (`AppCore::speak`).
+    Playing { seq: u64, playing: bool },
     /// Pronunciation findings of a recording. Always experimental.
     PronFindings {
         seq: u64,
@@ -167,6 +168,7 @@ impl ServerEvent {
             | Self::TranscriptFinal { seq, .. }
             | Self::TutorTextDelta { seq, .. }
             | Self::TutorSentenceSpoken { seq, .. }
+            | Self::Playing { seq, .. }
             | Self::PronFindings { seq, .. }
             | Self::AnalysisReady { seq, .. }
             | Self::FeedbackReady { seq, .. }
@@ -189,6 +191,7 @@ impl ServerEvent {
             Self::TranscriptFinal { .. } => "TranscriptFinal",
             Self::TutorTextDelta { .. } => "TutorTextDelta",
             Self::TutorSentenceSpoken { .. } => "TutorSentenceSpoken",
+            Self::Playing { .. } => "Playing",
             Self::PronFindings { .. } => "PronFindings",
             Self::AnalysisReady { .. } => "AnalysisReady",
             Self::FeedbackReady { .. } => "FeedbackReady",

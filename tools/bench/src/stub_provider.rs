@@ -6,15 +6,13 @@
 //! event stream when the request asks for one. The key is a constant in this
 //! file, not a secret.
 
-use std::io::{BufReader, Read, Write};
+use std::io::{BufRead, BufReader, Read, Write};
 use std::net::{TcpListener, TcpStream};
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 use std::thread;
 
 use serde_json::{Value, json};
-
-use crate::http_client::{HttpError, read_line};
 
 /// The key the stub accepts. It is a constant, never a secret.
 pub const STUB_KEY: &str = "soak-stub-key";
@@ -28,6 +26,15 @@ const STUB_PATH: &str = "/chat/completions";
 /// The biggest body the stub reads.
 const MAX_BODY: usize = 8 * 1024 * 1024;
 
+/// Why the stub could not start or read a request.
+#[derive(Debug, thiserror::Error)]
+pub enum StubError {
+    #[error("the connection failed: {0}")]
+    Io(#[from] std::io::Error),
+    #[error("the request is not usable: {0}")]
+    Protocol(String),
+}
+
 /// A running stub, listening on a loopback port of its own.
 #[derive(Debug)]
 pub struct StubProvider {
@@ -40,7 +47,7 @@ pub struct StubProvider {
 
 impl StubProvider {
     /// Binds `127.0.0.1:0` and serves the stub in the background.
-    pub fn start() -> Result<Self, HttpError> {
+    pub fn start() -> Result<Self, StubError> {
         let listener = TcpListener::bind(("127.0.0.1", 0))?;
         let port = listener.local_addr()?.port();
         let requests = Arc::new(AtomicUsize::new(0));
@@ -114,7 +121,7 @@ fn accept(listener: TcpListener, requests: Arc<AtomicUsize>, stop: Arc<AtomicBoo
 }
 
 /// Answers one request.
-fn serve(mut stream: TcpStream, requests: &AtomicUsize) -> Result<(), HttpError> {
+fn serve(mut stream: TcpStream, requests: &AtomicUsize) -> Result<(), StubError> {
     let request = read_request(&mut stream)?;
     requests.fetch_add(1, Ordering::Relaxed);
     stream.write_all(&answer(&request))?;
@@ -140,7 +147,7 @@ impl Request {
 }
 
 /// Reads the request head and the body that follows it.
-fn read_request(stream: &mut TcpStream) -> Result<Request, HttpError> {
+fn read_request(stream: &mut TcpStream) -> Result<Request, StubError> {
     let mut reader = BufReader::new(stream.try_clone()?);
     let request_line = read_line(&mut reader)?;
     let mut parts = request_line.split_whitespace().map(str::to_owned);
@@ -367,6 +374,19 @@ fn resolve(root: &Value, reference: &str) -> Option<Value> {
         current = current.get(part)?;
     }
     Some(current.clone())
+}
+
+/// Reads one line without its line ending. A request that ends early is an
+/// error, not an empty line.
+fn read_line(reader: &mut impl BufRead) -> Result<String, StubError> {
+    let mut line = String::new();
+    let read = reader.read_line(&mut line)?;
+    if read == 0 {
+        return Err(StubError::Protocol(
+            "the request ended before it was complete".to_owned(),
+        ));
+    }
+    Ok(line.trim_end_matches(['\r', '\n']).to_owned())
 }
 
 #[cfg(test)]

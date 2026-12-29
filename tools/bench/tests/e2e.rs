@@ -2,7 +2,7 @@
 
 //! The end-to-end command: the result file it writes and the run it refuses.
 //!
-//! Nothing here starts a process: the run needs a `tutor-server` and a
+//! Nothing here starts a process: the run needs a `session_host` and a
 //! `tutor-cli` that are built with `--features test-support`, so the result
 //! and the failures are checked on their own.
 

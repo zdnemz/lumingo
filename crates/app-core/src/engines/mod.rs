@@ -3,8 +3,8 @@
 //! The real ones are behind cargo features that are off by default:
 //!
 //! * `cpal-backend` (microphone and speakers through cpal, UNVERIFIED on hardware)
-//! * `sherpa` (VAD, speech recognition and synthesis through sherpa-onnx,
-//!   UNVERIFIED: the native library cannot be built in the container)
+//! * `sherpa` (VAD, speech recognition and synthesis through sherpa-onnx; the
+//!   native library comes from `scripts/sherpa-lib.mjs`)
 //!
 //! [`Engines::detect`] builds what the features and the files on disk allow, and
 //! says why for everything it could not build. A build with every feature off has
@@ -231,7 +231,7 @@ fn detect_audio(_options: &EngineOptions) -> Result<Arc<DeviceRegistry>, String>
 
 #[cfg(feature = "sherpa")]
 fn detect_speech(options: &EngineOptions) -> Result<Arc<dyn SpeechSource>, String> {
-    sherpa::source(options).map(|source| Arc::new(source) as Arc<dyn SpeechSource>)
+    Ok(Arc::new(SherpaSource::new(options)))
 }
 
 #[cfg(not(feature = "sherpa"))]

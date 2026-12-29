@@ -6,7 +6,7 @@
 //! those answers [`CoreError::NotAvailable`], and the snapshot lists the feature
 //! as unavailable.
 //!
-//! [`SessionManager`] is the implementation the server attaches. It owns at most
+//! [`SessionManager`] is the implementation the app attaches. It owns at most
 //! one active session at a time and wires the engines of `tutor-engine`, the
 //! voice loop of this crate and the speech and audio engines to the event bus.
 //! See its documentation for the kinds of session and the rules.
@@ -40,7 +40,7 @@ fn not_available<T>() -> CoreResult<T> {
 }
 
 /// What the core needs from session orchestration, and everything the session
-/// routes of the API ask of it. Every command has a default that answers
+/// commands of the app ask of it. Every command has a default that answers
 /// `NotAvailable`, so a service that only knows which session runs (as a test of
 /// the core's data commands needs) is a small type.
 #[async_trait]
@@ -63,6 +63,10 @@ pub trait SessionService: Send + Sync {
     fn engines(&self) -> Vec<EngineView> {
         Vec::new()
     }
+
+    /// Looks at the files again to see which engines are configured. Called when a
+    /// model was installed.
+    async fn refresh_engines(&self) {}
 
     /// Whether this service provides `feature`, computed from what loaded. The
     /// snapshot lists the features it does not provide as unavailable.
@@ -121,6 +125,12 @@ pub trait SessionService: Send + Sync {
         not_available()
     }
 
+    /// Leaves an activity out of the running session and gives the next one. It
+    /// counts as not done, never as a wrong answer.
+    async fn skip_activity(&self, _id: i64, _activity_id: String) -> CoreResult<NextActivity> {
+        not_available()
+    }
+
     /// A draft of a writing session. Layer one comes back at once.
     async fn submit_draft(&self, _id: i64, _text: String) -> CoreResult<DraftAccepted> {
         not_available()
@@ -141,7 +151,7 @@ pub trait SessionService: Send + Sync {
         not_available()
     }
 
-    /// Speaks a text the server stored.
+    /// Speaks a text the core stored.
     async fn speak(&self, _request: SpeakRequest) -> CoreResult<SpeakAccepted> {
         not_available()
     }

@@ -13,12 +13,18 @@
 //! threads = 4
 //!
 //! [tts]                         # only needed when the tutor speaks
-//! family = "kokoro"             # or "kitten", or "supertonic"
-//! model = "kokoro/model.onnx"
+//! family = "supertonic"
+//! duration_predictor = "supertonic/duration_predictor.onnx"
+//! text_encoder = "supertonic/text_encoder.onnx"
+//! vector_estimator = "supertonic/vector_estimator.onnx"
+//! vocoder = "supertonic/vocoder.onnx"
+//! tts_json = "supertonic/tts.json"
+//! unicode_indexer = "supertonic/unicode_indexer.bin"
+//! voice_style = "supertonic/voice.bin"
 //! ```
 //!
 //! A path that is not absolute is resolved against the folder the caller names
-//! (the models folder of the server, the working directory for `tutor-cli`).
+//! (the models folder of the app, the working directory for `tutor-cli`).
 //! Reading the file needs no native library, so what it says can be checked in
 //! every build; loading the models needs the `sherpa` feature.
 
@@ -29,6 +35,29 @@ use speech::{
     SherpaConfigError, SherpaSttConfig, SherpaSttModel, SherpaTtsConfig, SherpaTtsModel,
     SherpaVadConfig,
 };
+
+/// The name of the engines file in the data folder.
+pub const ENGINES_FILE: &str = "engines.toml";
+
+/// Puts the section of an installed model into the engines file of `data_dir`,
+/// in place of an earlier one. The other sections stay; comments do not.
+pub(crate) fn install(data_dir: &Path, section: &str, setup: toml::Table) -> Result<(), String> {
+    let path = data_dir.join(ENGINES_FILE);
+    let text = match std::fs::read_to_string(&path) {
+        Ok(text) => text,
+        Err(error) if error.kind() == std::io::ErrorKind::NotFound => String::new(),
+        Err(error) => return Err(format!("it cannot be read ({:?})", error.kind())),
+    };
+    let mut file: toml::Table =
+        toml::from_str(&text).map_err(|error| format!("it is not valid: {}", error.message()))?;
+    file.insert(section.to_owned(), toml::Value::Table(setup));
+    let text = toml::to_string(&file).map_err(|error| error.to_string())?;
+    // Whole or not at all: a half-written file would take every engine away.
+    let part = path.with_extension("toml.part");
+    std::fs::write(&part, text)
+        .and_then(|()| std::fs::rename(&part, &path))
+        .map_err(|error| format!("it cannot be written ({:?})", error.kind()))
+}
 
 fn default_threads() -> i32 {
     4
@@ -94,32 +123,6 @@ enum TtsSection {
         tts_json: PathBuf,
         unicode_indexer: PathBuf,
         voice_style: PathBuf,
-        #[serde(default = "default_threads")]
-        threads: i32,
-        #[serde(default = "default_speed")]
-        speed: f32,
-        #[serde(default)]
-        speaker_id: i32,
-    },
-    Kitten {
-        model: PathBuf,
-        voices: PathBuf,
-        tokens: PathBuf,
-        data_dir: PathBuf,
-        #[serde(default = "default_threads")]
-        threads: i32,
-        #[serde(default = "default_speed")]
-        speed: f32,
-        #[serde(default)]
-        speaker_id: i32,
-    },
-    Kokoro {
-        model: PathBuf,
-        voices: PathBuf,
-        tokens: PathBuf,
-        data_dir: PathBuf,
-        lexicon: Option<PathBuf>,
-        lang: Option<String>,
         #[serde(default = "default_threads")]
         threads: i32,
         #[serde(default = "default_speed")]
@@ -221,48 +224,6 @@ impl TtsSection {
                 speed,
                 speaker_id,
             ),
-            Self::Kitten {
-                model,
-                voices,
-                tokens,
-                data_dir,
-                threads,
-                speed,
-                speaker_id,
-            } => (
-                SherpaTtsModel::Kitten {
-                    model: paths.of(model),
-                    voices: paths.of(voices),
-                    tokens: paths.of(tokens),
-                    data_dir: paths.of(data_dir),
-                },
-                threads,
-                speed,
-                speaker_id,
-            ),
-            Self::Kokoro {
-                model,
-                voices,
-                tokens,
-                data_dir,
-                lexicon,
-                lang,
-                threads,
-                speed,
-                speaker_id,
-            } => (
-                SherpaTtsModel::Kokoro {
-                    model: paths.of(model),
-                    voices: paths.of(voices),
-                    tokens: paths.of(tokens),
-                    data_dir: paths.of(data_dir),
-                    lexicon: lexicon.map(|path| paths.of(path)),
-                    lang,
-                },
-                threads,
-                speed,
-                speaker_id,
-            ),
         };
         let mut config = SherpaTtsConfig::new(model, threads);
         config.speed = speed;
@@ -297,9 +258,7 @@ pub fn parse(text: &str, base: Option<&Path>) -> Result<EnginesFile, String> {
 /// what is missing, never the path.
 pub fn sentence(error: &SherpaConfigError) -> String {
     match error {
-        SherpaConfigError::Missing { role, expected, .. } => {
-            format!("the {role} {expected} is missing")
-        }
+        SherpaConfigError::Missing { role, .. } => format!("the {role} file is missing"),
         other => other.to_string(),
     }
 }
@@ -350,6 +309,14 @@ mod tests {
             error.starts_with("the engines file is not valid"),
             "{error}"
         );
+    }
+
+    #[test]
+    fn a_voice_that_needs_espeak_is_refused_before_the_library_sees_it() {
+        for family in ["kokoro", "kitten", "piper"] {
+            let text = format!("[tts]\nfamily = \"{family}\"\nmodel = \"m.onnx\"");
+            assert!(parse(&text, None).is_err(), "{family}");
+        }
     }
 
     #[test]

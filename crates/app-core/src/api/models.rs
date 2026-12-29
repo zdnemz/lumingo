@@ -1,12 +1,10 @@
-//! Models route group: what the manifest offers, what is installed, and downloads.
+//! Models group of commands: what the manifest offers, what is installed, and downloads.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 /// What a model is for.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum ModelRoleView {
     Vad,
     Stt,
@@ -15,8 +13,7 @@ pub enum ModelRoleView {
 }
 
 /// The licence the learner reads before a download.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct LicenceView {
     pub license: String,
     pub license_url: String,
@@ -27,9 +24,8 @@ pub struct LicenceView {
 }
 
 /// Whether a model can be downloaded now, and if not, why.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(tag = "state", rename_all = "snake_case")]
-#[ts(export)]
 pub enum Downloadable {
     Yes,
     /// The manifest entry cannot be fetched or verified (no files, an empty
@@ -40,8 +36,7 @@ pub enum Downloadable {
 }
 
 /// One installed model.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct InstalledModelView {
     pub version: String,
     pub files: u32,
@@ -51,8 +46,7 @@ pub struct InstalledModelView {
 }
 
 /// A model of the manifest.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ModelView {
     pub id: String,
     pub role: ModelRoleView,
@@ -69,17 +63,15 @@ pub struct ModelView {
     pub notes: Option<String>,
 }
 
-/// `GET /api/models`.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::models`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ModelList {
     pub models: Vec<ModelView>,
 }
 
-/// `POST /api/models/{id}/download`. The licence is the one the learner was shown
-/// in `GET /api/models`; a download starts only when it is the current one.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::download_model`. The licence is the one the learner was shown
+/// in `AppCore::models`; a download starts only when it is the current one.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct DownloadRequest {
     /// The learner accepted the licence.
     pub accept_licence: bool,
@@ -90,17 +82,15 @@ pub struct DownloadRequest {
 }
 
 /// The download started. Progress arrives as `DownloadProgress` events.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct DownloadStarted {
     pub model_id: String,
     pub files: u32,
 }
 
 /// Where a download stands.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum DownloadState {
     Running,
     /// Every file arrived, matched its checksum and the model is recorded as installed.

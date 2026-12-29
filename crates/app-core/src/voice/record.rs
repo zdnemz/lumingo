@@ -34,7 +34,7 @@ use super::msg::{Counters, EditEffect};
 const REMEMBERED_TURNS: usize = 64;
 
 /// Where a voice session is stored. The loop does not open the database; the
-/// program that runs it does, as `AppCore` does for the server.
+/// program that runs it does, as `AppCore` does for the app.
 #[derive(Clone)]
 pub struct Recording {
     pub db: Database,

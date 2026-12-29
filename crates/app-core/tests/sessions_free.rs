@@ -525,3 +525,45 @@ async fn reading_commands_need_a_reading_session_and_a_usable_topic() {
         .unwrap_err();
     assert!(matches!(unknown, CoreError::NotFound { .. }), "{unknown:?}");
 }
+
+#[tokio::test(flavor = "multi_thread")]
+async fn free_practice_adds_to_the_light_once_and_an_empty_session_adds_nothing() {
+    let r = rig(Setup::default()).await;
+    r.manager.use_llm(ContractLlm::new(r.llm.clone()));
+    let light = async || r.core().game_state().await.unwrap().xp_total;
+    let done = StopRequest { cancel: false };
+
+    let view = r.start(writing("Write about your morning.")).await;
+    assert_eq!(light().await, 0, "a session alone is not practice");
+    for draft in ["I wake up at six.", "I wake up at six. I drink tea."] {
+        r.core()
+            .submit_draft(view.id, draft.to_owned())
+            .await
+            .unwrap();
+    }
+    assert_eq!(light().await, 20, "two drafts of one text count once");
+    r.core().stop_session(view.id, done).await.unwrap();
+
+    let view = r.start(request(SessionKind::Reading)).await;
+    for (answer, total) in [(None, 20), (Some(0), 35), (Some(1), 35)] {
+        r.core()
+            .answer_reading(
+                view.id,
+                AnswerReadingRequest {
+                    target: ReadingTarget::Authored {
+                        unit_id: "a1-u01".to_owned(),
+                        activity_id: "a14-read-set-class-chat".to_owned(),
+                    },
+                    answers: vec![answer; 4],
+                },
+            )
+            .await
+            .unwrap();
+        assert_eq!(light().await, total);
+    }
+    r.core().stop_session(view.id, done).await.unwrap();
+
+    let view = r.start(chat_request("introductions")).await;
+    r.core().stop_session(view.id, done).await.unwrap();
+    assert_eq!(light().await, 35, "a chat without a word is not practice");
+}

@@ -1,8 +1,7 @@
-//! Session and turn route groups: starting, stopping and talking.
+//! Session and turn groups of commands: starting, stopping and talking.
 
 use curriculum::Level;
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::feedback::FeedbackView;
 use super::mirror::api_enum;
@@ -18,9 +17,8 @@ api_enum! {
 }
 
 /// Where a session's conversation topic comes from.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
-#[ts(export)]
 pub enum TopicChoice {
     /// A topic the learner typed. It is cut to one line of at most 80 characters.
     Typed { text: String },
@@ -28,9 +26,8 @@ pub enum TopicChoice {
     Bank { id: String },
 }
 
-/// `POST /api/sessions`.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::start_session`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct StartSessionRequest {
     pub kind: SessionKind,
     /// The unit of a lesson, checkpoint, drill, or of a conversation that plays
@@ -57,18 +54,16 @@ pub struct StartSessionRequest {
 }
 
 /// How a conversation reaches the learner.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum SessionChannel {
     Voice,
     Text,
 }
 
 /// Where a turn is. Voice and text use different members.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum TurnPhase {
     Listening,
     Transcribing,
@@ -79,9 +74,8 @@ pub enum TurnPhase {
 }
 
 /// How a session stands.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum SessionLife {
     Active,
     Paused,
@@ -92,9 +86,8 @@ pub enum SessionLife {
 }
 
 /// Which engine failed.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum EngineFaultView {
     Microphone,
     SpeechRecognition,
@@ -103,17 +96,15 @@ pub enum EngineFaultView {
 }
 
 /// Who said a line.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum LineRole {
     Learner,
     Tutor,
 }
 
 /// One line of the conversation as the screen shows it.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct TurnLine {
     /// The number the events of this turn carry.
     pub turn: u64,
@@ -133,8 +124,7 @@ pub const RECENT_LINES: usize = 12;
 pub const RECENT_LINE_CHARS: usize = 1_000;
 
 /// The running session, as the snapshot and the start and stop answers show it.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ActiveSessionView {
     pub id: i64,
     pub kind: SessionKind,
@@ -161,8 +151,7 @@ pub struct ActiveSessionView {
 }
 
 /// What a stopped session leaves.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct SessionEnded {
     pub id: i64,
     pub kind: SessionKind,
@@ -172,9 +161,8 @@ pub struct SessionEnded {
     pub feedback: Option<FeedbackView>,
 }
 
-/// `POST /api/sessions/{id}/stop`. The body may be empty.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Default, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::stop_session`. The body may be empty.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default, Serialize, Deserialize)]
 pub struct StopRequest {
     /// Cancel instead of finishing: the stored session is marked aborted, no more
     /// analysis is started and no summary is made.
@@ -182,33 +170,29 @@ pub struct StopRequest {
     pub cancel: bool,
 }
 
-/// `POST /api/sessions/{id}/text`.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::send_text`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SendTextRequest {
     pub text: String,
 }
 
 /// The answer to a turn that was accepted. The reply arrives as events.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct TurnAccepted {
     pub session_id: i64,
     /// The number the events of this turn carry.
     pub turn: u64,
 }
 
-/// `POST /api/sessions/{id}/turns/{seq}/edit`: the learner's corrected words.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::edit_turn`: the learner's corrected words.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct EditTurnRequest {
     pub text: String,
 }
 
 /// Whether the analysis of an edited turn is of the edit.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum EditEffect {
     /// The turn was not stored yet: the model and the analysis see the edit.
     BeforeRecording,
@@ -220,25 +204,22 @@ pub enum EditEffect {
 }
 
 /// The answer to an edit.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct EditResult {
     pub session_id: i64,
     pub turn: u64,
     pub effect: EditEffect,
 }
 
-/// `POST /api/sessions/{id}/push-to-talk`.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::push_to_talk`.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct PushToTalkRequest {
     /// True when the learner presses the key, false when they let go.
     pub pressed: bool,
 }
 
 /// What a command that changes nothing the learner reads answers.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Ack {
     pub ok: bool,
 }

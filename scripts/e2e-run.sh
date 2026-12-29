@@ -9,10 +9,10 @@
 #   sh scripts/e2e-run.sh --dry-run        # print the commands, run nothing
 #
 # The steps, in order:
-#   1. cargo build --release -p tutor-server;
+#   1. cargo build --release -p app-core --example session_host;
 #   2. cargo build --release -p tutor-cli --features test-support;
 #   3. cargo run -p bench --release -- e2e --turns N --out benchmarks/results
-#      --server-bin target/release/tutor-server --voice-bin
+#      --engine-bin target/release/examples/session_host --voice-bin
 #      target/release/tutor-cli --script benchmarks/fixtures/e2e/script.txt
 #      --profile TAG, with the run's own output in <work directory>/e2e.log.
 #
@@ -185,8 +185,8 @@ status_file="$work_dir/e2e.status"
 
 # The three commands, as argument lists, so the printed command and the
 # command that runs cannot drift apart.
-set -- build --release -p tutor-server
-build_server_cmd="cargo $*"
+set -- build --release -p app-core --example session_host
+build_engine_cmd="cargo $*"
 
 set -- build --release -p tutor-cli --features test-support
 build_voice_cmd="cargo $*"
@@ -194,7 +194,7 @@ build_voice_cmd="cargo $*"
 set -- e2e \
     --turns "$turns" \
     --out benchmarks/results \
-    --server-bin target/release/tutor-server \
+    --engine-bin target/release/examples/session_host \
     --voice-bin target/release/tutor-cli \
     --script benchmarks/fixtures/e2e/script.txt \
     --profile "$profile"
@@ -204,7 +204,7 @@ fi
 run_cmd="cargo run -p bench --release -- $*"
 
 if [ "$dry_run" -eq 1 ]; then
-    printf '%s\n' "$build_server_cmd"
+    printf '%s\n' "$build_engine_cmd"
     printf '%s\n' "$build_voice_cmd"
     printf '%s\n' "$run_cmd"
     exit 0
@@ -214,8 +214,8 @@ printf 'e2e-run: work directory: %s\n' "$work_dir"
 mkdir -p "$work_dir"
 rm -f "$status_file"
 
-printf 'e2e-run: building the release server\n'
-eval "$build_server_cmd"
+printf 'e2e-run: building the release engine\n'
+eval "$build_engine_cmd"
 
 printf 'e2e-run: building the release voice client\n'
 eval "$build_voice_cmd"

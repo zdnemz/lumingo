@@ -28,9 +28,9 @@ allow = [
 exceptions = [
   { crate = "borrow-or-share", allow = ["MIT-0"] },
   # webpki-roots holds the CA root certificate data. It is pulled in only by the
-  # build script of sherpa-onnx-sys (through ureq), which downloads the native
-  # library, and only when the optional `sherpa` feature of `speech` is on. It is
-  # not part of the default build. Register row: docs/LICENSE_REGISTER.md section 3.
+  # build script of sherpa-onnx-sys (through ureq), and only when the optional
+  # `sherpa` feature of `speech` is on. The release build has that feature on, but
+  # the script downloads nothing: scripts/sherpa-lib.mjs supplies the library. Register row: docs/LICENSE_REGISTER.md section 3.
   { allow = ["CDLA-Permissive-2.0"], crate = "webpki-roots" },
   # MPL-2.0 (file-level copyleft) is accepted only for these unmodified crates,
   # which harper-core pulls in. They stay crates.io dependencies, never vendored
@@ -39,6 +39,12 @@ exceptions = [
   { allow = ["MPL-2.0"], crate = "colored" },
   { allow = ["MPL-2.0"], crate = "cssparser" },
   { allow = ["MPL-2.0"], crate = "dtoa-short" },
+  # The same licence and the same terms, pulled in by GPUI (gpui-kit). Of the
+  # three only option-ext is in a release, the Linux one; cbindgen is a build
+  # tool. Register row: docs/LICENSE_REGISTER.md section 3.
+  { allow = ["MPL-2.0"], crate = "cbindgen" },
+  { allow = ["MPL-2.0"], crate = "dwrote" },
+  { allow = ["MPL-2.0"], crate = "option-ext" },
 ]
 
 [bans]

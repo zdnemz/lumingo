@@ -3,22 +3,19 @@
 //! estimate.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 use super::feedback::ReadingScoreView;
 use super::sessions::TopicChoice;
 
-/// `POST /api/writing/{session}/drafts`.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::submit_draft`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SubmitDraftRequest {
     pub text: String,
 }
 
 /// Layer one of a draft's feedback, which needs no provider and comes at once.
 /// Layers two and three arrive as a `FeedbackReady` event.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct DraftAccepted {
     pub session_id: i64,
     /// The position of the draft in the stored session.
@@ -32,9 +29,8 @@ pub struct DraftAccepted {
     pub below_minimum: bool,
 }
 
-/// `POST /api/reading/generate`.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::generate_reading`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct GenerateReadingRequest {
     /// A session of kind `reading`.
     pub session_id: i64,
@@ -42,8 +38,7 @@ pub struct GenerateReadingRequest {
 }
 
 /// A word of the passage with its gloss.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct GlossEntryView {
     pub word: String,
     pub gloss_l1: String,
@@ -51,16 +46,14 @@ pub struct GlossEntryView {
 }
 
 /// A question as shown before it is answered: no answer and no explanation.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ReadingQuestionView {
     pub stem: String,
     pub options: Vec<String>,
 }
 
 /// A reading text and its questions.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ReadingTextView {
     pub title: String,
     pub passage: String,
@@ -69,8 +62,7 @@ pub struct ReadingTextView {
 }
 
 /// Where an authored reading set that is offered in place of a generated text lives.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct AuthoredSetView {
     pub unit_id: String,
     pub activity_id: String,
@@ -78,19 +70,17 @@ pub struct AuthoredSetView {
 }
 
 /// Why authored sets are offered.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum ReadingFallbackReasonView {
     ProviderUnavailable,
     /// The model's text failed a check twice.
     Unusable,
 }
 
-/// The answer to `POST /api/reading/generate`.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
+/// The answer to `AppCore::generate_reading`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
-#[ts(export)]
 pub enum ReadingOutcomeView {
     /// A generated text that passed the local checks. It is labelled generated:
     /// the checks cover form, not truth.
@@ -109,9 +99,8 @@ pub enum ReadingOutcomeView {
 }
 
 /// Which text the answers are for.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(tag = "kind", rename_all = "snake_case")]
-#[ts(export)]
 pub enum ReadingTarget {
     Generated {
         content_id: i64,
@@ -122,9 +111,8 @@ pub enum ReadingTarget {
     },
 }
 
-/// `POST /api/reading/{session}/answers`.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+/// `AppCore::answer_reading`.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct AnswerReadingRequest {
     pub target: ReadingTarget,
     /// One entry per question, `null` for one left open.
@@ -132,8 +120,7 @@ pub struct AnswerReadingRequest {
 }
 
 /// The score, with the explanations that were held back until now.
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ReadingAnswered {
     pub score: ReadingScoreView,
 }

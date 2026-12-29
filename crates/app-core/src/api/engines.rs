@@ -1,12 +1,10 @@
 //! The speech and audio engines as the snapshot and the `EngineStatus` event show them.
 
 use serde::{Deserialize, Serialize};
-use ts_rs::TS;
 
 /// Which engine a status is about.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum EngineId {
     /// The microphone.
     AudioInput,
@@ -23,9 +21,8 @@ pub enum EngineId {
 }
 
 /// Where an engine stands.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, TS)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
-#[ts(export)]
 pub enum EngineState {
     /// Not in this executable, not configured, or its files are missing. The
     /// detail says which.
@@ -41,8 +38,7 @@ pub enum EngineState {
 }
 
 /// Which engine and model produced a result, as the engine reports itself.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct EngineModelInfo {
     pub id: String,
     pub version: String,
@@ -51,8 +47,7 @@ pub struct EngineModelInfo {
 }
 
 /// One engine and its state.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, TS)]
-#[ts(export)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct EngineView {
     pub id: EngineId,
     pub state: EngineState,
