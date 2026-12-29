@@ -1,0 +1,1351 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u01",
+  "level": "A2",
+  "sequence": 1,
+  "title": {
+    "en": "How often do you check your phone?",
+    "id": "Seberapa sering kamu cek ponsel?"
+  },
+  "theme": "phone_habits",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u30"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-compare",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask people how often they use their phone and what for, and compare it with my own habits.",
+        "id": "Saya bisa menanyakan seberapa sering dan untuk apa orang memakai ponsel, lalu membandingkannya dengan kebiasaan saya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-my-habits",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe my phone habits on a normal day and say what I never do.",
+        "id": "Saya bisa menceritakan kebiasaan saya memakai ponsel sehari-hari dan apa yang tidak pernah saya lakukan."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-how-often-two",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand how often two people read the news, watch videos or listen to podcasts.",
+        "id": "Saya bisa memahami seberapa sering dua orang membaca berita, menonton video, atau mendengarkan siniar."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-sh-vowels",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'sh' sound in 'finish' and 'shows', and hear the different vowels in 'listen' and 'read'.",
+        "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'finish' dan 'shows', serta membedakan vokal pertama 'listen' dan vokal dalam 'read'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-survey",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read the results of a small survey and see which habits are common.",
+        "id": "Saya bisa membaca hasil survei kecil dan mengetahui kebiasaan mana yang umum."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-post",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short post about my phone habits and one thing I would change.",
+        "id": "Saya bisa menulis unggahan singkat tentang kebiasaan saya memakai ponsel dan satu hal yang ingin saya ubah."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-how-often",
+        "lemma": "how often",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "seberapa sering"
+        },
+        "example": "How often do you call your parents?"
+      },
+      {
+        "id": "v-always",
+        "lemma": "always",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "selalu"
+        },
+        "example": "I always read my messages before breakfast."
+      },
+      {
+        "id": "v-usually",
+        "lemma": "usually",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "biasanya"
+        },
+        "example": "We usually watch a film on Friday night."
+      },
+      {
+        "id": "v-often",
+        "lemma": "often",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sering"
+        },
+        "example": "My brother often sends me funny photos."
+      },
+      {
+        "id": "v-sometimes",
+        "lemma": "sometimes",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kadang-kadang"
+        },
+        "example": "I sometimes play games on the train."
+      },
+      {
+        "id": "v-hardly-ever",
+        "lemma": "hardly ever",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jarang sekali, hampir tidak pernah"
+        },
+        "example": "My grandfather hardly ever uses his phone."
+      },
+      {
+        "id": "v-never",
+        "lemma": "never",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tidak pernah"
+        },
+        "example": "I never answer my phone at dinner."
+      },
+      {
+        "id": "v-once-a-week",
+        "lemma": "once a week",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sekali seminggu"
+        },
+        "example": "I clean my phone once a week."
+      },
+      {
+        "id": "v-twice-a-week",
+        "lemma": "twice a week",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dua kali seminggu"
+        },
+        "example": "She has a video call with her son twice a week."
+      },
+      {
+        "id": "v-three-times-a-day",
+        "lemma": "three times a day",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tiga kali sehari"
+        },
+        "example": "I check my email three times a day."
+      },
+      {
+        "id": "v-less-often",
+        "lemma": "less often",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lebih jarang"
+        },
+        "example": "I want to look at my phone less often."
+      },
+      {
+        "id": "v-check",
+        "lemma": "check",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengecek, memeriksa"
+        },
+        "example": "He checks the weather every morning."
+      },
+      {
+        "id": "v-notification",
+        "lemma": "notification",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "notifikasi, pemberitahuan di ponsel"
+        },
+        "example": "There are nine notifications on my phone."
+      },
+      {
+        "id": "v-news",
+        "lemma": "news",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berita, kabar"
+        },
+        "example": "The news is on at seven."
+      },
+      {
+        "id": "v-video",
+        "lemma": "video",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "video"
+        },
+        "example": "I watch short videos about food."
+      },
+      {
+        "id": "v-podcast",
+        "lemma": "podcast",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "siniar, podcast"
+        },
+        "example": "This podcast is twenty minutes long."
+      },
+      {
+        "id": "v-voice-message",
+        "lemma": "voice message",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pesan suara"
+        },
+        "example": "My aunt sends very long voice messages."
+      },
+      {
+        "id": "v-post",
+        "lemma": "post",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengunggah (di media sosial)"
+        },
+        "example": "They post a new recipe every Monday."
+      },
+      {
+        "id": "v-turn-off",
+        "lemma": "turn off",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mematikan"
+        },
+        "example": "Please turn off your phone in the cinema."
+      },
+      {
+        "id": "v-habit",
+        "lemma": "habit",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kebiasaan"
+        },
+        "example": "A walk after dinner is a good habit."
+      },
+      {
+        "id": "v-survey",
+        "lemma": "survey",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "survei"
+        },
+        "example": "There are five questions in this survey."
+      },
+      {
+        "id": "v-me-neither",
+        "lemma": "Me neither",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Saya juga tidak"
+        },
+        "example": "'I don't like long videos.' 'Me neither!'"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-frequency-adverbs",
+        "name": "always, usually, often, sometimes, hardly ever, never",
+        "pattern": "person + always / usually / often / sometimes / hardly ever / never + verb: I often watch videos. be + always / never ...: My phone is always on. At the end of the sentence: every day, once a week, twice a day, three times a month. Fixed phrases: less often, I want to + verb, one thing I want to change.",
+        "note": {
+          "en": "Put the short word before the verb, but after 'am', 'is' and 'are'. 'Never' and 'hardly ever' already say 'not'.",
+          "id": "'Always' ada di depan kata kerja, sama seperti 'selalu'. Bedanya, 'always' terletak sesudah 'am', 'is', dan 'are'. 'Never' sudah berarti 'tidak pernah', jadi jangan ditambah 'don't'."
+        }
+      },
+      {
+        "id": "g-present-simple-wh",
+        "name": "How often, what, when, where + do / does",
+        "pattern": "How often / What / When / Where / Why + do / does + person + verb? How often does she read the news? With 'for' at the end: What do you use your phone for?",
+        "note": {
+          "en": "Put 'do' or 'does' after the question word. Then use the verb with no -s.",
+          "id": "Dalam bahasa Indonesia cukup 'Seberapa sering kamu ...?'. Dalam bahasa Inggris, 'do' atau 'does' wajib ada setelah kata tanya."
+        }
+      },
+      {
+        "id": "g-present-simple-doesnt",
+        "name": "doesn't + verb",
+        "pattern": "he / she / name + doesn't + verb: She doesn't watch videos. I / you / we / they + don't + verb.",
+        "note": {
+          "en": "No -s after 'doesn't'. 'Never' is different: she never watches.",
+          "id": "Setelah 'doesn't', kata kerjanya tanpa -s. Setelah 'never', akhiran -s tetap ada: 'she never watches'."
+        }
+      }
+    ],
+    "functions": [
+      "saying_how_often",
+      "comparing_habits"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-sh-finish",
+        "focus": "The 'sh' sound in 'finish' and 'shows', not 's'",
+        "phonemes": [
+          "SH"
+        ],
+        "examples": [
+          "finish",
+          "shows",
+          "she"
+        ]
+      },
+      {
+        "id": "p-ih-iy",
+        "focus": "The short vowel in 'listen' and the long vowel in 'read'",
+        "phonemes": [
+          "IH",
+          "IY"
+        ],
+        "examples": [
+          "listen",
+          "finish",
+          "read",
+          "week"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-scale",
+      "kind": "explanation",
+      "text": {
+        "en": "From 100 to 0: always, usually, often, sometimes, hardly ever, never. 'Hardly ever' is almost 'never'.",
+        "id": "Urutannya dari yang paling sering: 'always', 'usually', 'often', 'sometimes', 'hardly ever', 'never'. 'Hardly ever' berarti jarang sekali, hampir tidak pernah."
+      },
+      "examples": [
+        {
+          "en": "I usually read the news in the morning.",
+          "id": "Saya biasanya membaca berita pada pagi hari."
+        },
+        {
+          "en": "My father hardly ever sends messages.",
+          "id": "Ayah saya jarang sekali mengirim pesan."
+        }
+      ]
+    },
+    {
+      "id": "pr-position",
+      "kind": "explanation",
+      "text": {
+        "en": "Put these words before the verb: 'I always check'. Put them after 'am', 'is' and 'are': 'It is always on'.",
+        "id": "Letakkan kata-kata ini sebelum kata kerja: 'I always check'. Kalau kalimatnya memakai 'am', 'is', atau 'are', letakkan sesudahnya: 'It is always on'."
+      },
+      "examples": [
+        {
+          "en": "She often watches videos about animals.",
+          "id": "Dia sering menonton video tentang hewan."
+        },
+        {
+          "en": "I'm never online on Sunday morning.",
+          "id": "Saya tidak pernah daring pada Minggu pagi."
+        }
+      ]
+    },
+    {
+      "id": "pr-times",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'once', 'twice', and then 'three times', 'four times'. After that, use 'a day', 'a week' or 'a month'. Put it at the end.",
+        "id": "Untuk sekali pakai 'once' dan untuk dua kali pakai 'twice'. Mulai dari tiga, pakai angka + 'times'. 'A week' di sini berarti 'per minggu'. Letakkan di akhir kalimat."
+      },
+      "examples": [
+        {
+          "en": "I call my grandmother twice a week.",
+          "id": "Saya menelepon nenek dua kali seminggu."
+        },
+        {
+          "en": "He checks his email four times a day.",
+          "id": "Dia mengecek email empat kali sehari."
+        }
+      ]
+    },
+    {
+      "id": "pr-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'do' or 'does' after 'How often' and 'What'. For a reason to use something, ask 'What ... for?'",
+        "id": "Setelah 'How often' atau 'What', jangan lupa 'do' atau 'does'. Untuk menanyakan 'untuk apa', letakkan 'for' di akhir pertanyaan, bukan di awal."
+      },
+      "examples": [
+        {
+          "en": "How often does your son play games?",
+          "id": "Seberapa sering anakmu bermain gim?"
+        },
+        {
+          "en": "What do you use your tablet for?",
+          "id": "Kamu memakai tabletmu untuk apa?"
+        }
+      ]
+    },
+    {
+      "id": "pr-never",
+      "kind": "explanation",
+      "text": {
+        "en": "'Never' is 'not at any time'. Do not use it with 'don't' or 'doesn't'. Say 'She never reads' or 'She doesn't read'.",
+        "id": "'Tidak pernah' terdiri dari dua kata, tetapi 'never' cukup satu. Jangan berkata 'I don't never'. Perhatikan juga akhiran -s: 'she never reads', tetapi 'she doesn't read'."
+      },
+      "examples": [
+        {
+          "en": "Tomi never posts photos.",
+          "id": "Tomi tidak pernah mengunggah foto."
+        },
+        {
+          "en": "Tomi doesn't post photos.",
+          "id": "Tomi tidak mengunggah foto."
+        }
+      ]
+    },
+    {
+      "id": "pr-compare",
+      "kind": "explanation",
+      "text": {
+        "en": "Is it the same for you? Say 'Me too' after a yes sentence, and 'Me neither' after a sentence with 'not' or 'never'. Is it different? Start with 'Really? I ...'",
+        "id": "Kalau kebiasaanmu sama, jawab 'Me too' untuk kalimat positif dan 'Me neither' untuk kalimat dengan 'not' atau 'never'. Kalau berbeda, mulailah dengan 'Really? I ...'."
+      },
+      "examples": [
+        {
+          "en": "'I often read in bed.' 'Me too!'",
+          "id": "'Saya sering membaca di tempat tidur.' 'Saya juga!'"
+        },
+        {
+          "en": "'I never listen to the radio.' 'Me neither.'",
+          "id": "'Saya tidak pernah mendengarkan radio.' 'Saya juga tidak.'"
+        }
+      ]
+    },
+    {
+      "id": "pr-change",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn 'I want to' + verb as one phrase. Use it for a habit you want to change.",
+        "id": "Hafalkan 'I want to' + kata kerja sebagai satu frasa. Pakai frasa ini untuk kebiasaan yang ingin kamu ubah."
+      },
+      "examples": [
+        {
+          "en": "I want to check my phone less often.",
+          "id": "Saya ingin lebih jarang mengecek ponsel."
+        }
+      ]
+    },
+    {
+      "id": "pr-on-phone",
+      "kind": "tip",
+      "text": {
+        "en": "Say 'on my phone', not 'in my phone'. 'News' has an -s, but it is one thing: 'The news is good.'",
+        "id": "Kita berkata 'di ponsel', tetapi bahasa Inggris memakai 'on my phone'. 'News' berakhiran -s, tetapi dianggap tunggal, jadi pakai 'is'."
+      }
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "For 'sh' in 'finish' and 'shows', make your lips round: 'shhh'. The vowel in 'listen' is short. The vowel in 'read' is long, and your lips smile.",
+        "id": "Untuk 'sh', majukan bibir seperti saat menyuruh orang diam: 'sssh'. Jangan menggantinya dengan s. Vokal dalam 'listen' pendek dan santai. Vokal dalam 'read' panjang, dengan bibir seperti tersenyum."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-phone-again",
+      "title": "Your phone again!",
+      "context": {
+        "en": "Nurul and Tomas work in the same office. They are having lunch, and Tomas's phone is on the table.",
+        "id": "Nurul dan Tomas bekerja di kantor yang sama. Mereka sedang makan siang, dan ponsel Tomas ada di atas meja."
+      },
+      "turns": [
+        {
+          "speaker": "Nurul",
+          "text": "Your phone never stops, Tomas! What is it now?"
+        },
+        {
+          "speaker": "Tomas",
+          "text": "It's my family group chat. My brothers send videos all day."
+        },
+        {
+          "speaker": "Nurul",
+          "text": "How often do you check it?"
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Every ten minutes, I think. I always read my messages. And you?"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "Only three times a day. My phone is usually in my bag."
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Really? How do you get the news?"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "I listen to a podcast on the bus. What about you?"
+        },
+        {
+          "speaker": "Tomas",
+          "text": "I hardly ever listen to podcasts. I read the news in bed, and then I watch cooking shows. I never finish them!"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "My husband does that too. He doesn't turn off his phone before midnight."
+        },
+        {
+          "speaker": "Tomas",
+          "text": "And do you post photos of your lunch?"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "No, I never post anything."
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Me neither. But I want to check my phone less often. It's a bad habit."
+        },
+        {
+          "speaker": "Nurul",
+          "text": "Then turn off the notifications. Start with your brothers!"
+        },
+        {
+          "speaker": "Tomas",
+          "text": "Good idea. Oh, wait. It's my brother. It's a video of a cat on a bike!"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "A cat on a bike? OK, show me!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-habits"
+      ],
+      "instructions": {
+        "en": "Match the words with their meanings.",
+        "id": "Pasangkan kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "notification",
+          "right": "pemberitahuan di ponsel"
+        },
+        {
+          "left": "voice message",
+          "right": "pesan suara"
+        },
+        {
+          "left": "habit",
+          "right": "kebiasaan"
+        },
+        {
+          "left": "turn off",
+          "right": "mematikan"
+        },
+        {
+          "left": "check",
+          "right": "mengecek"
+        },
+        {
+          "left": "hardly ever",
+          "right": "jarang sekali"
+        },
+        {
+          "left": "usually",
+          "right": "biasanya"
+        },
+        {
+          "left": "less often",
+          "right": "lebih jarang"
+        }
+      ]
+    },
+    {
+      "id": "a02-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-compare",
+        "o4-sh-vowels"
+      ],
+      "instructions": {
+        "en": "Listen to Nurul and Tomas. Repeat each line.",
+        "id": "Dengarkan Nurul dan Tomas. Tirukan setiap baris."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-phone-again"
+    },
+    {
+      "id": "a03-gap-how-often",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-habits",
+        "o5-read-survey"
+      ],
+      "instructions": {
+        "en": "Read the notes about Arga's phone. Type 'always', 'hardly ever', 'never', 'once' or 'twice'. Use each answer one time.",
+        "id": "Baca catatan tentang ponsel Arga. Ketik 'always', 'hardly ever', 'never', 'once', atau 'twice'. Pakai setiap jawaban satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "The news: at breakfast, seven days a week.\nArga ___ reads the news at breakfast.\n\nA history podcast: Tuesday and Friday.\nArga listens to it ___ a week.\n\nVoice messages: one in January and one in October.\nArga ___ sends voice messages.\n\nGames: zero!\nArga ___ plays games.\n\nPhotos: a new photo every Sunday.\nArga posts a photo ___ a week.",
+      "answers": [
+        [
+          "always"
+        ],
+        [
+          "twice"
+        ],
+        [
+          "hardly ever"
+        ],
+        [
+          "never"
+        ],
+        [
+          "once"
+        ]
+      ],
+      "explanation": {
+        "en": "Seven days a week is 'always'. Two days is 'twice a week', and one day is 'once a week'. Two messages in a year is 'hardly ever'.",
+        "id": "Tujuh hari seminggu berarti 'always'. Dua hari berarti 'twice a week', dan satu hari berarti 'once a week'. Dua pesan dalam setahun berarti 'hardly ever', sedangkan nol berarti 'never'."
+      }
+    },
+    {
+      "id": "a04-mcq-question",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-compare"
+      ],
+      "instructions": {
+        "en": "Read the answer. Choose the question.",
+        "id": "Baca jawabannya. Pilih pertanyaan yang tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "\"___\"\n\"Three times a week, on my way to work.\"",
+      "options": [
+        "How often you listen to podcasts?",
+        "What time do you listen to podcasts?",
+        "How many podcasts are on your phone?",
+        "How often do you listen to podcasts?"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "en": "'Three times a week' is the answer to 'How often'. The question also needs 'do'.",
+        "id": "'Three times a week' menjawab 'How often'. Pertanyaannya juga memerlukan 'do' sebelum 'you'. Tanpa 'do', kalimat itu mengikuti susunan bahasa Indonesia."
+      }
+    },
+    {
+      "id": "a05-gap-position",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-my-habits"
+      ],
+      "instructions": {
+        "en": "Lukman talks about his family. Use the two parts in brackets. Put them in the right order and change the verb if you need to.",
+        "id": "Lukman bercerita tentang keluarganya. Pakai dua bagian dalam kurung. Susun dengan urutan yang tepat, dan ubah kata kerjanya jika perlu."
+      },
+      "scoring": "deterministic",
+      "text": "Lukman: \"My wife and I have very different habits. My phone ___ (be / always) on, but she ___ (turn off / usually) her phone at nine. She ___ (read / never) the news. I ___ (check / often) it at work. But we ___ (be / hardly ever) on our phones at dinner.\"",
+      "answers": [
+        [
+          "is always"
+        ],
+        [
+          "usually turns off"
+        ],
+        [
+          "never reads"
+        ],
+        [
+          "often check"
+        ],
+        [
+          "are hardly ever"
+        ]
+      ],
+      "explanation": {
+        "en": "The short word goes before a verb, but after 'is' and 'are'. With 'she', keep the -s: 'never reads'.",
+        "id": "Kata seperti 'always' diletakkan sebelum kata kerja, tetapi sesudah 'is' dan 'are'. Untuk 'she', akhiran -s tetap ada, juga setelah 'never': 'never reads'."
+      }
+    },
+    {
+      "id": "a06-reorder-for",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-compare"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "for",
+        "tablet",
+        "use",
+        "What",
+        "his",
+        "does",
+        "Tomas"
+      ],
+      "answer": "What does Tomas use his tablet for",
+      "explanation": {
+        "en": "Start with 'What does'. The word 'for' goes at the end.",
+        "id": "Mulai dengan 'What does'. Kata 'for' ada di akhir, berbeda dengan 'untuk apa' dalam bahasa Indonesia."
+      }
+    },
+    {
+      "id": "a07-pairs-sh-vowels",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-vowels"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? The meanings are not important here.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Arti kata-katanya tidak penting di sini."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "she",
+          "b": "see",
+          "focus": "SH and S"
+        },
+        {
+          "a": "save",
+          "b": "shave",
+          "focus": "SH and S"
+        },
+        {
+          "a": "shelf",
+          "b": "self",
+          "focus": "SH and S"
+        },
+        {
+          "a": "it",
+          "b": "eat",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "feel",
+          "b": "fill",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "chip",
+          "b": "cheap",
+          "focus": "IH and IY"
+        }
+      ]
+    },
+    {
+      "id": "a08-listen-karin",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-how-often-two"
+      ],
+      "instructions": {
+        "en": "Listen to a voice message from your friend Karin. Then choose the answer.",
+        "id": "Dengarkan pesan suara dari temanmu, Karin. Lalu pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Karin. I hardly ever open this chat from Monday to Friday. I usually read everything on Saturday. Is it important? My work phone is always on. Bye!",
+      "stem": "It's Tuesday, and you need an answer from Karin today. What do you do?",
+      "options": [
+        "Call her work phone.",
+        "Send her a message in the chat.",
+        "Wait for her call at the weekend."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "She only opens the chat at the weekend, but her work phone is always on.",
+        "id": "Karin hanya membuka obrolan itu pada akhir pekan. Hari ini Selasa, jadi telepon ponsel kerjanya, yang selalu menyala."
+      }
+    },
+    {
+      "id": "a09-match-answers",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-compare"
+      ],
+      "instructions": {
+        "en": "Match each question with its answer.",
+        "id": "Pasangkan setiap pertanyaan dengan jawabannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "How often do you clean your phone?",
+          "right": "Once a month."
+        },
+        {
+          "left": "When do you read the news?",
+          "right": "Before breakfast."
+        },
+        {
+          "left": "Where do you listen to podcasts?",
+          "right": "On the bus."
+        },
+        {
+          "left": "What do you use your phone for?",
+          "right": "Maps and music."
+        },
+        {
+          "left": "Why do you turn off notifications?",
+          "right": "Because I want to sleep."
+        },
+        {
+          "left": "How many group chats do you have?",
+          "right": "Six."
+        }
+      ]
+    },
+    {
+      "id": "a10-read-survey",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-survey"
+      ],
+      "instructions": {
+        "en": "Read the results of a class survey. Then answer the questions.",
+        "id": "Baca hasil survei sebuah kelas. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "OUR CLASS SURVEY: PHONES\n\nThere are twenty students in our evening class. Here are our answers.\n\nMessages: We all read our messages every day. Fourteen people do it before breakfast.\n\nNews: Eleven people read the news on their phones every day, and six read it once or twice a week. The other three never do. They watch it on TV with their families.\n\nVideos: Sixteen people watch short videos every evening. The other four have babies at home. \"I'm always in bed at nine!\" says Hasan.\n\nPodcasts: Only two people often listen to podcasts, and five sometimes do. The other thirteen hardly ever listen to them.\n\nNotifications: Eight people turn off their notifications at night. The other twelve never do, and they all say the same thing: \"I don't sleep well.\"\n\nAnd our teacher? Clara doesn't have a smartphone. She has a small old phone, and she only uses it for calls.",
+      "questions": [
+        {
+          "stem": "Every student in the class ___.",
+          "options": [
+            "reads the news on a phone",
+            "gets up and checks messages first",
+            "looks at messages every day"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "'We all' is every student. But only fourteen people read messages before breakfast, and three people never read the news on a phone.",
+            "id": "'We all' berarti semua orang. Hanya empat belas orang yang membaca pesan sebelum sarapan, dan tiga orang tidak pernah membaca berita di ponsel."
+          }
+        },
+        {
+          "stem": "Why doesn't Hasan watch videos every evening?",
+          "options": [
+            "He has a baby and goes to bed early.",
+            "He watches TV with his family.",
+            "He doesn't have a smartphone."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Hasan is one of the four people with babies at home, and he is in bed at nine. Three other people watch TV with their families.",
+            "id": "Hasan termasuk empat orang yang punya bayi di rumah, dan jam sembilan dia sudah di tempat tidur. Yang menonton TV bersama keluarga adalah tiga orang lain."
+          }
+        },
+        {
+          "stem": "Your friend says, \"Podcasts are popular in this class.\" What is a good answer?",
+          "options": [
+            "Yes. Thirteen people listen to them.",
+            "No. Only seven people sometimes or often listen.",
+            "Yes. Five people listen every day."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Two people often listen and five sometimes listen. That is seven of twenty.",
+            "id": "Dua orang sering mendengarkan dan lima orang kadang-kadang, jadi hanya tujuh dari dua puluh orang. Tiga belas orang lainnya jarang sekali."
+          }
+        },
+        {
+          "stem": "Twelve people have the same problem. What can they change?",
+          "options": [
+            "They can read messages before breakfast.",
+            "They can turn off their phones in class.",
+            "They can turn off their notifications at night."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "They don't sleep well, and their notifications are always on at night.",
+            "id": "Masalah mereka sama: tidurnya tidak nyenyak. Kebiasaan mereka juga sama: notifikasinya tidak pernah dimatikan pada malam hari."
+          }
+        },
+        {
+          "stem": "What is true about Clara?",
+          "options": [
+            "She never talks to people on the phone.",
+            "She can't watch videos on her phone.",
+            "She turns off her phone in the evening."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Her phone is small and old, and she only uses it for calls.",
+            "id": "Clara tidak punya ponsel pintar. Ponsel lamanya hanya dipakai untuk menelepon, jadi dia tetap berbicara lewat telepon."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a11-roleplay-vera",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-compare"
+      ],
+      "instructions": {
+        "en": "Talk with Vera about phone habits.",
+        "id": "Berbicaralah dengan Vera tentang kebiasaan memakai ponsel."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Vera is a new colleague in your office. It's lunchtime, and she's looking at her phone. Ask about her phone habits, and tell her about your habits. What is the same? What is different?",
+        "id": "Vera adalah rekan kerja baru di kantormu. Sekarang jam makan siang, dan dia sedang melihat ponselnya. Tanyakan kebiasaannya memakai ponsel, lalu ceritakan kebiasaanmu. Apa yang sama? Apa yang berbeda?"
+      },
+      "tutor_role": "Vera, a friendly new colleague, thirty years old. She speaks slowly, in short sentences, in the present simple only. She checks her messages about ten times a day. She reads the news once a day, after lunch. She often listens to podcasts about animals, and she never posts photos. The small surprise: every Sunday her phone is off, in a kitchen cupboard, and her mother calls the neighbour. She tells the learner this only after two or three questions. She answers one question at a time, and then asks one back: 'And you? How often do you ...?' If the learner only says yes or no, she asks 'What do you use it for?' At the end she asks 'What do you want to change?'",
+      "learner_role": {
+        "en": "Yourself, a colleague with your own phone habits",
+        "id": "Dirimu sendiri, rekan kerja dengan kebiasaanmu sendiri"
+      },
+      "goals": [
+        {
+          "en": "Ask how often: 'How often do you check your messages?'",
+          "id": "Tanyakan seberapa sering: 'How often do you check your messages?'"
+        },
+        {
+          "en": "Ask what for: 'What do you use your phone for?'",
+          "id": "Tanyakan untuk apa: 'What do you use your phone for?'"
+        },
+        {
+          "en": "Say two of your habits: 'I usually read the news in bed.'",
+          "id": "Sebutkan dua kebiasaanmu: 'I usually read the news in bed.'"
+        },
+        {
+          "en": "Say what is the same or different: 'Me too', 'Me neither' or 'Really? I never ...'",
+          "id": "Katakan apa yang sama atau berbeda: 'Me too', 'Me neither', atau 'Really? I never ...'"
+        },
+        {
+          "en": "Say one thing you want to change: 'I want to ...'",
+          "id": "Sebutkan satu hal yang ingin kamu ubah: 'I want to ...'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-frequency-adverbs",
+        "g-present-simple-wh"
+      ],
+      "target_vocab_ids": [
+        "v-how-often",
+        "v-check",
+        "v-hardly-ever",
+        "v-me-neither",
+        "v-less-often"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a12-fix-position",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-post",
+        "o2-my-habits"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My mother doesn't never answer voice messages.",
+      "accepted_answers": [
+        "My mother never answers voice messages.",
+        "My mother doesn't answer voice messages.",
+        "My mother does not answer voice messages.",
+        "My mother doesn't ever answer voice messages.",
+        "My mother does not ever answer voice messages."
+      ],
+      "error_category": "negation",
+      "explanation": {
+        "en": "'Never' already says 'not'. Use 'never' with 'answers', or use 'doesn't' with 'answer'.",
+        "id": "'Never' sudah berarti 'tidak pernah', jadi 'doesn't' tidak diperlukan. Setelah 'never', pakai 'answers' dengan -s."
+      }
+    },
+    {
+      "id": "a13-read-cafe",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-survey"
+      ],
+      "instructions": {
+        "en": "Read the notice in a cafe. Then choose the answer.",
+        "id": "Baca pengumuman di sebuah kafe. Lalu pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "passage": "WEDNESDAY EVENING: NO PHONES!\n\nOn Wednesday evenings we don't have phones on our tables. Put your phone in the box next to the door. We never open the box before nine o'clock.\n\nDo you need your phone for your children or your parents? Talk to Dita at the desk. She can keep it there and listen for your calls.\n\nEnjoy your dinner, and talk to your friends!",
+      "stem": "It's Wednesday evening, and Yudi is here for dinner. His mother is ill, and she often calls him in the evening. What can he do with his phone?",
+      "options": [
+        "Put it in the box and take it at eight.",
+        "Give it to Dita at the desk.",
+        "Turn it off and put it on the table."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Yudi needs his phone for his mother. Dita keeps phones like this at the desk and listens for calls.",
+        "id": "Yudi memerlukan ponselnya karena ibunya sering menelepon. Untuk keadaan seperti ini, ponsel dititipkan kepada Dita. Kotak di dekat pintu tidak pernah dibuka sebelum jam sembilan."
+      }
+    },
+    {
+      "id": "a14-read-aloud-shows",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-vowels"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'sh' in 'she', 'finishes' and 'shows'. Make the vowel short in 'listen' and long in 'read'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan 'sh' dalam 'she', 'finishes', dan 'shows'. Vokal 'listen' pendek, sedangkan vokal 'read' panjang."
+      },
+      "scoring": "pron",
+      "text": "She finishes work at six and watches cooking shows. I listen to music every evening. Do you read in bed?",
+      "focus_phonemes": [
+        "SH",
+        "IH",
+        "IY"
+      ]
+    },
+    {
+      "id": "a15-gap-do-does",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-compare"
+      ],
+      "instructions": {
+        "en": "Type 'do', 'does', 'don't' or 'doesn't'. Use each word one time.",
+        "id": "Ketik 'do', 'does', 'don't', atau 'doesn't'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Rama: \"How often ___ your parents call you?\"\nOlga: \"Every Sunday. My mother calls me, but my father ___ like phones.\"\nRama: \"What ___ he do all day?\"\nOlga: \"He works in the garden. And please call my parents, Rama. They ___ read messages.\"",
+      "answers": [
+        [
+          "do"
+        ],
+        [
+          "doesn't",
+          "does not"
+        ],
+        [
+          "does"
+        ],
+        [
+          "don't",
+          "do not"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'do' and 'don't' with 'your parents' and 'they'. Use 'does' and 'doesn't' with 'my father' and 'he'.",
+        "id": "'Your parents' dan 'they' memakai 'do' dan 'don't'. 'My father' dan 'he' memakai 'does' dan 'doesn't'. Kata 'but' dan 'please call' menunjukkan mana yang bermakna 'tidak'."
+      }
+    },
+    {
+      "id": "a16-listen-wayan",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-how-often-two"
+      ],
+      "instructions": {
+        "en": "Wayan talks about phones at home. Listen, then answer the questions.",
+        "id": "Wayan bercerita tentang ponsel di rumahnya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, I'm Wayan. My wife and I both have phones, but our habits are very different. I read the news at breakfast, and then again before bed. My wife never reads it. She listens to a podcast every morning in the kitchen, and that's her news. In the evening she hardly ever uses her phone. And me? I watch videos about old motorbikes. At ten o'clock she always says, turn it off! And I always say, just one more!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "How often does Wayan read the news?",
+          "options": [
+            "Once a day",
+            "Twice a day",
+            "Twice a week"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He reads it at breakfast and before bed. That is twice a day.",
+            "id": "Wayan membaca berita saat sarapan dan sekali lagi sebelum tidur, jadi dua kali sehari."
+          }
+        },
+        {
+          "stem": "How does his wife get the news?",
+          "options": [
+            "She listens to it.",
+            "She reads it at breakfast.",
+            "Wayan tells her."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She never reads the news. Her podcast is her news.",
+            "id": "Istrinya tidak pernah membaca berita. Dia mendapat berita dari siniar yang didengarkannya di dapur."
+          }
+        },
+        {
+          "stem": "Who usually uses a phone in the evening?",
+          "options": [
+            "Both of them",
+            "Only Wayan's wife",
+            "Only Wayan"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "His wife hardly ever uses her phone in the evening, but Wayan watches videos.",
+            "id": "Pada malam hari istrinya jarang sekali memakai ponsel, sedangkan Wayan menonton video."
+          }
+        },
+        {
+          "stem": "What does his wife want at ten o'clock?",
+          "options": [
+            "One more video",
+            "No more videos",
+            "A video about motorbikes"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She says 'turn it off'. Wayan is the person who wants one more.",
+            "id": "Istrinya berkata 'turn it off', artinya matikan. Yang ingin menonton satu video lagi adalah Wayan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-speak-normal-day",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-my-habits"
+      ],
+      "instructions": {
+        "en": "Speak for about forty seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A friend from another country asks about your phone habits. Talk about a normal day, from morning to night. Say what you usually do on your phone and when. Say how often you check your messages. Then say one thing you never do on your phone.",
+        "id": "Seorang teman dari negara lain bertanya tentang kebiasaanmu memakai ponsel. Ceritakan satu hari yang biasa, dari pagi sampai malam. Sebutkan apa yang biasanya kamu lakukan dengan ponsel dan kapan. Sebutkan seberapa sering kamu mengecek pesan. Lalu sebutkan satu hal yang tidak pernah kamu lakukan dengan ponsel."
+      },
+      "content_points": [
+        "two things the speaker usually does on the phone, with the time of day",
+        "how often the speaker checks messages",
+        "one thing the speaker never does on the phone"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I always my phone. Morning message. I watch video night. Never game."
+        },
+        {
+          "band": "at",
+          "text": "I check my messages about ten times a day. In the morning I usually read the news on my phone. On the train I listen to music, and I sometimes play games. In the evening I often watch videos about cooking. I never use my phone at dinner. My mother doesn't like it!"
+        },
+        {
+          "band": "above",
+          "text": "My phone is always next to my bed, and that's my first bad habit! I check my messages before I say good morning to my husband. On the way to work I usually listen to a podcast about history because the bus is slow. I hardly ever look at my phone in the office, but I send my children a voice message twice a day. In the evening we often watch a funny video together. I never post photos of my family, and I never answer calls after nine o'clock. That's a good habit, I think."
+        }
+      ],
+      "min_words": 25,
+      "max_words": 130
+    },
+    {
+      "id": "a18-write-post",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-post"
+      ],
+      "instructions": {
+        "en": "Write a short post for your class group.",
+        "id": "Tulislah unggahan singkat untuk grup kelasmu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your English class has an online group. This week's topic is 'My phone and me'. Write a post for your classmates. Say what you use your phone for. Write about two or three habits and how often you do them. Write one thing you want to change. End with a question for your classmates.",
+        "id": "Kelas bahasa Inggrismu punya grup daring. Topik minggu ini adalah 'My phone and me'. Tulis unggahan untuk teman-teman sekelasmu. Tulis untuk apa kamu memakai ponsel. Ceritakan dua atau tiga kebiasaan dan seberapa sering kamu melakukannya. Tulis satu hal yang ingin kamu ubah. Tutup dengan satu pertanyaan untuk teman-temanmu."
+      },
+      "content_points": [
+        "what the writer uses the phone for",
+        "two or three habits, with how often",
+        "one thing the writer wants to change",
+        "a question for the classmates"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I use phone every day. I am always watch video. I check message many time. It's not good."
+        },
+        {
+          "band": "at",
+          "text": "Hi, everyone! I use my phone for messages and maps. I check it every hour, and I usually watch videos after work. I hardly ever read the news. My phone is always on my bed at night, and I don't sleep well. I want to turn off my notifications at ten o'clock. How often do you check your phone?"
+        },
+        {
+          "band": "above",
+          "text": "Hello, class! My phone is my map, my radio and my alarm clock. I listen to an English podcast three times a week, and I always write down two new words. That's my good habit. My bad habit is short videos. I usually say 'only five minutes', but it's never five minutes! My daughter doesn't have a phone, and she often says, 'Mum, look at me, not at the video.' She's right. I want to put my phone in a drawer after dinner and read a book with her. What about you? What do you use your phone for in the evening?"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-position",
+      "a15-gap-do-does",
+      "a10-read-survey",
+      "a16-listen-wayan",
+      "a17-speak-normal-day",
+      "a18-write-post",
+      "a12-fix-position"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-frequency-adverbs",
+      "g-present-simple-wh",
+      "g-present-simple-doesnt"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-how-often"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-usually"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hardly-ever"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-twice-a-week"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-less-often"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-check"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-news"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-turn-off"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-habit"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-me-neither"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-frequency-adverbs"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-wh"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-sh-finish"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ih-iy"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. 'I want to' and 'less often' are taught as fixed phrases, because infinitives and comparatives come later in A2."
+  }
+}
