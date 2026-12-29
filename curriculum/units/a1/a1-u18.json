@@ -1,0 +1,1264 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u18",
+  "level": "A1",
+  "sequence": 18,
+  "title": {
+    "en": "Can I have the menu, please?",
+    "id": "Boleh minta menunya?"
+  },
+  "theme": "ordering_food",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u17"
+  ],
+  "objectives": [
+    {
+      "id": "o1-order-food",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can order food and drinks in a café and ask for the bill.",
+        "id": "Saya bisa memesan makanan dan minuman di kafe serta meminta bon."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-say-what-it-costs",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say what I want from a menu and what it costs.",
+        "id": "Saya bisa menyebutkan pesanan saya dari menu dan harganya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-order-and-total",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand an order and the total price in a café.",
+        "id": "Saya bisa memahami pesanan dan total harga di kafe."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-uh-uw-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowels in 'sugar' and 'juice'.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'sugar' dan 'juice'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-menu",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can find a meal, a drink and their prices on a menu.",
+        "id": "Saya bisa menemukan makanan, minuman, dan harganya di menu."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-review",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short review of a place where I eat.",
+        "id": "Saya bisa menulis ulasan singkat tentang tempat makan langganan saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-menu",
+        "lemma": "menu",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menu, daftar makanan dan minuman"
+        },
+        "example": "The menu is on the table."
+      },
+      {
+        "id": "v-order",
+        "lemma": "order",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pesanan"
+        },
+        "example": "Here's your order: two coffees and a cake."
+      },
+      {
+        "id": "v-bill",
+        "lemma": "bill",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tagihan, bon (di restoran)"
+        },
+        "example": "Here's the bill for table five."
+      },
+      {
+        "id": "v-soup",
+        "lemma": "soup",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sup"
+        },
+        "example": "The chicken soup is very good here."
+      },
+      {
+        "id": "v-salad",
+        "lemma": "salad",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "salad (campuran sayur atau buah segar)"
+        },
+        "example": "I have a salad for lunch."
+      },
+      {
+        "id": "v-sandwich",
+        "lemma": "sandwich",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "roti lapis, sandwich"
+        },
+        "example": "I like egg sandwiches."
+      },
+      {
+        "id": "v-cake",
+        "lemma": "cake",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kue (seperti kue bolu)"
+        },
+        "example": "This banana cake is lovely."
+      },
+      {
+        "id": "v-ice-cream",
+        "lemma": "ice cream",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "es krim"
+        },
+        "example": "The children like ice cream."
+      },
+      {
+        "id": "v-fried-rice",
+        "lemma": "fried rice",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "nasi goreng"
+        },
+        "example": "My father makes good fried rice."
+      },
+      {
+        "id": "v-hot",
+        "lemma": "hot",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "panas"
+        },
+        "example": "The tea is very hot."
+      },
+      {
+        "id": "v-cold",
+        "lemma": "cold",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dingin"
+        },
+        "example": "This water is very cold."
+      },
+      {
+        "id": "v-cup",
+        "lemma": "cup",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "cangkir"
+        },
+        "example": "I drink a cup of coffee every morning."
+      },
+      {
+        "id": "v-glass",
+        "lemma": "glass",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "gelas"
+        },
+        "example": "Can I have a glass of water, please?"
+      },
+      {
+        "id": "v-spoon",
+        "lemma": "spoon",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sendok"
+        },
+        "example": "The spoons are next to the cups."
+      },
+      {
+        "id": "v-fork",
+        "lemma": "fork",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "garpu"
+        },
+        "example": "There isn't a fork on my table."
+      },
+      {
+        "id": "v-waiter",
+        "lemma": "waiter",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pelayan (restoran atau kafe)"
+        },
+        "example": "The waiter is very kind."
+      },
+      {
+        "id": "v-delicious",
+        "lemma": "delicious",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lezat, enak sekali"
+        },
+        "example": "Your noodles are delicious!"
+      },
+      {
+        "id": "v-or",
+        "lemma": "or",
+        "pos": "conjunction",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "atau"
+        },
+        "example": "Tea or coffee?"
+      },
+      {
+        "id": "v-anything-else",
+        "lemma": "Anything else?",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Ada lagi? Ada tambahan lain?"
+        },
+        "example": "One soup and one tea. Anything else?"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-can-requests",
+        "name": "Can I have ...? Can we have ...?",
+        "pattern": "Can I have + thing, please? Can we have + thing, please? Answer: Yes. Here you are. / Sorry, we don't have ... The waiter: Can I have your order, please?",
+        "note": {
+          "en": "Ask for a thing with 'Can I have ...?' For you and a friend: 'Can we have ...?'",
+          "id": "Pakai 'Can I have ...?' untuk meminta sesuatu dengan sopan, dan 'Can we have ...?' jika kamu tidak sendirian."
+        }
+      },
+      {
+        "id": "g-article-the",
+        "name": "the menu, the bill, the soup",
+        "pattern": "a + new thing: Can I have a fork, please? the + thing we both know: Can I have the bill, please? The soup is cold.",
+        "note": {
+          "en": "There is one bill for your table, so say 'the bill'.",
+          "id": "Pakai 'the' jika kalian sama-sama tahu barang yang mana: 'the bill' adalah tagihan untuk mejamu."
+        }
+      },
+      {
+        "id": "g-how-much-is",
+        "name": "How much with food and drinks",
+        "pattern": "How much is the + food or drink? It's + price. How much are the + foods or drinks? They're + price.",
+        "note": {
+          "en": "One soup: 'How much is ...?' Sandwiches: 'How much are ...?'",
+          "id": "Satu makanan: 'How much is ...?'. Lebih dari satu: 'How much are ...?'."
+        }
+      },
+      {
+        "id": "g-adjective-noun",
+        "name": "hot, cold, small, big before the noun",
+        "pattern": "hot tea, a cold juice, a small salad, a big glass. The soup is hot. Fixed phrases: a cup of tea, a glass of water, a bottle of water, two cups of coffee.",
+        "note": {
+          "en": "Say 'hot tea' and 'a small salad'. 'Hot' and 'small' are before the noun.",
+          "id": "Kata sifat ada di depan: 'hot tea' untuk 'teh panas', 'a small salad' untuk 'salad kecil'."
+        }
+      }
+    ],
+    "functions": [
+      "ordering_food",
+      "making_requests"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-uh-sugar",
+        "focus": "The short vowel in 'sugar', 'cook' and 'good'",
+        "phonemes": [
+          "UH"
+        ],
+        "examples": [
+          "sugar",
+          "cook",
+          "good"
+        ]
+      },
+      {
+        "id": "p-uw-juice",
+        "focus": "The long vowel in 'juice', 'soup' and 'food'",
+        "phonemes": [
+          "UW"
+        ],
+        "examples": [
+          "juice",
+          "soup",
+          "food"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-can-i-have",
+      "kind": "explanation",
+      "text": {
+        "en": "In a cafe, ask with 'Can I have ...?' and 'please'. For two or more people, say 'Can we have ...?' The waiter says 'Here you are.'",
+        "id": "Untuk meminta atau memesan, ucapkan 'Can I have ...?', lalu akhiri dengan 'please'. Artinya kira-kira 'Boleh minta ...?'. 'I want ...' terdengar kurang sopan."
+      },
+      "examples": [
+        {
+          "en": "Can I have a chicken sandwich, please?",
+          "id": "Boleh minta satu roti lapis ayam?"
+        },
+        {
+          "en": "Can we have two spoons, please?",
+          "id": "Boleh kami minta dua sendok?"
+        }
+      ]
+    },
+    {
+      "id": "pr-can-order",
+      "kind": "explanation",
+      "text": {
+        "en": "'Can' is before 'I' or 'we', and 'have' comes after: Can I have ...? Do not say 'I can have ...?' or 'Can I the menu?'",
+        "id": "Dalam permintaan, 'can' ada di depan 'I' atau 'we'. Jangan lupakan 'have': bukan 'Can I the menu?', melainkan 'Can I have the menu?'."
+      },
+      "examples": [
+        {
+          "en": "Can we have the menu, please?",
+          "id": "Boleh kami minta menunya?"
+        }
+      ]
+    },
+    {
+      "id": "pr-a-the",
+      "kind": "explanation",
+      "text": {
+        "en": "This fork or that fork is OK: say 'a fork'. There is one bill for your table: say 'the bill'. Your soup is on the table now: 'The soup is cold.'",
+        "id": "Pakai 'a' untuk benda yang belum tentu yang mana: 'a fork' (garpu mana saja). Pakai 'the' untuk benda yang sudah jelas: 'the bill' (tagihan meja kita), 'the soup' (sup yang sudah datang)."
+      },
+      "examples": [
+        {
+          "en": "Can I have a fork, please?",
+          "id": "Boleh minta garpu?"
+        },
+        {
+          "en": "Excuse me, the soup is cold.",
+          "id": "Permisi, supnya dingin."
+        }
+      ]
+    },
+    {
+      "id": "pr-cup-glass",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'a cup of tea' and 'a glass of water'. For two: 'two cups of tea'. In a cafe, 'two teas' and 'two coffees' are OK too.",
+        "id": "'Secangkir teh' menjadi 'a cup of tea', dengan 'of' di tengah. Untuk dua cangkir, -s ada pada 'cups'. Di kafe, orang juga berkata 'two teas'."
+      },
+      "examples": [
+        {
+          "en": "Can I have a glass of cold milk, please?",
+          "id": "Boleh minta segelas susu dingin?"
+        },
+        {
+          "en": "Two cups of coffee, please.",
+          "id": "Kopinya dua cangkir, ya."
+        }
+      ]
+    },
+    {
+      "id": "pr-waiter",
+      "kind": "explanation",
+      "text": {
+        "en": "The waiter says 'Can I have your order, please?', 'Hot or cold?' and 'Anything else?' At the end of your order, say 'No, thank you.'",
+        "id": "Setelah kamu memesan, pelayan bertanya 'Anything else?' (Ada lagi?). Jika sudah cukup, jawab 'No, thank you'. Untuk memanggil pelayan, ucapkan 'Excuse me!'."
+      },
+      "examples": [
+        {
+          "en": "Tea or coffee? Tea, please.",
+          "id": "Teh atau kopi? Teh saja."
+        },
+        {
+          "en": "Anything else? Yes, a small salad, please.",
+          "id": "Ada lagi? Ya, satu salad kecil."
+        }
+      ]
+    },
+    {
+      "id": "pr-prices",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask for the price: 'How much is the fried rice?' 'How much are the sandwiches?' For your order, the waiter says 'That's sixty thousand rupiah.'",
+        "id": "Untuk satu makanan pakai 'How much is', untuk yang jamak pakai 'How much are'. Saat menyebut jumlah tagihan, pelayan biasanya memulai dengan 'That's ...'."
+      },
+      "examples": [
+        {
+          "en": "How much is the banana juice? It's eighteen thousand rupiah.",
+          "id": "Berapa harga jus pisang? Delapan belas ribu rupiah."
+        },
+        {
+          "en": "How much are the cakes?",
+          "id": "Berapa harga kue-kuenya?"
+        }
+      ]
+    },
+    {
+      "id": "pr-review",
+      "kind": "tip",
+      "text": {
+        "en": "A review tells people about a place. Say where it is, what you eat or drink, and what is good: 'The noodles are delicious.'",
+        "id": "Ulasan (review) membantu orang lain memilih tempat makan. Tulis letak tempatnya, apa yang kamu makan atau minum di sana, dan apa yang bagus atau kurang bagus."
+      }
+    },
+    {
+      "id": "pr-uh-uw",
+      "kind": "tip",
+      "text": {
+        "en": "'Sugar', 'cook' and 'good' have a short vowel. 'Juice', 'soup' and 'food' have a long vowel: make your lips small and round.",
+        "id": "Vokal dalam 'sugar', 'cook', dan 'good' pendek dan santai. Vokal dalam 'juice', 'soup', dan 'food' lebih panjang, dengan bibir maju dan membulat. Huruf s dalam 'sugar' dibaca 'sh'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-lunch-order",
+      "title": "Lunch at the cafe",
+      "context": {
+        "en": "Citra and Anton are in a cafe. Fajar is the waiter. They order lunch, eat, and ask for the bill.",
+        "id": "Citra dan Anton ada di kafe. Fajar pelayannya. Mereka memesan makan siang, makan, lalu meminta tagihan."
+      },
+      "turns": [
+        {
+          "speaker": "Citra",
+          "text": "Excuse me! Can we have the menu, please?"
+        },
+        {
+          "speaker": "Fajar",
+          "text": "Yes. Here you are."
+        },
+        {
+          "speaker": "Anton",
+          "text": "Thank you. How much is the chicken soup?"
+        },
+        {
+          "speaker": "Fajar",
+          "text": "It's thirty thousand rupiah, with rice."
+        },
+        {
+          "speaker": "Anton",
+          "text": "Good! Can I have the soup and a glass of water, please?"
+        },
+        {
+          "speaker": "Fajar",
+          "text": "And for you?"
+        },
+        {
+          "speaker": "Citra",
+          "text": "Can I have the fried rice and a tea, please?"
+        },
+        {
+          "speaker": "Fajar",
+          "text": "Hot or cold?"
+        },
+        {
+          "speaker": "Citra",
+          "text": "Cold, please, with no sugar."
+        },
+        {
+          "speaker": "Fajar",
+          "text": "Anything else?"
+        },
+        {
+          "speaker": "Anton",
+          "text": "Yes. One ice cream and two spoons, please!"
+        },
+        {
+          "speaker": "Fajar",
+          "text": "OK. Here's your food. The soup is very hot."
+        },
+        {
+          "speaker": "Citra",
+          "text": "Mmm! This fried rice is delicious."
+        },
+        {
+          "speaker": "Anton",
+          "text": "My soup is good too. Can we have the bill, please?"
+        },
+        {
+          "speaker": "Fajar",
+          "text": "Here you are. That's ninety-five thousand rupiah."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-waiter",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-order-food",
+        "o3-order-and-total"
+      ],
+      "instructions": {
+        "en": "You're in a cafe with a friend. Listen to the waiter and choose a good answer.",
+        "id": "Kamu ada di kafe bersama teman. Dengarkan pelayannya, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Here you are. One fried rice, one chicken soup and two glasses of cold tea. Anything else?",
+      "stem": "You: \"___\"",
+      "options": [
+        "Yes. Can we have two ice creams, please?",
+        "Yes, it is. It's cold.",
+        "No, I don't. I like soup."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "'Anything else?' is a question about your order. Ask for one more thing, or say 'No, thank you.'",
+        "id": "'Anything else?' berarti 'Ada lagi?'. Jawab dengan permintaan tambahan atau 'No, thank you'. 'It is' dan 'I don't' tidak menjawab pertanyaan ini."
+      }
+    },
+    {
+      "id": "a02-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-order-food"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "bill",
+          "right": "tagihan"
+        },
+        {
+          "left": "order",
+          "right": "pesanan"
+        },
+        {
+          "left": "waiter",
+          "right": "pelayan"
+        },
+        {
+          "left": "cup",
+          "right": "cangkir"
+        },
+        {
+          "left": "glass",
+          "right": "gelas"
+        },
+        {
+          "left": "fork",
+          "right": "garpu"
+        },
+        {
+          "left": "fried rice",
+          "right": "nasi goreng"
+        },
+        {
+          "left": "delicious",
+          "right": "lezat"
+        }
+      ]
+    },
+    {
+      "id": "a03-match-what-is-it",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-order-food",
+        "o5-read-menu"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You eat soup with it.",
+          "right": "spoon"
+        },
+        {
+          "left": "It's a list of food and drinks.",
+          "right": "menu"
+        },
+        {
+          "left": "It's bread with egg or chicken in it.",
+          "right": "sandwich"
+        },
+        {
+          "left": "It's very cold, with milk and sugar in it.",
+          "right": "ice cream"
+        },
+        {
+          "left": "You have it with tea or coffee. It's from a bakery, and there are eggs and sugar in it.",
+          "right": "cake"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-cafe-words",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-order-food",
+        "o6-write-review"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'cold', 'cup', 'delicious', 'or' or 'waiter'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'cold', 'cup', 'delicious', 'or', atau 'waiter'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Wening: \"I like this cafe. The ___ is my friend Fajar, and the cakes are ___! Fajar asks every customer: 'Tea ___ coffee?' Every day I have a ___ of hot coffee. But today I'm late, and my coffee isn't hot now. It's ___.\"",
+      "answers": [
+        [
+          "waiter"
+        ],
+        [
+          "delicious"
+        ],
+        [
+          "or"
+        ],
+        [
+          "cup"
+        ],
+        [
+          "cold"
+        ]
+      ],
+      "explanation": {
+        "en": "Fajar helps the customers, so he's the waiter. The coffee isn't hot now, so it's cold.",
+        "id": "Fajar melayani pelanggan, jadi dia 'waiter'. 'Or' dipakai untuk memilih teh atau kopi. Kopinya tidak panas lagi, jadi 'cold'."
+      }
+    },
+    {
+      "id": "a05-gap-can-have",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-order-food"
+      ],
+      "instructions": {
+        "en": "Make the requests. Type three words: 'Can I have' for one person, or 'Can we have' for two people.",
+        "id": "Lengkapi permintaan berikut. Ketik tiga kata: 'Can I have' untuk satu orang, atau 'Can we have' untuk dua orang."
+      },
+      "scoring": "deterministic",
+      "text": "Wening is alone at her table.\nWening: \"___ a small salad, please?\"\n\nAnton and Citra have one table, and they're both late for work.\nAnton: \"Excuse me, we're late! ___ the bill, please?\"\n\nFajar is the waiter. He's at Citra's table with his notebook.\nFajar: \"Good evening. ___ your order, please?\"",
+      "answers": [
+        [
+          "Can I have"
+        ],
+        [
+          "Can we have"
+        ],
+        [
+          "Can I have"
+        ]
+      ],
+      "explanation": {
+        "en": "Wening is alone, and Fajar is one waiter: 'Can I have'. The bill is for Anton and Citra: 'Can we have'.",
+        "id": "Wening sendirian, dan Fajar juga berbicara untuk dirinya sendiri, jadi 'Can I have'. Tagihan itu untuk Anton dan Citra, jadi 'Can we have'."
+      }
+    },
+    {
+      "id": "a06-gap-a-the",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-order-food"
+      ],
+      "instructions": {
+        "en": "Type 'a' or 'the'.",
+        "id": "Ketik 'a' atau 'the'."
+      },
+      "scoring": "deterministic",
+      "text": "Citra: \"Excuse me, there isn't a fork on my table. Can I have ___ fork, please?\"\nFajar: \"Sorry! Here you are.\"\nCitra: \"Thank you. And ___ soup on my table is cold.\"\nFajar: \"Oh, I'm sorry! Here's a hot soup for you.\"\n(after lunch)\nCitra: \"Excuse me! Can I have ___ bill, please?\"",
+      "answers": [
+        [
+          "a"
+        ],
+        [
+          "the"
+        ],
+        [
+          "the"
+        ]
+      ],
+      "explanation": {
+        "en": "This fork or that fork is OK: 'a fork'. We know which soup and which bill: 'the soup', 'the bill'.",
+        "id": "Garpunya boleh yang mana saja, jadi 'a fork'. Sup dan tagihannya sudah jelas yang mana, yaitu milik meja Citra, jadi 'the soup' dan 'the bill'."
+      }
+    },
+    {
+      "id": "a07-gap-how-much",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-say-what-it-costs"
+      ],
+      "instructions": {
+        "en": "Type 'is', 'are', 'It's' or 'They're'.",
+        "id": "Ketik 'is', 'are', 'It's', atau 'They're'."
+      },
+      "scoring": "deterministic",
+      "text": "Anton: \"How much ___ the vegetable soup?\"\nWaiter: \"___ twenty thousand rupiah.\"\nAnton: \"And how much ___ the egg sandwiches?\"\nWaiter: \"___ twenty-five thousand rupiah.\"",
+      "answers": [
+        [
+          "is"
+        ],
+        [
+          "It's",
+          "It is"
+        ],
+        [
+          "are"
+        ],
+        [
+          "They're",
+          "They are"
+        ]
+      ],
+      "explanation": {
+        "en": "One soup: 'is' and 'it's'. Sandwiches: 'are' and 'they're'.",
+        "id": "'Soup' di sini satu makanan, jadi 'is' dan 'it's'. 'Sandwiches' jamak, jadi 'are' dan 'they're'."
+      }
+    },
+    {
+      "id": "a08-reorder-request",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-order-food"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Ask the waiter for drinks.",
+        "id": "Susun kata-kata berikut untuk meminta minuman kepada pelayan."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "juice",
+        "we",
+        "glasses",
+        "have",
+        "banana",
+        "two",
+        "Can",
+        "of"
+      ],
+      "answer": "Can we have two glasses of banana juice",
+      "explanation": {
+        "en": "Start with 'Can we have'. Then say the number, 'glasses of' and the drink.",
+        "id": "Mulai dengan 'Can we have', lalu jumlahnya, 'glasses of', dan minumannya. Ada dua gelas, jadi -s ada pada 'glasses'."
+      }
+    },
+    {
+      "id": "a09-choose-request",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-order-food"
+      ],
+      "instructions": {
+        "en": "Read, then choose a good sentence.",
+        "id": "Bacalah, lalu pilih kalimat yang tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Your soup is on the table, but there isn't a spoon. You say to the waiter: \"Excuse me! ___\"",
+      "options": [
+        "Can you have a spoon, please?",
+        "Can I have a spoon, please?",
+        "I can have a spoon, please?"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The spoon is for you, so say 'I'. 'Can' is before 'I'.",
+        "id": "Sendok itu untukmu, jadi pakai 'I', bukan 'you'. Dalam permintaan, 'can' ada di depan 'I'."
+      }
+    },
+    {
+      "id": "a10-read-aloud-uh-uw",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-uh-uw-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. The vowel is short in 'sugar', 'cook' and 'good', and long in 'juice', 'soup' and 'food'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Vokalnya pendek dalam 'sugar', 'cook', dan 'good', tetapi panjang dalam 'juice', 'soup', dan 'food'."
+      },
+      "scoring": "pron",
+      "text": "The food in this cafe is very good. The cook makes delicious soup. Can I have a juice with no sugar, please?",
+      "focus_phonemes": [
+        "UH",
+        "UW"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-order-food",
+        "o4-uh-uw-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-lunch-order"
+    },
+    {
+      "id": "a12-speak-my-lunch",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-say-what-it-costs"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're in a cafe, and a friend is on the phone. This is the menu: chicken soup 30,000, fried rice 28,000, salad 20,000, tea 8,000, juice 15,000. Say what is on the menu: two foods and one drink, with their prices. Then say your order with 'My lunch is ...' and the price of your lunch.",
+        "id": "Kamu ada di kafe dan sedang menelepon teman. Ini menunya: chicken soup 30.000, fried rice 28.000, salad 20.000, tea 8.000, juice 15.000. Sebutkan dua makanan dan satu minuman di menu itu beserta harganya. Lalu sebutkan pesananmu dengan 'My lunch is ...' dan jumlah harganya."
+      },
+      "content_points": [
+        "two foods from the menu, with their prices",
+        "one drink from the menu, with its price",
+        "what the speaker orders",
+        "the price of the speaker's lunch, correct for the order"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Soup thirty thousand. Fried rice. My lunch soup, tea."
+        },
+        {
+          "band": "at",
+          "text": "They have chicken soup and fried rice. The soup is thirty thousand rupiah, and the fried rice is twenty-eight thousand. Tea is eight thousand. My lunch is the soup and a cup of tea. That's thirty-eight thousand rupiah."
+        },
+        {
+          "band": "above",
+          "text": "I'm in a small cafe near my office, and the food is delicious. The chicken soup is thirty thousand rupiah, and it's very hot. The fried rice is twenty-eight thousand. They have salad too, but I don't like salad. A tea is eight thousand, and a juice is fifteen thousand. My lunch is the fried rice and a cold juice with no sugar. That's forty-three thousand rupiah. It's cheap, and the waiters are very kind!"
+        }
+      ],
+      "min_words": 15,
+      "max_words": 85
+    },
+    {
+      "id": "a13-roleplay-cafe",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-order-food"
+      ],
+      "instructions": {
+        "en": "Order food and drinks in a cafe.",
+        "id": "Pesanlah makanan dan minuman di kafe."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're in a small cafe with a friend. Fajar is the waiter. The cafe has chicken soup, fried rice, sandwiches, salad and cakes, and tea, coffee and juice. Order for you and your friend, and then ask for the bill.",
+        "id": "Kamu ada di kafe kecil bersama seorang teman. Fajar pelayannya. Di kafe itu ada sup ayam, nasi goreng, roti lapis, salad, kue, serta teh, kopi, dan jus. Pesan untukmu dan temanmu, lalu minta tagihannya."
+      },
+      "tutor_role": "Fajar, a friendly waiter who speaks slowly and uses short sentences. He says hello and gives the menu only when the learner asks for it. Prices: chicken soup thirty thousand rupiah, fried rice twenty-eight thousand, a sandwich twenty-five thousand, a salad twenty thousand, a cake fifteen thousand, tea eight thousand, coffee twelve thousand, juice fifteen thousand. He asks short questions, one at a time: 'Can I have your order, please?', 'Hot or cold?', 'With sugar?' and 'Anything else?'. When the order is complete, he says it again. Then he brings the food with 'Here you are', and there is no spoon on the table. When the learner asks for the bill, he adds the prices correctly and says 'That's ... rupiah'. He does not use 'would', 'some' or 'any', and uses 'can' only in 'Can I have your order, please?'",
+      "learner_role": {
+        "en": "Yourself, a customer in the cafe with a friend",
+        "id": "Dirimu sendiri, pelanggan kafe bersama seorang teman"
+      },
+      "goals": [
+        {
+          "en": "Ask for the menu: 'Can we have the menu, please?'",
+          "id": "Minta menunya: 'Can we have the menu, please?'"
+        },
+        {
+          "en": "Ask for a price: 'How much is the fried rice?'",
+          "id": "Tanyakan harga: 'How much is the fried rice?'"
+        },
+        {
+          "en": "Order food and a drink: 'Can I have the soup and a cup of tea, please?'",
+          "id": "Pesan makanan dan minuman: 'Can I have the soup and a cup of tea, please?'"
+        },
+        {
+          "en": "Ask for one more thing: 'Can I have a spoon, please?'",
+          "id": "Minta satu barang lagi: 'Can I have a spoon, please?'"
+        },
+        {
+          "en": "Say one thing about the food: 'The soup is delicious!'",
+          "id": "Beri komentar tentang makanannya: 'The soup is delicious!'"
+        },
+        {
+          "en": "Ask for the bill: 'Can we have the bill, please?'",
+          "id": "Minta tagihannya: 'Can we have the bill, please?'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-can-requests",
+        "g-article-the",
+        "g-how-much-is"
+      ],
+      "target_vocab_ids": [
+        "v-menu",
+        "v-bill",
+        "v-spoon",
+        "v-delicious",
+        "v-anything-else"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-review",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-menu",
+        "o6-write-review"
+      ],
+      "instructions": {
+        "en": "Read Wening's review of a cafe. Then complete the sentence.",
+        "id": "Bacalah ulasan Wening tentang sebuah kafe. Lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "THE BLUE SPOON\nThis small cafe is next to the bank. I have lunch here every Friday with a friend. The chicken soup is delicious, and the waiters are very kind. The juice is good, but one glass is forty thousand rupiah! I drink water here.\nWening",
+      "stem": "Wening doesn't like ___.",
+      "options": [
+        "the soup at the cafe",
+        "the waiters at the cafe",
+        "the price of the juice"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "She says the juice is good, but it's expensive, so she drinks water.",
+        "id": "Menurut Wening, jusnya enak, tetapi 40.000 rupiah segelas itu mahal. Karena itu, dia minum air."
+      }
+    },
+    {
+      "id": "a15-read-set-menu",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-menu"
+      ],
+      "instructions": {
+        "en": "This is the menu of a cafe. Read it. Then answer the questions.",
+        "id": "Ini menu sebuah kafe. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THE GREEN CUP CAFE: MENU\n(prices in rupiah)\n\nBREAKFAST, 7.00 to 10.00\nEgg sandwich and a cup of coffee: 30,000\n\nLUNCH AND DINNER, from 11.00\nChicken soup with rice: 30,000\nVegetable soup with bread: 22,000\nFried rice with egg: 28,000\nChicken sandwich: 25,000\nFruit salad: 18,000\n\nDRINKS\nCoffee, hot or cold: 15,000\nTea, hot: 8,000\nBanana juice: 18,000\nA bottle of water: 5,000\n\nCAKE AND ICE CREAM\nBanana cake: 15,000\nIce cream, one cup: 12,000",
+      "questions": [
+        {
+          "stem": "Your friend doesn't eat chicken or eggs. A good lunch for your friend is ___.",
+          "options": [
+            "the fried rice",
+            "the chicken sandwich",
+            "the vegetable soup"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The sandwich is with chicken, and the fried rice is with egg.",
+            "id": "Roti lapisnya berisi ayam, dan nasi gorengnya memakai telur. Yang cocok untuk temanmu adalah sup sayur."
+          }
+        },
+        {
+          "stem": "Citra has 35,000 rupiah for lunch. Citra: \"Can I have ___, please?\"",
+          "options": [
+            "the chicken sandwich and a tea",
+            "the chicken soup and a tea",
+            "the fried rice and a banana juice"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The sandwich and the tea are 33,000 rupiah. The soup and the tea are 38,000, and the fried rice and the juice are 46,000.",
+            "id": "Roti lapis ayam dan teh berharga 33.000 rupiah. Sup ayam dan teh 38.000, sedangkan nasi goreng dan jus pisang 46.000, jadi uang Citra tidak cukup."
+          }
+        },
+        {
+          "stem": "It's one o'clock. Wening: \"Can I have the egg sandwich, please?\" The waiter: \"___\"",
+          "options": [
+            "Yes. Here you are. That's 25,000 rupiah.",
+            "Sorry, that's for breakfast, from seven to ten.",
+            "Sorry, we don't have sandwiches."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Breakfast finishes at ten. The cafe has a chicken sandwich for lunch.",
+            "id": "Roti lapis telur hanya ada saat sarapan, sampai jam sepuluh. Untuk makan siang masih ada roti lapis ayam, jadi pilihan ketiga salah."
+          }
+        },
+        {
+          "stem": "Anton: \"Can I have ___, please?\" The waiter: \"Sorry, we don't have that.\"",
+          "options": [
+            "a cold coffee",
+            "a cold tea",
+            "an ice cream"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The coffee is hot or cold, but the tea is hot.",
+            "id": "Kopi tersedia panas atau dingin, sedangkan teh hanya ada yang panas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-order",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-order-and-total"
+      ],
+      "instructions": {
+        "en": "A waiter says a customer's order again and gives the price. Listen, then answer the questions.",
+        "id": "Seorang pelayan mengulang pesanan pelanggan dan menyebutkan harganya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "OK, here's your order. One vegetable soup, one chicken salad, and one fried rice with no egg. For drinks, one hot tea and two glasses of cold milk for the children. And three ice creams. Anything else? No? OK. That's one hundred and forty thousand rupiah, please. Thank you!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "One person at the table doesn't eat ___.",
+          "options": [
+            "chicken",
+            "eggs",
+            "vegetables"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "One person has the fried rice with no egg. They have a chicken salad and a vegetable soup too.",
+            "id": "Ada pesanan 'fried rice with no egg' (nasi goreng tanpa telur), jadi salah satu dari mereka tidak makan telur."
+          }
+        },
+        {
+          "stem": "The hot drink is ___.",
+          "options": [
+            "tea",
+            "milk",
+            "coffee"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They have one hot tea. The milk is cold.",
+            "id": "Pesanan minumannya satu teh panas dan dua gelas susu dingin. Tidak ada kopi."
+          }
+        },
+        {
+          "stem": "The bill is ___.",
+          "options": [
+            "114,000 rupiah",
+            "104,000 rupiah",
+            "140,000 rupiah"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The waiter says 'one hundred and forty thousand'. 'Forty' is 40, and 'fourteen' is 14.",
+            "id": "Pelayan menyebut 'one hundred and forty thousand'. 'Forty' berarti 40, sedangkan 'fourteen' berarti 14."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-review",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-review"
+      ],
+      "instructions": {
+        "en": "Write a short review.",
+        "id": "Tulislah ulasan singkat."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Do you eat at a cafe or a restaurant, or buy food at a small place near your home? Write a short review of that place for people in your city. Write its name and where it is. Say what you eat or drink there. Say what the food is like, such as 'The noodles are delicious'. Then write about the prices or the waiters.",
+        "id": "Apakah kamu suka makan di kafe, rumah makan, atau warung dekat rumahmu? Tulis ulasan singkat tentang tempat itu untuk orang-orang di kotamu. Tulis nama dan letaknya, serta apa yang kamu makan atau minum di sana. Sebutkan bagaimana rasanya, misalnya 'The noodles are delicious'. Lalu tulis tentang harga atau pelayannya."
+      },
+      "content_points": [
+        "the name of the place and where it is",
+        "what the writer eats or drinks there",
+        "what the food or drink is like",
+        "one thing about the prices or the waiters"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "cafe good. near market. i eat noodle. cheap"
+        },
+        {
+          "band": "at",
+          "text": "The Red Door is a small cafe near the market. I have the fried rice and a cold juice. The food is delicious, and the prices are good."
+        },
+        {
+          "band": "above",
+          "text": "The Garden Restaurant is opposite the park on my street. I have dinner here every Saturday with my family. The chicken soup is hot and delicious, and my children like the banana cake. The coffee is good too, but it's expensive: thirty-five thousand rupiah for a small cup! The waiters are kind and funny. It's very busy at the weekend, but on Monday it's quiet."
+        }
+      ],
+      "min_words": 12,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-can-i",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o1-order-food"
+      ],
+      "instructions": {
+        "en": "This question has one mistake. Write it correctly.",
+        "id": "Pertanyaan ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Excuse me, I can have the bill, please?",
+      "accepted_answers": [
+        "Excuse me, can I have the bill, please?",
+        "Excuse me, can I have the bill please?",
+        "Excuse me. Can I have the bill, please?",
+        "Excuse me! Can I have the bill, please?"
+      ],
+      "error_category": "question_formation",
+      "explanation": {
+        "en": "This is a question, so 'can' is before 'I': 'Can I have ...?'",
+        "id": "Permintaan ini berbentuk pertanyaan, jadi 'can' ada di depan 'I': 'Can I have ...?'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-can-have",
+      "a07-gap-how-much",
+      "a16-listen-set-order",
+      "a15-read-set-menu",
+      "a12-speak-my-lunch",
+      "a17-write-review",
+      "a18-fix-can-i"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-can-requests",
+      "g-article-the",
+      "g-how-much-is",
+      "g-adjective-noun"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-order"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bill"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-waiter"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cup"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-glass"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-spoon"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fork"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-delicious"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-anything-else"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-can-requests"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-article-the"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-how-much-is"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-uh-sugar"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-uw-juice"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
