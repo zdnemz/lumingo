@@ -1,0 +1,1304 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u23",
+  "level": "A2",
+  "sequence": 23,
+  "title": {
+    "en": "It's too small. Can I send it back?",
+    "id": "Kekecilan. Bisa dikembalikan?"
+  },
+  "theme": "returning_an_online_order",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u22"
+  ],
+  "objectives": [
+    {
+      "id": "o1-explain-ask-exchange",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can explain to a seller what is wrong with my order and ask for a different one.",
+        "id": "Saya bisa menjelaskan kepada penjual apa yang salah dengan pesanan saya dan meminta barang pengganti."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-bought-online",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe something I bought online that wasn't right, and say why.",
+        "id": "Saya bisa bercerita tentang barang yang saya beli online dan ternyata tidak cocok, beserta alasannya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-return-steps",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand how to send a parcel back when a shop worker explains the steps.",
+        "id": "Saya bisa memahami cara mengembalikan paket saat petugas toko menjelaskan langkahnya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-z-uh-uw-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'z' sound in 'size' and 'sleeves', and hear the different vowels in 'good' and 'too'.",
+        "id": "Saya bisa mengucapkan bunyi 'z' dalam 'size' dan 'sleeves', serta membedakan bunyi vokal dalam 'good' dan 'too'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-return-rules",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a shop's return rules and decide if a customer can get the money back.",
+        "id": "Saya bisa membaca aturan pengembalian barang dan menentukan apakah seorang pelanggan bisa mendapatkan uangnya kembali."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-seller",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a clear and polite message to a seller about a problem with an order.",
+        "id": "Saya bisa menulis pesan yang jelas dan sopan kepada penjual tentang masalah pesanan."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-parcel",
+        "lemma": "parcel",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "paket kiriman"
+        },
+        "example": "There's a parcel for you on the table."
+      },
+      {
+        "id": "v-courier",
+        "lemma": "courier",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "kurir"
+        },
+        "example": "The courier knocked on our door at nine at night."
+      },
+      {
+        "id": "v-order",
+        "lemma": "order",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memesan"
+        },
+        "example": "I ordered a lamp, but a clock arrived."
+      },
+      {
+        "id": "v-order-number",
+        "lemma": "order number",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "nomor pesanan"
+        },
+        "example": "Your order number is in the email."
+      },
+      {
+        "id": "v-seller",
+        "lemma": "seller",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penjual"
+        },
+        "example": "The seller answered my question in five minutes."
+      },
+      {
+        "id": "v-delivery",
+        "lemma": "delivery",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pengiriman"
+        },
+        "example": "Delivery is free this week."
+      },
+      {
+        "id": "v-size-chart",
+        "lemma": "size chart",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "tabel ukuran"
+        },
+        "example": "Look at the size chart before you buy."
+      },
+      {
+        "id": "v-try-on",
+        "lemma": "try on",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mencoba (pakaian atau sepatu)"
+        },
+        "example": "Can I try on these boots?"
+      },
+      {
+        "id": "v-fit",
+        "lemma": "fit",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pas (ukurannya)"
+        },
+        "example": "My old school uniform doesn't fit."
+      },
+      {
+        "id": "v-tight",
+        "lemma": "tight",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sempit, ketat"
+        },
+        "example": "These jeans are too tight after lunch!"
+      },
+      {
+        "id": "v-loose",
+        "lemma": "loose",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "longgar"
+        },
+        "example": "I like loose clothes in hot weather."
+      },
+      {
+        "id": "v-zip",
+        "lemma": "zip",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ritsleting"
+        },
+        "example": "The zip on my bag is broken."
+      },
+      {
+        "id": "v-damaged",
+        "lemma": "damaged",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "rusak, cacat"
+        },
+        "example": "The box was wet and damaged."
+      },
+      {
+        "id": "v-wrong-size",
+        "lemma": "the wrong size",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ukuran yang salah"
+        },
+        "example": "Oh no, I bought the wrong size!"
+      },
+      {
+        "id": "v-send-back",
+        "lemma": "send back",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengirim kembali, mengembalikan"
+        },
+        "example": "I sent the lamp back on Friday."
+      },
+      {
+        "id": "v-refund",
+        "lemma": "refund",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "pengembalian uang"
+        },
+        "example": "The shop gave me a refund."
+      },
+      {
+        "id": "v-exchange",
+        "lemma": "exchange",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "menukar"
+        },
+        "example": "Could I exchange this shirt for a blue one?"
+      },
+      {
+        "id": "v-money-back",
+        "lemma": "get your money back",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mendapatkan uangmu kembali"
+        },
+        "example": "You can get your money back in a week."
+      },
+      {
+        "id": "v-receipt",
+        "lemma": "receipt",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "struk, bukti pembelian"
+        },
+        "example": "Keep the receipt in a safe place."
+      },
+      {
+        "id": "v-label",
+        "lemma": "label",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "label, stiker alamat"
+        },
+        "example": "Write your address on the label."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-too-enough",
+        "name": "too small, not big enough",
+        "pattern": "too + adjective: It's too small. (not) + adjective + enough: It isn't big enough. They aren't warm enough for winter.",
+        "note": {
+          "en": "'Too' comes before the adjective: 'too big'. 'Enough' comes after it: 'big enough'.",
+          "id": "'Too' berada sebelum kata sifat, tetapi 'enough' berada setelahnya: 'too small', 'big enough'. Urutan ini berbeda dari 'cukup besar'."
+        }
+      },
+      {
+        "id": "g-one-ones",
+        "name": "a bigger one, blue ones",
+        "pattern": "one = one thing: I'd like a bigger one. ones = two or more things: Do you have blue ones? this one, these ones, the green ones.",
+        "note": {
+          "en": "Use 'one' or 'ones' and don't say the thing again.",
+          "id": "Pakai 'one' (satu benda) atau 'ones' (lebih dari satu) agar nama bendanya tidak perlu diulang."
+        }
+      },
+      {
+        "id": "g-past-simple-negative",
+        "name": "didn't + verb",
+        "pattern": "didn't + verb, the same for every person: It didn't fit. They didn't call me. was / were: wasn't, weren't: They weren't the right colour.",
+        "note": {
+          "en": "After 'didn't', use the verb without -ed: didn't arrive.",
+          "id": "Setelah 'didn't', kata kerja kembali ke bentuk dasar: 'didn't fit', 'didn't arrive', bukan 'didn't arrived'."
+        }
+      },
+      {
+        "id": "g-dont-have-to",
+        "name": "don't have to",
+        "pattern": "You don't have to + verb: You don't have to pay for the delivery.",
+        "note": {
+          "en": "It isn't necessary.",
+          "id": "Artinya tidak perlu atau tidak harus."
+        }
+      },
+      {
+        "id": "g-would-like",
+        "name": "I'd like, Would you like ...?",
+        "pattern": "I'd like + thing: I'd like a refund. I'd like to + verb: I'd like to exchange it. Would you like a refund or a new one?",
+        "note": {
+          "en": "'I'd like' is more polite than 'I want'.",
+          "id": "'I'd like' lebih sopan daripada 'I want'. Sebelum kata kerja, tambahkan 'to'."
+        }
+      }
+    ],
+    "functions": [
+      "explaining_a_problem_with_a_purchase",
+      "asking_for_an_exchange"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-z-size",
+        "focus": "The 'z' sound in 'size' and 'sleeves', not 's'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "size",
+          "sleeves",
+          "shoes"
+        ]
+      },
+      {
+        "id": "p-uh-uw",
+        "focus": "The short vowel in 'good' and the long vowel in 'too'",
+        "phonemes": [
+          "UH",
+          "UW"
+        ],
+        "examples": [
+          "good",
+          "too",
+          "look",
+          "blue"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-too",
+      "kind": "explanation",
+      "text": {
+        "en": "'Too' means more than I want or need, so there is a problem. 'Very big' can be good, but 'too big' isn't.",
+        "id": "'Too small' berarti terlalu kecil atau kekecilan. Jangan menukarnya dengan 'very'. 'Very big' hanya berarti sangat besar, sedangkan 'too big' berarti ada masalah."
+      },
+      "examples": [
+        {
+          "en": "This box is very big. Great! All my books are in it.",
+          "id": "Kotak ini sangat besar. Bagus! Semua buku saya muat di dalamnya."
+        },
+        {
+          "en": "This box is too big. I can't carry it.",
+          "id": "Kotak ini terlalu besar. Saya tidak bisa membawanya."
+        }
+      ]
+    },
+    {
+      "id": "pr-enough",
+      "kind": "explanation",
+      "text": {
+        "en": "'Enough' comes after the adjective: 'long enough'. 'Not long enough' has the same meaning as 'too short'.",
+        "id": "Dalam bahasa Indonesia, 'cukup' ada di depan: 'cukup panjang'. Dalam bahasa Inggris, urutannya terbalik: 'long enough'. Untuk 'kurang panjang', katakan 'not long enough'."
+      },
+      "examples": [
+        {
+          "en": "The soup isn't hot enough.",
+          "id": "Supnya kurang panas."
+        },
+        {
+          "en": "Is this bed long enough for you?",
+          "id": "Apakah tempat tidur ini cukup panjang untukmu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-one-ones",
+      "kind": "explanation",
+      "text": {
+        "en": "Don't say the name of the thing two times. Say 'one' or 'ones': 'I don't like the red bag. I'd like the black one.'",
+        "id": "Kita bisa berkata 'yang hitam' tanpa mengulang nama bendanya. Dalam bahasa Inggris, 'black' tidak bisa berdiri sendiri. Tambahkan 'one' untuk satu benda atau 'ones' untuk lebih dari satu."
+      },
+      "examples": [
+        {
+          "en": "This cup is dirty. Could I have a clean one?",
+          "id": "Cangkir ini kotor. Boleh minta yang bersih?"
+        },
+        {
+          "en": "My gloves are old. I need new ones.",
+          "id": "Sarung tangan saya sudah tua. Saya perlu yang baru."
+        }
+      ]
+    },
+    {
+      "id": "pr-refund-exchange",
+      "kind": "explanation",
+      "text": {
+        "en": "With a refund, you get your money back. With an exchange, you send one thing back and get a different one.",
+        "id": "'Refund' berarti uangmu kembali, sedangkan 'exchange' berarti barangnya ditukar. 'Exchange' bisa menjadi kata benda atau kata kerja: 'I'd like an exchange' dan 'I'd like to exchange it' sama-sama benar."
+      },
+      "examples": [
+        {
+          "en": "I'd like a refund, please.",
+          "id": "Saya mau uang saya dikembalikan."
+        },
+        {
+          "en": "Can I exchange these for a bigger size?",
+          "id": "Bisakah ini ditukar dengan ukuran yang lebih besar?"
+        }
+      ]
+    },
+    {
+      "id": "pr-say-problem",
+      "kind": "explanation",
+      "text": {
+        "en": "First say what you ordered. Then say what is wrong with it. At the end, ask politely: 'I'd like ...'",
+        "id": "Agar penjual cepat mengerti, sebutkan dulu apa yang kamu pesan, lalu masalahnya, lalu permintaanmu. Pakai bentuk lampau untuk kejadian yang sudah lewat: 'I ordered', 'it didn't work'."
+      },
+      "examples": [
+        {
+          "en": "I ordered two towels, but only one arrived. I'd like the other one, please.",
+          "id": "Saya memesan dua handuk, tetapi hanya satu yang datang. Tolong kirim yang satu lagi."
+        }
+      ]
+    },
+    {
+      "id": "pr-split-verbs",
+      "kind": "explanation",
+      "text": {
+        "en": "You can say 'send back the shoes' or 'send the shoes back'. With 'it' and 'them', say 'send it back' and 'try them on'.",
+        "id": "'Send back' dan 'try on' terdiri atas dua kata yang bisa dipisah. Kalau bendanya diganti 'it' atau 'them', kata itu harus berada di tengah: 'send it back', bukan 'send back it'."
+      },
+      "examples": [
+        {
+          "en": "I like this hat. Can I try it on?",
+          "id": "Saya suka topi ini. Boleh saya coba?"
+        }
+      ]
+    },
+    {
+      "id": "pr-fit-size",
+      "kind": "tip",
+      "text": {
+        "en": "'It fits' = the size is right for you. 'It doesn't fit' = it's too big or too small.",
+        "id": "'Fit' hanya tentang ukuran, bukan tentang warna atau gaya. Subjeknya adalah pakaiannya: 'The shirt doesn't fit' atau 'The shirt doesn't fit me'."
+      }
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "'Size', 'shoes' and 'sleeves' end with a 'z' sound. But 'loose' ends with 's'. 'Good' and 'look' are short. 'Too' and 'blue' are long.",
+        "id": "Akhir kata 'size', 'shoes', dan 'sleeves' berbunyi z, tetapi 'loose' berbunyi s. Bunyi 'oo' juga tidak selalu sama: pendek dan santai dalam 'good' dan 'look', tetapi panjang dalam 'too' dan 'loose'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-tight-jacket",
+      "title": "The jacket in size M",
+      "context": {
+        "en": "Galih has a problem with a new jacket. He calls the online shop and talks to Nadira.",
+        "id": "Galih punya masalah dengan jaket barunya. Dia menelepon toko online dan berbicara dengan Nadira."
+      },
+      "turns": [
+        {
+          "speaker": "Nadira",
+          "text": "Good afternoon, this is Nadira. How can I help you?"
+        },
+        {
+          "speaker": "Galih",
+          "text": "Hello. I ordered a jacket last week, and there's a problem with it."
+        },
+        {
+          "speaker": "Nadira",
+          "text": "Oh, I'm sorry. What's your order number, please?"
+        },
+        {
+          "speaker": "Galih",
+          "text": "It's four zero seven two."
+        },
+        {
+          "speaker": "Nadira",
+          "text": "Thank you. A blue jacket, size M. What's wrong with it?"
+        },
+        {
+          "speaker": "Galih",
+          "text": "It's too tight. I can't close the zip, and the sleeves aren't long enough."
+        },
+        {
+          "speaker": "Nadira",
+          "text": "I see. Did you look at our size chart?"
+        },
+        {
+          "speaker": "Galih",
+          "text": "No, I didn't. I always wear M!"
+        },
+        {
+          "speaker": "Nadira",
+          "text": "I understand. Our jackets are quite small. Would you like a refund?"
+        },
+        {
+          "speaker": "Galih",
+          "text": "No, thank you. I'd like to exchange it for a bigger one."
+        },
+        {
+          "speaker": "Nadira",
+          "text": "Let me look. I'm afraid we don't have any blue ones in L, only green ones."
+        },
+        {
+          "speaker": "Galih",
+          "text": "Green is fine. Do I have to pay for the delivery?"
+        },
+        {
+          "speaker": "Nadira",
+          "text": "No, you don't have to pay. A courier is coming to your house tomorrow. Just give him the blue one."
+        },
+        {
+          "speaker": "Galih",
+          "text": "That's easy! Thank you very much."
+        },
+        {
+          "speaker": "Nadira",
+          "text": "You're welcome. And next time, please look at the size chart!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-sandals",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-return-steps",
+        "o1-explain-ask-exchange"
+      ],
+      "instructions": {
+        "en": "Wayan leaves a message for a seller. Listen, then choose the right answer.",
+        "id": "Wayan meninggalkan pesan suara untuk penjual. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, it's Wayan. The sandals arrived yesterday. I ordered brown ones, and the colour is lovely. But I tried them on this morning, and I can't walk in them. My feet come out at every step!",
+      "stem": "What's wrong with the sandals?",
+      "options": [
+        "They're too tight.",
+        "They're too loose.",
+        "They're the wrong colour."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "His feet come out of the sandals, so they are too big for him. The colour is right.",
+        "id": "Kakinya terlepas dari sandal setiap kali melangkah, jadi sandalnya kebesaran atau longgar ('loose'). Warnanya tidak bermasalah."
+      }
+    },
+    {
+      "id": "a02-match-shopping",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-return-rules",
+        "o3-return-steps"
+      ],
+      "instructions": {
+        "en": "What is it? Find the word for each sentence.",
+        "id": "Apa ini? Pasangkan setiap kalimat dengan kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "He or she brings things to your house.",
+          "right": "a courier"
+        },
+        {
+          "left": "It comes to your house, and there's something in it for you.",
+          "right": "a parcel"
+        },
+        {
+          "left": "It shows S, M, L and XL in centimetres.",
+          "right": "a size chart"
+        },
+        {
+          "left": "The shop gives your money back.",
+          "right": "a refund"
+        },
+        {
+          "left": "You send a thing back and get a different one.",
+          "right": "an exchange"
+        },
+        {
+          "left": "It's a small piece of paper from the shop. It shows the price.",
+          "right": "a receipt"
+        },
+        {
+          "left": "It closes a jacket or a bag.",
+          "right": "a zip"
+        }
+      ]
+    },
+    {
+      "id": "a03-shadow-jacket",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-explain-ask-exchange",
+        "o4-z-uh-uw-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Say 'z' at the end of 'size' and 'sleeves'.",
+        "id": "Dengarkan setiap baris lalu tirukan. Ucapkan bunyi z di akhir 'size' dan 'sleeves'."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-tight-jacket"
+    },
+    {
+      "id": "a04-match-too-enough",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-explain-ask-exchange",
+        "o2-bought-online"
+      ],
+      "instructions": {
+        "en": "Which sentences have the same meaning? Match them.",
+        "id": "Kalimat mana yang artinya sama? Pasangkan."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "The jacket is too small.",
+          "right": "It isn't big enough."
+        },
+        {
+          "left": "The jacket is too heavy.",
+          "right": "It isn't light enough."
+        },
+        {
+          "left": "The jacket is too short.",
+          "right": "It isn't long enough."
+        },
+        {
+          "left": "The jacket is too thin for winter.",
+          "right": "It isn't warm enough."
+        },
+        {
+          "left": "The jacket is too expensive.",
+          "right": "It isn't cheap enough."
+        },
+        {
+          "left": "The jacket is too old for a wedding.",
+          "right": "It isn't new enough."
+        }
+      ]
+    },
+    {
+      "id": "a05-gap-too-enough",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-explain-ask-exchange",
+        "o2-bought-online"
+      ],
+      "instructions": {
+        "en": "People talk about things from online shops. Type the adjective in brackets with 'too' or 'enough', for example 'too old' or 'old enough'.",
+        "id": "Beberapa orang membicarakan barang dari toko online. Ketik kata sifat dalam kurung dengan 'too' atau 'enough', misalnya 'too old' atau 'old enough'."
+      },
+      "scoring": "deterministic",
+      "text": "1. This lamp is ___ (big) for my desk. There's no space for my laptop.\n2. Our new rice cooker isn't ___ (big). There are six of us, and it's for two.\n3. The bag is pretty, but it's ___ (heavy). I can't carry it to work.\n4. These boots aren't ___ (wide) for my feet. They hurt!\n5. The curtains were ___ (long), so my father cut them.",
+      "answers": [
+        [
+          "too big"
+        ],
+        [
+          "big enough"
+        ],
+        [
+          "too heavy"
+        ],
+        [
+          "wide enough"
+        ],
+        [
+          "too long"
+        ]
+      ],
+      "explanation": {
+        "en": "'Too' comes before the adjective. After 'isn't' and 'aren't', we need 'enough' here, and it comes after the adjective.",
+        "id": "'Too' berada sebelum kata sifat dan menunjukkan masalah: 'too heavy'. Dalam kalimat dengan 'isn't' dan 'aren't' di sini, artinya kurang, jadi pakai 'enough' setelah kata sifat: 'big enough'."
+      }
+    },
+    {
+      "id": "a06-gap-review",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-bought-online",
+        "o5-return-rules"
+      ],
+      "instructions": {
+        "en": "Complete this review of an online shop. Type one word in each gap: 'courier', 'fit', 'label', 'parcel', 'refund' or 'tried'. Use each word one time.",
+        "id": "Lengkapi ulasan tentang sebuah toko online ini. Ketik satu kata di setiap bagian kosong: 'courier', 'fit', 'label', 'parcel', 'refund', atau 'tried'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "The ___ was very friendly, but he came at six in the morning! I opened the ___ and ___ on the trousers. They were pretty, but they didn't ___. The next day I put the return ___ on the bag and sent them back. I got a ___ after four days, so I'm happy with this shop.",
+      "answers": [
+        [
+          "courier"
+        ],
+        [
+          "parcel"
+        ],
+        [
+          "tried"
+        ],
+        [
+          "fit"
+        ],
+        [
+          "label"
+        ],
+        [
+          "refund"
+        ]
+      ],
+      "explanation": {
+        "en": "We say 'try on trousers', and trousers 'fit' or 'don't fit'. A refund is your money.",
+        "id": "Mencoba pakaian adalah 'try on'. Kalau ukurannya tidak pas, katakan 'they didn't fit'. 'Return label' adalah stiker alamat untuk pengembalian barang."
+      }
+    },
+    {
+      "id": "a07-speak-bad-buy",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-bought-online"
+      ],
+      "instructions": {
+        "en": "Speak for about forty seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a friend about something you bought online, and it wasn't right for you. It can be a true story or not. What did you order, and when? What was wrong with it? Use 'too' or 'enough'. Say one thing with 'didn't' too. What did you do in the end?",
+        "id": "Ceritakan kepada teman tentang barang yang kamu beli online, tetapi ternyata tidak cocok. Ceritanya boleh nyata, boleh karangan. Apa yang kamu pesan, dan kapan? Apa masalahnya? Pakai 'too' atau 'enough'. Sebutkan juga satu hal dengan 'didn't'. Akhirnya, apa yang kamu lakukan?"
+      },
+      "content_points": [
+        "what the speaker ordered and when",
+        "what was wrong with it, with 'too' or 'enough'",
+        "one thing with 'didn't': something that didn't happen or that the speaker didn't do",
+        "what the speaker did in the end"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I buy shoes online. Shoes is small. Not enough big. I not send back. Finish."
+        },
+        {
+          "band": "at",
+          "text": "Last month I ordered a lunchbox for my daughter. It looked big in the photo, but it was too small. Her rice and fruit didn't fit in it, and the box wasn't strong enough. I sent it back, and the shop gave me a refund. Then we bought one at the market."
+        },
+        {
+          "band": "above",
+          "text": "Two months ago I ordered a table for my balcony. I was very happy, because it was so cheap! But then the courier arrived with a really small parcel. I opened it, and there it was: a pretty little table, but it was only fifteen centimetres high. It was for a doll! I didn't read the size before I ordered it, so it was my mistake. I didn't ask for a refund, because it wasn't expensive enough. I gave the table to my niece, and she loves it. Now I always check the size first."
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    },
+    {
+      "id": "a08-reorder-trousers",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-explain-ask-exchange",
+        "o6-write-seller"
+      ],
+      "instructions": {
+        "en": "A customer writes to a seller. Put the words in order.",
+        "id": "Seorang pelanggan menulis kepada penjual. Susun kata-katanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "enough",
+        "These",
+        "me",
+        "long",
+        "trousers",
+        "for",
+        "aren't"
+      ],
+      "answer": "These trousers aren't long enough for me",
+      "explanation": {
+        "en": "Say 'long enough', not 'enough long'. 'For me' comes at the end.",
+        "id": "Urutannya 'long enough', bukan 'enough long' seperti dalam 'cukup panjang'. 'For me' ada di akhir."
+      }
+    },
+    {
+      "id": "a09-read-size-chart",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-return-rules"
+      ],
+      "instructions": {
+        "en": "Arga wants to buy a jacket online. He measures his chest (dada): 101 cm. He likes loose jackets. Read the page and choose his size.",
+        "id": "Arga ingin membeli jaket online. Dia mengukur dadanya ('chest'): 101 cm. Dia suka jaket yang longgar. Bacalah halaman ini, lalu pilih ukurannya."
+      },
+      "scoring": "deterministic",
+      "passage": "RAIN JACKET, 240,000 rupiah\nColours: blue, green, grey\n\nSIZE CHART\nM: chest 94 to 99 cm\nL: chest 100 to 105 cm\nXL: chest 106 to 111 cm\nXXL: chest 112 to 117 cm\n\nThese jackets are quite tight. Would you like a loose one? Then choose one size bigger.",
+      "stem": "The best size for Arga is ___.",
+      "options": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "With 101 cm he is an L. But he'd like a loose jacket, so he needs one size bigger: XL.",
+        "id": "Dengan 101 cm, ukurannya L. Namun, dia ingin jaket yang longgar, jadi dia harus memilih yang satu ukuran lebih besar, yaitu XL."
+      }
+    },
+    {
+      "id": "a10-gap-one-ones-didnt",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-explain-ask-exchange",
+        "o6-write-seller"
+      ],
+      "instructions": {
+        "en": "Mrs Green writes to a shop about some cups and a teapot. Type 'one', 'ones' or 'didn't' in each gap.",
+        "id": "Mrs Green menulis kepada toko tentang beberapa cangkir dan sebuah teko. Ketik 'one', 'ones', atau 'didn't' di setiap bagian kosong."
+      },
+      "scoring": "deterministic",
+      "text": "Shop: \"Good morning! What's the problem with your order?\"\nMrs Green: \"Three of the six cups are damaged. Could you send me three new ___, please?\"\nShop: \"Of course. I'm very sorry! Did the courier drop the parcel?\"\nMrs Green: \"I ___ see him. My neighbour took it.\"\nShop: \"And is the teapot OK?\"\nMrs Green: \"It's beautiful, but I ordered a white ___, and this is yellow.\"\nShop: \"Oh dear! Would you like to send it back?\"\nMrs Green: \"No, I like it! I ___ have any yellow things in my kitchen, and now I have a teapot.\"",
+      "answers": [
+        [
+          "ones"
+        ],
+        [
+          "didn't",
+          "did not"
+        ],
+        [
+          "one"
+        ],
+        [
+          "didn't",
+          "did not"
+        ]
+      ],
+      "explanation": {
+        "en": "Three cups: 'new ones'. One teapot: 'a white one'. After 'didn't', use 'see' and 'have'.",
+        "id": "Untuk tiga cangkir pakai 'ones', dan untuk satu teko pakai 'one'. Setelah 'didn't', kata kerjanya tetap bentuk dasar: 'see', 'have'."
+      }
+    },
+    {
+      "id": "a11-read-aloud-shoes",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-uh-uw-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'z' at the end of 'shoes', 'size' and 'sleeves'. 'Good' and 'look' are short. 'Too' and 'blue' are long.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi z di akhir 'shoes', 'size', dan 'sleeves'. 'Good' dan 'look' pendek, sedangkan 'too' dan 'blue' panjang."
+      },
+      "scoring": "pron",
+      "text": "These blue shoes look good, and they're the right size. But the jacket is too small, and I don't like the sleeves.",
+      "focus_phonemes": [
+        "Z",
+        "UH",
+        "UW"
+      ]
+    },
+    {
+      "id": "a12-read-set-returns",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-return-rules"
+      ],
+      "instructions": {
+        "en": "Read the return rules of an online clothes shop. Then answer the questions.",
+        "id": "Bacalah aturan pengembalian barang dari sebuah toko pakaian online ini, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "SENDING THINGS BACK\n\nIs it too big, too small or just not right for you? No problem!\n\nHow many days do I have?\nYou have 14 days. We count from the day of delivery, not from the day of your order.\n\nWhat are the rules for a refund?\nThe clothes must be clean, and the price label must still be on them. Please give us your order number too. You don't have to tell us the reason.\n\nWhat about clothes from the sale?\nWe're sorry, but we can't give you your money back for these. You can exchange them for a different size or colour.\n\nWho pays the courier?\nDid we send the wrong thing, or was it damaged? Then we pay. In all other cases, you pay.\n\nWhen does my money arrive?\nFive days after we get your parcel.",
+      "questions": [
+        {
+          "stem": "Sinta ordered a skirt on 1 March. It arrived on 7 March. Today is 18 March, and she wants to send it back. Can she?",
+          "options": [
+            "No. She ordered it 17 days ago.",
+            "No. She only had one week.",
+            "Yes. It arrived 11 days ago."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The shop counts from the day of delivery, not from the order. Eleven days is less than 14.",
+            "id": "Toko menghitung dari hari barang diterima, bukan dari hari pemesanan. Dari tanggal 7 sampai 18 Maret baru sebelas hari, jadi belum lewat 14 hari."
+          }
+        },
+        {
+          "stem": "Bagus bought a shirt in the sale, but it's too tight. What can he do?",
+          "options": [
+            "Ask for his money back",
+            "Get a bigger one",
+            "Nothing. He has to keep it."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "There are no refunds for sale clothes, but he can exchange the shirt.",
+            "id": "Uang untuk barang obral tidak bisa dikembalikan, tetapi barangnya boleh ditukar dengan ukuran lain."
+          }
+        },
+        {
+          "stem": "Nurul's new dress isn't damaged and it fits, but she doesn't like it. The price label is still on it. Which is true?",
+          "options": [
+            "She can get a refund, but she pays the courier.",
+            "She can get a refund, and the shop pays the courier.",
+            "She can't get a refund, because the dress is fine."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She doesn't have to give a reason. But the shop didn't make a mistake, so she pays the courier.",
+            "id": "Pelanggan tidak perlu memberi alasan, jadi uangnya bisa kembali. Namun, toko tidak salah kirim dan gaunnya tidak rusak, jadi Nurul yang membayar kurir."
+          }
+        },
+        {
+          "stem": "All four people got their parcels yesterday, and nothing was in the sale. Who can't get a refund?",
+          "options": [
+            "Tom didn't write his reason.",
+            "Ayu tried on her coat at home.",
+            "Eko took off the price label and wore his jacket to a party.",
+            "Mila ordered the wrong size."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The price label must still be on the clothes. Tom doesn't have to give a reason, and there is no rule against the other two.",
+            "id": "Label harga harus masih terpasang, sedangkan Eko sudah melepasnya. Tom tidak wajib memberi alasan. Mencoba mantel di rumah atau salah pilih ukuran juga tidak melanggar aturan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13-fix-enough-big",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-seller",
+        "o1-explain-ask-exchange"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "This bag isn't enough big for my laptop.",
+      "accepted_answers": [
+        "This bag isn't big enough for my laptop.",
+        "This bag is not big enough for my laptop.",
+        "This bag is too small for my laptop."
+      ],
+      "error_category": "word_order",
+      "explanation": {
+        "en": "'Enough' comes after the adjective: 'big enough'.",
+        "id": "'Enough' berada setelah kata sifat: 'big enough', bukan 'enough big'."
+      }
+    },
+    {
+      "id": "a14-pairs-z-uh-uw",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-uh-uw-sounds"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "eyes",
+          "b": "ice",
+          "focus": "Z and S"
+        },
+        {
+          "a": "peas",
+          "b": "piece",
+          "focus": "Z and S"
+        },
+        {
+          "a": "knees",
+          "b": "niece",
+          "focus": "Z and S"
+        },
+        {
+          "a": "full",
+          "b": "fool",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "pull",
+          "b": "pool",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "look",
+          "b": "Luke",
+          "focus": "UH and UW"
+        }
+      ]
+    },
+    {
+      "id": "a15-listen-set-boots",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-return-steps"
+      ],
+      "instructions": {
+        "en": "Laila works in an online shoe shop. She leaves a voice message for Mr Costa. Listen, then answer the questions.",
+        "id": "Laila bekerja di toko sepatu online. Dia meninggalkan pesan suara untuk Mr Costa. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, this is Laila from the shoe shop. You'd like to send your boots back. That's fine. First, put them in the box and close it well. You don't have to put the paper back in. Next, open our email. There's a label in it. Print it and put it on the box. Then take the box to the post office. You don't have to pay there, because our shop pays for the delivery. We'll send your money three days after we get the boots. I'm sorry they were too tight!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Where can Mr Costa find the label?",
+          "options": [
+            "In the box",
+            "In the email",
+            "At the post office"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The label is in the shop's email. He has to print it.",
+            "id": "Labelnya ada di email dari toko. Mr Costa harus mencetaknya sendiri."
+          }
+        },
+        {
+          "stem": "What does Mr Costa have to do?",
+          "options": [
+            "Put the paper back in the box",
+            "Pay for the delivery",
+            "Put the label on the box"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Laila says 'you don't have to' about the paper and the money. So he only needs the label.",
+            "id": "Tentang kertas di dalam kotak dan ongkos kirim, Laila berkata 'you don't have to', artinya tidak perlu. Yang harus dilakukan adalah menempelkan label."
+          }
+        },
+        {
+          "stem": "The boots arrive at the shop on Monday. When does the shop send the money?",
+          "options": [
+            "On Monday",
+            "On Wednesday",
+            "On Thursday"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Three days after Monday is Thursday.",
+            "id": "Tiga hari setelah hari Senin adalah hari Kamis."
+          }
+        },
+        {
+          "stem": "What does Mr Costa get?",
+          "options": [
+            "A refund",
+            "Bigger boots",
+            "A new box"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Laila talks about his money, not about other boots.",
+            "id": "Laila berkata toko akan mengirim uangnya. Itu berarti 'refund', bukan penukaran barang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-roleplay-shoes",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-explain-ask-exchange"
+      ],
+      "instructions": {
+        "en": "Call the seller and solve your problem.",
+        "id": "Teleponlah penjual dan selesaikan masalahmu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You ordered black shoes from Rudi's online shop for a wedding on Saturday. They arrived today, but they're too tight. Your order number is 5183. Call Rudi, explain the problem and ask for a different pair.",
+        "id": "Kamu memesan sepatu hitam di toko online Rudi untuk acara pernikahan hari Sabtu. Sepatunya datang hari ini, tetapi kekecilan. Nomor pesananmu 5183. Telepon Rudi, jelaskan masalahnya, dan minta sepasang sepatu pengganti."
+      },
+      "tutor_role": "Rudi, the friendly and slightly chaotic owner of a small online shoe shop. He speaks clearly, uses short sentences and asks one question at a time. He starts with 'Hello, Rudi speaking! How can I help you?' He asks for the order number, then 'What's wrong with the shoes?', then 'Which size would you like?' The small surprise comes after the learner asks for a bigger size: Rudi looks in his cupboard and says 'I'm sorry, I don't have any black ones in that size. I only have dark brown ones. Would you like those, or would you like a refund?' If the learner asks about the wedding, the courier can bring the new shoes on Thursday. The learner doesn't have to pay for the delivery. When the learner decides, Rudi says the plan again and says goodbye. If the learner isn't clear, he asks 'Are they too big or too small?'",
+      "learner_role": {
+        "en": "Yourself, a customer of the shop",
+        "id": "Dirimu sendiri, seorang pelanggan toko"
+      },
+      "goals": [
+        {
+          "en": "Say what you ordered and give your order number",
+          "id": "Sebutkan pesananmu dan nomor pesanannya"
+        },
+        {
+          "en": "Explain the problem: 'They're too tight.'",
+          "id": "Jelaskan masalahnya: 'They're too tight.'"
+        },
+        {
+          "en": "Ask politely for a different pair: 'I'd like bigger ones, please.'",
+          "id": "Minta sepatu pengganti dengan sopan: 'I'd like bigger ones, please.'"
+        },
+        {
+          "en": "Ask about the delivery: 'Do I have to pay?'",
+          "id": "Tanyakan pengirimannya: 'Do I have to pay?'"
+        },
+        {
+          "en": "Listen to Rudi's idea and decide",
+          "id": "Dengarkan usul Rudi, lalu putuskan"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-too-enough",
+        "g-one-ones",
+        "g-would-like",
+        "g-dont-have-to"
+      ],
+      "target_vocab_ids": [
+        "v-order-number",
+        "v-tight",
+        "v-exchange",
+        "v-refund",
+        "v-delivery"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a17-write-seller",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-seller"
+      ],
+      "instructions": {
+        "en": "Write a message to a seller.",
+        "id": "Tulislah pesan kepada penjual."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You ordered a birthday present for a friend, but there is a problem with it. The party is next week. Write a message to the seller. Say what you ordered, give your order number, and explain the problem. Then say politely what you would like: a refund or a different one. Ask one question about the delivery or the money.",
+        "id": "Kamu memesan hadiah ulang tahun untuk teman, tetapi barangnya bermasalah. Pestanya minggu depan. Tulis pesan kepada penjual. Sebutkan apa yang kamu pesan dan nomor pesanannya, lalu jelaskan masalahnya. Setelah itu, sampaikan dengan sopan apa yang kamu inginkan: uang kembali atau barang pengganti. Ajukan satu pertanyaan tentang pengiriman atau uangnya."
+      },
+      "content_points": [
+        "a polite greeting and an ending with a name",
+        "what the writer ordered, with the order number",
+        "what is wrong with it",
+        "what the writer would like: a refund or an exchange",
+        "one question about the delivery or the money"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello I order shirt. Shirt too much small, not good. I want money. Fast please."
+        },
+        {
+          "band": "at",
+          "text": "Hello,\nI ordered a red T-shirt for my friend on Monday. My order number is 6215. The T-shirt arrived today, but it's too small, and it isn't red. It's pink! I'd like to exchange it for a bigger one in the right colour, please. The party is on Friday next week. Do I have to pay for the delivery?\nThank you,\nPutra"
+        },
+        {
+          "band": "above",
+          "text": "Good morning,\nI'm writing about order number 6215. Last week I ordered two coffee cups for my friend's birthday. The parcel arrived yesterday, and the cups are lovely, but one of them is damaged. The box wasn't strong enough, so I think it broke on the way. I don't need a refund for both, because the other one is perfect. I'd like a new blue one, please. Could you send it before Thursday? The party is on Friday evening, and I don't have any other presents! Do I have to send the broken cup back? I took a photo of it for you.\nThank you for your help.\nKind regards,\nMariam"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-too-enough",
+      "a10-gap-one-ones-didnt",
+      "a15-listen-set-boots",
+      "a12-read-set-returns",
+      "a07-speak-bad-buy",
+      "a17-write-seller",
+      "a13-fix-enough-big"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-too-enough",
+      "g-one-ones",
+      "g-past-simple-negative",
+      "g-dont-have-to",
+      "g-would-like"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-parcel"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-courier"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-order-number"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fit"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-tight"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-loose"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-try-on"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-send-back"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-refund"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-exchange"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-receipt"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-too-enough"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-one-ones"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-z-size"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-uh-uw"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
