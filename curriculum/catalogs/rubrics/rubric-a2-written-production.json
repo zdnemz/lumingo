@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-a2-written-production",
+  "version": 1,
+  "level": "A2",
+  "task_family": "written_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is written about the task, or the text is about something else." } },
+      { "band": 1, "description": { "en": "One point of the task is named, with no detail. The reader cannot do anything with the text." } },
+      { "band": 2, "description": { "en": "More than one point is covered, but an important one is missing, or the text does not suit its reader or its purpose." } },
+      { "band": 3, "description": { "en": "Every point of the task is covered with a simple detail, and the text suits its reader, for example with a greeting in an email." } },
+      { "band": 4, "description": { "en": "Every point is covered, and the reader finds a useful extra, such as a reason, an example or an answer to a likely question." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English for the topic." } },
+      { "band": 1, "description": { "en": "Words and phrases copied from the task, or single words, with little of the learner's own." } },
+      { "band": 2, "description": { "en": "Familiar words for the topic, but few of the unit's own. The same verbs and adjectives come back often." } },
+      { "band": 3, "description": { "en": "Enough words for the topic to describe, explain and give reasons in simple sentences, with little repeating." } },
+      { "band": 4, "description": { "en": "A good choice of words for the topic, with different verbs and adjectives, and some that go beyond the unit's own list." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Mistakes in most sentences, also in patterns from A1, and in the spelling of common words. The reader often has to guess." } },
+      { "band": 2, "description": { "en": "Simple present sentences are mostly right, but the unit's own patterns, such as past or future forms, are wrong about half of the time." } },
+      { "band": 3, "description": { "en": "The unit's own patterns are right more often than not, and common words are spelled correctly. Mistakes remain but do not cause a wrong understanding." } },
+      { "band": 4, "description": { "en": "The unit's own patterns are right nearly every time. Spelling, capital letters and full stops rarely need a correction." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "Separate sentences in no clear order. The reader has to put the text together." } },
+      { "band": 2, "description": { "en": "The order can be followed, but sentences stand side by side with no link, or with and only." } },
+      { "band": 3, "description": { "en": "Sentences are in a sensible order and are joined with words such as then, but, because or so." } },
+      { "band": 4, "description": { "en": "The text opens and closes in a fitting way, and words such as first, after that or when lead the reader from point to point." } }
+    ]
+  }
+}

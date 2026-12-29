@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-a2-spoken-production",
+  "version": 1,
+  "level": "A2",
+  "task_family": "spoken_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is said about the task, or the answer is about something else." } },
+      { "band": 1, "description": { "en": "One point of the task is named, with no detail." } },
+      { "band": 2, "description": { "en": "More than one point is covered, but an important one is missing or so short that the listener does not learn enough." } },
+      { "band": 3, "description": { "en": "Every point of the task is covered, each with at least one simple detail, such as when, where or why." } },
+      { "band": 4, "description": { "en": "Every point is covered, and a well-chosen detail, example or feeling makes the talk more interesting." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English for the topic." } },
+      { "band": 1, "description": { "en": "Set phrases and single words only, with nothing that is special to the topic." } },
+      { "band": 2, "description": { "en": "Familiar words for the topic, but few of the unit's own. The same verbs and adjectives come back often." } },
+      { "band": 3, "description": { "en": "Enough words for the topic to describe people, events or plans in simple sentences, with little repeating." } },
+      { "band": 4, "description": { "en": "A good choice of words for the topic, with different verbs and adjectives, and some that go beyond the unit's own list." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Mistakes in most sentences, also in patterns from A1. It is often unclear when something happens or who does it." } },
+      { "band": 2, "description": { "en": "Simple present sentences are mostly right, but the unit's own patterns, such as past or future forms, are wrong about half of the time." } },
+      { "band": 3, "description": { "en": "The unit's own patterns are right more often than not, and the time of an event is clear. Mistakes remain but do not cause a wrong understanding." } },
+      { "band": 4, "description": { "en": "The unit's own patterns are right nearly every time, in longer sentences too. Slips are rare." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "Separate sentences in no clear order. The listener cannot follow the story or the description." } },
+      { "band": 2, "description": { "en": "The order can be followed, but sentences stand side by side with no link, or with and only." } },
+      { "band": 3, "description": { "en": "A simple beginning, middle and end or a clear list of points, joined with words such as then, but, because or so." } },
+      { "band": 4, "description": { "en": "The listener is led through the talk with words such as first, after that or when, and a last sentence closes it." } }
+    ]
+  }
+}

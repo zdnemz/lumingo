@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-a2-spoken-interaction",
+  "version": 1,
+  "level": "A2",
+  "task_family": "spoken_interaction",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "None of the goals of the conversation is reached, or the learner talks about something else." } },
+      { "band": 1, "description": { "en": "One goal is started, but the other speaker does not get the information they need." } },
+      { "band": 2, "description": { "en": "The main goal is reached only in part, or a smaller goal is missed. The other speaker has to guess or ask again." } },
+      { "band": 3, "description": { "en": "All the goals are reached with the facts that the situation needs, such as a time, a reason or a price." } },
+      { "band": 4, "description": { "en": "All the goals are reached, and the learner also deals with a small surprise or adds a detail that helps the other speaker." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English for the situation." } },
+      { "band": 1, "description": { "en": "Set phrases and single words only. The learner cannot say what is special about this situation." } },
+      { "band": 2, "description": { "en": "Familiar words for the topic, but few of the unit's own. Gaps in vocabulary stop some messages." } },
+      { "band": 3, "description": { "en": "Enough words for the topic to ask, answer and give simple reasons or details. A missing word is explained with simple words now and then." } },
+      { "band": 4, "description": { "en": "A good choice of words for the topic, with some variety in how the learner asks, suggests or describes." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Mistakes in most sentences, also in patterns from A1. It is often unclear when something happens or who does it." } },
+      { "band": 2, "description": { "en": "Simple present sentences are mostly right, but the unit's own patterns, such as past or future forms, are wrong about half of the time." } },
+      { "band": 3, "description": { "en": "The unit's own patterns are right more often than not, and the time of an event is clear. Mistakes remain but do not cause a wrong understanding." } },
+      { "band": 4, "description": { "en": "The unit's own patterns are right nearly every time, in questions and negatives too. Slips are rare." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No reply follows from the one before it." } },
+      { "band": 1, "description": { "en": "Replies touch the topic, but often do not fit the last question." } },
+      { "band": 2, "description": { "en": "Most replies fit the last question. Two ideas in one reply stand side by side with no link." } },
+      { "band": 3, "description": { "en": "Replies fit the conversation, and ideas are joined with words such as and, but, because or so." } },
+      { "band": 4, "description": { "en": "Replies build on what was said earlier, and short explanations have a clear order, with words such as first, then or when." } }
+    ],
+    "interaction": [
+      { "band": 0, "description": { "en": "The learner does not reply to the other speaker." } },
+      { "band": 1, "description": { "en": "Replies only when the other speaker asks again or helps a lot." } },
+      { "band": 2, "description": { "en": "Answers questions with short sentences, but leaves it to the other speaker to keep the conversation alive." } },
+      { "band": 3, "description": { "en": "Answers, asks questions that fit, and says so when something is not clear." } },
+      { "band": 4, "description": { "en": "Takes the first step at times: asks a follow-up question, makes a suggestion, or checks that both speakers agree." } }
+    ]
+  }
+}
