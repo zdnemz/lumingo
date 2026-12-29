@@ -1397,8 +1397,8 @@
         {
           "skill": "pronunciation",
           "can_do": {
-            "en": "I can hear and say the difference between the first vowel in 'passport' and the vowel in 'pen'.",
-            "id": "Saya bisa membedakan dan mengucapkan vokal pertama dalam 'passport' dan vokal dalam 'pen'."
+            "en": "I can hear and say the difference between the vowel in 'stamp' and the vowel in 'pen'.",
+            "id": "Saya bisa membedakan dan mengucapkan vokal dalam 'stamp' dan vokal dalam 'pen'."
           }
         },
         {
@@ -1429,7 +1429,7 @@
         "checking_information"
       ],
       "pronunciation_focus": [
-        "AE and EH, as in passport and pen"
+        "AE and EH, as in stamp and pen"
       ]
     },
     {
