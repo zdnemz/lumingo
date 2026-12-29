@@ -1,0 +1,1355 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u20",
+  "level": "A2",
+  "sequence": 20,
+  "title": {
+    "en": "Where should we go this year?",
+    "id": "Tahun ini enaknya ke mana?"
+  },
+  "theme": "choosing_a_holiday",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u19"
+  ],
+  "objectives": [
+    {
+      "id": "o1-decide-together",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can discuss two or three places with friends and help the group decide.",
+        "id": "Saya bisa membahas dua atau tiga tempat dengan teman-teman dan membantu mengambil keputusan bersama."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-present-idea",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can present a holiday idea and say why it is the best one for our group.",
+        "id": "Saya bisa menyampaikan ide liburan dan menjelaskan mengapa itu yang terbaik untuk kelompok kami."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-what-friends-want",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand what each friend wants from a holiday and which place they choose.",
+        "id": "Saya bisa memahami keinginan setiap teman untuk liburan dan tempat yang akhirnya mereka pilih."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-st-v-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the ending in 'best' and 'cheapest', and the 'v' sound in 'travel' and 'view'.",
+        "id": "Saya bisa mengucapkan akhiran dalam 'best' dan 'cheapest', serta bunyi 'v' dalam 'travel' dan 'view'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-two-offers",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read two holiday offers and find which one is better for a small budget.",
+        "id": "Saya bisa membaca dua penawaran liburan dan menemukan mana yang lebih cocok untuk dana terbatas."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-group-message",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to the group with our plan, the dates and the next steps.",
+        "id": "Saya bisa menulis pesan ke grup tentang rencana kami, tanggalnya, dan langkah berikutnya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-homestay",
+        "lemma": "homestay",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "penginapan di rumah warga"
+        },
+        "example": "Our homestay had only three rooms."
+      },
+      {
+        "id": "v-guide",
+        "lemma": "guide",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pemandu wisata"
+        },
+        "example": "The guide knows every bird in the forest."
+      },
+      {
+        "id": "v-waterfall",
+        "lemma": "waterfall",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "air terjun"
+        },
+        "example": "The waterfall is forty metres high."
+      },
+      {
+        "id": "v-go-snorkelling",
+        "lemma": "go snorkelling",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "snorkeling"
+        },
+        "example": "You can go snorkelling near the beach."
+      },
+      {
+        "id": "v-go-hiking",
+        "lemma": "go hiking",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mendaki, berjalan kaki di alam"
+        },
+        "example": "We went hiking and saw a big snake."
+      },
+      {
+        "id": "v-boat-trip",
+        "lemma": "boat trip",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "wisata naik perahu"
+        },
+        "example": "The boat trip starts at six in the morning."
+      },
+      {
+        "id": "v-view",
+        "lemma": "view",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pemandangan"
+        },
+        "example": "Our room has a view of the lake."
+      },
+      {
+        "id": "v-sunset",
+        "lemma": "sunset",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "matahari terbenam"
+        },
+        "example": "Let's watch the sunset from the beach."
+      },
+      {
+        "id": "v-peaceful",
+        "lemma": "peaceful",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "tenang, damai"
+        },
+        "example": "The village is very peaceful at night."
+      },
+      {
+        "id": "v-per-night",
+        "lemma": "per night",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "per malam"
+        },
+        "example": "The room costs thirty dollars per night."
+      },
+      {
+        "id": "v-booking",
+        "lemma": "booking",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pemesanan, reservasi"
+        },
+        "example": "I have a booking for two rooms."
+      },
+      {
+        "id": "v-book",
+        "lemma": "book",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memesan (kamar, tiket)"
+        },
+        "example": "Did you book the tickets?"
+      },
+      {
+        "id": "v-budget",
+        "lemma": "budget",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "anggaran, dana"
+        },
+        "example": "What's your budget for the holiday?"
+      },
+      {
+        "id": "v-save-money",
+        "lemma": "save money",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menabung, menghemat uang"
+        },
+        "example": "I'm saving money for a new laptop."
+      },
+      {
+        "id": "v-included",
+        "lemma": "included",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sudah termasuk (dalam harga)"
+        },
+        "example": "Is breakfast included?"
+      },
+      {
+        "id": "v-offer",
+        "lemma": "offer",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penawaran"
+        },
+        "example": "This offer is only for groups."
+      },
+      {
+        "id": "v-hire",
+        "lemma": "hire",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menyewa (mobil, sepeda)"
+        },
+        "example": "We hired bikes and went around the lake."
+      },
+      {
+        "id": "v-share-a-room",
+        "lemma": "share a room",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sekamar berdua atau lebih"
+        },
+        "example": "I'll share a room with my cousin."
+      },
+      {
+        "id": "v-decide",
+        "lemma": "decide",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memutuskan"
+        },
+        "example": "We need to decide before Friday."
+      },
+      {
+        "id": "v-vote",
+        "lemma": "vote",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "memilih lewat pemungutan suara"
+        },
+        "example": "Let's vote! Who wants the beach?"
+      },
+      {
+        "id": "v-agree",
+        "lemma": "agree",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "setuju"
+        },
+        "example": "I agree with you about the price."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-should",
+        "name": "Should we ...? and We should ...",
+        "pattern": "We should + verb: We should book early. Should we + verb? Where should we stay? I think we should ... / I don't think we should ... Fixed phrase: What about the lake?",
+        "note": {
+          "en": "In a group, 'we should' is a friendly way to share an idea. To disagree, say 'I don't think we should ...'.",
+          "id": "Dalam kelompok, 'We should ...' berarti 'Sebaiknya kita ...'. Untuk tidak setuju, letakkan 'don't' di depan 'think': 'I don't think we should ...'."
+        }
+      },
+      {
+        "id": "g-superlatives",
+        "name": "the cheapest, the most beautiful, the best",
+        "pattern": "the + short word + -est: the cheapest, the quietest. the most + long word: the most expensive. good: the best. bad: the worst. far: the farthest. + for our group / of the three",
+        "note": {
+          "en": "Use a superlative for number one in a group of three or more. Don't forget 'the'.",
+          "id": "Bentuk ini berarti 'paling' atau 'ter-'. Jangan lupa 'the' di depannya, dan jangan memakai 'most' bersama -est."
+        }
+      },
+      {
+        "id": "g-will-offers-decisions",
+        "name": "I'll ... for a decision now",
+        "pattern": "I'll + verb: I'll call them now. I'll carry your bag.",
+        "note": {
+          "en": "Say 'I'll' when you decide or offer something at this moment. Don't say 'I call them' here.",
+          "id": "Pakai 'I'll' saat kamu baru memutuskan atau menawarkan sesuatu. 'Saya telepon, ya' menjadi 'I'll call them', bukan 'I call them'."
+        }
+      },
+      {
+        "id": "g-going-to",
+        "name": "I'm going to ... for an intention",
+        "pattern": "am / is / are + going to + verb: We're going to buy new shoes. What are you going to do there?",
+        "note": {
+          "en": "Use 'going to' for a plan in your head. You decided before now.",
+          "id": "Pakai 'going to' untuk niat yang sudah ada sebelum kamu berbicara, meskipun belum ada tiket atau pemesanannya."
+        }
+      },
+      {
+        "id": "g-present-continuous-plans",
+        "name": "We're leaving on Friday",
+        "pattern": "am / is / are + verb + -ing + time: We're leaving on Friday. He's meeting us at nine.",
+        "note": {
+          "en": "Use -ing with a day or a time when everything is ready: the tickets, the room or the meeting.",
+          "id": "Pakai -ing dengan keterangan waktu untuk rencana yang sudah diatur, misalnya sudah ada tiket atau janji dengan orang lain."
+        }
+      }
+    ],
+    "functions": [
+      "comparing_options",
+      "making_a_group_decision"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-st-best",
+        "focus": "The ending 'st' in 'best' and 'cheapest'",
+        "phonemes": [
+          "S",
+          "T"
+        ],
+        "examples": [
+          "best",
+          "cheapest",
+          "coast"
+        ]
+      },
+      {
+        "id": "p-v-view",
+        "focus": "The 'v' sound in 'travel' and 'view', not 'f' or 'p'",
+        "phonemes": [
+          "V"
+        ],
+        "examples": [
+          "travel",
+          "view",
+          "seven"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-we-should",
+      "kind": "explanation",
+      "text": {
+        "en": "Many people, one holiday! Say 'We should ...' or 'What about ...?' to share an idea. Ask 'Should we ...?' or 'Where should we ...?' to hear the others.",
+        "id": "Untuk mengusulkan sesuatu kepada kelompok, pakai 'We should ...' (Sebaiknya kita ...) atau 'What about ...?' (Bagaimana kalau ...?). Untuk meminta pendapat, pakai 'Should we ...?'"
+      },
+      "examples": [
+        {
+          "en": "Should we take the train or the bus?",
+          "id": "Sebaiknya kita naik kereta atau bus?"
+        },
+        {
+          "en": "We should ask the guide about the weather.",
+          "id": "Sebaiknya kita tanya pemandunya soal cuaca."
+        }
+      ]
+    },
+    {
+      "id": "pr-agree-disagree",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I agree' or 'I don't agree'. 'Agree' is a verb, so don't say 'I'm agree'. To say no in a friendly way, start with 'I don't think we should ...'",
+        "id": "'Setuju' adalah 'agree', dan 'agree' itu kata kerja. Jadi, katakan 'I agree', bukan 'I'm agree'. Agar penolakanmu terdengar sopan, tempatkan 'don't' di depan 'think'."
+      },
+      "examples": [
+        {
+          "en": "I don't think we should go in the rainy season.",
+          "id": "Menurut saya, sebaiknya kita tidak pergi saat musim hujan."
+        }
+      ]
+    },
+    {
+      "id": "pr-the-best",
+      "kind": "explanation",
+      "text": {
+        "en": "You have three places. One is 'the cheapest', one is 'the most beautiful', and one is 'the best for our group'. Always say 'the'.",
+        "id": "Untuk memilih satu dari tiga pilihan atau lebih, pakai bentuk 'paling'. Kata pendek mendapat -est, kata panjang memakai 'most'. 'Good' berubah menjadi 'best', dan 'bad' menjadi 'worst'."
+      },
+      "examples": [
+        {
+          "en": "The small hotel is the cheapest, but the lake is the best place for children.",
+          "id": "Hotel kecil itu paling murah, tetapi danau adalah tempat terbaik untuk anak-anak."
+        }
+      ]
+    },
+    {
+      "id": "pr-three-futures",
+      "kind": "explanation",
+      "text": {
+        "en": "You decide now: 'I'll book it.' You have a plan in your head: 'I'm going to buy a hat.' Everything is ready: 'We're leaving on Friday.'",
+        "id": "Dalam bahasa Indonesia, ketiganya bisa memakai 'akan' atau 'mau'. Dalam bahasa Inggris, lihat kapan keputusannya dibuat. Baru saja: 'I'll'. Sudah diniatkan: 'going to'. Sudah diatur, misalnya tiketnya ada: -ing."
+      },
+      "examples": [
+        {
+          "en": "The bus is full? OK, I'll look for a train.",
+          "id": "Busnya penuh? Oke, saya cari kereta."
+        },
+        {
+          "en": "I'm going to take a lot of photos there.",
+          "id": "Saya mau mengambil banyak foto di sana."
+        },
+        {
+          "en": "We're staying with a family for two nights.",
+          "id": "Kami menginap di rumah sebuah keluarga selama dua malam."
+        }
+      ]
+    },
+    {
+      "id": "pr-book-booking",
+      "kind": "tip",
+      "text": {
+        "en": "'Book' is the verb: 'I'll book a room.' 'Booking' is the noun: 'I have a booking.' Don't say 'I'll booking a room.'",
+        "id": "Kita sering berkata 'saya sudah booking kamar'. Dalam bahasa Inggris, kata kerjanya 'book', sedangkan 'booking' adalah kata benda. Jadi, 'I booked a room'."
+      },
+      "examples": [
+        {
+          "en": "I booked a room for four people.",
+          "id": "Saya memesan kamar untuk empat orang."
+        }
+      ]
+    },
+    {
+      "id": "pr-per-night",
+      "kind": "tip",
+      "text": {
+        "en": "Look at the price: 'per night', 'per person' or 'for the group'? Look for the word 'included' too. A cheap room with no breakfast is sometimes not the cheapest.",
+        "id": "Saat membandingkan harga, periksa apakah harganya per malam, per orang, atau untuk satu kelompok. 'Per night' tidak memakai 'a' atau 'one'. 'Included' berarti sudah termasuk dalam harga."
+      },
+      "examples": [
+        {
+          "en": "It's 400,000 rupiah per night, and breakfast is included.",
+          "id": "Harganya 400.000 rupiah per malam, sudah termasuk sarapan."
+        }
+      ]
+    },
+    {
+      "id": "pr-go-ing",
+      "kind": "tip",
+      "text": {
+        "en": "Say 'go snorkelling' and 'go hiking', with no 'to'. But say 'go to the beach' and 'go on a boat trip'.",
+        "id": "Untuk kegiatan seperti ini, pakai 'go' dan bentuk -ing tanpa 'to'. Untuk tempat, tetap pakai 'go to', dan untuk wisata, 'go on a trip'."
+      },
+      "examples": [
+        {
+          "en": "Can we go hiking there?",
+          "id": "Bisakah kita mendaki di sana?"
+        }
+      ]
+    },
+    {
+      "id": "pr-st-v",
+      "kind": "tip",
+      "text": {
+        "en": "Say both sounds at the end of 'best': 's' and then 't'. For the 'v' in 'view' and 'travel', put your top teeth on your bottom lip and use your voice.",
+        "id": "Jangan menghilangkan 't' di akhir 'best' dan 'cheapest'. Untuk 'v', letakkan gigi atas di bibir bawah, lalu keluarkan suara sampai bibir bergetar. Kalau tidak bergetar, yang terdengar adalah 'f'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-video-call",
+      "title": "Four friends, one holiday",
+      "context": {
+        "en": "Four friends are planning a holiday on a video call. They all want different things.",
+        "id": "Empat sahabat merencanakan liburan lewat panggilan video. Keinginan mereka berbeda-beda."
+      },
+      "turns": [
+        {
+          "speaker": "Sari",
+          "text": "OK, everybody! We have five days in July. Where should we go this year?"
+        },
+        {
+          "speaker": "Agus",
+          "text": "Let's go to the islands! I want to go snorkelling."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "I love the islands, but the boat is expensive, and I'm saving money this year."
+        },
+        {
+          "speaker": "Thomas",
+          "text": "What about the mountains? My boss stayed at a homestay near a waterfall, and she loved it."
+        },
+        {
+          "speaker": "Sari",
+          "text": "I like the lake best, but the hotels there are full in July. How much did your boss pay for the homestay?"
+        },
+        {
+          "speaker": "Thomas",
+          "text": "Three hundred thousand rupiah per night for a big room. Breakfast was included."
+        },
+        {
+          "speaker": "Agus",
+          "text": "The mountains? But I can't go snorkelling in the mountains!"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "You can swim under the waterfall, Agus. It's the cheapest idea, and we can all share a room."
+        },
+        {
+          "speaker": "Sari",
+          "text": "I think we should choose the homestay. Let's vote. Who agrees?"
+        },
+        {
+          "speaker": "Thomas",
+          "text": "I agree. It has the best view too."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Me too!"
+        },
+        {
+          "speaker": "Agus",
+          "text": "Three votes. OK, you win. But next year I'm going to choose!"
+        },
+        {
+          "speaker": "Sari",
+          "text": "That's fair. I'll call the homestay tonight."
+        },
+        {
+          "speaker": "Thomas",
+          "text": "And I'll ask my boss for the guide's number."
+        },
+        {
+          "speaker": "Agus",
+          "text": "Then I'll buy the snacks. That's the most important job!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-gap-homestay-email",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-two-offers"
+      ],
+      "instructions": {
+        "en": "Nadia gets an email from a homestay. Type one word in each gap: 'booking', 'guide', 'included', 'per', 'view' or 'waterfall'. Use each word one time.",
+        "id": "Nadia menerima email dari sebuah penginapan. Ketik satu kata di setiap bagian kosong: 'booking', 'guide', 'included', 'per', 'view', atau 'waterfall'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Dear Nadia,\nThank you for your ___! Your room is 300,000 rupiah ___ night, and breakfast is ___ in the price. From your window there's a beautiful ___ of the mountains. On Saturday our ___, Ketut, is walking to the ___ with a small group. You can swim there, so bring a towel!",
+      "answers": [
+        [
+          "booking"
+        ],
+        [
+          "per"
+        ],
+        [
+          "included"
+        ],
+        [
+          "view"
+        ],
+        [
+          "guide"
+        ],
+        [
+          "waterfall"
+        ]
+      ],
+      "explanation": {
+        "en": "'Per night' has no 'a' or 'one'. 'Booking' is a noun here, after 'your'. A guide is a person.",
+        "id": "'Per night' tidak memakai 'a' atau 'one'. 'Booking' di sini kata benda, sesudah 'your'. 'Guide' adalah orang yang memandu, jadi cocok dengan nama Ketut."
+      }
+    },
+    {
+      "id": "a02-match-holiday-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-present-idea"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentences with the words.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You sleep in a family's house and pay for the room.",
+          "right": "homestay"
+        },
+        {
+          "left": "It's all the money you have for the trip.",
+          "right": "budget"
+        },
+        {
+          "left": "The sun goes down, and the sky is orange.",
+          "right": "sunset"
+        },
+        {
+          "left": "You swim and look at the fish under you.",
+          "right": "go snorkelling"
+        },
+        {
+          "left": "You walk for hours in the mountains.",
+          "right": "go hiking"
+        },
+        {
+          "left": "Everybody chooses, and you count the answers.",
+          "right": "vote"
+        },
+        {
+          "left": "You use a car for two days, pay, and give it back.",
+          "right": "hire"
+        },
+        {
+          "left": "Two or three friends sleep in the same place.",
+          "right": "share a room"
+        }
+      ]
+    },
+    {
+      "id": "a03-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-decide-together",
+        "o4-st-v-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Say the 't' at the end of 'best', 'cheapest' and 'most'.",
+        "id": "Dengarkan setiap baris lalu tirukan. Ucapkan 't' di akhir 'best', 'cheapest', dan 'most'."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-video-call"
+    },
+    {
+      "id": "a04-gap-superlatives",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-present-idea"
+      ],
+      "instructions": {
+        "en": "Agus still wants to go to an island. Type the word in brackets in the right form, such as 'biggest' or 'most famous'.",
+        "id": "Agus masih ingin pergi ke pulau. Ketik kata dalam kurung dalam bentuk yang tepat, seperti 'biggest' atau 'most famous'."
+      },
+      "scoring": "deterministic",
+      "text": "Agus: \"Look at this island! It's the ___ (good) place for snorkelling, because the sea is so clear. The ___ (cheap) rooms are in the village, only five minutes from the beach. The ___ (beautiful) view is from the hill, at sunset. But we shouldn't go in January. It's the ___ (bad) month of the year, with rain every day.\"",
+      "answers": [
+        [
+          "best"
+        ],
+        [
+          "cheapest"
+        ],
+        [
+          "most beautiful"
+        ],
+        [
+          "worst"
+        ]
+      ],
+      "explanation": {
+        "en": "Short word: cheapest. Long word: most beautiful. 'Good' and 'bad' are special: best, worst.",
+        "id": "Kata pendek mendapat -est: 'cheapest'. Kata panjang memakai 'most': 'most beautiful'. 'Good' dan 'bad' berubah total menjadi 'best' dan 'worst'."
+      }
+    },
+    {
+      "id": "a05-read-dates",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-two-offers",
+        "o6-group-message"
+      ],
+      "instructions": {
+        "en": "Three friends want to stay at a homestay for three nights. Read their group chat and find the dates.",
+        "id": "Tiga teman ingin menginap tiga malam di sebuah homestay. Bacalah obrolan grup mereka dan temukan tanggalnya."
+      },
+      "scoring": "deterministic",
+      "passage": "Lina: When are you free in August? I'm on holiday from the 3rd to the 12th.\n\nOscar: I'm working until the 5th. After that, any day is fine.\n\nPras: My sister is getting married on the 11th, and I'm driving home for the party on the 10th. Before that I'm free.\n\nLina: Good, then there's only one answer! I'll call the homestay now.",
+      "stem": "The three friends are going to stay at the homestay from ___.",
+      "options": [
+        "4 to 7 August",
+        "6 to 9 August",
+        "9 to 12 August"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Oscar works until the 5th, and Pras drives home on the 10th. So they can only go between these two days.",
+        "id": "Oscar bekerja sampai tanggal 5, dan Pras pulang tanggal 10. Jadi, mereka hanya bisa pergi di antara kedua tanggal itu."
+      }
+    },
+    {
+      "id": "a06-match-replies",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-decide-together"
+      ],
+      "instructions": {
+        "en": "Your group is planning a holiday. Match each sentence with a good reply.",
+        "id": "Kelompokmu sedang merencanakan liburan. Pasangkan setiap kalimat dengan balasan yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "We don't have the guide's phone number.",
+          "right": "I'll ask the homestay for it."
+        },
+        {
+          "left": "I can't swim.",
+          "right": "Then we shouldn't choose the boat trip."
+        },
+        {
+          "left": "Should we hire a car?",
+          "right": "I don't think so. The bus is cheaper."
+        },
+        {
+          "left": "Is the hotel ready for us?",
+          "right": "Yes, we're staying there from Friday to Sunday."
+        },
+        {
+          "left": "What are you going to do on the first day?",
+          "right": "I'm going to sleep on the beach!"
+        },
+        {
+          "left": "Which of the three places do you like best?",
+          "right": "The lake, because it's the most peaceful."
+        }
+      ]
+    },
+    {
+      "id": "a07-choose-offer",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-decide-together"
+      ],
+      "instructions": {
+        "en": "The friends are at the bus station. Choose the best answer for Thomas.",
+        "id": "Para sahabat itu ada di terminal bus. Pilih jawaban yang paling tepat untuk Thomas."
+      },
+      "scoring": "deterministic",
+      "stem": "Nadia: \"My bag is so heavy!\"\nThomas: \"___\"",
+      "options": [
+        "I carry it for you.",
+        "I should to carry it for you.",
+        "I'll carry it for you."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Thomas offers help at this moment, so he says 'I'll'. 'I carry' is for every day, and 'should' has no 'to' after it.",
+        "id": "Thomas menawarkan bantuan saat itu juga, jadi pakai 'I'll'. 'I carry' dipakai untuk kebiasaan, dan sesudah 'should' tidak ada 'to'."
+      }
+    },
+    {
+      "id": "a08-listen-set-news",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-what-friends-want"
+      ],
+      "instructions": {
+        "en": "Aisyah, Kevin and Mira talked about their holiday. Ben wasn't there, so Aisyah leaves him a voice message. Listen, then answer the questions.",
+        "id": "Aisyah, Kevin, dan Mira membahas liburan mereka. Ben tidak ikut, jadi Aisyah mengirim pesan suara untuknya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Ben! It's Aisyah. Here's the news about our holiday. Kevin wants to try the best food in the country, and he doesn't want to do any sport. Mira wants to go hiking, but only with a guide. And me? I have the smallest budget, so I can't pay for a hotel. The beach was Kevin's first idea, but there are only big hotels there. So we're going to the hill town. It has cheap homestays and good guides, and the night market is famous for its noodles. I'll send you the dates tonight.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "What does Kevin want to do on holiday?",
+          "options": [
+            "go hiking",
+            "sleep in a big hotel",
+            "eat well"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He wants the best food. Hiking is Mira's wish.",
+            "id": "Kevin ingin mencoba makanan terbaik. Yang ingin mendaki adalah Mira."
+          }
+        },
+        {
+          "stem": "Why aren't they going to the beach?",
+          "options": [
+            "It's expensive for Aisyah.",
+            "Kevin doesn't like the food there.",
+            "Mira can't swim."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "There are only big hotels at the beach, and Aisyah can't pay for a hotel.",
+            "id": "Di pantai hanya ada hotel besar, sedangkan Aisyah tidak sanggup membayar hotel."
+          }
+        },
+        {
+          "stem": "Why is the hill town a good choice for Kevin too?",
+          "options": [
+            "There's a famous hotel.",
+            "There's a night market.",
+            "There are a lot of guides."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Kevin loves food, and the night market is famous for its noodles.",
+            "id": "Kevin suka makanan, dan pasar malam di sana terkenal akan masakan mi."
+          }
+        },
+        {
+          "stem": "What is Aisyah going to do this evening?",
+          "options": [
+            "book a homestay",
+            "choose the place with Ben",
+            "send Ben another message"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She says 'I'll send you the dates tonight.' They have a place, but Ben doesn't know the days.",
+            "id": "Aisyah akan mengirim tanggalnya kepada Ben malam ini. Tempatnya sudah diputuskan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a09-gap-plans-decisions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-decide-together",
+        "o6-group-message"
+      ],
+      "instructions": {
+        "en": "Is it ready, or does the person decide now? For a ready plan, use 'am', 'is' or 'are' and -ing. For a decision now, use 'will' or the short form, as in 'I'll'. Type the verb in the right form.",
+        "id": "Sudah diatur, atau baru diputuskan? Untuk rencana yang sudah diatur, pakai 'am', 'is', atau 'are' dan -ing. Untuk keputusan saat itu juga, pakai 'will' atau bentuk pendeknya, seperti dalam 'I'll'. Ketik kata kerja dalam bentuk yang tepat."
+      },
+      "scoring": "deterministic",
+      "text": "Nadia: \"Can we all talk about the holiday this evening?\"\nThomas: \"Sorry, I can't. I ___ (have) dinner with my boss at seven. She invited me last week.\"\nSari: \"What about tomorrow morning?\"\nAgus: \"I'm not free. I ___ (meet) the guide at ten. We planned it on Monday.\"\nSari: \"OK, tomorrow evening then. Oh no, I don't understand this booking form!\"\nNadia: \"Really? Show me. I ___ (help) you.\"\nThomas: \"One more thing. I don't have a towel.\"\nAgus: \"Wait, I have three! I ___ (give) you one.\"",
+      "answers": [
+        [
+          "am having",
+          "'m having"
+        ],
+        [
+          "am meeting",
+          "'m meeting"
+        ],
+        [
+          "will help",
+          "'ll help"
+        ],
+        [
+          "will give",
+          "'ll give"
+        ]
+      ],
+      "explanation": {
+        "en": "Thomas and Agus made these plans with another person before today, so use -ing. Nadia and Agus hear a problem and decide at that moment, so use 'I'll'.",
+        "id": "Makan malam Thomas dan pertemuan Agus sudah dijanjikan sebelumnya, jadi pakai -ing. Nadia dan Agus baru mendengar masalah temannya lalu langsung memutuskan untuk membantu, jadi pakai 'I'll'."
+      }
+    },
+    {
+      "id": "a10-reorder-where-stay",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-decide-together"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question for the group. Start with 'Where'.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan untuk kelompokmu. Mulailah dengan 'Where'."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "the",
+        "we",
+        "stay",
+        "night",
+        "should",
+        "last",
+        "Where",
+        "on"
+      ],
+      "answer": "Where should we stay on the last night",
+      "explanation": {
+        "en": "The order is: 'Where', 'should', 'we', and then the verb. The time is at the end.",
+        "id": "Urutannya: 'Where', 'should', 'we', lalu kata kerja. Keterangan waktu ada di akhir. Jangan menyisipkan 'do', karena 'should' sudah membentuk pertanyaan."
+      }
+    },
+    {
+      "id": "a11-read-aloud-view",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-st-v-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'st' in 'best', 'cheapest' and 'last'. Say 'v' in 'view', 'travel', 'leaves' and 'seven'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan 'st' dalam 'best', 'cheapest', dan 'last', serta 'v' dalam 'view', 'travel', 'leaves', dan 'seven'."
+      },
+      "scoring": "pron",
+      "text": "The best view is from the hill behind the village. The cheapest way to travel is by bus, and the last bus leaves at seven.",
+      "focus_phonemes": [
+        "S",
+        "T",
+        "V"
+      ]
+    },
+    {
+      "id": "a12-pairs-st-v",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-st-v-sounds"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You don't need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "guest",
+          "b": "guess",
+          "focus": "Final ST and S"
+        },
+        {
+          "a": "chest",
+          "b": "chess",
+          "focus": "Final ST and S"
+        },
+        {
+          "a": "least",
+          "b": "lease",
+          "focus": "Final ST and S"
+        },
+        {
+          "a": "view",
+          "b": "few",
+          "focus": "V and F"
+        },
+        {
+          "a": "van",
+          "b": "fan",
+          "focus": "V and F"
+        },
+        {
+          "a": "vest",
+          "b": "pest",
+          "focus": "V and P"
+        }
+      ]
+    },
+    {
+      "id": "a13-roleplay-maya",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-decide-together"
+      ],
+      "instructions": {
+        "en": "Talk with Maya and choose a place for your group.",
+        "id": "Berbicaralah dengan Maya dan pilih tempat untuk kelompok kalian."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You, Maya and Dimas are going on holiday together for three days. Dimas is at work, but he sent Maya a message. There are three ideas: a beach hotel, a homestay in the mountains, and a boat trip on a lake. Talk about them with Maya and decide.",
+        "id": "Kamu, Maya, dan Dimas akan berlibur bersama selama tiga hari. Dimas sedang bekerja, tetapi dia sudah mengirim pesan kepada Maya. Ada tiga ide: hotel di pantai, homestay di pegunungan, dan wisata perahu di danau. Bahas ketiganya dengan Maya, lalu ambil keputusan."
+      },
+      "tutor_role": "Maya, 30, a cheerful friend who speaks slowly and uses short sentences. She starts with 'Hi! So, where should we go this year?' The facts, and she gives them only when the learner asks or talks about a place: the beach hotel is 600,000 rupiah per night, it has the best food, and it is an hour from the station. The homestay in the mountains is 250,000 rupiah per night, breakfast is included, and there is a waterfall. The boat trip is 400,000 rupiah per person, and people sleep on the boat. Maya likes the beach best, but she agrees when the learner gives a good reason. After the learner chooses a place or says no to one, she tells the small surprise: Dimas wrote that his budget is only 500,000 rupiah for everything and that he can't swim. She asks 'What should we do now?' She asks one question at a time. When they agree, she says 'Great! Who's going to book it?' and offers to tell Dimas.",
+      "learner_role": {
+        "en": "Yourself, a friend of Maya and Dimas",
+        "id": "Dirimu sendiri, teman Maya dan Dimas"
+      },
+      "goals": [
+        {
+          "en": "Ask about two places: 'How much is the hotel per night?'",
+          "id": "Tanyakan dua tempat: 'How much is the hotel per night?'"
+        },
+        {
+          "en": "Say what you think: 'I think we should ...'",
+          "id": "Sampaikan pendapatmu: 'I think we should ...'"
+        },
+        {
+          "en": "Compare the places: 'The homestay is the cheapest.'",
+          "id": "Bandingkan tempat-tempatnya: 'The homestay is the cheapest.'"
+        },
+        {
+          "en": "Find an answer to the problem with Dimas",
+          "id": "Carikan jalan keluar untuk masalah Dimas"
+        },
+        {
+          "en": "Say the decision: 'OK, let's go to ...'",
+          "id": "Sampaikan keputusannya: 'OK, let's go to ...'"
+        },
+        {
+          "en": "Offer to do one job: 'I'll book the room.'",
+          "id": "Tawarkan diri untuk satu tugas: 'I'll book the room.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-should",
+        "g-superlatives",
+        "g-will-offers-decisions"
+      ],
+      "target_vocab_ids": [
+        "v-per-night",
+        "v-budget",
+        "v-book",
+        "v-agree"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-dictation-next-steps",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-what-friends-want",
+        "o6-group-message"
+      ],
+      "instructions": {
+        "en": "Listen to Sari and write her two sentences.",
+        "id": "Dengarkan Sari dan tulis kedua kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "We're leaving on Thursday morning. I'll book the bus tickets tonight.",
+      "accepted_answers": [
+        "We're leaving on Thursday morning. I'll book the bus tickets tonight.",
+        "We are leaving on Thursday morning. I will book the bus tickets tonight.",
+        "We're leaving on Thursday morning. I will book the bus tickets tonight.",
+        "We are leaving on Thursday morning. I'll book the bus tickets tonight."
+      ]
+    },
+    {
+      "id": "a15-read-set-offers",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-two-offers"
+      ],
+      "instructions": {
+        "en": "Read the two holiday offers. Then answer the questions.",
+        "id": "Bacalah kedua penawaran liburan ini. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "OFFER 1: SEAGULL BAY HOTEL\nThree days and two nights by the sea\n\nPrice: 900,000 rupiah per person. Two people share a room.\nBreakfast, lunch and dinner are included.\nThere's a free boat trip on the second day, and you can go snorkelling.\nEvery room has a view of the sea.\nThe bus from the city isn't included. A return ticket is 150,000 rupiah.\n\nOFFER 2: PINE HILL HOMESTAY\nThree days and two nights in a small village\n\nPrice: 200,000 rupiah per night for a room. Four people can share it.\nBreakfast is included. Mrs Asih cooks lunch and dinner for 25,000 rupiah per meal.\nOur minibus from the city and back is 100,000 rupiah per person.\nYou can go hiking with a guide to the highest waterfall in the area. This is 50,000 rupiah per person.\nThe village is very peaceful, and there's no internet.",
+      "questions": [
+        {
+          "stem": "Yusuf chooses Seagull Bay and goes there by bus. How much does he pay for the bus, the room and the meals?",
+          "options": [
+            "900,000 rupiah",
+            "1,050,000 rupiah",
+            "1,800,000 rupiah"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The price is 900,000 per person for all three days, and the bus is 150,000 more.",
+            "id": "Harganya 900.000 per orang untuk tiga hari penuh, bukan per malam. Lalu tambahkan tiket bus 150.000."
+          }
+        },
+        {
+          "stem": "Four friends share one room at Pine Hill for two nights. Each friend pays ___ for the room.",
+          "options": [
+            "100,000 rupiah",
+            "200,000 rupiah",
+            "400,000 rupiah"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Two nights are 400,000 rupiah. For four people, that's 100,000 each.",
+            "id": "Dua malam berarti 400.000 rupiah. Dibagi empat orang, masing-masing membayar 100.000."
+          }
+        },
+        {
+          "stem": "Lestari and her three friends each have 500,000 rupiah. Which offer is better for them?",
+          "options": [
+            "Seagull Bay, because all the meals are included.",
+            "Seagull Bay, because the boat trip is free.",
+            "Pine Hill, because everything together costs less than their budget."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "At Pine Hill the room, the minibus, the guide and four meals are 350,000 rupiah per person. Seagull Bay is 900,000 before the bus.",
+            "id": "Di Pine Hill, kamar, minibus, pemandu, dan empat kali makan hanya 350.000 rupiah per orang. Seagull Bay sudah 900.000 sebelum ditambah tiket bus."
+          }
+        },
+        {
+          "stem": "Who should choose Seagull Bay?",
+          "options": [
+            "Hugo wants the cheapest bed.",
+            "Dewi loves the sea and doesn't want to pay for every meal.",
+            "Joko loves long walks in the mountains."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The hotel is by the sea, and all the meals are in the price.",
+            "id": "Hotelnya di tepi laut, dan semua makanan sudah termasuk dalam harga."
+          }
+        },
+        {
+          "stem": "Pine Hill is a bad choice for ___.",
+          "options": [
+            "Fitri, because she needs to work online every evening",
+            "Made, because he doesn't like noisy places",
+            "Clara, because she's travelling with a small budget"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "There's no internet in the village. For Made and Clara, Pine Hill is a good choice.",
+            "id": "Di desa itu tidak ada internet, jadi Fitri tidak bisa bekerja. Untuk Made dan Clara, Pine Hill justru cocok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-write-group-message",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-group-message"
+      ],
+      "instructions": {
+        "en": "Write a message to your group.",
+        "id": "Tulislah pesan untuk grupmu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You and three friends talked about a holiday, and now you have a plan. Write a message to the group chat, so everybody knows what to do. Say where you're going and why it's the best place for the group. Give the dates and say where you're staying. Then write the next steps: one thing you'll do and one thing a friend should do. End with a question for the group.",
+        "id": "Kamu dan tiga temanmu sudah membahas liburan, dan sekarang rencananya jelas. Tulis pesan di grup supaya semua tahu apa yang perlu dilakukan. Sebutkan kalian akan ke mana dan mengapa tempat itu paling cocok untuk kelompok kalian. Sebutkan tanggalnya dan tempat menginapnya. Lalu tulis langkah berikutnya: satu hal yang akan kamu lakukan dan satu hal yang sebaiknya dilakukan seorang teman. Tutup dengan satu pertanyaan untuk grup."
+      },
+      "content_points": [
+        "the place, with a reason why it is the best for the group",
+        "the dates",
+        "where the group is staying",
+        "one thing the writer will do",
+        "one thing a friend should do",
+        "a question for the group"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hi friend, we go beach 5 June. Is cheapest. I booking hotel. You bring money. Ok?"
+        },
+        {
+          "band": "at",
+          "text": "Hi, everyone! We're going to the lake, because it's the cheapest and quietest place. We're leaving on 5 June and coming home on 8 June. We're staying at a homestay near the water. I'll book the room tonight. Rudi, you should buy the bus tickets this week. Who wants to share a room with me?"
+        },
+        {
+          "band": "above",
+          "text": "Hi, team! Thank you for your votes. It's decided: we're going to the mountains! It isn't the most famous place, but it's the best one for us, because Tia can go hiking and Leo can sleep all day. We're leaving on Friday 12 September at six in the morning, and we're coming back on Monday evening. We're staying with a family, and breakfast is included. Here are the next steps. I'll pay for the room tomorrow, so please send me 150,000 rupiah each. Leo, you should ask your uncle about his car. I don't think we should take the bus with so many bags. Does anybody not eat meat? I'm going to tell the family before we arrive."
+        }
+      ],
+      "min_words": 35,
+      "max_words": 130
+    },
+    {
+      "id": "a17-fix-im-agree",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-group-message",
+        "o1-decide-together"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I'm agree with Sari about the homestay.",
+      "accepted_answers": [
+        "I agree with Sari about the homestay."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "'Agree' is a verb, so don't use 'am' before it: 'I agree', 'she agrees'.",
+        "id": "'Setuju' terasa seperti kata sifat, tetapi 'agree' adalah kata kerja. Jadi, langsung 'I agree' tanpa 'am', sama seperti 'I like'."
+      }
+    },
+    {
+      "id": "a18-speak-holiday-idea",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-present-idea"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friends want ideas for a three-day holiday. Choose a real place that you know or like. Tell your friends where it is and how you can get there. Say two things that the group can do there. Talk about the price or the budget. Then say why it's the best place for your group.",
+        "id": "Teman-temanmu mencari ide untuk liburan tiga hari. Pilih tempat sungguhan yang kamu kenal atau sukai. Ceritakan letaknya dan cara ke sana. Sebutkan dua hal yang bisa dilakukan kelompokmu di sana. Bicarakan juga harga atau dananya. Lalu jelaskan mengapa tempat itu paling cocok untuk kelompokmu."
+      },
+      "content_points": [
+        "the place and how to get there",
+        "two things the group can do there",
+        "the price or the budget",
+        "why it is the best place, with a superlative",
+        "a sentence with 'We should' or 'Let's'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "We go to beach. Is beautiful and cheap. Can swim, can eat fish. By motorbike. I like, you like too."
+        },
+        {
+          "band": "at",
+          "text": "I think we should go to the lake near my town. We can go there by bus in two hours. We can go on a boat trip and eat fresh fish. A homestay is about 200,000 rupiah per night, and we can share a room. It's the best place for us, because it's the cheapest and it's very quiet."
+        },
+        {
+          "band": "above",
+          "text": "OK, everybody, here's my idea. Let's go to my grandmother's village in the hills! It's three hours by train, and then my uncle can meet us at the station. In the morning we can go hiking to a small waterfall, and in the evening we can watch the sunset and cook together. I know, it isn't the most exciting place in the world, and there's no beach. But my grandmother has two free rooms, so we don't need a hotel. We should give her a nice present and help in the garden. For our budget it's the best idea, and her fried bananas are the most delicious in the country!"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-superlatives",
+      "a09-gap-plans-decisions",
+      "a08-listen-set-news",
+      "a15-read-set-offers",
+      "a18-speak-holiday-idea",
+      "a16-write-group-message",
+      "a17-fix-im-agree"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-should",
+      "g-superlatives",
+      "g-will-offers-decisions",
+      "g-going-to",
+      "g-present-continuous-plans"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-homestay"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-guide"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-waterfall"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-view"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-per-night"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-book"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-budget"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-included"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hire"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-share-a-room"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-decide"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-agree"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-superlatives"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-will-offers-decisions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-continuous-plans"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-st-best"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-v-view"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The places, prices and offers belong to the story."
+  }
+}
