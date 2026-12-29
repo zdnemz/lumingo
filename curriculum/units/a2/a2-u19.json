@@ -1,0 +1,1343 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u19",
+  "level": "A2",
+  "sequence": 19,
+  "title": {
+    "en": "You should sleep more",
+    "id": "Kamu perlu tidur lebih banyak"
+  },
+  "theme": "sleeping_better",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u18"
+  ],
+  "objectives": [
+    {
+      "id": "o1-give-advice",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can listen to a friend who sleeps badly and give two or three pieces of advice.",
+        "id": "Saya bisa mendengarkan keluhan teman yang susah tidur dan memberi dua atau tiga saran."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-my-sleep",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe what I do when I can't sleep and what I should change.",
+        "id": "Saya bisa menceritakan apa yang saya lakukan ketika tidak bisa tidur dan apa yang sebaiknya saya ubah."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-radio-advice",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand a health worker's advice on a radio programme about sleep.",
+        "id": "Saya bisa memahami saran petugas kesehatan dalam acara radio tentang tidur."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-sh-ih-iy",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'sh' sound in 'should', and the different vowels in 'drink' and 'sleep'.",
+        "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'should', serta membedakan bunyi vokal dalam 'drink' dan 'sleep'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-advice-page",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a letter to an advice page and choose the most helpful answer.",
+        "id": "Saya bisa membaca surat di rubrik konsultasi dan memilih jawaban yang paling membantu."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-kind-answer",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a kind answer to a person who is always tired.",
+        "id": "Saya bisa menulis balasan yang ramah untuk orang yang selalu merasa lelah."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-fall-asleep",
+        "lemma": "fall asleep",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "tertidur, mulai tidur"
+        },
+        "example": "I usually fall asleep on the bus."
+      },
+      {
+        "id": "v-wake-up",
+        "lemma": "wake up",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bangun, terbangun"
+        },
+        "example": "My son wakes up at five every morning."
+      },
+      {
+        "id": "v-stay-up-late",
+        "lemma": "stay up late",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "begadang, tidur larut malam"
+        },
+        "example": "We stayed up late and watched the football."
+      },
+      {
+        "id": "v-awake",
+        "lemma": "awake",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "terjaga, tidak sedang tidur"
+        },
+        "example": "Are you still awake? It's one o'clock!"
+      },
+      {
+        "id": "v-sleepy",
+        "lemma": "sleepy",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengantuk"
+        },
+        "example": "I always feel sleepy after a big lunch."
+      },
+      {
+        "id": "v-take-a-nap",
+        "lemma": "take a nap",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "tidur siang, tidur sebentar"
+        },
+        "example": "My grandfather takes a nap after lunch."
+      },
+      {
+        "id": "v-sleep-well",
+        "lemma": "sleep well",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tidur nyenyak"
+        },
+        "example": "Good night, everyone. Sleep well!"
+      },
+      {
+        "id": "v-dream",
+        "lemma": "dream",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mimpi"
+        },
+        "example": "I had a strange dream about my old school."
+      },
+      {
+        "id": "v-snore",
+        "lemma": "snore",
+        "pos": "verb",
+        "level_tag": "B2",
+        "gloss": {
+          "id": "mendengkur"
+        },
+        "example": "My uncle snores, and we all hear him."
+      },
+      {
+        "id": "v-pillow",
+        "lemma": "pillow",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bantal"
+        },
+        "example": "This pillow is very hard."
+      },
+      {
+        "id": "v-set-an-alarm",
+        "lemma": "set an alarm",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memasang alarm"
+        },
+        "example": "I set an alarm for half past four."
+      },
+      {
+        "id": "v-turn-off",
+        "lemma": "turn off",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mematikan (lampu, alat)"
+        },
+        "example": "Please turn off the light."
+      },
+      {
+        "id": "v-bedtime",
+        "lemma": "bedtime",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "waktu tidur, jam tidur"
+        },
+        "example": "Nine o'clock is my daughter's bedtime."
+      },
+      {
+        "id": "v-screen-time",
+        "lemma": "screen time",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "waktu menatap layar"
+        },
+        "example": "My screen time was six hours yesterday."
+      },
+      {
+        "id": "v-stress",
+        "lemma": "stress",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "stres, tekanan pikiran"
+        },
+        "example": "There's a lot of stress in my job this month."
+      },
+      {
+        "id": "v-worry-about",
+        "lemma": "worry about",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mencemaskan, mengkhawatirkan"
+        },
+        "example": "I worry about money at night."
+      },
+      {
+        "id": "v-bad-habit",
+        "lemma": "bad habit",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "kebiasaan buruk"
+        },
+        "example": "It's a bad habit, but I eat in bed."
+      },
+      {
+        "id": "v-advice",
+        "lemma": "advice",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "saran, nasihat"
+        },
+        "example": "My sister gave me some good advice."
+      },
+      {
+        "id": "v-middle-of-the-night",
+        "lemma": "in the middle of the night",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tengah malam, saat orang tidur"
+        },
+        "example": "The baby cried in the middle of the night."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-should",
+        "name": "should and shouldn't",
+        "pattern": "person + should / shouldn't + verb: You should rest. She shouldn't drink coffee at night. Question: Should I take a nap? What should I do? Softer: Maybe you should ... / I think you should ...",
+        "note": {
+          "en": "Use 'should' for advice. It is the same for every person, and the verb after it has no 'to' and no -s.",
+          "id": "'Should' berarti 'sebaiknya', lebih lembut daripada 'harus'. Bentuknya sama untuk semua orang. Kata kerja sesudahnya tanpa 'to' dan tanpa -s."
+        }
+      },
+      {
+        "id": "g-when-while",
+        "name": "when and while",
+        "pattern": "when + sentence: When I can't sleep, I read. / I read when I can't sleep. while + something that takes time: I listen to the radio while I'm cooking.",
+        "note": {
+          "en": "'When' says at what time. 'While' is for two things at the same time.",
+          "id": "Di sini 'when' berarti 'ketika', bukan 'kapan'. 'While' berarti 'sambil' atau 'sementara', untuk dua hal yang bersamaan."
+        }
+      },
+      {
+        "id": "g-frequency-adverbs",
+        "name": "always, usually, often, sometimes, never",
+        "pattern": "before the verb: I never snore. after am / is / are: She's always tired. after should: You should always turn off the light.",
+        "note": {
+          "en": "These words go before the main verb, but after 'am', 'is', 'are' and 'should'.",
+          "id": "Letakkan kata ini sebelum kata kerja utama, tetapi sesudah 'am', 'is', 'are', dan 'should'."
+        }
+      },
+      {
+        "id": "g-a-few-a-little",
+        "name": "a few and a little",
+        "pattern": "a few + things you can count: a few minutes, a few pages. a little + things you can't count: a little milk, a little time.",
+        "note": {
+          "en": "'A few' goes with a plural noun. 'A little' goes with a noun that has no plural.",
+          "id": "Keduanya berarti 'sedikit' atau 'beberapa'. Pakai 'a few' untuk benda yang bisa dihitung, dan 'a little' untuk yang tidak bisa dihitung."
+        }
+      },
+      {
+        "id": "g-adverbs-manner",
+        "name": "sleep well, sleep badly",
+        "pattern": "verb + adverb: sleep badly, breathe slowly, get up quietly. No -ly: sleep well.",
+        "note": {
+          "en": "These words say how. With 'sleep', say 'well' or 'badly', not 'good' or 'bad'.",
+          "id": "Kata ini menjelaskan cara melakukan sesuatu. 'Tidur nyenyak' adalah 'sleep well', bukan 'sleep good'."
+        }
+      }
+    ],
+    "functions": [
+      "giving_advice",
+      "talking_about_habits"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-sh-should",
+        "focus": "The 'sh' sound in 'should', not 's'",
+        "phonemes": [
+          "SH"
+        ],
+        "examples": [
+          "should",
+          "she",
+          "short"
+        ]
+      },
+      {
+        "id": "p-ih-iy-sleep",
+        "focus": "The short vowel in 'drink' and the long vowel in 'sleep'",
+        "phonemes": [
+          "IH",
+          "IY"
+        ],
+        "examples": [
+          "drink",
+          "milk",
+          "sleep",
+          "dream"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-should",
+      "kind": "explanation",
+      "text": {
+        "en": "You want to help a friend? Say 'You should' and a verb: 'You should rest.' For a bad idea, say 'You shouldn't': 'You shouldn't work at night.'",
+        "id": "Untuk memberi saran, pakai 'You should' dan kata kerja. Artinya 'sebaiknya', jadi tidak terdengar seperti perintah. Untuk hal yang sebaiknya tidak dilakukan, pakai 'You shouldn't'."
+      },
+      "examples": [
+        {
+          "en": "You should buy a new pillow.",
+          "id": "Sebaiknya kamu beli bantal baru."
+        },
+        {
+          "en": "He shouldn't drive when he's sleepy.",
+          "id": "Sebaiknya dia tidak menyetir saat mengantuk."
+        }
+      ]
+    },
+    {
+      "id": "pr-no-to",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'should', the verb doesn't change. No 'to', no -s: 'she should sleep'. In a question, 'should' comes first: 'Should I call you?'",
+        "id": "Jangan menambahkan 'to' atau -s sesudah 'should'. 'You should to sleep' dan 'she should sleeps' itu salah. Dalam pertanyaan, 'should' pindah ke depan orangnya."
+      },
+      "examples": [
+        {
+          "en": "Should I set an alarm?",
+          "id": "Apa sebaiknya saya pasang alarm?"
+        },
+        {
+          "en": "What should we do about the noise?",
+          "id": "Sebaiknya kita apakan suara bising itu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-kind-advice",
+      "kind": "tip",
+      "text": {
+        "en": "Advice can sound hard. 'Maybe you should ...' and 'I think you should ...' are softer. First, say something kind: 'Oh no, poor you!'",
+        "id": "Saran bisa terdengar menggurui. Tunjukkan dulu bahwa kamu peduli, misalnya dengan 'Poor you!' (Kasihan kamu!). Lalu perhalus sarannya dengan 'Maybe' atau 'I think'."
+      },
+      "examples": [
+        {
+          "en": "Poor you! Maybe you should go home early today.",
+          "id": "Kasihan! Mungkin sebaiknya kamu pulang cepat hari ini."
+        }
+      ]
+    },
+    {
+      "id": "pr-some-advice",
+      "kind": "explanation",
+      "text": {
+        "en": "'Advice' has no plural. Say 'some advice' or 'a piece of advice'. Don't say 'an advice' or 'advices'.",
+        "id": "Dalam bahasa Indonesia kita bisa berkata 'dua saran'. Dalam bahasa Inggris, 'advice' tidak bisa dihitung, jadi satu saran adalah 'a piece of advice', dan dua saran 'two pieces of advice'."
+      },
+      "examples": [
+        {
+          "en": "Can I give you a piece of advice?",
+          "id": "Boleh saya memberi satu saran?"
+        }
+      ]
+    },
+    {
+      "id": "pr-when-while",
+      "kind": "explanation",
+      "text": {
+        "en": "'When I can't sleep, I read.' First comes the time, then the action. Use 'while' for two things together: 'I listen to music while I cook.'",
+        "id": "'When' bukan hanya kata tanya. Di sini artinya 'ketika'. Jika bagian 'when' ada di depan, beri koma sesudahnya. 'While' dipakai untuk dua hal yang terjadi bersamaan, seperti 'sambil'."
+      },
+      "examples": [
+        {
+          "en": "When my neighbour comes home, his dog gets very excited.",
+          "id": "Ketika tetangga saya pulang, anjingnya senang sekali."
+        },
+        {
+          "en": "Don't look at your phone while you're eating.",
+          "id": "Jangan melihat ponsel sambil makan."
+        }
+      ]
+    },
+    {
+      "id": "pr-sleep-words",
+      "kind": "explanation",
+      "text": {
+        "en": "'Go to bed' is what you do. 'Fall asleep' is what happens next. You 'wake up' when your eyes open, and you 'get up' when you leave the bed.",
+        "id": "Bahasa Indonesia memakai 'tidur' untuk beberapa hal. 'Go to bed' berarti naik ke tempat tidur, 'fall asleep' mulai terlelap, dan 'sleep' sedang tidur. 'Wake up' berarti terbangun, sedangkan 'get up' bangkit dari tempat tidur."
+      },
+      "examples": [
+        {
+          "en": "I went to bed at ten, but I fell asleep at midnight.",
+          "id": "Saya naik ke tempat tidur jam sepuluh, tetapi baru terlelap tengah malam."
+        },
+        {
+          "en": "She woke up at six and got up at seven.",
+          "id": "Dia terbangun jam enam dan bangkit jam tujuh."
+        }
+      ]
+    },
+    {
+      "id": "pr-sleepy-tired",
+      "kind": "tip",
+      "text": {
+        "en": "'Sleepy' means you want to sleep. 'Tired' means you need rest. After a long walk you're tired, but maybe you aren't sleepy.",
+        "id": "'Sleepy' berarti mengantuk, sedangkan 'tired' berarti lelah. 'Awake' adalah kata sifat, jadi perlu 'am', 'is', atau 'are': 'I'm awake'."
+      },
+      "examples": [
+        {
+          "en": "My legs are tired, but I'm not sleepy.",
+          "id": "Kaki saya lelah, tetapi saya tidak mengantuk."
+        }
+      ]
+    },
+    {
+      "id": "pr-sh-ih-iy",
+      "kind": "tip",
+      "text": {
+        "en": "Do you want a quiet room? Say 'shhh'. That's the first sound in 'should'. The vowel in 'drink' is short. The vowel in 'sleep' is long: 'eee'.",
+        "id": "Bunyi 'sh' dalam 'should' seperti 'sy' dalam 'syarat', dan huruf l-nya tidak dibaca. Bunyi i dalam 'drink' pendek dan santai. Dalam 'sleep', bunyinya panjang dan bibir sedikit ditarik."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-staff-room",
+      "title": "Asleep in the staff room",
+      "context": {
+        "en": "Bayu and Rosa work at a school in Kupang. Bayu teaches maths, and Rosa works in the library. It's the lunch break.",
+        "id": "Bayu dan Rosa bekerja di sebuah sekolah di Kupang. Bayu guru matematika, dan Rosa bekerja di perpustakaan. Sekarang jam istirahat siang."
+      },
+      "turns": [
+        {
+          "speaker": "Rosa",
+          "text": "Bayu? Bayu! Wake up! Your class starts in ten minutes."
+        },
+        {
+          "speaker": "Bayu",
+          "text": "What? Oh no. Did I fall asleep?"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Yes, and you snored! The students in the garden heard you."
+        },
+        {
+          "speaker": "Bayu",
+          "text": "I'm so sorry. I'm sleepy all day, and then at night I'm wide awake."
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Poor you! What do you usually do when you can't sleep?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "I watch a few videos on my phone. Then I look at the clock, and it's two in the morning."
+        },
+        {
+          "speaker": "Rosa",
+          "text": "You shouldn't take your phone to bed. That's a bad habit."
+        },
+        {
+          "speaker": "Bayu",
+          "text": "I know. But when I turn it off, I start to worry about work."
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Ah, that's stress! Maybe you should write a list for the next day. Then the work is on paper, and not in your head."
+        },
+        {
+          "speaker": "Bayu",
+          "text": "That's good advice. And should I take a nap after school?"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Yes, but only for twenty minutes. How many cups of coffee do you drink?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "Only a few. Well, five. But I never drink coffee while I'm teaching!"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Five! You should drink water this afternoon. And Bayu, look in the mirror before your class."
+        },
+        {
+          "speaker": "Bayu",
+          "text": "Why? Oh! There's red ink on my nose!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-sleep-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-sleep"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "fall asleep",
+          "right": "tertidur"
+        },
+        {
+          "left": "stay up late",
+          "right": "begadang"
+        },
+        {
+          "left": "take a nap",
+          "right": "tidur siang sebentar"
+        },
+        {
+          "left": "awake",
+          "right": "tidak sedang tidur"
+        },
+        {
+          "left": "sleepy",
+          "right": "mengantuk"
+        },
+        {
+          "left": "snore",
+          "right": "mendengkur"
+        },
+        {
+          "left": "dream",
+          "right": "mimpi"
+        },
+        {
+          "left": "advice",
+          "right": "saran"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-nisa",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-give-advice",
+        "o3-radio-advice"
+      ],
+      "instructions": {
+        "en": "Your friend Nisa leaves you a voice message. Listen and choose the best advice for her.",
+        "id": "Temanmu, Nisa, mengirim pesan suara. Dengarkan, lalu pilih saran yang paling tepat untuknya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Nisa. I'm so tired today! I was in bed at ten last night, but I took my phone with me. I played a game, and at one o'clock I was still awake. Tonight I want to sleep well. What should I do?",
+      "stem": "You: \"Hi, Nisa! I think you should ___\"",
+      "options": [
+        "go to bed at ten o'clock.",
+        "set an alarm for one o'clock.",
+        "leave your phone in the living room."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Nisa was in bed at ten, so the time wasn't the problem. She was awake because of the game on her phone.",
+        "id": "Nisa sudah naik ke tempat tidur jam sepuluh, jadi jamnya bukan masalah. Dia terjaga karena bermain gim di ponsel yang dibawanya ke tempat tidur."
+      }
+    },
+    {
+      "id": "a03-gap-bad-night",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-sleep"
+      ],
+      "instructions": {
+        "en": "Ratna tells a colleague about a bad night. Type one word in each gap: 'alarm', 'awake', 'nap', 'pillow' or 'snores'. Use each word one time.",
+        "id": "Ratna bercerita kepada rekan kerjanya tentang malam yang buruk. Ketik satu kata di setiap bagian kosong: 'alarm', 'awake', 'nap', 'pillow', atau 'snores'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Ratna: \"My husband ___ very loudly. Last night I put a ___ on my head, but I still heard him. At three o'clock I was ___, and he wasn't! Then my ___ rang at five. After lunch I'm going to take a ___ on the office sofa.\"",
+      "answers": [
+        [
+          "snores"
+        ],
+        [
+          "pillow"
+        ],
+        [
+          "awake"
+        ],
+        [
+          "alarm"
+        ],
+        [
+          "nap"
+        ]
+      ],
+      "explanation": {
+        "en": "'Awake' is an adjective, so it comes after 'was'. An alarm rings. Say 'take a nap', not 'do a nap'.",
+        "id": "'Awake' adalah kata sifat, jadi muncul sesudah 'was'. Alarm berbunyi: 'an alarm rings'. Tidur siang adalah 'take a nap', bukan 'do a nap'."
+      }
+    },
+    {
+      "id": "a04-gap-should",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-give-advice"
+      ],
+      "instructions": {
+        "en": "Dita writes to her grandfather. Type 'should' or 'shouldn't' and the verb in brackets.",
+        "id": "Dita mengirim pesan kepada kakeknya. Ketik 'should' atau 'shouldn't' dan kata kerja dalam kurung."
+      },
+      "scoring": "deterministic",
+      "text": "Dita: \"Grandad, my exam is at eight tomorrow. I want to study all night!\"\nGrandad: \"No, Dita. You ___ (study) all night. Your head needs rest. You ___ (go) to bed now.\"\nDita: \"OK. And tomorrow morning?\"\nGrandad: \"You ___ (eat) a good breakfast. And you ___ (leave) the house late, because the traffic is bad on Mondays.\"",
+      "answers": [
+        [
+          "shouldn't study",
+          "should not study"
+        ],
+        [
+          "should go"
+        ],
+        [
+          "should eat"
+        ],
+        [
+          "shouldn't leave",
+          "should not leave"
+        ]
+      ],
+      "explanation": {
+        "en": "Grandad says 'No' to a night with no sleep, and a late start is a bad idea when the traffic is bad. After 'should', the verb has no 'to'.",
+        "id": "Kakek berkata 'No' pada rencana belajar semalaman, dan berangkat terlambat itu ide buruk saat jalanan macet. Sesudah 'should', langsung kata kerja tanpa 'to'."
+      }
+    },
+    {
+      "id": "a05-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-give-advice",
+        "o4-sh-ih-iy"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Try to sound friendly when Rosa gives advice.",
+        "id": "Dengarkan setiap baris lalu tirukan. Coba terdengar ramah saat Rosa memberi saran."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-staff-room"
+    },
+    {
+      "id": "a06-match-when-while",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-my-sleep"
+      ],
+      "instructions": {
+        "en": "Match the two parts of each sentence.",
+        "id": "Pasangkan kedua bagian setiap kalimat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "My father wears his glasses",
+          "right": "when he watches the evening news."
+        },
+        {
+          "left": "My wife reads in bed",
+          "right": "while I'm washing the dishes."
+        },
+        {
+          "left": "When our neighbours have a party,",
+          "right": "they always invite the whole street."
+        },
+        {
+          "left": "When I can't fall asleep,",
+          "right": "I get up and sit in the kitchen."
+        },
+        {
+          "left": "You shouldn't use your phone",
+          "right": "while you're driving."
+        }
+      ]
+    },
+    {
+      "id": "a07-reorder-cant-sleep",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-give-advice",
+        "o2-my-sleep"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question. Start with 'What'.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya. Mulailah dengan 'What'."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "when",
+        "do",
+        "sleep",
+        "I",
+        "What",
+        "can't",
+        "should",
+        "I"
+      ],
+      "answer": "What should I do when I can't sleep",
+      "explanation": {
+        "en": "Start with 'What should I do'. Then say the time with 'when'. After 'when', the order is normal: 'I can't sleep'.",
+        "id": "Mulai dengan 'What should I do', lalu keterangan waktunya dengan 'when'. Sesudah 'when' yang berarti 'ketika', urutannya biasa: 'I can't sleep', bukan 'can't I sleep'."
+      }
+    },
+    {
+      "id": "a08-pairs-sh-ih-iy",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-ih-iy"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You don't need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "shine",
+          "b": "sign",
+          "focus": "SH and S"
+        },
+        {
+          "a": "sheet",
+          "b": "seat",
+          "focus": "SH and S"
+        },
+        {
+          "a": "shell",
+          "b": "sell",
+          "focus": "SH and S"
+        },
+        {
+          "a": "slip",
+          "b": "sleep",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "hit",
+          "b": "heat",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "fill",
+          "b": "feel",
+          "focus": "IH and IY"
+        }
+      ]
+    },
+    {
+      "id": "a09-gap-mrs-lim",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-my-sleep"
+      ],
+      "instructions": {
+        "en": "Mrs Lim lives in Penang. She writes about her nights. Type the right words in each gap: 'a few', 'a little', 'badly', 'never', 'quietly' or 'when'. Use each one time.",
+        "id": "Bu Lim tinggal di Penang dan menulis tentang malam-malamnya. Ketik kata yang tepat di setiap bagian kosong: 'a few', 'a little', 'badly', 'never', 'quietly', atau 'when'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "I always sleep ___ in the week before a big trip. My husband sleeps well, so I get up very ___ and close the bedroom door. I make a cup of tea with ___ milk. Then I read ___ pages of my book on the sofa. I ___ look at the clock, because I don't want to know the time! I go back to bed ___ I feel sleepy.",
+      "answers": [
+        [
+          "badly"
+        ],
+        [
+          "quietly"
+        ],
+        [
+          "a little"
+        ],
+        [
+          "a few"
+        ],
+        [
+          "never"
+        ],
+        [
+          "when"
+        ]
+      ],
+      "explanation": {
+        "en": "You can't count milk, so say 'a little'. You can count pages, so say 'a few'. 'Badly' and 'quietly' say how, and 'never' goes before the verb.",
+        "id": "'Milk' tidak bisa dihitung, jadi pakai 'a little'. 'Pages' bisa dihitung, jadi pakai 'a few'. 'Badly' dan 'quietly' menjelaskan caranya, sedangkan 'never' terletak sebelum kata kerja."
+      }
+    },
+    {
+      "id": "a10-match-advice",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-give-advice"
+      ],
+      "instructions": {
+        "en": "Six people have a problem. Match each problem with good advice.",
+        "id": "Enam orang punya masalah. Pasangkan setiap masalah dengan saran yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "My neck hurts every morning.",
+          "right": "You should try a different pillow."
+        },
+        {
+          "left": "I always worry about work at bedtime.",
+          "right": "You should write a list of tomorrow's jobs."
+        },
+        {
+          "left": "I took a nap from three to six, and now I'm not sleepy.",
+          "right": "You should only sleep for a few minutes in the afternoon."
+        },
+        {
+          "left": "My screen time is seven hours a day.",
+          "right": "You should turn off your phone after dinner."
+        },
+        {
+          "left": "I never wake up on time.",
+          "right": "You should set two alarms."
+        },
+        {
+          "left": "My little girl has bad dreams.",
+          "right": "You should sit with her and sing a quiet song."
+        }
+      ]
+    },
+    {
+      "id": "a11-read-aloud-should",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-ih-iy"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'sh' in 'should', 'she' and 'short'. Say a short vowel in 'drink' and 'milk', and a long one in 'sleep' and 'week'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'sh' dalam 'should', 'she', dan 'short'. Bunyi vokalnya pendek dalam 'drink' dan 'milk', tetapi panjang dalam 'sleep' dan 'week'."
+      },
+      "scoring": "pron",
+      "text": "You should drink some warm milk and go to sleep. My sister is very tired this week. She should take a short nap.",
+      "focus_phonemes": [
+        "SH",
+        "IH",
+        "IY"
+      ]
+    },
+    {
+      "id": "a12-roleplay-farah",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-give-advice"
+      ],
+      "instructions": {
+        "en": "Talk with Farah. Listen to her problem and help her.",
+        "id": "Berbicaralah dengan Farah. Dengarkan masalahnya dan bantu dia."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Your friend Farah has a new job, and she sleeps badly. She calls you in the evening. Ask her a few questions, and then give her two or three pieces of advice.",
+        "id": "Temanmu, Farah, punya pekerjaan baru dan susah tidur. Malam ini dia meneleponmu. Ajukan beberapa pertanyaan, lalu beri dia dua atau tiga saran."
+      },
+      "tutor_role": "Farah, 27, a friend with a new job in a bank. She speaks slowly, in short and clear sentences, and she is tired but funny. She starts with 'Hi! I'm so tired. I slept badly again last night.' She tells the learner more only when the learner asks. The facts: she goes to bed at eleven, she reads work emails in bed, and she falls asleep at about two. She drinks coffee after dinner. When the learner gives the first piece of advice, she likes it and says what she is going to do. When the learner gives the second one, she tells a small surprise: her cat jumps on the bed at four every morning because it's hungry, and she asks 'What should I do about the cat?' She asks one question at a time. She does not give advice herself. When the learner has given two or three pieces of advice, she says thank you, repeats the best one and says good night.",
+      "learner_role": {
+        "en": "Yourself, a good friend of Farah",
+        "id": "Dirimu sendiri, teman baik Farah"
+      },
+      "goals": [
+        {
+          "en": "Say something kind: 'Oh no! Poor you!'",
+          "id": "Tunjukkan bahwa kamu peduli: 'Oh no! Poor you!'"
+        },
+        {
+          "en": "Ask about her evening: 'What do you do when you can't sleep?'",
+          "id": "Tanyakan kegiatannya pada malam hari: 'What do you do when you can't sleep?'"
+        },
+        {
+          "en": "Give a piece of advice with 'should': 'Maybe you should ...'",
+          "id": "Beri satu saran dengan 'should': 'Maybe you should ...'"
+        },
+        {
+          "en": "Say what isn't a good idea: 'You shouldn't ...'",
+          "id": "Sebutkan apa yang sebaiknya tidak dilakukan: 'You shouldn't ...'"
+        },
+        {
+          "en": "Help with her surprise problem",
+          "id": "Bantu dia mengatasi masalah lain yang tidak terduga"
+        },
+        {
+          "en": "End the call: 'Good night! Sleep well!'",
+          "id": "Tutup telepon: 'Good night! Sleep well!'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-should",
+        "g-when-while",
+        "g-frequency-adverbs"
+      ],
+      "target_vocab_ids": [
+        "v-fall-asleep",
+        "v-turn-off",
+        "v-bad-habit",
+        "v-sleep-well"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-listen-set-radio",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-radio-advice"
+      ],
+      "instructions": {
+        "en": "Magdalena is a nurse. She's talking about sleep on a village radio programme. Listen, then answer the questions.",
+        "id": "Magdalena seorang perawat. Dia berbicara tentang tidur dalam acara radio desa. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good evening. I'm Magdalena, a nurse at the village clinic. Many people here ask me about sleep. First, you should go to bed at the same time every night, on Saturdays and Sundays too. Are you sleepy in the afternoon? Take a nap, but only a short one. And what should you do when you can't sleep? Don't stay in bed and worry. Get up, sit in a different room and listen to quiet music. Are you still tired after a few weeks? Then you should come and talk to us.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "It's Saturday, and you usually go to bed at ten. What should you do tonight?",
+          "options": [
+            "Go to bed at ten.",
+            "Stay up late, because it's the weekend.",
+            "Go to bed early, and sleep all Sunday morning."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She says 'the same time every night', and that means the weekend too.",
+            "id": "Magdalena menyarankan jam tidur yang sama setiap malam, termasuk akhir pekan."
+          }
+        },
+        {
+          "stem": "What does Magdalena think about naps?",
+          "options": [
+            "People should never take one.",
+            "A long one is good for you.",
+            "They're fine, but not for hours."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She says yes to a nap, but only to a short one.",
+            "id": "Dia membolehkan tidur siang, tetapi hanya sebentar."
+          }
+        },
+        {
+          "stem": "It's one in the morning, and you're awake. You should ___.",
+          "options": [
+            "close your eyes and wait",
+            "go and sit in the living room",
+            "call the village clinic"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "You should get up and sit in a different room. The clinic is for people with a longer problem.",
+            "id": "Sebaiknya kamu bangun dan duduk di ruangan lain. Klinik adalah untuk masalah yang berlangsung lebih lama."
+          }
+        },
+        {
+          "stem": "Three people listen to the programme. Which person should visit the clinic?",
+          "options": [
+            "Beni had one bad night this week.",
+            "Tuti followed the advice for a month, but she's always tired.",
+            "Goran takes a short nap every day."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Tuti followed the advice for some weeks, and she's still tired. One bad night isn't a reason to go.",
+            "id": "Magdalena berbicara tentang orang yang sudah mengikuti sarannya selama beberapa minggu tetapi masih lelah. Itulah Tuti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a14-fix-should-to",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-kind-answer",
+        "o1-give-advice"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "You should to talk to your boss about the night shifts.",
+      "accepted_answers": [
+        "You should talk to your boss about the night shifts."
+      ],
+      "error_category": "modal",
+      "explanation": {
+        "en": "After 'should', use the verb without 'to': 'should talk'. The 'to' in 'talk to your boss' is right.",
+        "id": "Sesudah 'should', kata kerjanya tanpa 'to': 'should talk'. Kata 'to' dalam 'talk to your boss' tetap diperlukan."
+      }
+    },
+    {
+      "id": "a15-read-sleep-diary",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-advice-page"
+      ],
+      "instructions": {
+        "en": "Hana writes a sleep diary. Read it and complete the sentence.",
+        "id": "Hana menulis catatan tidur. Bacalah, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "HANA'S SLEEP DIARY\n\nMonday: I was in bed at ten, but I watched films on my phone. I fell asleep at one, and my alarm rang at six.\n\nTuesday: I worked late and went to bed at half past eleven. I fell asleep at once and woke up at six.\n\nWednesday: I fell asleep at eleven. A noise woke me in the middle of the night, at two, and I was awake until four. I got up at six.",
+      "stem": "Hana slept the longest on ___ night.",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Monday: from one to six is five hours. Tuesday: from half past eleven to six is six and a half hours. Wednesday: three hours and two hours are five hours.",
+        "id": "Senin: dari jam satu sampai jam enam, lima jam. Selasa: dari jam setengah dua belas sampai jam enam, enam setengah jam. Rabu: tiga jam ditambah dua jam, jadi lima jam."
+      }
+    },
+    {
+      "id": "a16-speak-cant-sleep",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-my-sleep"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your English class is talking about sleep. Tell the class about you. Say when you usually go to bed. Say what you do when you can't sleep: two things. Then say one thing you should change and one thing you shouldn't do, and say why. Do you always sleep well? Then talk about a person in your family.",
+        "id": "Kelas bahasa Inggrismu sedang membahas tidur. Ceritakan tentang dirimu. Sebutkan kapan kamu biasanya pergi tidur dan dua hal yang kamu lakukan ketika tidak bisa tidur. Lalu sebutkan satu hal yang sebaiknya kamu ubah dan satu hal yang sebaiknya tidak kamu lakukan, beserta alasannya. Kalau tidurmu selalu nyenyak, ceritakan tentang salah satu anggota keluargamu."
+      },
+      "content_points": [
+        "the usual bedtime, with a time or a frequency word",
+        "two things the speaker does when he or she can't sleep",
+        "one thing the speaker should change",
+        "one thing the speaker shouldn't do",
+        "a reason with 'because' or 'so'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I sleep at twelve. I can't sleep, I see phone, eat noodle. I should to sleep early. I should not phone. Very tired."
+        },
+        {
+          "band": "at",
+          "text": "I usually go to bed at eleven. When I can't sleep, I listen to the radio, and sometimes I eat biscuits in the kitchen. I should go to bed at the same time every night, because I'm always tired on Mondays. And I shouldn't drink coffee in the evening."
+        },
+        {
+          "band": "above",
+          "text": "I'm a taxi driver, so my bedtime is different every week. When I come home late, I'm never sleepy. I usually have a shower, and then I watch football videos while my family is sleeping. That's my bad habit! One video is only a few minutes long, but I always watch ten. I should leave my phone in the car, because then I can't see it from my bed. I also shouldn't take long naps in the afternoon. My wife falls asleep in one minute, and I want to learn her secret!"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 120
+    },
+    {
+      "id": "a17-read-set-advice-page",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-advice-page"
+      ],
+      "instructions": {
+        "en": "Read the letter to an advice page and the three answers. Then answer the questions.",
+        "id": "Bacalah surat di rubrik konsultasi dan ketiga jawabannya. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "ASK OUR READERS\n\nDear readers,\nI'm a cook in a busy restaurant, and I love my job. I get home at midnight, but I'm never sleepy then. I eat in front of the television, and after that I look at my phone until two. My children wake up at six, and they aren't quiet! They leave for school at seven, and I start work at two in the afternoon. I'm always tired. What should I do?\nPutri, Semarang\n\nLUKAS: You should find a job in an office. Then you can be in bed at ten every night.\n\nMEILIN: I work at night too. When you get home, you should turn off all your screens and listen to slow music. And when the children are at school, take a nap.\n\nSISKA: Don't worry, Putri! I sleep for four hours a night, and I'm fine. Drink more coffee and smile!",
+      "questions": [
+        {
+          "stem": "When the children wake up, Putri is tired because she only sleeps for about ___ hours.",
+          "options": [
+            "four",
+            "six",
+            "eight"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She looks at her phone until two, and the children wake up at six. That is four hours.",
+            "id": "Dia melihat ponsel sampai jam dua, dan anak-anaknya bangun jam enam. Jadi, dia hanya tidur sekitar empat jam."
+          }
+        },
+        {
+          "stem": "Why isn't Lukas's advice helpful for Putri?",
+          "options": [
+            "Office workers are tired too.",
+            "Offices are closed at night.",
+            "She doesn't want a different job."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Putri writes that she loves her job, so a new job isn't a good answer for her.",
+            "id": "Putri menulis bahwa dia sangat menyukai pekerjaannya, jadi saran mencari pekerjaan lain tidak cocok untuknya."
+          }
+        },
+        {
+          "stem": "What does Siska think about Putri's problem?",
+          "options": [
+            "It's dangerous.",
+            "It isn't a big problem.",
+            "It comes from drinking coffee."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She says 'Don't worry', and she only sleeps for four hours too. She thinks four hours is fine.",
+            "id": "Siska berkata 'Don't worry' dan merasa baik-baik saja dengan tidur empat jam. Jadi, baginya ini bukan masalah besar."
+          }
+        },
+        {
+          "stem": "Putri wants to follow Meilin's advice about the nap. What's a good time for it?",
+          "options": [
+            "nine in the morning",
+            "three in the afternoon",
+            "half past six in the morning"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The children leave at seven, and Putri starts work at two. Nine o'clock is between these times.",
+            "id": "Anak-anak berangkat jam tujuh, dan Putri mulai bekerja jam dua siang. Jam sembilan pagi ada di antara kedua waktu itu."
+          }
+        },
+        {
+          "stem": "Meilin's answer is the most helpful. Why?",
+          "options": [
+            "She knows Putri and her children very well.",
+            "Her ideas are easy, and they fit Putri's working hours.",
+            "She thinks Putri should watch films, not videos."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Meilin works at night too. Putri can do both things and keep her job.",
+            "id": "Meilin juga bekerja malam hari. Kedua sarannya bisa dilakukan Putri tanpa mengubah pekerjaannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a18-write-kind-answer",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-kind-answer"
+      ],
+      "instructions": {
+        "en": "Read Joel's message and write an answer to him.",
+        "id": "Bacalah pesan Joel dan tulis balasan untuknya."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Joel writes to an advice page: 'I work in a shop in the day and study in the evening. I drink coffee at ten, and then I play games until one. I fall asleep on the bus every morning. What should I do?' Write a kind answer to Joel. Start with a greeting and say something kind. Give him two pieces of advice with 'should' and one with 'shouldn't'. Say why one of your ideas can help. End with a friendly sentence and your name.",
+        "id": "Joel menulis ke rubrik konsultasi: 'Siang hari saya bekerja di toko, dan malam hari saya kuliah. Saya minum kopi jam sepuluh malam, lalu main gim sampai jam satu. Setiap pagi saya tertidur di bus. Saya harus bagaimana?' Tulis balasan yang ramah untuk Joel. Mulailah dengan salam dan kalimat yang menunjukkan bahwa kamu peduli. Beri dia dua saran dengan 'should' dan satu saran dengan 'shouldn't'. Jelaskan mengapa salah satu idemu bisa membantu. Tutup dengan kalimat yang ramah dan namamu."
+      },
+      "content_points": [
+        "a greeting and a kind sentence",
+        "two pieces of advice with 'should'",
+        "one piece of advice with 'shouldn't'",
+        "a reason for one idea",
+        "a friendly ending with a name"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Joel, you must sleep. You should to stop game. Coffee is bad for night. You sleep in bus is not good. Good luck."
+        },
+        {
+          "band": "at",
+          "text": "Hi, Joel! I'm sorry you're always tired. You work and study, so you need a lot of rest. You should drink your last coffee after lunch. You shouldn't play games until one, because then you only sleep for a few hours. Maybe you should play at the weekend. I hope you sleep well tonight! Dian"
+        },
+        {
+          "band": "above",
+          "text": "Dear Joel, Poor you! A job and evening classes are hard work, and I think you're doing very well. Can I give you some advice? First, you should drink tea without sugar in the evening, not coffee. You also shouldn't start a game at eleven, because one game always becomes five! When your class finishes, you should go for a short walk and then turn off your phone. I did this last year, and after a few weeks I felt much better. And don't worry about the bus. When you're really sleepy, ask a friend to wake you up! Good luck, Andreas"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-should",
+      "a09-gap-mrs-lim",
+      "a13-listen-set-radio",
+      "a17-read-set-advice-page",
+      "a16-speak-cant-sleep",
+      "a18-write-kind-answer",
+      "a14-fix-should-to"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-should",
+      "g-when-while",
+      "g-frequency-adverbs",
+      "g-a-few-a-little",
+      "g-adverbs-manner"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-fall-asleep"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-wake-up"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stay-up-late"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-awake"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sleepy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-take-a-nap"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-set-an-alarm"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-turn-off"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bad-habit"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-advice"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-worry-about"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-should"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-when-while"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-sh-should"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ih-iy-sleep"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The advice about sleep is everyday advice inside the story, not medical guidance."
+  }
+}
