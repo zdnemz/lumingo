@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-b2-spoken-production",
+  "version": 1,
+  "level": "B2",
+  "task_family": "spoken_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is said about the task, or the talk is about something else." } },
+      { "band": 1, "description": { "en": "The topic is named and a fact or two are given, but the talk does not do what was asked, such as explain, argue or tell the story." } },
+      { "band": 2, "description": { "en": "The main points are covered, but thinly. Reasons, examples or details that the listener needs are missing." } },
+      { "band": 3, "description": { "en": "Everything the task asked for is covered. The main points are developed with reasons, examples or details that suit the listener." } },
+      { "band": 4, "description": { "en": "Everything is covered in depth. The speaker chooses what matters most, looks at another side and leaves the listener with a clear message." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No English that can be judged." } },
+      { "band": 1, "description": { "en": "Everyday words and simple sentences only. Whenever the topic becomes abstract, the speaker stops, repeats or gives up on the idea." } },
+      { "band": 2, "description": { "en": "Enough language for the familiar side of the topic, but general words such as good, thing and problem stand in for precise ones, and the same few sentence patterns come back." } },
+      { "band": 3, "description": { "en": "Enough words for the topic and enough sentence patterns to explain, compare and imagine. A missing word is talked round without losing the point." } },
+      { "band": 4, "description": { "en": "Precise words and natural combinations of words, with a wide choice of sentence patterns that also show how sure or how critical the speaker is." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "Too little English to judge, or mistakes hide the meaning almost everywhere." } },
+      { "band": 1, "description": { "en": "Frequent mistakes even in basic tenses and word order. The listener often has to guess." } },
+      { "band": 2, "description": { "en": "Simple sentences are mostly right, but the unit's grammar and longer sentences often break down. Now and then the listener has to work out what is meant." } },
+      { "band": 3, "description": { "en": "Good control in general. The unit's grammar is used and is right more often than not. Slips remain in longer sentences, but none of them misleads the listener." } },
+      { "band": 4, "description": { "en": "Mistakes are few and hard to notice, the unit's grammar is used with ease, and the speaker puts most slips right alone." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "A string of separate statements. The listener cannot tell what the main point is." } },
+      { "band": 2, "description": { "en": "There is an order, but the steps between ideas are often left out, and and, but and so do most of the linking." } },
+      { "band": 3, "description": { "en": "A clear beginning, middle and end. Contrast, cause, time and condition are marked, so the listener can follow without effort." } },
+      { "band": 4, "description": { "en": "The talk is built around one line of thought. Links are varied and unforced, and the speaker signals what is central and what is a side point." } }
+    ]
+  }
+}

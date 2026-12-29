@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-b2-spoken-interaction",
+  "version": 1,
+  "level": "B2",
+  "task_family": "spoken_interaction",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "None of the goals of the conversation is reached, or the learner talks about something else." } },
+      { "band": 1, "description": { "en": "One goal is touched on, but the learner gives no reasons and leaves the real question of the conversation open." } },
+      { "band": 2, "description": { "en": "The simpler goals are reached. The demanding part, such as defending a view, solving the problem or finding a compromise, is only begun." } },
+      { "band": 3, "description": { "en": "All the goals are reached. Views are explained with reasons or examples, and the conversation arrives at a result." } },
+      { "band": 4, "description": { "en": "All the goals are reached with well-chosen reasons, and the learner moves the matter forward with a new angle, a fair concession or a workable proposal." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No English that can be judged." } },
+      { "band": 1, "description": { "en": "Everyday words and simple sentences only. Whenever the topic becomes abstract, the speaker stops, repeats or gives up on the idea." } },
+      { "band": 2, "description": { "en": "Enough language for the familiar side of the topic, but general words such as good, thing and problem stand in for precise ones, and the same few sentence patterns come back." } },
+      { "band": 3, "description": { "en": "Enough words for the topic and enough sentence patterns to explain, compare and imagine. A missing word is talked round without losing the point." } },
+      { "band": 4, "description": { "en": "Precise words and natural combinations of words, with a wide choice of sentence patterns that also show how sure or how critical the speaker is." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "Too little English to judge, or mistakes hide the meaning almost everywhere." } },
+      { "band": 1, "description": { "en": "Frequent mistakes even in basic tenses and word order. The listener often has to guess." } },
+      { "band": 2, "description": { "en": "Simple sentences are mostly right, but the unit's grammar and longer sentences often break down. Now and then the listener has to work out what is meant." } },
+      { "band": 3, "description": { "en": "Good control in general. The unit's grammar is used and is right more often than not. Slips remain in longer sentences, but none of them misleads the listener." } },
+      { "band": 4, "description": { "en": "Mistakes are few and hard to notice, the unit's grammar is used with ease, and the speaker puts most slips right alone." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No reply follows from the one before it." } },
+      { "band": 1, "description": { "en": "Replies are short pieces that often miss the thread of the discussion." } },
+      { "band": 2, "description": { "en": "Single replies make sense, but longer ones lose their line, and ideas are joined mainly with and, but and so." } },
+      { "band": 3, "description": { "en": "Longer replies have a clear line. Contrast, cause and condition are marked, and the learner stays on the thread of the discussion." } },
+      { "band": 4, "description": { "en": "Even long replies are easy to follow. The learner ties in earlier points from both sides and shows where the argument is going." } }
+    ],
+    "interaction": [
+      { "band": 0, "description": { "en": "The learner does not reply to the other speaker." } },
+      { "band": 1, "description": { "en": "Answers only when asked and briefly. The other speaker carries the whole conversation." } },
+      { "band": 2, "description": { "en": "Answers fully but adds few questions of their own. An objection or an unexpected turn often ends the exchange." } },
+      { "band": 3, "description": { "en": "Takes and gives turns naturally, asks follow-up questions, responds to objections and clears up misunderstandings." } },
+      { "band": 4, "description": { "en": "Helps to steer the conversation: picks up what the other speaker only hints at, disagrees with tact and draws out the other view." } }
+    ]
+  }
+}

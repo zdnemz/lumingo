@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-b2-written-production",
+  "version": 1,
+  "level": "B2",
+  "task_family": "written_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is written about the task, or the text is about something else." } },
+      { "band": 1, "description": { "en": "The topic is touched on, but the text does not do its job, and the reader would not know what the writer wants or thinks." } },
+      { "band": 2, "description": { "en": "The main points are there, but thinly developed, or the kind of text or the tone does not quite suit the reader." } },
+      { "band": 3, "description": { "en": "Every point of the task is developed with reasons, examples or details. The kind of text and the tone suit the reader and the purpose." } },
+      { "band": 4, "description": { "en": "Every point is developed with well-chosen support, the reader's likely questions or objections are answered, and the text would do its job in real life." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No English that can be judged." } },
+      { "band": 1, "description": { "en": "Everyday words and simple sentences only, with phrases copied from the task. Abstract ideas are not put into words." } },
+      { "band": 2, "description": { "en": "Enough language for the familiar side of the topic, but general words stand in for precise ones, and most sentences follow the same few patterns." } },
+      { "band": 3, "description": { "en": "Enough words for the topic to avoid tiring repetition, and a mix of simple and complex sentences to explain, compare and imagine." } },
+      { "band": 4, "description": { "en": "Precise words and natural combinations of words, with varied sentences that also show how sure or how critical the writer is." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "Too little English to judge, or mistakes hide the meaning almost everywhere." } },
+      { "band": 1, "description": { "en": "Frequent mistakes in basic tenses, word order and spelling. The reader often has to guess." } },
+      { "band": 2, "description": { "en": "Simple sentences are mostly right, but the unit's grammar, articles and longer sentences often go wrong. Now and then a sentence has to be read twice." } },
+      { "band": 3, "description": { "en": "Good control in general. The unit's grammar is used and is right more often than not. Spelling and punctuation are mostly correct, and no mistake misleads the reader." } },
+      { "band": 4, "description": { "en": "Mistakes are few and minor. The unit's grammar is used with ease, and punctuation helps the reader through longer sentences." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "A list of separate statements without paragraphs or a visible plan." } },
+      { "band": 2, "description": { "en": "There is an order, but paragraphs mix several ideas, and linking words are few, repeated or in the wrong place." } },
+      { "band": 3, "description": { "en": "Each paragraph has one main idea, and the paragraphs follow a clear plan. Contrast, cause and result are linked correctly." } },
+      { "band": 4, "description": { "en": "The text leads the reader from opening to conclusion. Links are varied and never decorative, and each paragraph grows out of the one before." } }
+    ]
+  }
+}

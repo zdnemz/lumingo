@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-b2-mediation",
+  "version": 1,
+  "level": "B2",
+  "task_family": "mediation",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing from the source is passed on, or the answer is about something else." } },
+      { "band": 1, "description": { "en": "A detail or two are passed on, but the main point of the source is missing or wrong." } },
+      { "band": 2, "description": { "en": "The main point is passed on, but an important detail is missing or changed, or the answer keeps things that this reader or listener does not need." } },
+      { "band": 3, "description": { "en": "The points that this reader or listener needs are passed on faithfully, and difficult parts are explained. Nothing important is added or changed." } },
+      { "band": 4, "description": { "en": "Exactly the right points are passed on and fitted to the person: hard ideas become clear through an example or a comparison, and the source's own view is kept apart from the learner's." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No English that can be judged." } },
+      { "band": 1, "description": { "en": "Whole phrases are copied from the source, or the learner's own words are too few to carry its meaning." } },
+      { "band": 2, "description": { "en": "Some ideas are put in the learner's own words, but the harder ones stay in the wording of the source, even where this person would not understand it." } },
+      { "band": 3, "description": { "en": "Most of the source is put in the learner's own words, plain enough for this person. Technical words are replaced or explained." } },
+      { "band": 4, "description": { "en": "The source is freely reworded in language that fits this person in difficulty and tone, and fine differences of meaning survive." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "Too little English to judge, or mistakes hide the meaning almost everywhere." } },
+      { "band": 1, "description": { "en": "Frequent mistakes in basic patterns. The person would often misunderstand what the source says." } },
+      { "band": 2, "description": { "en": "Simple sentences are mostly right, but mistakes in longer ones blur who did, said or meant what." } },
+      { "band": 3, "description": { "en": "Good control in general. Slips remain, but they do not change what the source says." } },
+      { "band": 4, "description": { "en": "Mistakes are few and minor, also where claims, conditions and other people's words are reported." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "Separate pieces of the source with no link between them." } },
+      { "band": 2, "description": { "en": "The answer follows the order of the source sentence by sentence, so that main points and side points look the same." } },
+      { "band": 3, "description": { "en": "The answer has an order of its own. The main point is easy to find, and the links between ideas are clear without the source." } },
+      { "band": 4, "description": { "en": "The answer reads or sounds like a complete text in its own right, arranged around what this person wants to know." } }
+    ]
+  }
+}

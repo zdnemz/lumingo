@@ -1,0 +1,1920 @@
+{
+  "schema_version": "1.0",
+  "level": "B2",
+  "units": [
+    {
+      "id": "b2-u01",
+      "sequence": 1,
+      "title": {
+        "en": "You two should meet",
+        "id": "Kalian berdua harus kenalan"
+      },
+      "theme": "making_connections",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can introduce two people to each other at an event and give them something to talk about.",
+            "id": "Saya bisa memperkenalkan dua orang di sebuah acara dan memberi mereka bahan obrolan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can present someone I admire and weave in details about their background and work.",
+            "id": "Saya bisa memperkenalkan sosok yang saya kagumi sambil menyelipkan rincian latar belakang dan pekerjaannya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can work out how several people know each other from a lively conversation at an event.",
+            "id": "Saya bisa menangkap hubungan beberapa orang dari obrolan yang ramai di sebuah acara."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can compare the profiles of four speakers and decide whose session is most useful for me.",
+            "id": "Saya bisa membandingkan profil empat pembicara dan memutuskan sesi siapa yang paling berguna bagi saya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a follow-up email to someone I met at an event, remind them who I am and suggest a next step.",
+            "id": "Saya bisa menulis email lanjutan kepada kenalan dari sebuah acara, mengingatkan siapa saya, dan mengusulkan langkah berikutnya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-relative-non-defining",
+        "g-relative-who-which-that",
+        "g-present-perfect-vs-past-simple"
+      ],
+      "vocabulary_field": "professional events and what people are known for: speakers, organisers, fields of work, shared contacts and small talk about careers",
+      "functions": [
+        "introducing_people_with_detail",
+        "finding_common_ground",
+        "keeping_small_talk_going"
+      ],
+      "pronunciation_focus": [
+        "Falling voice and short pauses around extra information, as in my cousin, who lives in Medan, is a vet"
+      ]
+    },
+    {
+      "id": "b2-u02",
+      "sequence": 2,
+      "title": {
+        "en": "We'd never won a match before",
+        "id": "Sebelumnya kami belum pernah menang"
+      },
+      "theme": "an_underdog_team",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask a player or coach how a surprise win came about and pick up on details they mention in passing.",
+            "id": "Saya bisa bertanya kepada pemain atau pelatih tentang kemenangan yang mengejutkan dan menggali rincian yang disebut sekilas."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can tell the story of a match or contest and make clear what had already happened before the big moment.",
+            "id": "Saya bisa menceritakan sebuah pertandingan atau lomba dan memperjelas apa yang sudah terjadi sebelum momen puncaknya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can put the events of a season in the right order even when the speaker keeps jumping back in time.",
+            "id": "Saya bisa menyusun urutan peristiwa selama satu musim meskipun penuturnya berkali-kali melompat ke masa lalu."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a newspaper feature about a village team and explain what had held the players back until then.",
+            "id": "Saya bisa membaca artikel koran tentang tim desa dan menjelaskan apa yang selama itu menghambat para pemainnya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a match report for a club website that gives the result, the background and the mood.",
+            "id": "Saya bisa menulis laporan pertandingan untuk situs klub yang memuat hasil, latar belakang, dan suasananya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-past-perfect",
+        "g-relative-non-defining",
+        "g-present-perfect-vs-past-simple",
+        "g-past-continuous"
+      ],
+      "vocabulary_field": "team sport in a small town: volleyball, training, coaches, injuries, the final set, supporters and rivals",
+      "functions": [
+        "telling_a_story_with_flashbacks",
+        "ordering_past_events",
+        "sharing_excitement"
+      ],
+      "pronunciation_focus": [
+        "Final consonant clusters in past forms, as in jumped, coached and missed"
+      ]
+    },
+    {
+      "id": "b2-u03",
+      "sequence": 3,
+      "title": {
+        "en": "They'd been walking in circles",
+        "id": "Ternyata mereka berputar-putar saja"
+      },
+      "theme": "lost_on_a_mountain",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can question someone who has come back from a difficult trip about what they had been doing when things went wrong.",
+            "id": "Saya bisa menanyai orang yang baru pulang dari perjalanan sulit tentang apa yang sedang mereka lakukan sebelum masalah muncul."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can give a clear account of an outdoor adventure, how long each part had lasted and why it ended as it did.",
+            "id": "Saya bisa menceritakan dengan jelas petualangan di alam terbuka, lamanya setiap bagian, dan mengapa akhirnya begitu."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a rescue worker's story and note what the hikers had been doing before they were found.",
+            "id": "Saya bisa mengikuti cerita petugas penyelamat dan mencatat apa yang dilakukan para pendaki sebelum ditemukan."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a report on a mountain rescue and pick out the decisions that made the situation worse.",
+            "id": "Saya bisa membaca laporan penyelamatan di gunung dan menemukan keputusan yang memperburuk keadaan."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write an account of an incident for a hiking club, with a timeline and advice for other members.",
+            "id": "Saya bisa menulis laporan kejadian untuk klub pendaki, lengkap dengan urutan waktu dan saran bagi anggota lain."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can pass on the key facts from a rescue team's update to a worried family in calm, clear words.",
+            "id": "Saya bisa menyampaikan fakta penting dari kabar tim penyelamat kepada keluarga yang cemas dengan tenang dan jelas."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-past-perfect-continuous",
+        "g-past-perfect",
+        "g-past-continuous"
+      ],
+      "vocabulary_field": "hiking and rescue: paths, fog, a summit, a compass, head torches, shelter, search teams and going missing",
+      "functions": [
+        "explaining_how_a_situation_arose",
+        "giving_an_account_of_an_incident",
+        "drawing_a_lesson"
+      ],
+      "pronunciation_focus": [
+        "Weak had and been, as in they'd been walking",
+        "IH and IY, as in mist and steep"
+      ]
+    },
+    {
+      "id": "b2-u04",
+      "sequence": 4,
+      "title": {
+        "en": "Do we really need all this?",
+        "id": "Apa kita memang butuh semua ini?"
+      },
+      "theme": "owning_less",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can discuss with my family what to keep, sell or give away, and defend my choices.",
+            "id": "Saya bisa berdiskusi dengan keluarga tentang barang yang akan disimpan, dijual, atau diberikan, dan mempertahankan pilihan saya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can give my view on why people buy things they hardly use, with examples from daily life.",
+            "id": "Saya bisa menyampaikan pandangan tentang mengapa orang membeli barang yang jarang dipakai, disertai contoh sehari-hari."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a radio discussion about owning less and note where the guests agree and disagree.",
+            "id": "Saya bisa mengikuti diskusi radio tentang hidup dengan sedikit barang dan mencatat hal yang disepakati dan diperdebatkan para tamunya."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an article with survey results on shopping habits and separate the figures from the writer's opinion.",
+            "id": "Saya bisa membaca artikel berisi hasil survei kebiasaan belanja dan memisahkan data dari pendapat penulisnya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a blog post about trying to buy nothing new for a month and say what I learned.",
+            "id": "Saya bisa menulis blog tentang percobaan sebulan tanpa membeli barang baru dan apa yang saya pelajari."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-articles-general",
+        "g-quantifier-detail",
+        "g-article-the"
+      ],
+      "vocabulary_field": "things we own: wardrobes, storage boxes, clutter, gadgets, advertising, impulse buying and sentimental value",
+      "functions": [
+        "making_general_statements",
+        "giving_reasons",
+        "challenging_a_habit"
+      ],
+      "pronunciation_focus": []
+    },
+    {
+      "id": "b2-u05",
+      "sequence": 5,
+      "title": {
+        "en": "That's not how we do it here",
+        "id": "Di sini caranya bukan begitu"
+      },
+      "theme": "working_across_cultures",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can sort out an awkward moment with a colleague from another country by comparing what each of us expected.",
+            "id": "Saya bisa meluruskan situasi canggung dengan rekan dari negara lain dengan membandingkan harapan masing-masing."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can explain a custom from my workplace to a newcomer and contrast it with how things work elsewhere.",
+            "id": "Saya bisa menjelaskan kebiasaan di tempat kerja saya kepada orang baru dan membandingkannya dengan kebiasaan di tempat lain."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand colleagues from different countries when they describe what surprised them at work.",
+            "id": "Saya bisa memahami cerita rekan dari berbagai negara tentang hal yang mengejutkan mereka di tempat kerja."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a guide for new staff abroad and notice where it goes too far in describing a whole nation.",
+            "id": "Saya bisa membaca panduan bagi karyawan baru di luar negeri dan mengenali bagian yang terlalu menyamaratakan suatu bangsa."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a page of tips for a foreign colleague who is about to join a team in Indonesia.",
+            "id": "Saya bisa menulis satu halaman tips untuk rekan asing yang akan bergabung dengan tim di Indonesia."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-linking-contrast",
+        "g-although-however",
+        "g-articles-general",
+        "g-relative-non-defining",
+        "g-article-the"
+      ],
+      "vocabulary_field": "office customs: hierarchy, directness, punctuality, forms of address, feedback and small talk before meetings",
+      "functions": [
+        "contrasting_customs",
+        "clearing_up_an_awkward_moment",
+        "avoiding_generalisations"
+      ],
+      "pronunciation_focus": [
+        "Contrastive stress, as in here against there",
+        "DH in than, other and rather, against D"
+      ]
+    },
+    {
+      "id": "b2-u06",
+      "sequence": 6,
+      "title": {
+        "en": "What did I miss?",
+        "id": "Saya ketinggalan apa?"
+      },
+      "theme": "catching_up_after_a_meeting",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can bring an absent colleague up to date, answer their questions and check that nothing has been misunderstood.",
+            "id": "Saya bisa menceritakan isi rapat kepada rekan yang tidak hadir, menjawab pertanyaannya, dan memastikan tidak ada salah paham."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can report a discussion in order, including the questions, requests and promises people made.",
+            "id": "Saya bisa melaporkan jalannya diskusi secara runtut, termasuk pertanyaan, permintaan, dan janji yang disampaikan."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can listen to a team meeting and note who agreed to do what and what was left open.",
+            "id": "Saya bisa menyimak rapat tim dan mencatat siapa yang bersedia melakukan apa dan hal apa yang belum diputuskan."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can compare the minutes of a meeting with a colleague's email about it and find where they differ.",
+            "id": "Saya bisa membandingkan notulen rapat dengan email rekan tentang rapat itu dan menemukan perbedaannya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write the minutes of a short meeting so that people who were away know what was decided.",
+            "id": "Saya bisa menulis notulen rapat singkat agar orang yang tidak hadir tahu apa yang diputuskan."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can select from a long meeting only what one particular colleague needs and explain it to them.",
+            "id": "Saya bisa memilih dari rapat yang panjang hanya hal yang diperlukan seorang rekan dan menjelaskannya kepadanya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-reported-speech-full",
+        "g-reported-requests-questions",
+        "g-past-perfect",
+        "g-past-perfect-continuous"
+      ],
+      "vocabulary_field": "meetings: agenda, minutes, decisions, action points, budget cuts, objections and postponed items",
+      "functions": [
+        "reporting_what_was_said",
+        "checking_details",
+        "passing_on_decisions"
+      ],
+      "pronunciation_focus": [
+        "Strong stress on corrected facts, as in no, on Tuesday, not Thursday"
+      ]
+    },
+    {
+      "id": "b2-u07",
+      "sequence": 7,
+      "title": {
+        "en": "Everyone told me not to go",
+        "id": "Semua orang melarang saya pergi"
+      },
+      "theme": "travelling_alone",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can reassure a worried relative about a journey, answer their warnings one by one and promise what I can keep.",
+            "id": "Saya bisa menenangkan kerabat yang khawatir tentang perjalanan saya, menanggapi peringatannya satu per satu, dan menjanjikan hal yang sanggup saya tepati."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can report what different people advised, warned or insisted on before a trip, and say who turned out to be right.",
+            "id": "Saya bisa menceritakan saran, peringatan, dan desakan orang-orang sebelum suatu perjalanan, dan siapa yang ternyata benar."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand travellers of different ages who compare the advice they were given with what really happened.",
+            "id": "Saya bisa memahami para pelancong berbagai usia yang membandingkan saran yang mereka terima dengan kenyataannya."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a thread on a travel forum and tell first-hand experience from rumour.",
+            "id": "Saya bisa membaca utas di forum perjalanan dan membedakan pengalaman langsung dari kabar burung."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write an article for first-time solo travellers that says which common warnings to take seriously.",
+            "id": "Saya bisa menulis artikel bagi orang yang baru pertama kali bepergian sendiri tentang peringatan mana yang perlu dianggap serius."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-reporting-verbs",
+        "g-articles-special",
+        "g-reported-speech-full",
+        "g-reported-requests-questions",
+        "g-gerund-patterns"
+      ],
+      "vocabulary_field": "travelling alone: remote islands, border crossings, hostels, valuables, safety tips, worried parents, freedom and trusting strangers",
+      "functions": [
+        "reporting_advice_and_warnings",
+        "reassuring_someone",
+        "comparing_opinions"
+      ],
+      "pronunciation_focus": [
+        "S in advice against Z in advise",
+        "Word stress in recommend, suggest and insist"
+      ]
+    },
+    {
+      "id": "b2-u08",
+      "sequence": 8,
+      "title": {
+        "en": "Where does your coffee come from?",
+        "id": "Kopimu berasal dari mana?"
+      },
+      "theme": "from_farm_to_cup",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can question a producer or seller about how a product is made and who earns what along the way.",
+            "id": "Saya bisa bertanya kepada produsen atau penjual tentang cara suatu produk dibuat dan siapa yang mendapat untung dalam prosesnya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can walk an audience through the stages of a product's journey and say what is being done to improve it.",
+            "id": "Saya bisa menjelaskan perjalanan suatu produk tahap demi tahap dan upaya yang sedang dilakukan untuk memperbaikinya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a farmer's account of a harvest and note what has changed since the old days.",
+            "id": "Saya bisa mengikuti cerita petani tentang panen dan mencatat apa yang berubah dibandingkan dulu."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a report on the price of a cup of coffee and explain where the money goes.",
+            "id": "Saya bisa membaca laporan tentang harga secangkir kopi dan menjelaskan ke mana saja uangnya mengalir."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write the text for a product label or web page that tells customers how the product was made.",
+            "id": "Saya bisa menulis teks untuk label atau halaman web yang memberi tahu pelanggan bagaimana produk itu dibuat."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-passive-all-tenses",
+        "g-articles-general",
+        "g-quantifier-detail",
+        "g-relative-non-defining",
+        "g-relative-who-which-that"
+      ],
+      "vocabulary_field": "the coffee trade: growers, harvests, roasting, exporters, middlemen, labels and fair prices",
+      "functions": [
+        "describing_a_process",
+        "tracing_the_origin_of_something",
+        "asking_critical_questions"
+      ],
+      "pronunciation_focus": []
+    },
+    {
+      "id": "b2-u09",
+      "sequence": 9,
+      "title": {
+        "en": "Who did all the work?",
+        "id": "Siapa yang mengerjakan semuanya?"
+      },
+      "theme": "a_group_assignment",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can raise the problem of unequal work with a study group and agree on how the rest should be shared.",
+            "id": "Saya bisa mengangkat masalah pembagian kerja yang tidak adil di kelompok belajar dan menyepakati pembagian sisanya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can present a work plan for a group assignment and explain what must be done, by whom and in what order.",
+            "id": "Saya bisa memaparkan rencana kerja tugas kelompok dan menjelaskan apa yang harus dikerjakan, oleh siapa, dan urutannya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand students who give a lecturer different versions of who did what.",
+            "id": "Saya bisa memahami mahasiswa yang memberi dosen versi berbeda tentang siapa mengerjakan apa."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a course guide and find out how group work is marked and what can be done when someone drops out.",
+            "id": "Saya bisa membaca panduan mata kuliah dan mengetahui cara tugas kelompok dinilai serta jalan keluarnya jika ada anggota yang mundur."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a formal email to a lecturer that sets out a problem in the group fairly and asks for a solution.",
+            "id": "Saya bisa menulis email resmi kepada dosen yang memaparkan masalah kelompok secara adil dan meminta jalan keluar."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can put marking criteria into plain words for a classmate and show what they mean for our draft.",
+            "id": "Saya bisa menjelaskan kriteria penilaian dengan bahasa sederhana kepada teman sekelas dan menunjukkan artinya bagi draf kami."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-passive-modals",
+        "g-passive-all-tenses",
+        "g-reporting-verbs",
+        "g-articles-special",
+        "g-gerund-patterns"
+      ],
+      "vocabulary_field": "group work at college: sharing tasks, submission dates, drafts, marking criteria, lecturers and unequal effort",
+      "functions": [
+        "dividing_up_work",
+        "raising_a_problem_fairly",
+        "justifying_a_decision"
+      ],
+      "pronunciation_focus": [
+        "Word stress that moves in a word family, as in academy and academic, contribute and contribution"
+      ]
+    },
+    {
+      "id": "b2-u10",
+      "sequence": 10,
+      "title": {
+        "en": "We started with three looms",
+        "id": "Awalnya hanya ada tiga alat tenun"
+      },
+      "theme": "a_weaving_cooperative",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can answer visitors' questions at a trade fair, including the doubtful ones, and win a customer over.",
+            "id": "Saya bisa menjawab pertanyaan pengunjung pameran dagang, termasuk yang meragukan, dan meyakinkan calon pembeli."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can give a three-minute talk on how a small business grew, what stood in its way and where it is now.",
+            "id": "Saya bisa memberi presentasi tiga menit tentang pertumbuhan usaha kecil, hambatannya, dan keadaannya sekarang."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand the founders of a cooperative when they look back, and tell old problems from present ones.",
+            "id": "Saya bisa memahami cerita para pendiri koperasi dan membedakan masalah lama dari masalah yang masih ada sekarang."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a business profile and explain which decisions made the difference and which nearly ended it all.",
+            "id": "Saya bisa membaca profil usaha dan menjelaskan keputusan mana yang membawa kemajuan dan mana yang hampir menghancurkannya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write an 'About us' page that tells a group's story and shows customers what makes its work special.",
+            "id": "Saya bisa menulis halaman 'Tentang kami' yang menceritakan kisah suatu kelompok dan keistimewaan karyanya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-past-perfect",
+        "g-past-perfect-continuous",
+        "g-passive-all-tenses",
+        "g-linking-contrast",
+        "g-relative-non-defining"
+      ],
+      "vocabulary_field": "a women's weaving cooperative: thread, natural dyes, patterns, orders, shares, trade fairs and early setbacks",
+      "functions": [
+        "presenting_a_success_story",
+        "answering_questions_from_an_audience",
+        "winning_over_a_customer"
+      ],
+      "pronunciation_focus": [
+        "Pauses between groups of words in a talk"
+      ]
+    },
+    {
+      "id": "b2-u11",
+      "sequence": 11,
+      "title": {
+        "en": "It must have been a temple",
+        "id": "Dulu ini pasti candi"
+      },
+      "theme": "a_find_under_the_field",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can weigh several explanations of a mysterious find with others and rule some of them out.",
+            "id": "Saya bisa menimbang beberapa penjelasan tentang temuan misterius bersama orang lain dan menyingkirkan yang tidak masuk akal."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe a find or an old place and argue what it must have been used for.",
+            "id": "Saya bisa menggambarkan sebuah temuan atau tempat kuno dan menjelaskan dugaan kuat saya tentang kegunaannya dulu."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow an archaeologist's interview and tell what has been proved from what is guesswork.",
+            "id": "Saya bisa mengikuti wawancara arkeolog dan membedakan apa yang sudah terbukti dari apa yang masih dugaan."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an article about a farmer's discovery and match each theory with the evidence for it.",
+            "id": "Saya bisa membaca artikel tentang temuan seorang petani dan mencocokkan setiap teori dengan buktinya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short article that describes a find, reports two theories and says which one convinces me.",
+            "id": "Saya bisa menulis artikel singkat yang menggambarkan suatu temuan, melaporkan dua teori, dan menyebutkan mana yang meyakinkan saya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-past-modals-deduction",
+        "g-reported-speech-full",
+        "g-reporting-verbs",
+        "g-past-perfect"
+      ],
+      "vocabulary_field": "digging up the past: bricks, carved stone, pottery, coins, layers of ash, experts, theories and landowners",
+      "functions": [
+        "drawing_conclusions_about_the_past",
+        "comparing_theories",
+        "questioning_evidence"
+      ],
+      "pronunciation_focus": [
+        "Weak have, as in must have been and can't have been",
+        "Final consonant clusters, as in bricks, objects and found"
+      ]
+    },
+    {
+      "id": "b2-u12",
+      "sequence": 12,
+      "title": {
+        "en": "If I hadn't said yes",
+        "id": "Seandainya waktu itu saya menolak"
+      },
+      "theme": "chance_and_decisions",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can talk with a friend about decisions that shaped our lives and explore how things could have gone otherwise.",
+            "id": "Saya bisa mengobrol dengan teman tentang keputusan yang membentuk hidup kami dan membayangkan jalan cerita yang berbeda."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can tell how one small decision or coincidence changed things and what would have been different without it.",
+            "id": "Saya bisa menceritakan bagaimana satu keputusan kecil atau kebetulan mengubah keadaan dan apa yang akan berbeda tanpanya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand a speaker who moves between what happened and what might have happened.",
+            "id": "Saya bisa memahami penutur yang bergantian menceritakan apa yang terjadi dan apa yang mungkin terjadi."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a personal essay about a chance meeting and see how the writer's view of it has changed.",
+            "id": "Saya bisa membaca esai pribadi tentang pertemuan tak terduga dan melihat bagaimana pandangan penulisnya berubah."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a true story for a readers' page about one choice, what followed from it and what else could have happened.",
+            "id": "Saya bisa menulis kisah nyata untuk rubrik pembaca tentang satu pilihan, akibatnya, dan kemungkinan lain yang bisa terjadi."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can retell someone's life story from an interview for listeners who do not know that person or place.",
+            "id": "Saya bisa menceritakan kembali kisah hidup seseorang dari sebuah wawancara kepada pendengar yang tidak mengenal orang maupun tempatnya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-third-conditional",
+        "g-past-perfect",
+        "g-past-perfect-continuous",
+        "g-articles-special",
+        "g-second-conditional"
+      ],
+      "vocabulary_field": "chance meetings, coincidences, invitations accepted or refused, luck, fate and second thoughts",
+      "functions": [
+        "imagining_a_different_past",
+        "describing_a_coincidence",
+        "reacting_to_a_personal_story"
+      ],
+      "pronunciation_focus": [
+        "Linking and weak forms, as in if I hadn't and I would have"
+      ]
+    },
+    {
+      "id": "b2-u13",
+      "sequence": 13,
+      "title": {
+        "en": "We should have tested it first",
+        "id": "Seharusnya kita uji coba dulu"
+      },
+      "theme": "a_failed_project",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can take part in a meeting about a failed launch, criticise decisions without blaming people and admit my own mistakes.",
+            "id": "Saya bisa ikut rapat evaluasi peluncuran yang gagal, mengkritik keputusan tanpa menyalahkan orang, dan mengakui kesalahan sendiri."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can present what went wrong in a project, in order of importance, and what we should have done.",
+            "id": "Saya bisa memaparkan apa yang salah dalam sebuah proyek, dari yang terpenting, dan apa yang seharusnya kami lakukan."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a team that disagrees about the cause of a problem and tell who accepts responsibility.",
+            "id": "Saya bisa mengikuti tim yang berbeda pendapat tentang penyebab masalah dan mengetahui siapa yang mengaku bertanggung jawab."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a review of a product that failed and trace the chain of mistakes behind it.",
+            "id": "Saya bisa membaca ulasan tentang produk yang gagal dan menelusuri rangkaian kesalahan di baliknya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short project review with findings and three suggestions that the team can act on.",
+            "id": "Saya bisa menulis evaluasi proyek singkat berisi temuan dan tiga saran yang bisa dijalankan tim."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-past-modals-criticism",
+        "g-third-conditional",
+        "g-reporting-verbs",
+        "g-passive-all-tenses"
+      ],
+      "vocabulary_field": "launches, deadlines, delays, faults, responsibility, feedback from customers and lessons for next time",
+      "functions": [
+        "reviewing_what_went_wrong",
+        "giving_criticism_tactfully",
+        "taking_responsibility"
+      ],
+      "pronunciation_focus": [
+        "Z in reason, cause and result, against S",
+        "Final consonant clusters in past forms, as in launched, planned and tested"
+      ]
+    },
+    {
+      "id": "b2-u14",
+      "sequence": 14,
+      "title": {
+        "en": "I wish I lived closer",
+        "id": "Andai saja rumah saya lebih dekat"
+      },
+      "theme": "the_long_commute",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can let off steam with a fellow commuter, share regrets and look for ways to make the journey bearable.",
+            "id": "Saya bisa berkeluh kesah dengan sesama komuter, berbagi penyesalan, dan mencari cara agar perjalanan lebih ringan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe my daily journey, what I wish were different and what I would give up to change it.",
+            "id": "Saya bisa menggambarkan perjalanan harian saya, apa yang saya harap berbeda, dan apa yang rela saya korbankan untuk mengubahnya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand several commuters and tell whether each one regrets a decision or only complains.",
+            "id": "Saya bisa memahami beberapa komuter dan membedakan siapa yang menyesali keputusannya dan siapa yang sekadar mengeluh."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an article on long commutes and compare its findings with the experience of people it quotes.",
+            "id": "Saya bisa membaca artikel tentang perjalanan kerja yang jauh dan membandingkan temuannya dengan pengalaman orang yang dikutip."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write to my employer to ask for different working hours, with good reasons and a fair offer in return.",
+            "id": "Saya bisa menulis surat kepada atasan untuk meminta perubahan jam kerja dengan alasan kuat dan tawaran timbal balik yang adil."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-wish-if-only",
+        "g-past-modals-criticism",
+        "g-quantifier-detail",
+        "g-linking-contrast",
+        "g-although-however"
+      ],
+      "vocabulary_field": "commuting: packed carriages, transfers, rush hour, cheap housing on the edge of town, lost hours and flexible hours",
+      "functions": [
+        "expressing_wishes_and_regrets",
+        "letting_off_steam",
+        "weighing_alternatives"
+      ],
+      "pronunciation_focus": [
+        "SH in wish and rush, against S"
+      ]
+    },
+    {
+      "id": "b2-u15",
+      "sequence": 15,
+      "title": {
+        "en": "What would you have done?",
+        "id": "Kalau kamu di sana, apa yang kamu lakukan?"
+      },
+      "theme": "helping_a_stranger",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can discuss how people behaved in an emergency, defend or question their actions and say what I would have done.",
+            "id": "Saya bisa membahas tindakan orang dalam keadaan darurat, membela atau mempertanyakannya, dan menyebutkan apa yang akan saya lakukan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe a moment when help was needed, what people might have been thinking and how it could have ended.",
+            "id": "Saya bisa menceritakan saat seseorang butuh pertolongan, apa yang mungkin dipikirkan orang-orang, dan kemungkinan akhir lainnya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand witnesses who describe the same emergency and notice where their stories do not fit.",
+            "id": "Saya bisa memahami para saksi yang menceritakan kejadian darurat yang sama dan menangkap bagian yang tidak cocok."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an article on why crowds often fail to help and test its explanation on a real case.",
+            "id": "Saya bisa membaca artikel tentang mengapa orang banyak sering tidak menolong dan menguji penjelasannya pada kasus nyata."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a comment on a news story that judges people fairly and suggests what everyone could learn.",
+            "id": "Saya bisa menulis komentar untuk sebuah berita yang menilai orang secara adil dan mengusulkan pelajaran bagi semua."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can combine what two witnesses told me into one clear account for someone who has just arrived.",
+            "id": "Saya bisa menggabungkan keterangan dua saksi menjadi satu penjelasan yang jelas untuk orang yang baru datang."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-past-modals-deduction",
+        "g-past-modals-criticism",
+        "g-third-conditional",
+        "g-wish-if-only",
+        "g-relative-non-defining"
+      ],
+      "vocabulary_field": "an emergency in public: passers-by, a crowd, hesitating, filming on phones, responsibility, courage and thanking a rescuer",
+      "functions": [
+        "judging_behaviour_fairly",
+        "imagining_other_reactions",
+        "agreeing_and_disagreeing"
+      ],
+      "pronunciation_focus": [
+        "V in save, brave and leave, against F and P",
+        "Falling voice at the end of wh-questions"
+      ]
+    },
+    {
+      "id": "b2-u16",
+      "sequence": 16,
+      "title": {
+        "en": "Is it worth studying abroad?",
+        "id": "Perlukah kuliah sampai ke luar negeri?"
+      },
+      "theme": "studying_abroad",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can talk a big decision through with people who doubt it, answer hard questions and ask some of my own.",
+            "id": "Saya bisa membahas keputusan besar dengan orang yang meragukannya, menjawab pertanyaan sulit, dan mengajukan pertanyaan saya sendiri."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can explain how my past choices led to where I am now and what a course abroad would change.",
+            "id": "Saya bisa menjelaskan bagaimana pilihan masa lalu membawa saya ke keadaan sekarang dan apa yang akan berubah jika saya kuliah di luar negeri."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand former students when they weigh what they gained abroad against what they missed at home.",
+            "id": "Saya bisa memahami para alumni yang menimbang apa yang mereka peroleh di luar negeri dan apa yang mereka lewatkan di rumah."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can compare offers from two universities in different countries and work out which one suits a given student.",
+            "id": "Saya bisa membandingkan tawaran dua universitas di negara berbeda dan menentukan mana yang cocok untuk mahasiswa tertentu."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a personal statement that links my experience, my plans and the course I am applying for.",
+            "id": "Saya bisa menulis surat motivasi yang menghubungkan pengalaman, rencana, dan program yang saya lamar."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-mixed-conditionals",
+        "g-third-conditional",
+        "g-second-conditional",
+        "g-wish-if-only",
+        "g-articles-special"
+      ],
+      "vocabulary_field": "studying in another country: entry requirements, visas, host families, tuition, living costs, homesickness and recognition of degrees",
+      "functions": [
+        "linking_past_choices_to_the_present",
+        "weighing_a_major_decision",
+        "selling_your_strengths"
+      ],
+      "pronunciation_focus": []
+    },
+    {
+      "id": "b2-u17",
+      "sequence": 17,
+      "title": {
+        "en": "We're moving on Saturday",
+        "id": "Sabtu ini kami pindah rumah"
+      },
+      "theme": "moving_house",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can complain to a removal company about damage and delays, and agree on what will be put right and when.",
+            "id": "Saya bisa mengeluh kepada jasa pindahan tentang kerusakan dan keterlambatan, lalu menyepakati apa yang akan diperbaiki dan kapan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe a move, what we had done for us, what we did ourselves and what we should have planned better.",
+            "id": "Saya bisa menceritakan proses pindah rumah, apa yang kami serahkan kepada jasa, apa yang kami kerjakan sendiri, dan apa yang seharusnya direncanakan lebih baik."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a phone call about a move and note what has been arranged, what has not and who will see to it.",
+            "id": "Saya bisa mengikuti percakapan telepon tentang pindahan dan mencatat apa yang sudah beres, yang belum, dan siapa yang akan mengurusnya."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can compare offers from two removal companies and spot the conditions that could become expensive.",
+            "id": "Saya bisa membandingkan penawaran dua jasa pindahan dan menemukan syarat yang bisa membuat biaya membengkak."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a firm but polite email to a company that has not kept to our agreement.",
+            "id": "Saya bisa menulis email yang tegas tetapi sopan kepada perusahaan yang tidak menepati kesepakatan."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-causative-have-get",
+        "g-wish-would",
+        "g-past-modals-criticism",
+        "g-passive-modals"
+      ],
+      "vocabulary_field": "moving house: boxes, a removal van, fragile things, scratches, spare keys, an internet connection and new neighbours",
+      "functions": [
+        "arranging_services",
+        "complaining_politely_but_firmly",
+        "agreeing_on_terms"
+      ],
+      "pronunciation_focus": [
+        "UH and UW, as in put and move",
+        "Sentence stress on the last word, as in we're having it delivered"
+      ]
+    },
+    {
+      "id": "b2-u18",
+      "sequence": 18,
+      "title": {
+        "en": "The water comes further every year",
+        "id": "Airnya makin jauh masuk tiap tahun"
+      },
+      "theme": "life_on_a_changing_coast",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can discuss with neighbours several ways to protect a village and say which causes and effects matter most.",
+            "id": "Saya bisa berdiskusi dengan warga tentang beberapa cara melindungi kampung dan menyebutkan sebab serta akibat yang paling penting."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can explain how a place has changed, link each effect to its likely causes and say how sure I am.",
+            "id": "Saya bisa menjelaskan perubahan suatu tempat, mengaitkan setiap akibat dengan kemungkinan sebabnya, dan menyatakan seberapa yakin saya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a documentary in which villagers and scientists explain the shrinking coast in different ways.",
+            "id": "Saya bisa mengikuti film dokumenter ketika warga dan ilmuwan memberi penjelasan berbeda tentang garis pantai yang makin mundur."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a science article for the general public and tell what is known from what is only likely.",
+            "id": "Saya bisa membaca artikel sains populer dan membedakan apa yang sudah pasti dari apa yang baru mungkin."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a report on a local environmental problem with its causes, its effects and a careful recommendation.",
+            "id": "Saya bisa menulis laporan tentang masalah lingkungan setempat, lengkap dengan sebab, akibat, dan rekomendasi yang hati-hati."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can explain the figures in a report on the coast to residents who are not used to charts and numbers.",
+            "id": "Saya bisa menjelaskan angka-angka dalam laporan tentang pesisir kepada warga yang tidak terbiasa dengan grafik dan data."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-linking-cause-result",
+        "g-hedging",
+        "g-passive-all-tenses",
+        "g-quantifier-detail"
+      ],
+      "vocabulary_field": "life by the sea: tides, erosion, salty wells, sea walls, mangroves, fishing boats and moving inland",
+      "functions": [
+        "explaining_causes_and_effects",
+        "speaking_with_caution",
+        "comparing_solutions"
+      ],
+      "pronunciation_focus": []
+    },
+    {
+      "id": "b2-u19",
+      "sequence": 19,
+      "title": {
+        "en": "Will a robot be doing your job?",
+        "id": "Apakah robot akan menggantikanmu?"
+      },
+      "theme": "future_of_work",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can debate which jobs will be changing soon, and respond to people who are more hopeful or more worried than I am.",
+            "id": "Saya bisa berdebat tentang pekerjaan yang akan segera berubah dan menanggapi orang yang lebih optimistis atau lebih cemas."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe what people in my line of work will probably be doing in ten years, and why.",
+            "id": "Saya bisa menggambarkan apa yang mungkin dikerjakan orang di bidang saya sepuluh tahun lagi beserta alasannya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand a talk about machines at work and tell firm predictions from cautious ones.",
+            "id": "Saya bisa memahami ceramah tentang mesin di tempat kerja dan membedakan prediksi yang tegas dari yang hati-hati."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an opinion article on automation and test its argument against my own experience.",
+            "id": "Saya bisa membaca artikel opini tentang otomatisasi dan menguji argumennya dengan pengalaman saya sendiri."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write an essay on how one job may change and which skills will keep people in work.",
+            "id": "Saya bisa menulis esai tentang kemungkinan perubahan satu pekerjaan dan keterampilan yang membuat orang tetap dibutuhkan."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-future-continuous",
+        "g-hedging",
+        "g-linking-cause-result",
+        "g-passive-modals"
+      ],
+      "vocabulary_field": "automation, factories and call centres, skills in demand, retraining, freelance work and job security",
+      "functions": [
+        "predicting_trends",
+        "speculating_about_the_future",
+        "responding_to_worries"
+      ],
+      "pronunciation_focus": [
+        "Stress on the first part of a compound noun, as in call centre and night shift",
+        "Weak be, as in will be doing"
+      ]
+    },
+    {
+      "id": "b2-u20",
+      "sequence": 20,
+      "title": {
+        "en": "Should we close the street to cars?",
+        "id": "Perlukah jalan ini ditutup untuk mobil?"
+      },
+      "theme": "a_public_meeting",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can speak up at a residents' meeting, answer an objection and suggest a compromise.",
+            "id": "Saya bisa angkat bicara dalam rapat warga, menjawab keberatan, dan mengusulkan jalan tengah."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can present the case for or against a change in my area with reasons that build on one another.",
+            "id": "Saya bisa memaparkan alasan mendukung atau menolak suatu perubahan di lingkungan saya secara runtut."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a heated public meeting and sum up each speaker's position in a sentence.",
+            "id": "Saya bisa mengikuti rapat warga yang memanas dan merangkum sikap setiap pembicara dalam satu kalimat."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a proposal and residents' letters about it and list the points that still need an answer.",
+            "id": "Saya bisa membaca sebuah usulan dan surat-surat warga tentangnya, lalu mendaftar hal yang belum terjawab."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a letter to the local council that supports or opposes a plan and deals fairly with the other side.",
+            "id": "Saya bisa menulis surat kepada pemerintah setempat untuk mendukung atau menolak rencana sambil menanggapi pihak lain secara adil."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-linking-contrast",
+        "g-linking-cause-result",
+        "g-future-continuous",
+        "g-passive-modals",
+        "g-wish-would"
+      ],
+      "vocabulary_field": "traffic, parking, pavements, delivery vans, shop owners, noise and residents' votes",
+      "functions": [
+        "arguing_for_and_against",
+        "asking_for_the_floor",
+        "proposing_a_compromise"
+      ],
+      "pronunciation_focus": [
+        "Stress and a pause on linking words, as in however and as a result"
+      ]
+    },
+    {
+      "id": "b2-u21",
+      "sequence": 21,
+      "title": {
+        "en": "By the time I'm sixty",
+        "id": "Nanti, saat umur saya enam puluh"
+      },
+      "theme": "long_term_money_plans",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can compare long-term money plans with my partner or a friend and settle on priorities.",
+            "id": "Saya bisa membandingkan rencana keuangan jangka panjang dengan pasangan atau teman dan menyepakati prioritas."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can set out what I will have achieved by a certain age and what could get in the way.",
+            "id": "Saya bisa memaparkan target yang ingin saya capai sebelum umur tertentu dan hal yang bisa menghambatnya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand an adviser who explains a savings plan, and catch the conditions and hidden costs.",
+            "id": "Saya bisa memahami penasihat yang menjelaskan rencana tabungan serta menangkap syarat dan biaya tersembunyinya."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an article on renting and buying a home and use its figures for my own case.",
+            "id": "Saya bisa membaca artikel tentang menyewa dan membeli rumah serta menerapkan angkanya pada keadaan saya sendiri."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a five-year plan with goals, dates and a way to deal with bad luck.",
+            "id": "Saya bisa menulis rencana lima tahun berisi tujuan, tenggat, dan cara menghadapi kejadian buruk."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can explain a leaflet about a savings or insurance plan to an older relative in everyday words.",
+            "id": "Saya bisa menjelaskan brosur rencana tabungan atau asuransi kepada kerabat yang lebih tua dengan bahasa sehari-hari."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-future-perfect",
+        "g-future-continuous",
+        "g-mixed-conditionals",
+        "g-quantifier-detail"
+      ],
+      "vocabulary_field": "long-term money plans: a deposit for a home, loans, interest, insurance, investments, retirement and unexpected expenses",
+      "functions": [
+        "setting_long_term_goals",
+        "comparing_financial_choices",
+        "giving_cautious_advice"
+      ],
+      "pronunciation_focus": [
+        "TH in months, growth and sixtieth, against T and S",
+        "Linking and weak have, as in I'll have saved"
+      ]
+    },
+    {
+      "id": "b2-u22",
+      "sequence": 22,
+      "title": {
+        "en": "Are there too many tourists here?",
+        "id": "Apa turis di sini sudah kebanyakan?"
+      },
+      "theme": "tourism_and_its_effects",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can take the role of a resident, a guide or a hotel owner and defend that person's interests in a discussion.",
+            "id": "Saya bisa berperan sebagai warga, pemandu, atau pemilik hotel dan membela kepentingannya dalam diskusi."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can weigh what tourism brings to a place against what it costs the people living there.",
+            "id": "Saya bisa menimbang manfaat pariwisata bagi suatu tempat dan kerugiannya bagi penduduk setempat."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand street interviews on an island and tell who gains and who loses from its visitors.",
+            "id": "Saya bisa memahami wawancara jalanan di sebuah pulau dan mengetahui siapa yang untung dan siapa yang rugi karena wisatawan."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a feature on a crowded destination and judge whether its solutions would work elsewhere.",
+            "id": "Saya bisa membaca artikel tentang tujuan wisata yang terlalu ramai dan menilai apakah solusinya cocok untuk tempat lain."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a balanced article for a travel site on how to visit a place without harming it.",
+            "id": "Saya bisa menulis artikel berimbang untuk situs perjalanan tentang cara mengunjungi suatu tempat tanpa merusaknya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-relative-reduced",
+        "g-linking-cause-result",
+        "g-linking-contrast",
+        "g-hedging",
+        "g-quantifier-detail"
+      ],
+      "vocabulary_field": "visitor numbers, homestays, guides, entrance fees, beaches and temples, litter, water shortages and seasonal work",
+      "functions": [
+        "assessing_advantages_and_disadvantages",
+        "qualifying_a_claim",
+        "representing_a_viewpoint"
+      ],
+      "pronunciation_focus": []
+    },
+    {
+      "id": "b2-u23",
+      "sequence": 23,
+      "title": {
+        "en": "They say you shouldn't sweep at night",
+        "id": "Katanya, jangan menyapu malam-malam"
+      },
+      "theme": "beliefs_and_superstitions",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can swap superstitions with someone from another culture and show doubt without being rude.",
+            "id": "Saya bisa bertukar cerita tentang takhayul dengan orang dari budaya lain dan menunjukkan keraguan tanpa menyinggung."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can describe a belief from my region and suggest where it is thought to come from.",
+            "id": "Saya bisa menggambarkan sebuah kepercayaan dari daerah saya dan menjelaskan dugaan asal-usulnya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a podcast about everyday beliefs and tell whether the host accepts, doubts or jokes about each one.",
+            "id": "Saya bisa mengikuti podcast tentang kepercayaan sehari-hari dan mengetahui apakah pembawa acaranya percaya, ragu, atau bercanda."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an article on the origin of a custom and compare the explanations it offers.",
+            "id": "Saya bisa membaca artikel tentang asal mula suatu adat dan membandingkan penjelasan yang ditawarkannya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write an entry for an online collection of local beliefs in a neutral, respectful tone.",
+            "id": "Saya bisa menulis entri untuk kumpulan kepercayaan daerah di internet dengan nada netral dan penuh hormat."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-impersonal-passive",
+        "g-relative-reduced",
+        "g-reporting-verbs",
+        "g-articles-general"
+      ],
+      "vocabulary_field": "good and bad luck, spirits, dreams, unlucky numbers, sayings from grandparents and wedding customs",
+      "functions": [
+        "reporting_common_beliefs",
+        "expressing_doubt_respectfully",
+        "suggesting_an_origin"
+      ],
+      "pronunciation_focus": [
+        "SH in superstition and tradition, against S",
+        "Weak that, as in it is said that"
+      ]
+    },
+    {
+      "id": "b2-u24",
+      "sequence": 24,
+      "title": {
+        "en": "Every street has a story",
+        "id": "Setiap jalan punya cerita"
+      },
+      "theme": "an_old_town_walk",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can guide visitors round an old quarter, deal with questions I did not expect and keep the group interested.",
+            "id": "Saya bisa memandu pengunjung berkeliling kawasan lama, menjawab pertanyaan tak terduga, dan menjaga minat rombongan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can bring the history of a building or street to life in a short, well-ordered talk.",
+            "id": "Saya bisa menghidupkan sejarah sebuah bangunan atau jalan dalam cerita singkat yang tertata."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow an audio guide and connect what I hear with the order of places on the walk.",
+            "id": "Saya bisa mengikuti panduan audio dan menghubungkan isinya dengan urutan tempat dalam rute jalan kaki."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read two accounts of the same building's past and spot where legend takes over from fact.",
+            "id": "Saya bisa membaca dua kisah tentang masa lalu bangunan yang sama dan mengenali bagian yang lebih mirip legenda daripada fakta."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write the text for one stop of a walking tour, with facts, atmosphere and a small surprise.",
+            "id": "Saya bisa menulis teks untuk satu titik tur jalan kaki yang memuat fakta, suasana, dan sedikit kejutan."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can turn a dense museum panel into a clear and lively explanation for visitors of different ages.",
+            "id": "Saya bisa mengubah papan keterangan museum yang padat menjadi penjelasan yang jelas dan menarik bagi pengunjung segala umur."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-participle-clauses",
+        "g-relative-reduced",
+        "g-passive-all-tenses",
+        "g-relative-non-defining"
+      ],
+      "vocabulary_field": "old buildings, architecture, markets, trade, harbours, restoration, legends and dates in history",
+      "functions": [
+        "guiding_visitors",
+        "telling_history_vividly",
+        "handling_unexpected_questions"
+      ],
+      "pronunciation_focus": [
+        "Rising voice on every item of a list but the last"
+      ]
+    },
+    {
+      "id": "b2-u25",
+      "sequence": 25,
+      "title": {
+        "en": "Did that really happen?",
+        "id": "Benarkah itu terjadi?"
+      },
+      "theme": "checking_the_news",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can question a story that a friend is about to share and help them check it without making them feel foolish.",
+            "id": "Saya bisa mempertanyakan berita yang hendak dibagikan teman dan membantunya memeriksa tanpa membuatnya malu."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can show how I checked a claim, step by step, and say how sure I am of the result.",
+            "id": "Saya bisa menunjukkan langkah demi langkah cara saya memeriksa sebuah klaim dan seberapa yakin saya akan hasilnya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can compare two news reports of one event and hear what each leaves out or plays up.",
+            "id": "Saya bisa membandingkan dua laporan berita tentang satu peristiwa dan menangkap apa yang dihilangkan atau dibesar-besarkan."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a viral post and a fact-check of it and explain why so many people believed the post.",
+            "id": "Saya bisa membaca unggahan viral dan hasil pemeriksaan faktanya, lalu menjelaskan mengapa banyak orang memercayainya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a short news report on a disputed event that makes clear who claims what.",
+            "id": "Saya bisa menulis berita singkat tentang peristiwa yang masih diperdebatkan dan memperjelas siapa menyatakan apa."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-impersonal-passive",
+        "g-hedging",
+        "g-past-modals-deduction",
+        "g-reported-speech-full",
+        "g-relative-reduced"
+      ],
+      "vocabulary_field": "headlines, sources, evidence, edited pictures, eyewitnesses, corrections and viral posts",
+      "functions": [
+        "questioning_a_source",
+        "reporting_claims",
+        "stating_degrees_of_certainty"
+      ],
+      "pronunciation_focus": [
+        "ZH in conclusion and television, against Z and S",
+        "Strong stress for doubt, as in did that really happen"
+      ]
+    },
+    {
+      "id": "b2-u26",
+      "sequence": 26,
+      "title": {
+        "en": "My children answer in Indonesian",
+        "id": "Anak saya menjawab dalam bahasa Indonesia"
+      },
+      "theme": "raising_bilingual_children",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can discuss with other parents which languages to use at home and correct a wrong idea about my own choice.",
+            "id": "Saya bisa berdiskusi dengan orang tua lain tentang bahasa yang dipakai di rumah dan meluruskan anggapan keliru tentang pilihan saya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can talk about the languages in my family and what each of them means to me.",
+            "id": "Saya bisa bercerita tentang bahasa-bahasa dalam keluarga saya dan arti masing-masing bagi saya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand members of one family who disagree about which language the children should hear at home.",
+            "id": "Saya bisa memahami anggota satu keluarga yang berbeda pendapat tentang bahasa yang sebaiknya didengar anak di rumah."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an article on growing up with two languages and check common fears against what it reports.",
+            "id": "Saya bisa membaca artikel tentang tumbuh besar dengan dua bahasa dan mencocokkan kekhawatiran umum dengan isinya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a proposal for a small activity that gets children to enjoy using a local language.",
+            "id": "Saya bisa menulis usulan kegiatan kecil yang membuat anak-anak senang memakai bahasa daerah."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-emphatic-do",
+        "g-participle-clauses",
+        "g-future-perfect",
+        "g-mixed-conditionals",
+        "g-wish-would"
+      ],
+      "vocabulary_field": "languages at home: mother tongues, accents, mixing languages, replying in another language, polite forms for elders and bedtime stories",
+      "functions": [
+        "emphasising_a_point",
+        "correcting_a_false_impression",
+        "defending_a_personal_choice"
+      ],
+      "pronunciation_focus": [
+        "Strong do for emphasis, as in I do understand it"
+      ]
+    },
+    {
+      "id": "b2-u27",
+      "sequence": 27,
+      "title": {
+        "en": "I'd rather you didn't post that",
+        "id": "Sebaiknya jangan diunggah, ya"
+      },
+      "theme": "privacy_online",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can ask a friend to take down a photo, explain my reasons and keep the friendship.",
+            "id": "Saya bisa meminta teman menghapus foto, menjelaskan alasannya, dan tetap menjaga pertemanan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can explain what I share online, what I would rather keep private and why the line lies there.",
+            "id": "Saya bisa menjelaskan apa yang saya bagikan di internet, apa yang lebih suka saya simpan, dan alasan batasnya di sana."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a parent and a teenager who argue about photos and understand what each one really wants.",
+            "id": "Saya bisa mengikuti perdebatan orang tua dan anak remajanya soal foto dan memahami apa yang sebenarnya mereka inginkan."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read an app's privacy terms and find out what is collected, who sees it and how to refuse.",
+            "id": "Saya bisa membaca ketentuan privasi aplikasi dan mengetahui data apa yang dikumpulkan, siapa yang melihatnya, dan cara menolaknya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write simple house rules on photos and posts for a family, a class or a club, with reasons.",
+            "id": "Saya bisa menulis aturan sederhana tentang foto dan unggahan untuk keluarga, kelas, atau klub beserta alasannya."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can turn the legal language of an app into a short, friendly explanation for a new user.",
+            "id": "Saya bisa mengubah bahasa hukum sebuah aplikasi menjadi penjelasan singkat dan ramah untuk pengguna baru."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-would-rather",
+        "g-emphatic-do",
+        "g-causative-have-get",
+        "g-passive-modals"
+      ],
+      "vocabulary_field": "photos and tags, consent, privacy settings, personal data, followers and deleting an account",
+      "functions": [
+        "stating_preferences_about_others",
+        "setting_boundaries",
+        "asking_someone_to_undo_something"
+      ],
+      "pronunciation_focus": [
+        "Linking in take it down, post it and share it",
+        "AE and EH, as in tag and text"
+      ]
+    },
+    {
+      "id": "b2-u28",
+      "sequence": 28,
+      "title": {
+        "en": "Can everyone get in?",
+        "id": "Apa semua orang bisa masuk?"
+      },
+      "theme": "access_for_everyone",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can talk a manager into making a building easier to use and agree on conditions, costs and dates.",
+            "id": "Saya bisa meyakinkan pengelola agar gedungnya lebih mudah diakses dan menyepakati syarat, biaya, serta jadwalnya."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can take listeners through a place from the point of view of someone who uses a wheelchair or cannot see well.",
+            "id": "Saya bisa mengajak pendengar menelusuri suatu tempat dari sudut pandang pengguna kursi roda atau orang dengan gangguan penglihatan."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can understand people with different needs when they describe what helps them and what gets in their way.",
+            "id": "Saya bisa memahami orang dengan kebutuhan berbeda saat mereka menjelaskan apa yang membantu dan apa yang menghambat mereka."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read building guidelines and check whether a described place meets them.",
+            "id": "Saya bisa membaca pedoman bangunan dan memeriksa apakah tempat yang digambarkan sudah memenuhinya."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a report on how easy a public place is to use, with the most urgent improvements first.",
+            "id": "Saya bisa menulis laporan tentang kemudahan akses suatu tempat umum dengan perbaikan paling mendesak di urutan pertama."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-conditional-linkers",
+        "g-causative-have-get",
+        "g-relative-reduced",
+        "g-participle-clauses",
+        "g-articles-special"
+      ],
+      "vocabulary_field": "ramps, lifts, handrails, wheelchairs, signs in braille, subtitles, sign language and public buildings",
+      "functions": [
+        "setting_conditions",
+        "pointing_out_a_barrier",
+        "persuading_a_decision_maker"
+      ],
+      "pronunciation_focus": []
+    },
+    {
+      "id": "b2-u29",
+      "sequence": 29,
+      "title": {
+        "en": "Is it ever right to lie?",
+        "id": "Bolehkah berbohong demi kebaikan?"
+      },
+      "theme": "honesty_and_kindness",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can explore a moral question with others, test their arguments with examples and give way on a good point.",
+            "id": "Saya bisa menggali pertanyaan moral bersama orang lain, menguji argumen mereka dengan contoh, dan mengakui poin yang kuat."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can argue when, if ever, a lie is acceptable and state the conditions I would set.",
+            "id": "Saya bisa berargumen kapan kebohongan bisa diterima, kalau memang bisa, dan menyebutkan syarat-syaratnya."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow a discussion of a real-life dilemma and notice when a speaker changes their mind.",
+            "id": "Saya bisa mengikuti diskusi tentang dilema nyata dan menyadari kapan seorang pembicara berubah pikiran."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a short story about a kept secret and discuss what the writer leaves for the reader to judge.",
+            "id": "Saya bisa membaca cerita pendek tentang rahasia yang disimpan dan membahas apa yang diserahkan penulis kepada penilaian pembaca."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write a reply to a reader who asks whether to tell a friend a painful truth.",
+            "id": "Saya bisa menulis balasan kepada pembaca yang bertanya apakah ia perlu menyampaikan kebenaran yang menyakitkan kepada temannya."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-would-rather",
+        "g-conditional-linkers",
+        "g-emphatic-do",
+        "g-mixed-conditionals",
+        "g-hedging"
+      ],
+      "vocabulary_field": "white lies, secrets, promises, conscience, hurt feelings, loyalty and being found out",
+      "functions": [
+        "exploring_a_moral_question",
+        "testing_an_argument_with_examples",
+        "conceding_a_point"
+      ],
+      "pronunciation_focus": [
+        "Falling and rising voice that softens disagreement, as in I see your point, but",
+        "TH in truth and both, against T and S"
+      ]
+    },
+    {
+      "id": "b2-u30",
+      "sequence": 30,
+      "title": {
+        "en": "A four-day week? Convince me",
+        "id": "Kerja empat hari seminggu? Yakinkan saya"
+      },
+      "theme": "debate_night",
+      "objectives": [
+        {
+          "skill": "speaking_interaction",
+          "can_do": {
+            "en": "I can hold my position in a debate, turn an opponent's point round and stay polite under pressure.",
+            "id": "Saya bisa mempertahankan posisi dalam debat, membalikkan argumen lawan, dan tetap sopan di bawah tekanan."
+          }
+        },
+        {
+          "skill": "speaking_production",
+          "can_do": {
+            "en": "I can open or close a debate with a speech of about three minutes that a listener can easily retell.",
+            "id": "Saya bisa membuka atau menutup debat dengan pidato sekitar tiga menit yang mudah diceritakan ulang oleh pendengar."
+          }
+        },
+        {
+          "skill": "listening",
+          "can_do": {
+            "en": "I can follow both sides of a debate and judge which arguments were answered and which were dodged.",
+            "id": "Saya bisa mengikuti kedua pihak dalam debat dan menilai argumen mana yang dijawab dan mana yang dihindari."
+          }
+        },
+        {
+          "skill": "reading",
+          "can_do": {
+            "en": "I can read a company's report on a trial of shorter hours and find support for either side.",
+            "id": "Saya bisa membaca laporan perusahaan tentang uji coba jam kerja yang lebih pendek dan menemukan dukungan untuk kedua pihak."
+          }
+        },
+        {
+          "skill": "writing",
+          "can_do": {
+            "en": "I can write an essay that argues for one side, answers the strongest objection and reaches a clear conclusion.",
+            "id": "Saya bisa menulis esai yang membela satu pihak, menjawab keberatan terkuat, dan sampai pada kesimpulan yang jelas."
+          }
+        },
+        {
+          "skill": "mediation",
+          "can_do": {
+            "en": "I can sum up a debate fairly for someone who missed it, whichever side I am on.",
+            "id": "Saya bisa merangkum debat secara adil bagi orang yang tidak hadir, di pihak mana pun saya berada."
+          }
+        }
+      ],
+      "grammar_ids": [
+        "g-linking-contrast",
+        "g-impersonal-passive",
+        "g-future-perfect",
+        "g-would-rather",
+        "g-conditional-linkers"
+      ],
+      "vocabulary_field": "debating: motions, opponents, rebuttals and closing words, with working hours, productivity and pay as the topic",
+      "functions": [
+        "defending_a_position",
+        "rebutting_an_argument",
+        "summing_up_a_debate"
+      ],
+      "pronunciation_focus": [
+        "Stress on the key word and a pause after it, to persuade"
+      ]
+    }
+  ]
+}
