@@ -1,0 +1,1348 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u28",
+  "level": "A2",
+  "sequence": 28,
+  "title": {
+    "en": "What will our town be like?",
+    "id": "Seperti apa kota kita nanti?"
+  },
+  "theme": "my_town_in_the_future",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u27"
+  ],
+  "objectives": [
+    {
+      "id": "o1-share-ideas",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can share ideas with neighbours about the future of our town, and agree or disagree politely.",
+        "id": "Saya bisa bertukar gagasan dengan tetangga tentang masa depan kota kami, lalu setuju atau tidak setuju dengan sopan."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-before-now-later",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say how my town was before, how it is now and how I think it will be in ten years.",
+        "id": "Saya bisa menceritakan kota saya dulu, sekarang, dan perkiraan saya sepuluh tahun lagi."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-hopes-worries",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand what two people hope and worry about for their town.",
+        "id": "Saya bisa memahami harapan dan kekhawatiran dua orang tentang kota mereka."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-th-ld-lt",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound in 'I think', and hear the different endings of 'build' and 'built'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' dalam 'I think', serta membedakan akhir kata 'build' dan 'built'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-town-plan",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short news article about a plan for a town and find who likes it and why.",
+        "id": "Saya bisa membaca berita singkat tentang rencana pembangunan kota dan menemukan siapa yang mendukungnya serta alasannya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-comment",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a comment on the town's website about what our town will need in the future.",
+        "id": "Saya bisa menulis komentar di situs web kota tentang apa yang akan diperlukan kota kami di masa depan."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-town",
+        "lemma": "town",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kota (lebih kecil daripada 'city')"
+        },
+        "example": "Our town is much smaller than Surabaya."
+      },
+      {
+        "id": "v-neighbourhood",
+        "lemma": "neighbourhood",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lingkungan tempat tinggal"
+        },
+        "example": "This is a quiet neighbourhood with friendly people."
+      },
+      {
+        "id": "v-rice-field",
+        "lemma": "rice field",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sawah"
+        },
+        "example": "You can see rice fields from our kitchen window."
+      },
+      {
+        "id": "v-factory",
+        "lemma": "factory",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pabrik"
+        },
+        "example": "My aunt works in a shoe factory."
+      },
+      {
+        "id": "v-bridge",
+        "lemma": "bridge",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jembatan"
+        },
+        "example": "The old bridge is too narrow for a bus."
+      },
+      {
+        "id": "v-pavement",
+        "lemma": "pavement",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "trotoar"
+        },
+        "example": "Please don't park your motorbike on the pavement."
+      },
+      {
+        "id": "v-public-transport",
+        "lemma": "public transport",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "transportasi umum, angkutan umum"
+        },
+        "example": "I don't have a car, so I use public transport."
+      },
+      {
+        "id": "v-electric",
+        "lemma": "electric",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "listrik (memakai tenaga listrik)"
+        },
+        "example": "My neighbour goes to work on an electric bike."
+      },
+      {
+        "id": "v-air",
+        "lemma": "air",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "udara"
+        },
+        "example": "The air is fresher near the hills."
+      },
+      {
+        "id": "v-flood",
+        "lemma": "flood",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "banjir"
+        },
+        "example": "After the flood, we cleaned the house for three days."
+      },
+      {
+        "id": "v-build",
+        "lemma": "build",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "membangun"
+        },
+        "example": "They're going to build a clinic next to the market."
+      },
+      {
+        "id": "v-plant-trees",
+        "lemma": "plant trees",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menanam pohon"
+        },
+        "example": "Every January the children plant trees by the river."
+      },
+      {
+        "id": "v-cut-down",
+        "lemma": "cut down",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "menebang"
+        },
+        "example": "Don't cut down that mango tree!"
+      },
+      {
+        "id": "v-become",
+        "lemma": "become",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menjadi"
+        },
+        "example": "I think this village will become a town one day."
+      },
+      {
+        "id": "v-in-ten-years",
+        "lemma": "in ten years",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sepuluh tahun lagi"
+        },
+        "example": "In ten years, my son will be twenty-two."
+      },
+      {
+        "id": "v-in-the-future",
+        "lemma": "in the future",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "di masa depan, nanti"
+        },
+        "example": "In the future, more people will work from home."
+      },
+      {
+        "id": "v-probably",
+        "lemma": "probably",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kemungkinan besar"
+        },
+        "example": "We'll probably need a bigger school."
+      },
+      {
+        "id": "v-hope",
+        "lemma": "hope",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berharap"
+        },
+        "example": "I hope the new market will be clean."
+      },
+      {
+        "id": "v-be-worried-about",
+        "lemma": "be worried about",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "khawatir tentang"
+        },
+        "example": "My father is worried about the river."
+      },
+      {
+        "id": "v-agree-with",
+        "lemma": "agree with",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "setuju dengan"
+        },
+        "example": "I agree with you about the buses."
+      },
+      {
+        "id": "v-not-so-sure",
+        "lemma": "I'm not so sure",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Saya kurang yakin (cara halus untuk tidak setuju)"
+        },
+        "example": "I'm not so sure. The road will be noisy."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-will-predictions",
+        "name": "will and won't for predictions",
+        "pattern": "person or thing + will / won't + verb: The town will grow. will be + adjective: It will be bigger. There will be + noun: There will be more cars. Questions: Will it be expensive? What will our town be like? With an opinion: I think / I hope / I don't think it will ... Word order: will probably + verb, probably won't + verb.",
+        "note": {
+          "en": "Use 'will' for your ideas about the future. It is the same for every person. Don't forget 'be': it will be bigger.",
+          "id": "Pakai 'will' untuk perkiraan tentang masa depan. Bentuknya sama untuk semua orang. Jangan lupa 'be' sebelum kata sifat: 'It will be bigger', bukan 'It will bigger'."
+        }
+      },
+      {
+        "id": "g-comparatives",
+        "name": "bigger, busier, more crowded than",
+        "pattern": "adjective + -er + than: cleaner than, busier than. more + long adjective + than: more crowded than.",
+        "note": {
+          "en": "Compare two times: the town is busier than before.",
+          "id": "Untuk membandingkan sekarang dengan dulu, pakai 'than before': 'busier than before'."
+        }
+      },
+      {
+        "id": "g-as-as",
+        "name": "(not) as ... as",
+        "pattern": "as + adjective + as: as wide as. not as + adjective + as: The air isn't as clean as before.",
+        "note": {
+          "en": "'Not as clean as before' is 'less clean than before'.",
+          "id": "'Not as clean as before' berarti 'tidak sebersih dulu'. Kata sifatnya tidak memakai -er."
+        }
+      },
+      {
+        "id": "g-could-past",
+        "name": "could and couldn't for the past",
+        "pattern": "could / couldn't + verb: We could swim here. We couldn't cross the river.",
+        "note": {
+          "en": "Use 'could' for the past: we could swim here then.",
+          "id": "Pakai 'could' untuk hal yang dulu bisa dilakukan. Kata kerja setelahnya tetap bentuk dasar."
+        }
+      },
+      {
+        "id": "g-present-perfect-just-already-yet",
+        "name": "already and yet",
+        "pattern": "have / has + already + past participle: They have already started. haven't / hasn't + past participle + yet: They haven't finished yet.",
+        "note": {
+          "en": "'Already' is for finished things. 'Not ... yet' is for things we still wait for.",
+          "id": "'Already' berarti 'sudah', dan 'not ... yet' berarti 'belum'. 'Yet' biasanya ada di akhir kalimat."
+        }
+      }
+    ],
+    "functions": [
+      "making_predictions",
+      "talking_about_change"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-th-think",
+        "focus": "The 'th' sound in 'I think', not 't'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "think",
+          "three",
+          "both"
+        ]
+      },
+      {
+        "id": "p-ld-lt",
+        "focus": "The ends of 'build' and 'built'",
+        "phonemes": [
+          "L",
+          "D",
+          "T"
+        ],
+        "examples": [
+          "build",
+          "built",
+          "old",
+          "felt"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-will",
+      "kind": "explanation",
+      "text": {
+        "en": "We don't know the future, but we have ideas about it. Say your idea with 'I think' and 'will': 'I think our town will grow.'",
+        "id": "Dalam bahasa Indonesia, kata 'akan' sering tidak disebut: 'Tahun depan pasti lebih ramai.' Dalam bahasa Inggris, 'will' harus ada saat kamu memperkirakan masa depan. Bentuknya sama untuk 'I', 'she', atau 'the town'."
+      },
+      "examples": [
+        {
+          "en": "I think more people will use bikes.",
+          "id": "Menurut saya, lebih banyak orang akan naik sepeda."
+        },
+        {
+          "en": "I'm sure the market will move.",
+          "id": "Saya yakin pasarnya akan pindah."
+        }
+      ]
+    },
+    {
+      "id": "pr-will-be",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'will', you need a verb. With 'bigger' or 'quiet', the verb is 'be'. For new things, say 'There will be'.",
+        "id": "'Kota ini akan lebih besar' tidak punya kata kerja, tetapi bahasa Inggris memerlukan 'be': 'This town will be bigger'. Untuk 'akan ada', pakai 'There will be', bukan 'will have' di awal kalimat."
+      },
+      "examples": [
+        {
+          "en": "The streets will be busier.",
+          "id": "Jalan-jalan akan lebih ramai."
+        },
+        {
+          "en": "There will be a new hospital.",
+          "id": "Akan ada rumah sakit baru."
+        }
+      ]
+    },
+    {
+      "id": "pr-dont-think",
+      "kind": "explanation",
+      "text": {
+        "en": "'Will not' is 'won't'. With 'think', put the 'not' first: 'I don't think it will be expensive.'",
+        "id": "Kita biasa berkata 'Saya rasa ini tidak akan mahal'. Dalam bahasa Inggris, kata 'tidak' pindah ke depan, ke 'think': 'I don't think it will be expensive.'"
+      },
+      "examples": [
+        {
+          "en": "I don't think they will close the school.",
+          "id": "Saya rasa sekolahnya tidak akan ditutup."
+        },
+        {
+          "en": "The old cinema won't open again.",
+          "id": "Bioskop lama itu tidak akan buka lagi."
+        }
+      ]
+    },
+    {
+      "id": "pr-probably",
+      "kind": "explanation",
+      "text": {
+        "en": "'Probably' is not 100 per cent. It goes after 'will', but before 'won't'.",
+        "id": "'Probably' berarti kemungkinan besar, lebih kuat daripada 'mungkin'. Letaknya setelah 'will', tetapi sebelum 'won't'."
+      },
+      "examples": [
+        {
+          "en": "The bus will probably be cheaper than the train.",
+          "id": "Bus kemungkinan besar akan lebih murah daripada kereta."
+        },
+        {
+          "en": "They probably won't finish this year.",
+          "id": "Kemungkinan besar mereka tidak akan selesai tahun ini."
+        }
+      ]
+    },
+    {
+      "id": "pr-in-ten-years",
+      "kind": "tip",
+      "text": {
+        "en": "'In ten years' is ten years from today. Don't say 'ten years again', because 'again' is 'one more time'.",
+        "id": "'Sepuluh tahun lagi' menjadi 'in ten years'. Jangan menerjemahkan 'lagi' dengan 'again', karena 'again' berarti 'sekali lagi'. Kata 'in' di sini juga bukan 'selama'."
+      },
+      "examples": [
+        {
+          "en": "What will this street be like in ten years?",
+          "id": "Akan seperti apa jalan ini sepuluh tahun lagi?"
+        }
+      ]
+    },
+    {
+      "id": "pr-before-now-later",
+      "kind": "explanation",
+      "text": {
+        "en": "Tell the story in three steps. Before: 'could' and past verbs. Now: compare. Later: 'will'.",
+        "id": "Ceritakan perubahan kota dalam tiga langkah: dulu, sekarang, nanti. Kata kerja bahasa Indonesia tidak berubah, tetapi dalam bahasa Inggris setiap langkah punya bentuknya sendiri."
+      },
+      "examples": [
+        {
+          "en": "Before, we could fish here.",
+          "id": "Dulu kami bisa memancing di sini."
+        },
+        {
+          "en": "Now the river isn't as clean as before.",
+          "id": "Sekarang sungainya tidak sebersih dulu."
+        },
+        {
+          "en": "I hope it will be clean again.",
+          "id": "Semoga nanti bersih lagi."
+        }
+      ]
+    },
+    {
+      "id": "pr-agree",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I agree with you', not 'I am agree'. For a friendly 'no', say 'I'm not so sure' and give a reason.",
+        "id": "'Agree' adalah kata kerja, jadi tidak perlu 'am'. Kalau tidak setuju, 'You're wrong' terdengar kasar. Lebih baik ucapkan 'I'm not so sure', lalu sebutkan alasanmu."
+      },
+      "examples": [
+        {
+          "en": "I agree with you about the bridge.",
+          "id": "Saya setuju denganmu soal jembatannya."
+        },
+        {
+          "en": "I'm not so sure. It will cost a lot of money.",
+          "id": "Saya kurang yakin. Biayanya akan besar."
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds-think-build",
+      "kind": "tip",
+      "text": {
+        "en": "For 'th' in 'think', put your tongue between your teeth. 'Build' and 'built' end with two sounds. In 'build', the 'l' is longer, and the end is soft.",
+        "id": "Untuk 'th' dalam 'think', letakkan ujung lidah di antara gigi, lalu embuskan udara. 'Build' (membangun) dan 'built' (bentuk lampaunya) hanya berbeda di akhir. Pada 'build', bunyi l lebih panjang dan d-nya lembut. Pada 'built', l lebih pendek dan t-nya tajam."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-new-road",
+      "title": "A road through the rice fields",
+      "context": {
+        "en": "Ningsih and Arif live in the same street. Ningsih has just seen a notice from the town about a new road.",
+        "id": "Ningsih dan Arif tinggal di jalan yang sama. Ningsih baru saja melihat pengumuman kota tentang jalan baru."
+      },
+      "turns": [
+        {
+          "speaker": "Ningsih",
+          "text": "Have you seen this notice, Arif? They're going to build a new road."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Yes, I've already read it. It will go from the market to the station."
+        },
+        {
+          "speaker": "Ningsih",
+          "text": "Through the rice fields? Oh dear. What will our neighbourhood be like in ten years?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "It will be busier, I think. But we'll have better public transport."
+        },
+        {
+          "speaker": "Ningsih",
+          "text": "That's good. But I'm worried about the trees. Will they cut them down?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "They'll probably cut down five or six. But look, they want to plant a hundred new ones."
+        },
+        {
+          "speaker": "Ningsih",
+          "text": "New trees are small. The street won't be as cool as before."
+        },
+        {
+          "speaker": "Arif",
+          "text": "That's true. But the old road is dangerous. It doesn't have a pavement."
+        },
+        {
+          "speaker": "Ningsih",
+          "text": "I agree with you about that. When I was a girl, we could walk to school on the grass."
+        },
+        {
+          "speaker": "Arif",
+          "text": "And now there are cars everywhere. The new road will be safer for the children."
+        },
+        {
+          "speaker": "Ningsih",
+          "text": "I hope so. But where will the rainwater go? I don't want a flood in my kitchen."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Good question! There's a meeting on Thursday. Let's ask them."
+        },
+        {
+          "speaker": "Ningsih",
+          "text": "All right. I'll bring my glasses and a very long list."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-town-clues",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-before-now-later"
+      ],
+      "instructions": {
+        "en": "Read each clue about a town. Which word is it?",
+        "id": "Baca setiap petunjuk tentang kota. Kata apa yang dimaksud?"
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You can cross a river on it.",
+          "right": "bridge"
+        },
+        {
+          "left": "It's next to the road, and people walk on it.",
+          "right": "pavement"
+        },
+        {
+          "left": "People make shoes, paper or other things there.",
+          "right": "factory"
+        },
+        {
+          "left": "It's green or gold, and farmers work there.",
+          "right": "rice field"
+        },
+        {
+          "left": "There is water in the streets and in the houses.",
+          "right": "flood"
+        },
+        {
+          "left": "Buses and trains are two examples of this.",
+          "right": "public transport"
+        },
+        {
+          "left": "It's your street and the streets around it.",
+          "right": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-samuel",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-hopes-worries"
+      ],
+      "instructions": {
+        "en": "Samuel is speaking at a town meeting. Listen and complete the sentence.",
+        "id": "Samuel sedang berbicara di pertemuan warga. Dengarkan, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good evening. My name is Samuel, and I live in River Street. I like the idea of electric buses. They're quiet, and the air will be cleaner. But my street isn't as wide as Market Street. How will a long bus get round the corner?",
+      "stem": "Samuel is worried about ___.",
+      "options": [
+        "the noise of the new buses",
+        "the size of the new buses",
+        "the price of the new buses"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "He says his street is narrow, so a big bus will have a problem at the corner. He likes the buses because they are quiet.",
+        "id": "Jalannya sempit, jadi bus besar akan sulit berbelok. Soal suara, dia justru senang karena busnya tidak berisik."
+      }
+    },
+    {
+      "id": "a03-gap-school-news",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-before-now-later",
+        "o6-write-comment"
+      ],
+      "instructions": {
+        "en": "Complete Maya's message about a new school. Type one word in each gap: 'air', 'bridge', 'build', 'electric', 'trees' or 'worried'. Use each word one time.",
+        "id": "Lengkapi pesan Maya tentang sekolah baru. Ketik satu kata di setiap bagian yang kosong: 'air', 'bridge', 'build', 'electric', 'trees', atau 'worried'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Good news! They're going to ___ a new school for our children. It will be on the other side of the river, so they'll need a ___ too. I'm a little ___ about the cars, but there will be two ___ buses for the children. The teachers want to plant fifty ___ around the school, so the ___ will be nice and fresh.",
+      "answers": [
+        [
+          "build"
+        ],
+        [
+          "bridge"
+        ],
+        [
+          "worried"
+        ],
+        [
+          "electric"
+        ],
+        [
+          "trees"
+        ],
+        [
+          "air"
+        ]
+      ],
+      "explanation": {
+        "en": "You build a school, and you cross a river on a bridge. After 'fifty', use a plural: 'trees'. In English, 'air' is not water.",
+        "id": "'Build' dipakai untuk bangunan. Karena sekolahnya di seberang sungai, perlu 'bridge'. Setelah 'fifty' harus kata benda jamak, jadi 'trees'. Ingat, 'air' dalam bahasa Inggris berarti udara, bukan air minum."
+      }
+    },
+    {
+      "id": "a04-gap-will-wont",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-before-now-later"
+      ],
+      "instructions": {
+        "en": "Arif writes to his sister in Canada. Complete his message with 'will' or 'won't' and the verb in brackets.",
+        "id": "Arif menulis kepada adiknya di Kanada. Lengkapi pesannya dengan 'will' atau 'won't' dan kata kerja dalam kurung."
+      },
+      "scoring": "deterministic",
+      "text": "Hi, Sari! You ___ (not / know) our street in ten years! I think there ___ (be) flats on the old rice fields. Dad is happy. He thinks the flats ___ (bring) more customers to his shop. Mum isn't so sure. \"People ___ (not / buy) vegetables from us,\" she says. \"They ___ (go) to the big supermarket.\"",
+      "answers": [
+        [
+          "won't know",
+          "will not know"
+        ],
+        [
+          "will be"
+        ],
+        [
+          "will bring"
+        ],
+        [
+          "won't buy",
+          "will not buy"
+        ],
+        [
+          "will go"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'will' or 'won't' and the verb with no -s and no 'to'. After 'there', say 'will be'.",
+        "id": "Setelah 'will' atau 'won't', kata kerjanya bentuk dasar, tanpa -s dan tanpa 'to'. 'Akan ada' menjadi 'there will be'."
+      }
+    },
+    {
+      "id": "a05-read-denny",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-town-plan"
+      ],
+      "instructions": {
+        "en": "Denny wrote this on the town's website. Read it and answer the question.",
+        "id": "Denny menulis ini di situs web kota. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THE NEW TRAIN: YOUR COMMENTS\n\nDenny, Harbour Street\nIs the electric train a good idea? For the town, yes. The roads won't be as crowded as they are now, and we'll have cleaner air. For me? I don't know yet. I drive a small bus from the harbour to the market. Will people still need me in five years?",
+      "stem": "What does Denny think about the new train?",
+      "options": [
+        "It will be good for him, but bad for the rest of the town.",
+        "It will be good for the town, but maybe not for his work.",
+        "It will be bad for the town, because it will be slow."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "He says 'yes' for the town. But he drives a small bus, and he doesn't know if people will need it.",
+        "id": "Untuk kota, jawabannya 'yes'. Namun, dia sopir bus kecil dan belum tahu apakah orang masih memerlukan busnya lima tahun lagi."
+      }
+    },
+    {
+      "id": "a06-reorder-street",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-share-ideas",
+        "o2-before-now-later"
+      ],
+      "instructions": {
+        "en": "Your neighbour wants your ideas about the future. Put the words in order and make the question.",
+        "id": "Tetanggamu ingin tahu pendapatmu tentang masa depan. Susun kata-kata ini menjadi pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "like",
+        "our",
+        "years",
+        "What",
+        "be",
+        "in",
+        "street",
+        "will",
+        "ten"
+      ],
+      "answer": "What will our street be like in ten years",
+      "explanation": {
+        "en": "In a question, 'will' comes before 'our street'. 'Be like' stays together.",
+        "id": "Dalam pertanyaan, 'will' pindah ke depan 'our street'. 'Be like' tetap bersama, dan waktunya ada di akhir."
+      }
+    },
+    {
+      "id": "a07-choose-wont-be",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-share-ideas"
+      ],
+      "instructions": {
+        "en": "Maya and Arif are talking about some new flats. Choose Arif's answer.",
+        "id": "Maya dan Arif membicarakan apartemen baru. Pilih jawaban Arif."
+      },
+      "scoring": "deterministic",
+      "stem": "Maya: \"Will there be a playground next to the flats?\"\nArif: \"I don't think so. ___\"",
+      "options": [
+        "There won't enough space.",
+        "There won't have enough space.",
+        "There won't be enough space."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "For 'there is' in the future, say 'there will be' or 'there won't be'. Keep 'be', and don't use 'have' after 'there'.",
+        "id": "Bentuk masa depan dari 'there is' adalah 'there will be', dan bentuk negatifnya 'there won't be'. 'Be' tidak boleh hilang atau diganti dengan 'have'."
+      }
+    },
+    {
+      "id": "a08-gap-river-story",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-before-now-later"
+      ],
+      "instructions": {
+        "en": "An old man talks about his river. Type one word in each gap: 'already', 'as', 'could', 'couldn't', 'than' or 'yet'. Use each word one time.",
+        "id": "Seorang kakek bercerita tentang sungainya. Isi ceritanya dengan kata-kata ini: 'already', 'as', 'could', 'couldn't', 'than', dan 'yet'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "When I was ten, the water was clean, so we ___ swim here every day. But we ___ walk to the market, because there wasn't a bridge. Now we have a bridge, but the water isn't ___ clean as before. The river is also narrower ___ before. People have ___ taken a lot of plastic out of the water. They haven't finished ___, but I'm sure children will swim here again.",
+      "answers": [
+        [
+          "could"
+        ],
+        [
+          "couldn't",
+          "could not"
+        ],
+        [
+          "as"
+        ],
+        [
+          "than"
+        ],
+        [
+          "already"
+        ],
+        [
+          "yet"
+        ]
+      ],
+      "explanation": {
+        "en": "Clean water: they could swim. No bridge: they couldn't walk there. Say 'as clean as', but 'narrower than'. 'Yet' comes at the end.",
+        "id": "Airnya bersih, jadi dulu bisa berenang: 'could'. Belum ada jembatan, jadi tidak bisa berjalan kaki: 'couldn't'. 'As ... as' memakai kata sifat biasa, sedangkan 'narrower' diikuti 'than'. 'Yet' ada di akhir bagian kalimat yang negatif."
+      }
+    },
+    {
+      "id": "a09-pairs-think-build",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-ld-lt"
+      ],
+      "instructions": {
+        "en": "Listen to one word from each pair and choose it. Only the sounds are important here, not the meanings.",
+        "id": "Dengarkan satu kata dari setiap pasangan, lalu pilih. Di sini yang penting bunyinya, bukan artinya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "build",
+          "b": "built",
+          "focus": "final LD and LT"
+        },
+        {
+          "a": "cold",
+          "b": "colt",
+          "focus": "final LD and LT"
+        },
+        {
+          "a": "thin",
+          "b": "tin",
+          "focus": "TH and T"
+        },
+        {
+          "a": "thanks",
+          "b": "tanks",
+          "focus": "TH and T"
+        },
+        {
+          "a": "three",
+          "b": "tree",
+          "focus": "TH and T"
+        }
+      ]
+    },
+    {
+      "id": "a10-listen-set-radio",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-hopes-worries"
+      ],
+      "instructions": {
+        "en": "A radio reporter talked to two people in a small town by the sea. Listen to her report and answer the questions.",
+        "id": "Seorang reporter radio berbicara dengan dua orang di kota kecil di tepi laut. Dengarkan laporannya, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning from Radio Harbour. Our town is changing fast, so today I talked to two people near the fish market. Grace has a small cafe there. She hopes the new hotel will bring more visitors. But she's worried about her rent. It's already high, and next year it will probably be higher. Then I met Tomas, a student. He likes the hotel, but he's worried about the beach. Visitors leave a lot of plastic there. And he hopes there will be a bus to the beach, because the walk from the station is too long.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "What does Grace hope?",
+          "options": [
+            "The hotel will buy her small cafe one day.",
+            "More people will come to her cafe.",
+            "The fish market will open again."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She hopes the hotel will bring visitors, and visitors are customers for her cafe.",
+            "id": "Dia berharap hotel itu akan mendatangkan pengunjung. Pengunjung berarti pelanggan bagi kafenya."
+          }
+        },
+        {
+          "stem": "Why is Grace worried?",
+          "options": [
+            "The hotel will open a cheaper cafe next year.",
+            "Her cafe is far from the hotel.",
+            "She'll have to pay more for her cafe."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She talks about her rent. It is high now, and it will probably be higher.",
+            "id": "Yang dia khawatirkan adalah uang sewa. Sekarang sudah mahal, dan tahun depan kemungkinan besar naik lagi."
+          }
+        },
+        {
+          "stem": "What does Tomas want for the town?",
+          "options": [
+            "a cleaner beach and a new bus",
+            "a smaller hotel near the old station",
+            "a longer beach with more shops"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He is worried about plastic on the beach, and he hopes there will be a bus.",
+            "id": "Dia khawatir tentang sampah plastik di pantai dan berharap akan ada bus ke sana."
+          }
+        },
+        {
+          "stem": "Which sentence is true for both Grace and Tomas?",
+          "options": [
+            "They are worried about money.",
+            "They want a new place for the fish market.",
+            "They are not against the new hotel."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Grace hopes the hotel will bring visitors, and Tomas likes it. Only Grace talks about money.",
+            "id": "Grace berharap hotel itu membawa pengunjung, dan Tomas juga menyukainya. Yang membicarakan uang hanya Grace."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a11-shadow-new-road",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-share-ideas",
+        "o4-th-ld-lt"
+      ],
+      "instructions": {
+        "en": "Listen to Ningsih and Arif, one line at a time. Say each line after them.",
+        "id": "Dengarkan Ningsih dan Arif baris demi baris, lalu tirukan setiap barisnya."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-new-road"
+    },
+    {
+      "id": "a12-read-set-sugar-factory",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-town-plan"
+      ],
+      "instructions": {
+        "en": "Read this story from a local newspaper. Who likes the plan, and why? Then answer the questions.",
+        "id": "Baca berita dari koran daerah ini. Siapa yang menyukai rencananya, dan mengapa? Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "OLD SUGAR FACTORY WILL BECOME A PARK\nTirtasari News, 12 May\n\nThe sugar factory in East Tirtasari closed eight years ago. This week the town showed a plan for the empty building. Work will start in September. There will be a park with two hundred trees, a playground and a small museum about the factory.\n\nWati, 45, sells fried bananas near the old gate. \"It's very quiet here now,\" she says. \"But families in a park are always hungry!\"\n\nYusuf, 71, was a driver at the factory. He is happy about the museum, but he has a question. \"My street isn't as wide as the main road. Where will all the visitors park?\"\n\nNadia, 16, doesn't agree with the plan. \"My grandmother has to travel two hours to a hospital,\" she says. \"We already have a park. We don't have a doctor.\"\n\nThere will be a meeting in the school hall on Friday at 7 p.m. Everyone can come and ask questions.",
+      "questions": [
+        {
+          "stem": "Why does Wati like the plan?",
+          "options": [
+            "She'll have a job in the museum.",
+            "She'll sell more food.",
+            "She'll have a quieter street."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Her street is quiet now. Hungry families will buy her fried bananas.",
+            "id": "Sekarang tempatnya sepi. Keluarga yang lapar di taman akan membeli pisang gorengnya."
+          }
+        },
+        {
+          "stem": "What is Yusuf worried about?",
+          "options": [
+            "cars in his street",
+            "the old things in the museum",
+            "the price of the park"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "His street is narrow, and he asks where visitors will park.",
+            "id": "Jalan rumahnya sempit, dan dia bertanya di mana pengunjung akan memarkir mobil. 'Park' di sini kata kerja: memarkir."
+          }
+        },
+        {
+          "stem": "What does Nadia think the town needs most?",
+          "options": [
+            "a bigger park",
+            "a better road",
+            "a hospital or a doctor"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The town has a park, but her grandmother travels two hours to a hospital.",
+            "id": "Kota itu sudah punya taman, tetapi neneknya harus menempuh dua jam ke rumah sakit."
+          }
+        },
+        {
+          "stem": "It is June of the same year. Which sentence is true?",
+          "options": [
+            "The park has just opened.",
+            "The work hasn't started yet.",
+            "They have already planted the trees."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The story is from May, and work will start in September. In June, nothing is ready.",
+            "id": "Berita itu terbit bulan Mei dan pekerjaannya baru dimulai bulan September. Jadi, pada bulan Juni belum ada yang dikerjakan."
+          }
+        },
+        {
+          "stem": "Who is happy about something in the plan?",
+          "options": [
+            "Wati and Yusuf",
+            "only Wati",
+            "Yusuf and Nadia"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Wati is happy about the families, and Yusuf is happy about the museum. Nadia doesn't agree with the plan.",
+            "id": "Wati senang akan ada keluarga yang datang, dan Yusuf senang dengan museumnya. Nadia tidak setuju dengan rencana itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13-choose-friendly-no",
+      "type": "mcq",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-share-ideas"
+      ],
+      "instructions": {
+        "en": "You don't agree with a neighbour, but you want to be friendly. Choose the best answer.",
+        "id": "Kamu tidak setuju dengan tetanggamu, tetapi ingin tetap ramah. Pilih jawaban yang paling baik."
+      },
+      "scoring": "deterministic",
+      "stem": "Neighbour: \"They should cut down these old trees. Then we'll have space for more cars.\"\nYou: \"___\"",
+      "options": [
+        "I'm not so sure. The street will be much hotter.",
+        "No, you're wrong. That's a terrible idea.",
+        "I agree with you. We don't need these trees."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "'I'm not so sure' and a reason is a friendly 'no'. 'You're wrong' isn't friendly, and 'I agree' is a 'yes'.",
+        "id": "'I'm not so sure' ditambah alasan adalah cara halus untuk tidak setuju. 'You're wrong' terdengar kasar, sedangkan 'I agree with you' berarti kamu setuju."
+      }
+    },
+    {
+      "id": "a14-fix-will-be",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-comment"
+      ],
+      "instructions": {
+        "en": "A learner wrote this about the future. Find the mistake and write the sentence again.",
+        "id": "Seorang pelajar menulis kalimat ini tentang masa depan. Temukan kesalahannya, lalu tulis ulang kalimatnya."
+      },
+      "scoring": "deterministic",
+      "sentence": "I think our town will very different in ten years.",
+      "accepted_answers": [
+        "I think our town will be very different in ten years.",
+        "I think our town'll be very different in ten years.",
+        "I think that our town will be very different in ten years.",
+        "I think our town will become very different in ten years.",
+        "I think our town will look very different in ten years."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "'Different' is an adjective, not a verb. After 'will', you need a verb, so add 'be'.",
+        "id": "'Akan sangat berbeda' tidak memerlukan kata kerja dalam bahasa Indonesia. Dalam bahasa Inggris, 'be' harus ada di antara 'will' dan kata sifat."
+      }
+    },
+    {
+      "id": "a15-speak-three-times",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-before-now-later"
+      ],
+      "instructions": {
+        "en": "Take a minute and think. Then speak for about one minute.",
+        "id": "Pikirkan dulu selama satu menit. Lalu berbicaralah kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A new colleague has just moved to your town or village. Tell them about it. How was it before? How is it now? What will it be like in ten years? Give one thing for each time, and say one thing you hope for.",
+        "id": "Seorang rekan kerja baru saja pindah ke kota atau desamu. Ceritakan tempat itu kepadanya. Dulu seperti apa? Sekarang bagaimana? Akan seperti apa sepuluh tahun lagi? Sebutkan satu hal untuk setiap masa, lalu satu harapanmu."
+      },
+      "content_points": [
+        "how the place was before, with a past form",
+        "how it is now, compared with before",
+        "one prediction for ten years from now, with 'will'",
+        "one hope for the place"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My town is Magelang. Before, many rice field. Now many house and car. Ten years again, very crowded. I hope have bus."
+        },
+        {
+          "band": "at",
+          "text": "I live in a small town near Magelang. When I was a child, there were rice fields behind our house, and we could play there. Now there are a lot of new houses. The town is busier than before, and the air isn't as clean. In ten years, I think there will be more cars and more shops. I hope we'll have good buses too."
+        },
+        {
+          "band": "above",
+          "text": "Welcome to our town! Let me tell you a little about it. Twenty years ago, this was a quiet place. There was only one bridge, and we couldn't cross the river after heavy rain. My brothers and I could swim in it, because the water was very clean. Now we have two bridges and a big factory. More people have jobs, and that's good, but the river isn't as clean as it was. In ten years, I think the town will be twice as big. There will probably be flats on the rice fields near the station. I'm a little worried about floods, so I hope they won't cut down all the trees. And I hope there will still be fried bananas on every corner!"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 150
+    },
+    {
+      "id": "a16-roleplay-neighbour-hannah",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-share-ideas"
+      ],
+      "instructions": {
+        "en": "Talk with your neighbour Hannah about the future of your town.",
+        "id": "Berbincanglah dengan Hannah, tetanggamu, tentang masa depan kota kalian."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It's Sunday morning. The neighbours are cleaning the street together, and you're having a break with Hannah. She moved here from Germany two years ago. There's an empty field behind your houses, and everyone has ideas about it. Share your ideas about the town.",
+        "id": "Hari Minggu pagi, para tetangga membersihkan jalan bersama-sama. Kamu beristirahat sebentar dengan Hannah, yang pindah ke sini dari Jerman dua tahun lalu. Di belakang rumah kalian ada lapangan kosong, dan semua orang punya gagasan tentang lapangan itu. Bertukarlah gagasan tentang kota kalian."
+      },
+      "tutor_role": "Hannah, a cheerful neighbour from Germany. She speaks simple, clear English, one or two short sentences at a time, and asks one question at a time. She would like a big shopping centre with a cinema on the empty field, because she loves films and hates long trips. She thinks the town will be better with it. She listens, and when the learner gives a good reason against it, she says 'Hmm, that's true' and asks for another idea. Small surprise, after about five turns: she has just read that they are going to build a car park on the field, not a shopping centre and not a park. She isn't happy about it and asks what the two of them should do. She helps with a question when the learner is quiet, and at the end she says one thing they both agree on.",
+      "learner_role": {
+        "en": "Yourself, a neighbour in the same street",
+        "id": "Dirimu sendiri, tetangga di jalan yang sama"
+      },
+      "goals": [
+        {
+          "en": "Ask Hannah about the future: 'What will our town be like in ten years?'",
+          "id": "Tanyakan masa depan kepada Hannah: 'What will our town be like in ten years?'"
+        },
+        {
+          "en": "Say one thing you hope: 'I hope there will be ...'",
+          "id": "Sebutkan satu harapanmu: 'I hope there will be ...'"
+        },
+        {
+          "en": "Say one thing you are worried about",
+          "id": "Sebutkan satu hal yang membuatmu khawatir"
+        },
+        {
+          "en": "Agree with one of Hannah's ideas: 'I agree with you about ...'",
+          "id": "Setujui salah satu gagasan Hannah: 'I agree with you about ...'"
+        },
+        {
+          "en": "Disagree in a friendly way and give a reason: 'I'm not so sure.'",
+          "id": "Nyatakan tidak setuju dengan ramah dan beri alasan: 'I'm not so sure.'"
+        },
+        {
+          "en": "Decide together what you should do about the field",
+          "id": "Putuskan bersama apa yang sebaiknya kalian lakukan soal lapangan itu"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-will-predictions",
+        "g-comparatives"
+      ],
+      "target_vocab_ids": [
+        "v-hope",
+        "v-be-worried-about",
+        "v-agree-with",
+        "v-not-so-sure",
+        "v-in-ten-years",
+        "v-build"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a17-read-aloud-bridge",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-ld-lt"
+      ],
+      "instructions": {
+        "en": "Read this aloud. Be careful with 'think' and 'three', and with the ends of 'built', 'old' and 'build'.",
+        "id": "Baca dengan suara keras. Perhatikan 'think' dan 'three', serta akhir kata 'built', 'old', dan 'build'."
+      },
+      "scoring": "pron",
+      "text": "I think they built the old bridge in three months. They'll build the new one in three years!",
+      "focus_phonemes": [
+        "TH",
+        "L",
+        "D",
+        "T"
+      ]
+    },
+    {
+      "id": "a18-write-website-comment",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-comment"
+      ],
+      "instructions": {
+        "en": "Write a comment for your town's website.",
+        "id": "Tulis komentar untuk situs web kotamu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your town asks everyone: 'What will our town need in the future?' The mayor (the head of the town) is going to read the comments before a meeting. Say who you are and where you live. Write about one or two things the town will need and give a reason. Then write one thing you are worried about or hope for.",
+        "id": "Kotamu bertanya kepada semua warga: 'What will our town need in the future?' Wali kota akan membaca komentarnya sebelum rapat. Sebutkan siapa kamu dan di mana kamu tinggal. Tulis satu atau dua hal yang akan diperlukan kota beserta alasannya. Lalu tulis satu kekhawatiran atau harapanmu."
+      },
+      "content_points": [
+        "who the writer is and where they live",
+        "one or two things the town will need, with 'will'",
+        "a reason",
+        "one worry or one hope"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello. Town need more bus because street is very traffic. In future many people, need hospital. I hope good. Thank you."
+        },
+        {
+          "band": "at",
+          "text": "My name is Rudi, and I live near the bus station. I think our town will need better public transport, because the streets are busier every year. We'll also need more trees, because the air isn't as clean as before. I'm worried about floods too. Please don't build houses on the rice fields."
+        },
+        {
+          "band": "above",
+          "text": "Good morning! I'm Rudi, and I have a small bike shop near the bus station. In ten years, our town will probably be much bigger, so I think we'll need two things. First, we'll need better public transport. The streets are already more crowded than last year, and my customers often arrive late. Electric buses will be quieter, and the air will be cleaner. Second, we'll need wide pavements. My mother is 74, and she can't walk safely to the market. I'm also a little worried about the rice fields. When it rains, the water goes there. Without them, there will be floods in our streets. I hope you'll think about this at the meeting. Thank you!"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 140
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-will-wont",
+      "a08-gap-river-story",
+      "a10-listen-set-radio",
+      "a12-read-set-sugar-factory",
+      "a15-speak-three-times",
+      "a18-write-website-comment",
+      "a14-fix-will-be"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-will-predictions",
+      "g-comparatives",
+      "g-as-as",
+      "g-could-past",
+      "g-present-perfect-just-already-yet"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-neighbourhood"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-pavement"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bridge"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-public-transport"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-flood"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-build"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-in-ten-years"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-probably"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-be-worried-about"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-agree-with"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-not-so-sure"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-will-predictions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-as-as"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th-think"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ld-lt"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The new point is will for predictions; the other four points come back from earlier units. Indonesian leads the learner wrong in four places: no 'be' before an adjective ('akan lebih besar'), 'ten years again' for 'sepuluh tahun lagi', 'I am agree', and 'I think it won't' where English says 'I don't think it will'. 'Air' is a false friend."
+  }
+}
