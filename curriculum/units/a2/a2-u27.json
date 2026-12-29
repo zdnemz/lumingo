@@ -1,0 +1,1398 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u27",
+  "level": "A2",
+  "sequence": 27,
+  "title": {
+    "en": "We open tomorrow. Are we ready?",
+    "id": "Besok buka. Sudah siap?"
+  },
+  "theme": "opening_a_small_shop",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u26"
+  ],
+  "objectives": [
+    {
+      "id": "o1-check-a-list",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can go through a list with a partner and say what is done and what is not.",
+        "id": "Saya bisa memeriksa daftar bersama rekan usaha dan menyebutkan apa yang sudah dan belum selesai."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-short-report",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can give a short report: what we have already done and what we still have to do.",
+        "id": "Saya bisa menyampaikan laporan singkat: apa yang sudah kami kerjakan dan apa yang masih harus dikerjakan."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-finished-or-late",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand from a phone call which jobs are finished and which are late.",
+        "id": "Saya bisa memahami dari percakapan telepon pekerjaan mana yang sudah selesai dan mana yang terlambat."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-sh-and-d",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'sh' sound in 'shop' and 'finished', and the 'd' at the end of 'painted' and 'opened'.",
+        "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'shop' dan 'finished', serta bunyi 'd' di akhir 'painted' dan 'opened'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-to-do-list",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a to-do list with notes and find the most urgent job.",
+        "id": "Saya bisa membaca daftar tugas dengan catatan dan menemukan pekerjaan yang paling mendesak."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-update",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write an update to a business partner before an important day.",
+        "id": "Saya bisa menulis kabar terbaru kepada rekan usaha sebelum hari penting."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-food-stall",
+        "lemma": "food stall",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "warung, kios makanan"
+        },
+        "example": "There's a new food stall near the station."
+      },
+      {
+        "id": "v-business-partner",
+        "lemma": "business partner",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "rekan usaha, mitra usaha"
+        },
+        "example": "My sister is also my business partner."
+      },
+      {
+        "id": "v-customer",
+        "lemma": "customer",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pelanggan, pembeli"
+        },
+        "example": "The first customer came at six."
+      },
+      {
+        "id": "v-supplier",
+        "lemma": "supplier",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "pemasok"
+        },
+        "example": "Our supplier brings the eggs on Mondays."
+      },
+      {
+        "id": "v-electrician",
+        "lemma": "electrician",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tukang listrik"
+        },
+        "example": "The electrician is repairing the lights."
+      },
+      {
+        "id": "v-sign",
+        "lemma": "sign",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "papan nama, tanda"
+        },
+        "example": "The sign says 'Open'."
+      },
+      {
+        "id": "v-shelf",
+        "lemma": "shelf",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "rak, papan rak (jamak: shelves)"
+        },
+        "example": "The cups are on the top shelf."
+      },
+      {
+        "id": "v-stock",
+        "lemma": "stock",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "stok, persediaan barang"
+        },
+        "example": "Our stock of rice is in the back room."
+      },
+      {
+        "id": "v-price-tag",
+        "lemma": "price tag",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "label harga"
+        },
+        "example": "I can't read this price tag."
+      },
+      {
+        "id": "v-change",
+        "lemma": "change",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "uang kecil, uang kembalian"
+        },
+        "example": "Do you have change for a hundred thousand rupiah?"
+      },
+      {
+        "id": "v-put-up",
+        "lemma": "put up",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memasang (di dinding atau di tempat tinggi)"
+        },
+        "example": "We put up two lamps yesterday."
+      },
+      {
+        "id": "v-paint",
+        "lemma": "paint",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengecat"
+        },
+        "example": "Let's paint the door yellow."
+      },
+      {
+        "id": "v-deliver",
+        "lemma": "deliver",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengantarkan (barang)"
+        },
+        "example": "They deliver the bread at five in the morning."
+      },
+      {
+        "id": "v-order",
+        "lemma": "order",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memesan"
+        },
+        "example": "We ordered forty plastic chairs."
+      },
+      {
+        "id": "v-to-do-list",
+        "lemma": "to-do list",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "daftar tugas"
+        },
+        "example": "My to-do list is longer than my arm."
+      },
+      {
+        "id": "v-urgent",
+        "lemma": "urgent",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mendesak"
+        },
+        "example": "Call me back, please. It's urgent."
+      },
+      {
+        "id": "v-on-the-way",
+        "lemma": "on the way",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sedang dalam perjalanan"
+        },
+        "example": "The gas is on the way."
+      },
+      {
+        "id": "v-just",
+        "lemma": "just",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "baru saja"
+        },
+        "example": "I've just closed the shop."
+      },
+      {
+        "id": "v-already",
+        "lemma": "already",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sudah"
+        },
+        "example": "We've already paid for the chairs."
+      },
+      {
+        "id": "v-yet",
+        "lemma": "yet",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "belum (dengan 'not'), sudah (dalam pertanyaan)"
+        },
+        "example": "Have you had lunch yet?"
+      },
+      {
+        "id": "v-still",
+        "lemma": "still",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "masih"
+        },
+        "example": "We still have a lot of work."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-perfect-just-already-yet",
+        "name": "just, already and yet",
+        "pattern": "have / has + just + past participle: I've just painted it. have / has + already + past participle: She's already called. haven't / hasn't + past participle + yet: They haven't arrived yet. Have / Has ... yet? Has he come yet? Yes, he has. / No, not yet.",
+        "note": {
+          "en": "'Just' is a short time ago. 'Already' is for finished things. 'Not ... yet' is for unfinished things. 'Yet' is at the end.",
+          "id": "'Just' berarti 'baru saja', 'already' berarti 'sudah', dan 'not ... yet' berarti 'belum'. 'Just' dan 'already' ada di antara 'have' dan kata kerja, sedangkan 'yet' ada di akhir kalimat."
+        }
+      },
+      {
+        "id": "g-have-to",
+        "name": "still have to",
+        "pattern": "still + have to / has to + verb: We still have to buy cups. She still has to call the supplier.",
+        "note": {
+          "en": "Use 'still have to' for unfinished jobs. With 'she' or 'he', say 'still has to'.",
+          "id": "Pakai 'still have to' untuk pekerjaan yang masih harus dikerjakan. Untuk 'he' dan 'she', pakai 'still has to'."
+        }
+      },
+      {
+        "id": "g-must-mustnt",
+        "name": "must and mustn't",
+        "pattern": "must + verb: You must lock the door. mustn't + verb: We mustn't forget the change.",
+        "note": {
+          "en": "'Must' is for something very important. 'Mustn't' means 'don't do it'.",
+          "id": "Pakai 'must' untuk hal yang sangat penting. 'Mustn't' berarti 'jangan' atau 'tidak boleh', bukan 'tidak perlu'."
+        }
+      },
+      {
+        "id": "g-will-offers-decisions",
+        "name": "I'll do it",
+        "pattern": "I'll + verb: I'll call him now. I'll carry that for you.",
+        "note": {
+          "en": "Say 'I'll' when you decide something now or want to help.",
+          "id": "Pakai 'I'll' saat kamu baru memutuskan sesuatu atau menawarkan bantuan. Jangan hanya berkata 'I call him now'."
+        }
+      },
+      {
+        "id": "g-too-enough",
+        "name": "too heavy, enough change",
+        "pattern": "too + adjective: too heavy, too late. adjective + enough: big enough. enough + noun: enough change, enough chairs.",
+        "note": {
+          "en": "'Enough' is before a noun, but after an adjective: enough cups, big enough.",
+          "id": "Dengan kata benda, 'enough' ada di depan: 'enough chairs'. Dengan kata sifat, 'enough' ada di belakang: 'big enough'."
+        }
+      }
+    ],
+    "functions": [
+      "checking_progress",
+      "reporting_what_is_done"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-sh-shop",
+        "focus": "The 'sh' sound in 'shop' and 'finished', not 's'",
+        "phonemes": [
+          "SH"
+        ],
+        "examples": [
+          "shop",
+          "shelf",
+          "finished",
+          "washed"
+        ]
+      },
+      {
+        "id": "p-final-d",
+        "focus": "The 'd' at the end of 'painted' and 'opened', not 't'",
+        "phonemes": [
+          "D"
+        ],
+        "examples": [
+          "painted",
+          "opened",
+          "ordered",
+          "called"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-stall-words",
+      "kind": "explanation",
+      "text": {
+        "en": "One shelf, two shelves. 'Change' is small money, and it has no plural. A 'sign' shows the name of your stall.",
+        "id": "Bentuk jamak 'shelf' adalah 'shelves'. 'Change' di sini berarti uang kecil atau uang kembalian, bukan perubahan, dan tidak memakai -s. 'Sign' adalah papan nama, bukan tanda tangan ('signature')."
+      },
+      "examples": [
+        {
+          "en": "Do we have enough change?",
+          "id": "Apa uang kembalian kita cukup?"
+        },
+        {
+          "en": "These shelves are full.",
+          "id": "Rak-rak ini penuh."
+        }
+      ]
+    },
+    {
+      "id": "pr-already",
+      "kind": "explanation",
+      "text": {
+        "en": "'Already' is for finished jobs: I've already ordered the gas. Don't forget 'have' or 'has' before 'already'.",
+        "id": "'Already' berarti 'sudah'. Kita terbiasa berkata 'Saya sudah pesan', tetapi 'I already order' belum benar. Pakai 'have' atau 'has', lalu 'already', lalu bentuk ketiga kata kerja."
+      },
+      "examples": [
+        {
+          "en": "We've already painted the walls.",
+          "id": "Kami sudah mengecat dindingnya."
+        },
+        {
+          "en": "The bread has already arrived.",
+          "id": "Rotinya sudah datang."
+        }
+      ]
+    },
+    {
+      "id": "pr-not-yet",
+      "kind": "explanation",
+      "text": {
+        "en": "For unfinished jobs, use 'haven't' or 'hasn't' and put 'yet' at the end of the sentence. The short answer is 'Not yet'.",
+        "id": "Bahasa Indonesia punya satu kata, 'belum'. Bahasa Inggris memerlukan dua bagian: 'haven't' atau 'hasn't' di depan, dan 'yet' di akhir. Jawaban singkat untuk 'belum' adalah 'Not yet', bukan hanya 'No'."
+      },
+      "examples": [
+        {
+          "en": "The supplier hasn't called yet.",
+          "id": "Pemasoknya belum menelepon."
+        },
+        {
+          "en": "Is the soup ready? Not yet.",
+          "id": "Supnya sudah siap? Belum."
+        }
+      ]
+    },
+    {
+      "id": "pr-yet-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "To check a list, ask: Have you bought the cups yet? Has the gas come yet? 'Yet' is at the end.",
+        "id": "Untuk memeriksa daftar, letakkan 'yet' di akhir pertanyaan. Artinya seperti 'sudah ... belum?'. Jadi, 'yet' berarti 'sudah' dalam pertanyaan dan 'belum' setelah 'not'."
+      },
+      "examples": [
+        {
+          "en": "Have you washed the cups yet?",
+          "id": "Kamu sudah mencuci gelasnya belum?"
+        },
+        {
+          "en": "Yes, I have. No, not yet.",
+          "id": "Sudah. Belum."
+        }
+      ]
+    },
+    {
+      "id": "pr-just",
+      "kind": "explanation",
+      "text": {
+        "en": "'Just' is for something a short time ago: I've just cleaned the table. It's still wet.",
+        "id": "'Just' berarti 'baru saja' dan letaknya sama dengan 'already'. Bahasa Inggris memakai kata yang berbeda untuk 'baru saja' ('just') dan 'baru' seperti barang baru ('new')."
+      },
+      "examples": [
+        {
+          "en": "He's just left.",
+          "id": "Dia baru saja pergi."
+        },
+        {
+          "en": "I've just spoken to the electrician.",
+          "id": "Saya baru saja bicara dengan tukang listrik."
+        }
+      ]
+    },
+    {
+      "id": "pr-still-have-to",
+      "kind": "explanation",
+      "text": {
+        "en": "A good report has two parts. First: We've already done this. Then: We still have to do this. For very important things, use 'must' or 'mustn't'.",
+        "id": "Laporan yang jelas terdiri dari dua bagian. Mulailah dengan yang sudah selesai ('We've already ...'), lalu sebutkan yang masih harus dikerjakan ('We still have to ...'). 'Still' ada di depan 'have to'."
+      },
+      "examples": [
+        {
+          "en": "I've already paid the supplier, but I still have to order the gas.",
+          "id": "Saya sudah membayar pemasok, tetapi masih harus memesan gas."
+        },
+        {
+          "en": "We mustn't open without water.",
+          "id": "Kita tidak boleh buka tanpa air."
+        }
+      ]
+    },
+    {
+      "id": "pr-ill-do-it",
+      "kind": "explanation",
+      "text": {
+        "en": "Offer to do an unfinished job: I'll do it. I'll call her now. It's friendly, and it saves time.",
+        "id": "Saat memeriksa daftar bersama, tawarkan bantuan dengan 'I'll'. Ucapan ini terdengar ramah dan membuat jelas siapa yang mengerjakan apa."
+      },
+      "examples": [
+        {
+          "en": "This table is too heavy for you. I'll help.",
+          "id": "Meja ini terlalu berat buat kamu. Saya bantu."
+        },
+        {
+          "en": "There aren't enough spoons. I'll buy some more.",
+          "id": "Sendoknya tidak cukup. Saya beli lagi."
+        }
+      ]
+    },
+    {
+      "id": "pr-time-past",
+      "kind": "tip",
+      "text": {
+        "en": "With a time in the past, use the past simple, not 'have': I called him at three o'clock.",
+        "id": "Kalau kamu menyebut waktunya, misalnya 'at three o'clock' atau 'yesterday', pakai past simple. 'I've called him' berarti sudah selesai, tanpa menyebut waktu."
+      },
+      "examples": [
+        {
+          "en": "I've ordered the cups. I ordered them yesterday.",
+          "id": "Saya sudah memesan gelasnya. Saya memesannya kemarin."
+        }
+      ]
+    },
+    {
+      "id": "pr-sh-d-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "'Shop' starts with 'sh', not 's'. 'Painted' has two parts: paint-ed. In 'opened', the -ed is only a small 'd' sound at the end.",
+        "id": "Untuk 'sh', majukan bibirmu sedikit, seperti saat menyuruh orang diam. 'Painted' diucapkan dengan dua suku kata karena 'paint' berakhir dengan bunyi t. 'Opened' tidak mendapat suku kata tambahan, hanya bunyi d di akhir, jangan t."
+      },
+      "examples": [
+        {
+          "en": "We painted the shop and opened the windows.",
+          "id": "Kami mengecat toko dan membuka jendelanya."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-wet-shelves",
+      "title": "Wet shelves",
+      "context": {
+        "en": "Yuli and Dimas are opening a food stall in Semarang tomorrow morning. They are checking their to-do list.",
+        "id": "Yuli dan Dimas akan membuka warung makan di Semarang besok pagi. Mereka sedang memeriksa daftar tugas."
+      },
+      "turns": [
+        {
+          "speaker": "Dimas",
+          "text": "It's four o'clock, Yuli. Let's check the list. Have you painted the shelves yet?"
+        },
+        {
+          "speaker": "Yuli",
+          "text": "Yes, I've just finished. Don't touch them! They're still wet."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Too late. Look at my hand."
+        },
+        {
+          "speaker": "Yuli",
+          "text": "Oh, Dimas! All right, what's next?"
+        },
+        {
+          "speaker": "Dimas",
+          "text": "The sign. Has it arrived yet?"
+        },
+        {
+          "speaker": "Yuli",
+          "text": "Yes, it's already here. But I haven't put it up yet. It's too heavy for me."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "I'll do that. And the electrician?"
+        },
+        {
+          "speaker": "Yuli",
+          "text": "He hasn't come yet. I've already called him twice."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "That's urgent! We can't cook in the dark."
+        },
+        {
+          "speaker": "Yuli",
+          "text": "You're right. I'll call him again now."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Do we have enough change for the first customers?"
+        },
+        {
+          "speaker": "Yuli",
+          "text": "Yes, I went to the bank this morning. But we still have to write the price tags."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "I'll write them. I have nice handwriting."
+        },
+        {
+          "speaker": "Yuli",
+          "text": "Thank you. But first, you must wash your hand!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-stall",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-check-a-list",
+        "o5-read-to-do-list"
+      ],
+      "instructions": {
+        "en": "Who or what is it? Match the sentence with the word.",
+        "id": "Siapa atau apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "This person buys food at your stall.",
+          "right": "customer"
+        },
+        {
+          "left": "This person sells you rice, oil and eggs for your kitchen.",
+          "right": "supplier"
+        },
+        {
+          "left": "This person repairs the lights.",
+          "right": "electrician"
+        },
+        {
+          "left": "You and this person own the stall together.",
+          "right": "business partner"
+        },
+        {
+          "left": "It's above the door, with the name of your stall on it.",
+          "right": "sign"
+        },
+        {
+          "left": "It's small, and it has a number in rupiah on it. You see it on cups and bags.",
+          "right": "price tag"
+        },
+        {
+          "left": "You give these coins and small notes back to people.",
+          "right": "change"
+        }
+      ]
+    },
+    {
+      "id": "a02-gap-notes",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-to-do-list",
+        "o6-write-update"
+      ],
+      "instructions": {
+        "en": "Ratih is writing to her brother about their new shop. Type one word in each gap: 'deliver', 'paint', 'shelves', 'stock' or 'urgent'. Use each word one time.",
+        "id": "Ratih menulis kepada kakaknya tentang toko baru mereka. Ketik satu kata di setiap bagian kosong: 'deliver', 'paint', 'shelves', 'stock', atau 'urgent'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Hi! Three things for today. First, I want to ___ the front wall green, because grey is boring. Second, the boxes are still on the floor, so we need two more ___. Third, our ___ of cooking oil is very low. We have one bottle! That's ___, so please call the supplier now. He can ___ ten bottles this afternoon.",
+      "answers": [
+        [
+          "paint"
+        ],
+        [
+          "shelves"
+        ],
+        [
+          "stock"
+        ],
+        [
+          "urgent"
+        ],
+        [
+          "deliver"
+        ]
+      ],
+      "explanation": {
+        "en": "You paint a wall. Boxes go on shelves. One bottle isn't enough, so it's urgent. Suppliers deliver things.",
+        "id": "Dinding dicat ('paint'), kotak diletakkan di rak ('shelves'), dan pemasok mengantarkan barang ('deliver'). Minyak tinggal satu botol, jadi itu mendesak ('urgent')."
+      }
+    },
+    {
+      "id": "a03-choose-just",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-check-a-list"
+      ],
+      "instructions": {
+        "en": "Dimas wants coffee. Choose the best answer.",
+        "id": "Dimas ingin minum kopi. Pilih jawaban yang paling tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Dimas: \"Is there any coffee?\" Yuli: \"Yes, but be careful. It's very hot. ___\"",
+      "options": [
+        "I haven't made it yet.",
+        "I've just made it.",
+        "I still have to make it."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The coffee is there, and it's very hot. So Yuli made it a very short time ago.",
+        "id": "Kopinya sudah ada dan masih sangat panas. Artinya, Yuli baru saja membuatnya: 'I've just made it'. Dua pilihan lain berarti kopinya belum ada."
+      }
+    },
+    {
+      "id": "a04-gap-just-already-yet",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-check-a-list",
+        "o2-short-report"
+      ],
+      "instructions": {
+        "en": "Dimas and Yuli are working. Type one word in each gap: 'already', 'just', 'still' or 'yet'. Use each word one time.",
+        "id": "Dimas dan Yuli sedang bekerja. Ketik satu kata di setiap bagian kosong: 'already', 'just', 'still', atau 'yet'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Dimas: \"Stop! Don't come in. I've ___ washed the floor, and it's wet.\"\nYuli: \"Sorry! Is the new lamp up?\"\nDimas: \"No, I haven't found the box ___.\"\nYuli: \"It's behind the door. I've ___ told you three times this week!\"\nDimas: \"Oh, yes. And after the lamp, we ___ have to count the change.\"",
+      "answers": [
+        [
+          "just"
+        ],
+        [
+          "yet"
+        ],
+        [
+          "already"
+        ],
+        [
+          "still"
+        ]
+      ],
+      "explanation": {
+        "en": "The floor is wet, so 'just'. With 'haven't', 'yet' is at the end. 'Three times this week' goes with 'already'. A job for later: 'still have to'.",
+        "id": "Lantainya basah, jadi baru saja dipel ('just'). Setelah 'haven't', 'yet' ada di akhir. 'Sudah tiga kali minggu ini' memakai 'already'. Pekerjaan yang masih menunggu memakai 'still have to'."
+      }
+    },
+    {
+      "id": "a05-read-note",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-to-do-list"
+      ],
+      "instructions": {
+        "en": "Yuli left this note on the door of the stall for the electrician. Read it, then complete the sentence.",
+        "id": "Yuli meninggalkan pesan ini di pintu warung untuk tukang listrik. Bacalah, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "Good afternoon! I'm sorry, I'm at the market, and the door is locked. The key is with Wulan at the flower shop next door. You don't have to look at the kitchen light. My brother has already repaired it. But the fridge isn't cold, and we have thirty bottles of milk! Yuli",
+      "stem": "The electrician must first ___.",
+      "options": [
+        "get the key",
+        "repair the fridge",
+        "check the kitchen light"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "The fridge is the job, but the door is locked. So he needs the key from the flower shop first.",
+        "id": "Pekerjaannya memang memperbaiki kulkas, tetapi pintunya terkunci. Jadi, dia harus mengambil kunci dulu di toko bunga. Lampu dapur sudah diperbaiki."
+      }
+    },
+    {
+      "id": "a06-pairs-sh-d",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-and-d"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti semua katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "shelf",
+          "b": "self",
+          "focus": "SH and S"
+        },
+        {
+          "a": "sign",
+          "b": "shine",
+          "focus": "S and SH"
+        },
+        {
+          "a": "sheet",
+          "b": "seat",
+          "focus": "SH and S"
+        },
+        {
+          "a": "card",
+          "b": "cart",
+          "focus": "final D and T"
+        },
+        {
+          "a": "sent",
+          "b": "send",
+          "focus": "final T and D"
+        },
+        {
+          "a": "ride",
+          "b": "right",
+          "focus": "final D and T"
+        }
+      ]
+    },
+    {
+      "id": "a07-reorder-rice",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-check-a-list"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Check one job on the list.",
+        "id": "Susun kata-kata berikut. Tanyakan satu pekerjaan di daftar."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "delivered",
+        "supplier",
+        "rice",
+        "Has",
+        "yet",
+        "the",
+        "the"
+      ],
+      "answer": "Has the supplier delivered the rice yet",
+      "explanation": {
+        "en": "Start with 'Has' and the person. 'Yet' is at the end of the question.",
+        "id": "Mulai dengan 'Has', lalu orangnya, lalu 'delivered'. 'Yet' ada di akhir pertanyaan."
+      }
+    },
+    {
+      "id": "a08-listen-anton",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-finished-or-late"
+      ],
+      "instructions": {
+        "en": "Anton calls about your order. Listen, then answer the question.",
+        "id": "Anton menelepon tentang pesananmu. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning! This is Anton with your two hundred eggs. I've already driven down your street three times, but there's no sign on any of the doors. I'm waiting in front of the mosque now. Could you come out and show me the way, please?",
+      "stem": "Why haven't the eggs arrived yet?",
+      "options": [
+        "Anton hasn't left home yet.",
+        "Anton has the wrong order.",
+        "Anton can't find the stall."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Anton is already in the street. But there is no sign, so he can't find your door.",
+        "id": "Anton sudah sampai di jalanmu, tetapi tidak ada papan nama. Karena itu, dia tidak bisa menemukan warungmu dan menunggu di depan masjid."
+      }
+    },
+    {
+      "id": "a09-fix-come",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-update"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "The electrician hasn't came yet.",
+      "accepted_answers": [
+        "The electrician hasn't come yet.",
+        "The electrician has not come yet."
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "After 'hasn't', use the third form of the verb: come, came, come.",
+        "id": "Setelah 'hasn't', pakai bentuk ketiga. Untuk 'come', bentuk ketiganya sama dengan bentuk dasarnya."
+      }
+    },
+    {
+      "id": "a10-gap-rules",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-check-a-list",
+        "o2-short-report"
+      ],
+      "instructions": {
+        "en": "It's the last evening. Type the right words in each gap: 'enough', 'has to', 'mustn't', 'too' or 'will'. Use each one time.",
+        "id": "Ini malam terakhir sebelum buka. Ketik kata yang tepat di setiap bagian kosong: 'enough', 'has to', 'mustn't', 'too', atau 'will'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Yuli: \"Dimas, help! This bag of rice is ___ heavy for me.\"\nDimas: \"Wait there. I ___ carry it for you.\"\nYuli: \"Thanks. Are fifteen cups ___ for tomorrow?\"\nDimas: \"No, let's get twenty more. And you ___ put them next to the stove. They're plastic!\"\nYuli: \"OK. Can we stay open all night?\"\nDimas: \"No. Every stall here ___ close at eleven. It's a rule.\"",
+      "answers": [
+        [
+          "too"
+        ],
+        [
+          "will",
+          "'ll"
+        ],
+        [
+          "enough"
+        ],
+        [
+          "mustn't",
+          "must not"
+        ],
+        [
+          "has to"
+        ]
+      ],
+      "explanation": {
+        "en": "Dimas offers help, so 'I will carry it'. Plastic near a stove is dangerous, so 'mustn't'. 'Every stall' is singular, so 'has to'.",
+        "id": "Dimas menawarkan bantuan, jadi 'I will carry it'. Plastik di dekat kompor berbahaya, jadi 'mustn't'. 'Every stall' dianggap tunggal, jadi pakai 'has to'."
+      }
+    },
+    {
+      "id": "a11-listen-set-karim",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-finished-or-late"
+      ],
+      "instructions": {
+        "en": "Karim is calling his business partner, Lina. She doesn't answer, so he leaves a message. Listen, then answer the questions.",
+        "id": "Karim menelepon rekan usahanya, Lina. Lina tidak mengangkat, jadi Karim meninggalkan pesan. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Lina, it's Karim. I'm at our juice stall. First, the good news. The shelves are up, and I've already put the glasses on them. The fridge came this morning, and it's nice and cold. Now the bad news. We don't have a sign yet. Yesterday the man at the print shop said tomorrow, and today he said tomorrow again! And I've only written half of the price tags, because I've lost my pen. Could you bring one after work? Don't worry about the fruit. The supplier will deliver it at five in the morning, and I'll be here.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Which job is late because of another person?",
+          "options": [
+            "The shelves",
+            "The sign",
+            "The price tags"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The man at the print shop hasn't finished the sign. The price tags are Karim's own job.",
+            "id": "Papan namanya terlambat karena tukang cetak terus berkata 'besok'. Label harga juga belum selesai, tetapi itu pekerjaan Karim sendiri."
+          }
+        },
+        {
+          "stem": "What does Karim need from Lina?",
+          "options": [
+            "A pen",
+            "A few glasses",
+            "Some fruit"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He has lost his pen, so he can't finish the price tags. The glasses are already there.",
+            "id": "Karim kehilangan pulpennya, jadi label harganya baru selesai separuh. Gelas sudah ada di rak, dan buah akan diantar oleh pemasok."
+          }
+        },
+        {
+          "stem": "Which jobs are finished?",
+          "options": [
+            "The fridge and the price tags",
+            "The sign and the shelves",
+            "The shelves and the fridge"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The shelves are up, and the fridge is there and cold. The sign and the price tags aren't finished.",
+            "id": "Rak sudah terpasang, dan kulkas sudah datang serta dingin. Papan nama belum ada, dan label harga baru separuh."
+          }
+        },
+        {
+          "stem": "Why will Karim be at the stall very early tomorrow?",
+          "options": [
+            "He has to finish the shelves.",
+            "He has to meet the supplier.",
+            "He has to make coffee for Lina."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The supplier will deliver the fruit at five in the morning. The shelves are already up.",
+            "id": "Pemasok akan mengantarkan buah jam lima pagi, jadi Karim harus ada di sana. Rak sudah terpasang, jadi itu bukan alasannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a12-roleplay-vera",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-check-a-list"
+      ],
+      "instructions": {
+        "en": "Check the to-do list with Vera, your business partner.",
+        "id": "Periksa daftar tugas bersama Vera, rekan usahamu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Vera are opening a small noodle stall tomorrow at nine. Vera is calling you from home, and you're at the stall. Your list: the sign is up, the walls are painted, and the change is ready. You haven't written the price tags yet, and the gas hasn't arrived yet. Vera also has a list. Ask about her jobs. Then share the last jobs.",
+        "id": "Kamu dan Vera akan membuka warung mi kecil besok jam sembilan. Vera menelepon dari rumah, dan kamu ada di warung. Daftarmu: papan nama sudah terpasang, dinding sudah dicat, dan uang kembalian sudah siap. Label harga belum kamu tulis, dan gas belum datang. Vera juga punya daftar. Tanyakan pekerjaannya, lalu bagi pekerjaan yang tersisa."
+      },
+      "tutor_role": "Vera, the learner's business partner, 45, friendly and a little nervous about tomorrow. She speaks clearly and uses short sentences at A2. She has already bought the vegetables and cooked the soup. She has just washed forty bowls. She hasn't ordered the noodles yet, because she forgot. She starts with 'Hi! It's me. Are we ready?' She asks about one job at a time: 'Have you put up the sign yet?', 'What about the price tags?' She tells the learner about her own jobs only when the learner asks. When the learner asks about the noodles or about her list, she says 'Oh no! The noodles!' and asks for help. Small surprise: near the end she says a teacher has just called, and thirty school children will come at nine. She asks 'Do we have enough chairs?' At the end she repeats who does what. If the learner says 'I already buy', she answers naturally with 'Great, you've already bought them' and goes on.",
+      "learner_role": {
+        "en": "Yourself, at the stall with your own list",
+        "id": "Dirimu sendiri, di warung dengan daftar tugasmu"
+      },
+      "goals": [
+        {
+          "en": "Say two finished jobs: 'I've already put up the sign.'",
+          "id": "Sebutkan dua pekerjaan yang sudah selesai: 'I've already put up the sign.'"
+        },
+        {
+          "en": "Say one unfinished job: 'The gas hasn't arrived yet.'",
+          "id": "Sebutkan satu hal yang belum beres: 'The gas hasn't arrived yet.'"
+        },
+        {
+          "en": "Ask Vera about her list: 'Have you ordered the noodles yet?'",
+          "id": "Tanyakan daftar Vera: 'Have you ordered the noodles yet?'"
+        },
+        {
+          "en": "Offer to do a job: 'I'll call the supplier now.'",
+          "id": "Tawarkan diri untuk satu pekerjaan: 'I'll call the supplier now.'"
+        },
+        {
+          "en": "Say what you both still have to do tonight",
+          "id": "Sebutkan apa yang masih harus kalian kerjakan malam ini"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-present-perfect-just-already-yet",
+        "g-have-to",
+        "g-will-offers-decisions"
+      ],
+      "target_vocab_ids": [
+        "v-already",
+        "v-yet",
+        "v-sign",
+        "v-change",
+        "v-price-tag",
+        "v-supplier"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-shadow-wet-shelves",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-check-a-list",
+        "o4-sh-and-d"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Listen for 'sh' in 'shelves' and 'finished'.",
+        "id": "Dengarkan setiap baris lalu tirukan. Perhatikan bunyi 'sh' dalam 'shelves' dan 'finished'."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-wet-shelves"
+    },
+    {
+      "id": "a14-read-set-two-aunties",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-to-do-list"
+      ],
+      "instructions": {
+        "en": "Rosa and Indah are opening a noodle stall in Kupang. This is their to-do list. Read it, then answer the questions.",
+        "id": "Rosa dan Indah akan membuka warung mi di Kupang. Ini daftar tugas mereka. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "TWO AUNTIES NOODLES\nWe open on Saturday at 10 a.m.!\nNotes from Friday, 2 p.m.\n\nGas: We don't have enough for one day. The gas shop closes at 3 today, and it isn't open on Saturdays. (Rosa)\n\nSign: It's here, but it's too heavy for us. My son will put it up tonight. (Indah)\n\nNoodles: I've ordered 15 kilos. The supplier will deliver them tomorrow at 7 a.m. One of us must be here with the key! (Rosa)\n\nPrice tags: I've just written the last one. My hand hurts. (Indah)\n\nChange: I haven't been to the bank yet, and it closes at 4. But my neighbour has a shop, and she can give us some tonight. (Rosa)\n\nChairs: We have 12, and we need 20. My sister will bring eight tomorrow at 9 a.m. (Indah)\n\nFloor: I've already cleaned it. Rosa, please take off your shoes! (Indah)",
+      "questions": [
+        {
+          "stem": "Which job is the most urgent?",
+          "options": [
+            "The noodles",
+            "The change",
+            "The gas"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The gas shop closes in one hour, and it isn't open on Saturday. There is no other way.",
+            "id": "Toko gas tutup satu jam lagi dan tidak buka hari Sabtu. Uang kembalian masih bisa didapat dari tetangga malam ini, dan mi sudah dipesan."
+          }
+        },
+        {
+          "stem": "How many of the seven jobs need no more work?",
+          "options": [
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Only the price tags and the floor are finished. The sign isn't up yet, and the noodles and chairs come tomorrow.",
+            "id": "Yang sudah selesai hanya label harga dan lantai. Papan nama sudah ada tetapi belum dipasang. Mi sudah dipesan, tetapi baru diantar besok. Sebagian kursi juga baru datang besok."
+          }
+        },
+        {
+          "stem": "Why isn't Rosa worried about the bank?",
+          "options": [
+            "She has already been there.",
+            "She can get change from a neighbour.",
+            "It's open again on Saturday morning."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She hasn't been to the bank, but her neighbour can give them change tonight.",
+            "id": "Rosa belum ke bank, tetapi tetangganya yang punya toko bisa memberi uang kecil malam ini."
+          }
+        },
+        {
+          "stem": "When will they have enough chairs?",
+          "options": [
+            "On Friday evening",
+            "At seven on Saturday",
+            "An hour before they open"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Twelve and eight is twenty. The eight chairs come at nine, and they open at ten.",
+            "id": "Dua belas ditambah delapan sama dengan dua puluh. Delapan kursi itu datang jam sembilan, satu jam sebelum warung buka jam sepuluh."
+          }
+        },
+        {
+          "stem": "Who has to do something tonight?",
+          "options": [
+            "Indah's son",
+            "Indah's sister",
+            "The supplier"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Indah's son will put up the sign tonight. Her sister and the supplier come tomorrow.",
+            "id": "Anak Indah akan memasang papan nama malam ini. Saudara perempuan Indah dan pemasok baru datang besok pagi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-match-offers",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-check-a-list"
+      ],
+      "instructions": {
+        "en": "There is a small problem. Match it with an offer.",
+        "id": "Ada masalah kecil. Pasangkan dengan tawaran bantuan yang cocok."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "I'm too short. I can't clean the lamp.",
+          "right": "I'll get you a chair."
+        },
+        {
+          "left": "We don't have any change yet.",
+          "right": "I'll go to the bank."
+        },
+        {
+          "left": "The supplier hasn't answered my message yet.",
+          "right": "I'll call him now."
+        },
+        {
+          "left": "These boxes are too heavy for me.",
+          "right": "I'll carry them for you."
+        },
+        {
+          "left": "Nobody can read this price tag.",
+          "right": "I'll write a new one."
+        },
+        {
+          "left": "I haven't eaten yet, and I'm very hungry.",
+          "right": "I'll make you some noodles."
+        }
+      ]
+    },
+    {
+      "id": "a16-read-aloud-shop",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-and-d"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'sh' in 'she', 'finished', 'shelves' and 'shop', and a clear 'd' at the end of 'painted', 'opened' and 'ordered'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan 'sh' dalam 'she', 'finished', 'shelves', dan 'shop', serta bunyi d yang jelas di akhir 'painted', 'opened', dan 'ordered'."
+      },
+      "scoring": "pron",
+      "text": "She has just finished the shelves. We've painted the shop, opened all the boxes and ordered the fish.",
+      "focus_phonemes": [
+        "SH",
+        "D"
+      ]
+    },
+    {
+      "id": "a17-write-update",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-update"
+      ],
+      "instructions": {
+        "en": "Write a message to your business partner.",
+        "id": "Tulislah pesan untuk rekan usahamu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your small shop or food stall opens tomorrow. Your business partner, Hamid, is on a bus and comes back tonight. Write him a message. Say two things you've already done and one thing you've just done. Say what isn't ready yet. Then ask him to do one job tonight, or say what you'll do.",
+        "id": "Toko atau warung kecilmu akan buka besok. Rekan usahamu, Hamid, sedang naik bus dan baru kembali malam ini. Tulislah pesan untuknya. Sebutkan dua hal yang sudah kamu kerjakan dan satu hal yang baru saja kamu kerjakan. Sebutkan apa yang belum siap. Lalu minta dia mengerjakan satu hal malam ini, atau katakan apa yang akan kamu lakukan."
+      },
+      "content_points": [
+        "a greeting to Hamid",
+        "two jobs with 'already'",
+        "one job with 'just'",
+        "one thing that isn't ready, with 'not yet' or 'still have to'",
+        "a request or an offer for tonight"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hamid, I already paint wall. Sign already. Electrician not yet come. Price tag not yet. You come fast please."
+        },
+        {
+          "band": "at",
+          "text": "Hi Hamid! Here's the news from the shop. I've already painted the door and put up the sign. I've just finished the price tags too. But the electrician hasn't come yet, so we don't have a light in the kitchen. I'll call him again now. We still have to count the change. Can you do that tonight? See you soon! Tari"
+        },
+        {
+          "band": "above",
+          "text": "Hi Hamid! How's the bus? Don't worry, everything is going well here. I've already put up the sign, and two people have stopped and taken photos of it! The supplier has delivered the rice and the oil, and I've just put the last price tag on the shelf. Now I have to sit down for five minutes. There are only two problems. The electrician hasn't come yet, but he's on the way. And we don't have enough change, because the bank was too busy this morning. Could you ask your brother for some small notes? We mustn't forget that, because our first customers will come at six! I'll cook dinner for you, so please don't eat on the bus. See you tonight, Tari"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 150
+    },
+    {
+      "id": "a18-speak-report",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-short-report"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tomorrow is a big day: your shop opens, or there's a family party or a school event. You're the leader of a small team. Give the team a short report. Say what the big day is. Say what you've already done, and what you've just finished. Then say what isn't ready yet and what you all still have to do.",
+        "id": "Besok hari besar: tokomu buka, atau ada pesta keluarga atau acara sekolah. Kamu memimpin sebuah tim kecil. Sampaikan laporan singkat kepada tim. Sebutkan acaranya. Ceritakan apa yang sudah selesai dan apa yang baru saja selesai. Lalu sebutkan apa yang belum siap dan apa yang masih harus kalian kerjakan."
+      },
+      "content_points": [
+        "what the big day is",
+        "two finished jobs, with 'already' or 'just'",
+        "one thing that isn't ready, with 'yet'",
+        "what the team still has to do"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Tomorrow open shop. We already clean. We already buy chair. Food not yet. Tonight must cook. Thank you."
+        },
+        {
+          "band": "at",
+          "text": "Hello, everyone. Our food stall opens tomorrow at seven. We've already cleaned the kitchen, and we've bought thirty chairs. Agus has just put up the sign, and it looks great. But the drinks haven't arrived yet. We still have to write the price tags and cook the chicken. Please come at five. Thank you!"
+        },
+        {
+          "band": "above",
+          "text": "Good evening, team, and thank you for your hard work! Tomorrow is my grandmother's birthday. She'll be ninety, and a hundred and twenty people are coming. So, where are we? We've already put up the tent and ordered the cake, and Sinta has just tried the microphone. You could hear her three streets away! But there are still two unfinished jobs on my list. The chairs haven't arrived yet, and that's urgent. Joni, could you call the driver after this? And we still have to hide the photos, because Grandma mustn't see them before the party. We have enough food for two hundred people, so please don't cook any more! Sleep well, and see you at six."
+        }
+      ],
+      "min_words": 25,
+      "max_words": 140
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-just-already-yet",
+      "a10-gap-rules",
+      "a11-listen-set-karim",
+      "a14-read-set-two-aunties",
+      "a18-speak-report",
+      "a17-write-update",
+      "a09-fix-come"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-present-perfect-just-already-yet",
+      "g-have-to",
+      "g-must-mustnt",
+      "g-will-offers-decisions",
+      "g-too-enough"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-customer"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-supplier"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sign"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-shelf"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-price-tag"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-change"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-put-up"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-paint"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-deliver"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-order"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-urgent"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-on-the-way"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-just"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-already"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-yet"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-still"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-perfect-just-already-yet"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-have-to"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-will-offers-decisions"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-sh-shop"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-d"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The new point is the present perfect with just, already and yet; the other four points come back from earlier units. Indonesian leads the learner wrong in five places: 'sudah' gives 'I already buy' with no 'have'; 'belum' gives 'not yet come', with 'yet' in the wrong place; 'baru saja' and 'baru' are 'just' and 'new'; 'yet' is 'sudah' in a question and 'belum' after 'not'; and offers lose 'will' ('I call him now')."
+  }
+}
