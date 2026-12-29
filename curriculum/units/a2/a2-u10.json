@@ -1,0 +1,1377 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u10",
+  "level": "A2",
+  "sequence": 10,
+  "title": {
+    "en": "How did you two meet?",
+    "id": "Dulu ketemunya bagaimana?"
+  },
+  "theme": "how_we_met",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u09"
+  ],
+  "objectives": [
+    {
+      "id": "o1-interview-couple",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can interview an older couple or two old friends about how they met.",
+        "id": "Saya bisa mewawancarai pasangan lansia atau dua sahabat lama tentang awal pertemuan mereka."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-tell-how-met",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can tell the story of how two people met and what happened after that.",
+        "id": "Saya bisa menceritakan bagaimana dua orang bertemu dan apa yang terjadi setelahnya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-grandparent-story",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can follow a grandparent's story about the past and put the events in order.",
+        "id": "Saya bisa mengikuti cerita kakek atau nenek tentang masa lalu dan mengurutkan peristiwanya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-v-and-vowels",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'v' sound in 'love' and 'lived', and hear the different vowels in 'back' and 'met'.",
+        "id": "Saya bisa mengucapkan bunyi 'v' dalam 'love' dan 'lived', serta membedakan bunyi vokal dalam 'back' dan 'met'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-love-story",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short love story and understand why the people did what they did.",
+        "id": "Saya bisa membaca kisah cinta pendek dan memahami alasan di balik tindakan tokohnya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-album-story",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short story for a family album about how two people met.",
+        "id": "Saya bisa menulis cerita pendek untuk album keluarga tentang bagaimana dua orang bertemu."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-couple",
+        "lemma": "couple",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pasangan (dua orang)"
+        },
+        "example": "An old couple lives upstairs. They have a noisy bird."
+      },
+      {
+        "id": "v-fall-in-love",
+        "lemma": "fall in love",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jatuh cinta"
+        },
+        "example": "They fell in love in their last year at university."
+      },
+      {
+        "id": "v-get-married",
+        "lemma": "get married",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menikah"
+        },
+        "example": "My parents got married in a very small mosque."
+      },
+      {
+        "id": "v-anniversary",
+        "lemma": "anniversary",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "hari jadi, ulang tahun pernikahan"
+        },
+        "example": "It was their anniversary, so they had dinner by the sea."
+      },
+      {
+        "id": "v-best-friend",
+        "lemma": "best friend",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sahabat"
+        },
+        "example": "Her best friend lives in Balikpapan now."
+      },
+      {
+        "id": "v-make-friends",
+        "lemma": "make friends",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berteman, mendapat teman baru"
+        },
+        "example": "I made friends with a girl on my bus."
+      },
+      {
+        "id": "v-each-other",
+        "lemma": "each other",
+        "pos": "pronoun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "satu sama lain, saling"
+        },
+        "example": "The two brothers phoned each other every Sunday."
+      },
+      {
+        "id": "v-letter",
+        "lemma": "letter",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "surat"
+        },
+        "example": "He wrote a long letter to his grandmother."
+      },
+      {
+        "id": "v-stamp",
+        "lemma": "stamp",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "prangko"
+        },
+        "example": "There was a stamp with a red bird on it."
+      },
+      {
+        "id": "v-send",
+        "lemma": "send",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengirim"
+        },
+        "example": "Did you send her a birthday card?"
+      },
+      {
+        "id": "v-miss",
+        "lemma": "miss",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "merindukan, kangen"
+        },
+        "example": "I miss my old classmates."
+      },
+      {
+        "id": "v-move-away",
+        "lemma": "move away",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pindah ke tempat lain"
+        },
+        "example": "Our neighbours moved away in June."
+      },
+      {
+        "id": "v-stay-in-touch",
+        "lemma": "stay in touch",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "tetap berhubungan"
+        },
+        "example": "We stayed in touch by phone."
+      },
+      {
+        "id": "v-lose-touch",
+        "lemma": "lose touch",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "kehilangan kontak"
+        },
+        "example": "I changed my number, and we lost touch."
+      },
+      {
+        "id": "v-keep",
+        "lemma": "keep",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menyimpan"
+        },
+        "example": "My aunt kept all her school books."
+      },
+      {
+        "id": "v-photo-album",
+        "lemma": "photo album",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "album foto"
+        },
+        "example": "The photo album is on the top shelf."
+      },
+      {
+        "id": "v-at-first",
+        "lemma": "at first",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "awalnya, mula-mula"
+        },
+        "example": "At first I didn't like my new school."
+      },
+      {
+        "id": "v-one-day",
+        "lemma": "one day",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "suatu hari"
+        },
+        "example": "One day a letter arrived from Canada."
+      },
+      {
+        "id": "v-later",
+        "lemma": "later",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kemudian"
+        },
+        "example": "Two weeks later he phoned her."
+      },
+      {
+        "id": "v-in-the-end",
+        "lemma": "in the end",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "akhirnya"
+        },
+        "example": "In the end she said yes."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-past-simple-questions",
+        "name": "Questions about the past",
+        "pattern": "When / Where / How / Why + did + person + verb: How did you meet? Did + person + verb: Did you write to her? Yes, I did. / No, I didn't. Fixed phrases for follow-up questions: What happened next? And then?",
+        "note": {
+          "en": "'Did' shows the past, so the verb after it does not change: 'did you meet', not 'did you met'.",
+          "id": "'Did' sudah menunjukkan waktu lampau, jadi kata kerjanya kembali ke bentuk dasar: 'did you meet', bukan 'did you met'."
+        }
+      },
+      {
+        "id": "g-past-simple-irregular",
+        "name": "Irregular past verbs in a life story",
+        "pattern": "meet - met, fall - fell, get - got, write - wrote, send - sent, keep - kept, leave - left, find - found, give - gave, become - became, tell - told. The form is the same for all people: I met, she met.",
+        "note": {
+          "en": "Learn these past forms with the verb. They have no -ed.",
+          "id": "Bentuk lampau ini tidak memakai -ed, jadi hafalkan bersama kata kerjanya."
+        }
+      },
+      {
+        "id": "g-past-simple-regular",
+        "name": "Regular past verbs in a life story",
+        "pattern": "verb + -ed: talk - talked, stay - stayed. verb ending in -e + -d: move - moved, live - lived, love - loved, phone - phoned.",
+        "note": {
+          "en": "Add -ed, or only -d after 'e'. Every past verb in a story needs its past form.",
+          "id": "Dalam bahasa Indonesia cukup ada kata 'dulu' di awal cerita. Dalam bahasa Inggris, setiap kata kerja dalam cerita harus berbentuk lampau."
+        }
+      },
+      {
+        "id": "g-because-so",
+        "name": "because and so in a story",
+        "pattern": "what happened + because + reason: I wrote to her because I missed her. reason + , so + result: I missed her, so I wrote to her.",
+        "note": {
+          "en": "'Because' gives the reason. 'So' gives the result. Use only one of them.",
+          "id": "'Because' (karena) diikuti alasan, 'so' (jadi) diikuti akibat. Pakai salah satu saja."
+        }
+      },
+      {
+        "id": "g-frequency-adverbs",
+        "name": "always, often, never with past verbs",
+        "pattern": "person + always / often / sometimes / hardly ever / never + past verb: He often wrote to me. was / were + always / never: She was always late.",
+        "note": {
+          "en": "The place is the same as in the present: before the verb, but after 'was' and 'were'.",
+          "id": "Letaknya sama seperti dalam kalimat masa kini: sebelum kata kerja, tetapi sesudah 'was' dan 'were'."
+        }
+      }
+    ],
+    "functions": [
+      "telling_a_life_story",
+      "asking_follow_up_questions"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-v-loved",
+        "focus": "The 'v' sound in 'love' and 'lived', not 'f' or 'p'",
+        "phonemes": [
+          "V"
+        ],
+        "examples": [
+          "love",
+          "lived",
+          "moved",
+          "never"
+        ]
+      },
+      {
+        "id": "p-ae-eh",
+        "focus": "The vowel in 'back' and the vowel in 'met'",
+        "phonemes": [
+          "AE",
+          "EH"
+        ],
+        "examples": [
+          "back",
+          "stamp",
+          "met",
+          "letter"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-love-friends",
+      "kind": "explanation",
+      "text": {
+        "en": "Two people meet, fall in love and get married. Say 'get married to' a person, not 'with'. But for a new friend, say 'make friends with'.",
+        "id": "'Get married' berarti menikah. Kita berkata 'menikah dengan', tetapi dalam bahasa Inggris pakai 'to': 'She got married to Hadi'. Untuk berteman, frasanya 'make friends with'."
+      },
+      "examples": [
+        {
+          "en": "My aunt got married to a baker.",
+          "id": "Bibi saya menikah dengan seorang pembuat roti."
+        },
+        {
+          "en": "We made friends on the first day.",
+          "id": "Kami berteman sejak hari pertama."
+        }
+      ]
+    },
+    {
+      "id": "pr-in-touch",
+      "kind": "explanation",
+      "text": {
+        "en": "Your friend moves away. You write and phone: you stay in touch. Nobody writes or phones: you lose touch. 'I miss you' is a feeling. 'I missed the bus' says that you were too late for it.",
+        "id": "'Stay in touch' berarti tetap berhubungan lewat surat, telepon, atau pesan. Kebalikannya 'lose touch'. 'Miss' punya dua arti: 'I miss you' berarti saya kangen kamu, sedangkan 'I missed the bus' berarti saya ketinggalan bus."
+      },
+      "examples": [
+        {
+          "en": "Adi moved away, but we stayed in touch.",
+          "id": "Adi pindah, tetapi kami tetap berhubungan."
+        },
+        {
+          "en": "I miss my sister a lot.",
+          "id": "Saya kangen sekali pada kakak perempuan saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-past-forms",
+      "kind": "explanation",
+      "text": {
+        "en": "Some past verbs have -ed: moved, stayed, talked. Many story verbs do not: meet, met; fall, fell; write, wrote; send, sent; keep, kept; get, got; become, became.",
+        "id": "Sebagian kata kerja lampau memakai -ed: 'moved', 'stayed'. Banyak kata kerja dalam cerita berubah bentuk: 'met', 'fell', 'wrote', 'sent', 'kept', 'got'. 'Become' (menjadi) berubah menjadi 'became'."
+      },
+      "examples": [
+        {
+          "en": "He wrote to her every week, and she kept his letters.",
+          "id": "Dia menulis surat kepadanya setiap minggu, dan surat-surat itu disimpannya."
+        },
+        {
+          "en": "They met in May and got married in October.",
+          "id": "Mereka bertemu pada bulan Mei dan menikah pada bulan Oktober."
+        }
+      ]
+    },
+    {
+      "id": "pr-ask-did",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'did' and the short verb: 'How did you meet?', 'Did you like him?' The verb does not change.",
+        "id": "Orang sering keliru berkata 'How did you met?'. Tanda lampaunya cukup satu, yaitu 'did', jadi kata kerjanya tetap 'meet'."
+      },
+      "examples": [
+        {
+          "en": "Where did you live then?",
+          "id": "Waktu itu kalian tinggal di mana?"
+        },
+        {
+          "en": "Did she answer your letter? Yes, she did.",
+          "id": "Apakah dia membalas suratmu? Ya."
+        }
+      ]
+    },
+    {
+      "id": "pr-story-words",
+      "kind": "explanation",
+      "text": {
+        "en": "These words help the listener: at first, one day, two years later, in the end. Put the number before 'later'.",
+        "id": "Kata-kata ini menunjukkan urutan cerita: 'at first' (awalnya), 'one day' (suatu hari), 'two years later' (dua tahun kemudian), 'in the end' (akhirnya). 'At first' berarti keadaannya berubah setelah itu."
+      },
+      "examples": [
+        {
+          "en": "At first we didn't talk. One day he lost his ticket, and I helped him.",
+          "id": "Awalnya kami tidak saling bicara. Suatu hari tiketnya hilang, dan saya membantunya."
+        },
+        {
+          "en": "In the end they opened a cafe together.",
+          "id": "Akhirnya mereka membuka kafe bersama."
+        }
+      ]
+    },
+    {
+      "id": "pr-why-and-how-often",
+      "kind": "explanation",
+      "text": {
+        "en": "Say why with 'because' or 'so'. Say how often with 'always', 'often' or 'never', before the past verb.",
+        "id": "Cerita jadi lebih hidup dengan alasan dan kebiasaan. 'Always', 'often', dan 'never' diletakkan sebelum kata kerja lampau, tetapi sesudah 'was' dan 'were'."
+      },
+      "examples": [
+        {
+          "en": "She always sat near the door because the room was hot.",
+          "id": "Dia selalu duduk dekat pintu karena ruangan itu panas."
+        },
+        {
+          "en": "He was never on time, so I often waited in the rain.",
+          "id": "Dia tidak pernah tepat waktu, jadi saya sering menunggu di tengah hujan."
+        }
+      ]
+    },
+    {
+      "id": "pr-follow-up",
+      "kind": "tip",
+      "text": {
+        "en": "A good listener asks more: 'Really?', 'What happened next?', 'How did you feel?', 'Why did you do that?'",
+        "id": "Pendengar yang baik tidak hanya berkata 'OK'. Tanggapi dulu dengan 'Really?', lalu ajukan pertanyaan lanjutan dari jawaban yang baru kamu dengar."
+      },
+      "examples": [
+        {
+          "en": "I left my job that day. Really? What did you do then?",
+          "id": "Hari itu saya berhenti bekerja. Oh ya? Lalu apa yang kamu lakukan?"
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "For 'v' in 'love' and 'lived', your top teeth touch your bottom lip, and you use your voice. Open your mouth wide for 'back', and less for 'met'.",
+        "id": "Untuk 'v', sentuhkan gigi atas ke bibir bawah, lalu keluarkan suara. Jangan menggantinya dengan f atau p. Vokal 'back' diucapkan dengan mulut terbuka lebar, sedangkan vokal 'met' mirip e dalam 'bebek'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-stamp",
+      "title": "The girl with the letters",
+      "context": {
+        "en": "Intan talks to her neighbours, Harun and Mariam. They are an old couple, and Intan loves their stories.",
+        "id": "Intan mengobrol dengan tetangganya, Harun dan Mariam. Mereka pasangan lansia, dan Intan suka sekali cerita mereka."
+      },
+      "turns": [
+        {
+          "speaker": "Intan",
+          "text": "How did you two meet?"
+        },
+        {
+          "speaker": "Harun",
+          "text": "At the post office in Makassar, in 1978. I worked there."
+        },
+        {
+          "speaker": "Mariam",
+          "text": "I came in every Monday with a letter for my sister."
+        },
+        {
+          "speaker": "Intan",
+          "text": "Did you like each other at first?"
+        },
+        {
+          "speaker": "Harun",
+          "text": "I did! But she hardly ever spoke to me."
+        },
+        {
+          "speaker": "Mariam",
+          "text": "I was nervous!"
+        },
+        {
+          "speaker": "Intan",
+          "text": "So what happened next?"
+        },
+        {
+          "speaker": "Harun",
+          "text": "One day she forgot her stamp. I bought one for her and sent the letter."
+        },
+        {
+          "speaker": "Mariam",
+          "text": "I was so happy. The next Monday I brought him a cake."
+        },
+        {
+          "speaker": "Intan",
+          "text": "Lovely! When did you get married?"
+        },
+        {
+          "speaker": "Harun",
+          "text": "Three years later. First I moved away to Ambon for my job."
+        },
+        {
+          "speaker": "Intan",
+          "text": "Oh no! How did you stay in touch?"
+        },
+        {
+          "speaker": "Harun",
+          "text": "We wrote to each other every week. I kept all her letters."
+        },
+        {
+          "speaker": "Intan",
+          "text": "And Mariam, did your sister keep your letters too?"
+        },
+        {
+          "speaker": "Mariam",
+          "text": "My sister? Well, she lived in the next street."
+        },
+        {
+          "speaker": "Harun",
+          "text": "What? You never told me that!"
+        },
+        {
+          "speaker": "Intan",
+          "text": "So why did you write to her every week?"
+        },
+        {
+          "speaker": "Mariam",
+          "text": "Because I liked the man at the post office."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-love-story"
+      ],
+      "instructions": {
+        "en": "Match each word or phrase with its meaning.",
+        "id": "Pasangkan setiap kata atau frasa dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "fall in love",
+          "right": "jatuh cinta"
+        },
+        {
+          "left": "get married",
+          "right": "menikah"
+        },
+        {
+          "left": "couple",
+          "right": "pasangan"
+        },
+        {
+          "left": "make friends",
+          "right": "mendapat teman baru"
+        },
+        {
+          "left": "move away",
+          "right": "pindah ke tempat lain"
+        },
+        {
+          "left": "stay in touch",
+          "right": "tetap berhubungan"
+        },
+        {
+          "left": "lose touch",
+          "right": "kehilangan kontak"
+        },
+        {
+          "left": "miss",
+          "right": "merindukan"
+        }
+      ]
+    },
+    {
+      "id": "a02-gap-hotel-friends",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-tell-how-met",
+        "o6-write-album-story"
+      ],
+      "instructions": {
+        "en": "Read the story of two friends. Fill the gaps with these words. Use each one time: 'at first', 'each other', 'later', 'letters', 'one day', 'touch'.",
+        "id": "Bacalah cerita dua sahabat ini. Isi bagian kosong dengan kata-kata berikut, masing-masing satu kali: 'at first', 'each other', 'later', 'letters', 'one day', 'touch'."
+      },
+      "scoring": "deterministic",
+      "text": "Tono and Stefan worked in the same hotel in Batam. ___ they didn't talk, because Tono was always busy. But ___ the lift stopped, and they were in it for two hours! They told ___ about their families and their favourite food. A year ___ Stefan moved away to Germany. They wrote long ___ every month, so they never lost ___. Now Stefan is back, and they have a small restaurant together.",
+      "answers": [
+        [
+          "At first"
+        ],
+        [
+          "one day"
+        ],
+        [
+          "each other"
+        ],
+        [
+          "later"
+        ],
+        [
+          "letters"
+        ],
+        [
+          "touch"
+        ]
+      ],
+      "explanation": {
+        "en": "'At first' is for the start of a story, and then things change. 'One day' starts the big event. Here 'a year' goes with 'later'.",
+        "id": "'At first' dipakai untuk keadaan awal yang kemudian berubah, sedangkan 'one day' membuka kejadian penting. Di sini 'later' didahului lama waktunya: 'a year later'."
+      }
+    },
+    {
+      "id": "a03-shadow-stamp",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-interview-couple",
+        "o4-v-and-vowels"
+      ],
+      "instructions": {
+        "en": "Listen to Intan, Harun and Mariam. Repeat each line.",
+        "id": "Dengarkan Intan, Harun, dan Mariam, lalu tirukan setiap baris."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-stamp"
+    },
+    {
+      "id": "a04-choose-often",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-tell-how-met"
+      ],
+      "instructions": {
+        "en": "Choose the right words for the story.",
+        "id": "Pilih kata-kata yang tepat untuk cerita ini."
+      },
+      "scoring": "deterministic",
+      "stem": "Mariam: \"Harun was in Ambon and I was in Makassar, but we ___.\"",
+      "options": [
+        "wrote often letters",
+        "were often wrote letters",
+        "often wrote letters",
+        "often write letters"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'Often' goes before the verb, and the story is in the past: 'often wrote'. There is no 'were' before 'wrote'.",
+        "id": "'Often' diletakkan sebelum kata kerja, dan karena ceritanya di masa lampau, pakai 'wrote'. Jangan menambahkan 'were' sebelum kata kerja lampau."
+      }
+    },
+    {
+      "id": "a05-gap-ferry",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-tell-how-met",
+        "o6-write-album-story"
+      ],
+      "instructions": {
+        "en": "Yusuf tells the story of his parents. Write the verbs in brackets in the past.",
+        "id": "Yusuf menceritakan kisah orang tuanya. Tulis kata kerja dalam kurung dalam bentuk lampau."
+      },
+      "scoring": "deterministic",
+      "text": "My parents ___ (meet) on a ferry in 1992. My father ___ (sit) down next to my mother because there ___ (not be) any other seats. They ___ (talk) for three hours. Then the ferry ___ (arrive), and my mother ___ (leave) her hat on the seat. My father ___ (find) it and ran after her.",
+      "answers": [
+        [
+          "met"
+        ],
+        [
+          "sat"
+        ],
+        [
+          "weren't",
+          "were not"
+        ],
+        [
+          "talked"
+        ],
+        [
+          "arrived"
+        ],
+        [
+          "left"
+        ],
+        [
+          "found"
+        ]
+      ],
+      "explanation": {
+        "en": "'Talk' and 'arrive' are regular: talked, arrived. The others have their own past forms: met, sat, left, found. 'Seats' is plural, so say 'weren't'.",
+        "id": "'Talk' dan 'arrive' beraturan: 'talked', 'arrived'. Yang lain punya bentuk sendiri: 'met', 'sat', 'left', 'found'. 'Seats' jamak, jadi pakai 'weren't'."
+      }
+    },
+    {
+      "id": "a06-reorder-touch",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-interview-couple"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make Intan's question.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan Intan."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "touch",
+        "did",
+        "after",
+        "stay",
+        "How",
+        "that",
+        "in",
+        "you"
+      ],
+      "answer": "How did you stay in touch after that",
+      "explanation": {
+        "en": "The order is: question word, 'did', person, verb. The time words come at the end.",
+        "id": "Urutannya: kata tanya, 'did', orangnya, lalu kata kerja. Keterangan waktu 'after that' ada di akhir."
+      }
+    },
+    {
+      "id": "a07-match-because-so",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o5-read-love-story",
+        "o2-tell-how-met"
+      ],
+      "instructions": {
+        "en": "Match the two halves. Look carefully at 'because' and 'so'.",
+        "id": "Pasangkan kedua bagian kalimat. Perhatikan 'because' dan 'so'."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "I didn't have her address, so",
+          "right": "I never sent the letter."
+        },
+        {
+          "left": "I kept the letter because",
+          "right": "it was the first one from him."
+        },
+        {
+          "left": "The bus was full, so",
+          "right": "he gave me his seat."
+        },
+        {
+          "left": "We missed the last bus because",
+          "right": "the film finished after midnight."
+        },
+        {
+          "left": "It was our anniversary, so",
+          "right": "he brought me flowers."
+        }
+      ]
+    },
+    {
+      "id": "a08-pairs-v-vowels",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-and-vowels"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "van",
+          "b": "fan",
+          "focus": "V and F"
+        },
+        {
+          "a": "very",
+          "b": "ferry",
+          "focus": "V and F"
+        },
+        {
+          "a": "vet",
+          "b": "pet",
+          "focus": "V and P"
+        },
+        {
+          "a": "man",
+          "b": "men",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sad",
+          "b": "said",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "pan",
+          "b": "pen",
+          "focus": "AE and EH"
+        }
+      ]
+    },
+    {
+      "id": "a09-listen-radio",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-grandparent-story"
+      ],
+      "instructions": {
+        "en": "A man talks on the radio about his wife. Listen and complete the sentence.",
+        "id": "Seorang pria bercerita di radio tentang istrinya. Dengarkan, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "We met in 2009, at a friend's birthday party in Padang. At first we were just friends, because I lived in Padang and she lived in Medan. But we phoned each other every night. We got married five years later, on a very rainy Saturday.",
+      "stem": "They got married in ___.",
+      "options": [
+        "2005",
+        "2009",
+        "2014"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "They met in 2009 and got married five years later. That is 2014.",
+        "id": "Mereka bertemu tahun 2009 dan menikah lima tahun kemudian, jadi tahun 2014. Tahun 2009 adalah tahun mereka bertemu."
+      }
+    },
+    {
+      "id": "a10-read-piano",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-love-story"
+      ],
+      "instructions": {
+        "en": "Read the story. Then answer the questions.",
+        "id": "Bacalah cerita ini, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "NO MUSIC TONIGHT\n\nIn 1994 Paulo lived in a small flat in Porto. Every evening he heard a piano upstairs. He loved the music, but he never saw the person at the piano.\n\nOne evening the house was quiet. Paulo waited, but there was no music. So he wrote a short letter and put it under the door upstairs: \"Are you OK? I miss the piano.\"\n\nIn the morning there was an answer under his door. \"I'm fine, but my piano is broken. Teresa.\"\n\nPaulo fixed radios in a shop. He didn't know anything about pianos, but he found a book in the library and read it for three nights. On Saturday he went upstairs with his bag and worked for five hours.\n\nIn the end the piano sounded terrible, and they both laughed for a long time.\n\nTeresa bought a new piano, but she kept the old one. Today there are flowers on it, and next to them there is a photo of a wedding: hers and Paulo's.",
+      "questions": [
+        {
+          "stem": "Why did Paulo write to Teresa?",
+          "options": [
+            "Because her music was very loud",
+            "Because he was worried about her",
+            "Because he had a piano for her"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "There was no music that evening, so he asked, 'Are you OK?'",
+            "id": "Malam itu tidak ada musik seperti biasanya, jadi dia bertanya 'Are you OK?'. Itu tanda bahwa dia khawatir."
+          }
+        },
+        {
+          "stem": "Why did Paulo go to the library?",
+          "options": [
+            "He needed help with a new kind of job.",
+            "He wrote his letters there.",
+            "He knew that Teresa worked there."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He fixed radios, not pianos, so he read a book about pianos first.",
+            "id": "Paulo biasa memperbaiki radio, bukan piano. Karena itu dia mencari buku tentang piano dulu."
+          }
+        },
+        {
+          "stem": "How was the piano after Paulo's work?",
+          "options": [
+            "It was fine, so Teresa sold it.",
+            "It was still bad, so Teresa was angry with him.",
+            "It was still bad, but Teresa wasn't angry."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "It sounded terrible, but they both laughed.",
+            "id": "Bunyinya 'terrible' (jelek sekali), tetapi keduanya tertawa. Jadi, Teresa tidak marah."
+          }
+        },
+        {
+          "stem": "Teresa has a new piano. Why did she keep the old one?",
+          "options": [
+            "It was the start of her story with Paulo.",
+            "She played it better than the new one.",
+            "There was no space for a new piano."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They met because of the old piano, and now their wedding photo is on it. She has a new piano for her music.",
+            "id": "Mereka bertemu karena piano tua itu, dan sekarang foto pernikahan mereka ada di atasnya. Teresa punya piano baru, jadi dia tidak perlu memainkan yang lama."
+          }
+        },
+        {
+          "stem": "Put the events in order.",
+          "options": [
+            "a book, a letter, a quiet evening, a wedding",
+            "a quiet evening, a letter, a book, a wedding",
+            "a letter, a quiet evening, a wedding, a book"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "First the music stopped. Then he wrote, and after her answer he read a book. The wedding came later.",
+            "id": "Mula-mula musiknya berhenti, lalu Paulo menulis surat. Setelah mendapat jawaban, dia membaca buku. Pernikahannya terjadi kemudian."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a11-gap-interview",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-interview-couple"
+      ],
+      "instructions": {
+        "en": "Intan interviews a man at the market. Type one word in each gap: 'did', 'get', 'what' or 'why'. You need one of the words twice.",
+        "id": "Intan mewawancarai seorang pria di pasar. Ketik satu kata di setiap bagian kosong: 'did', 'get', 'what', atau 'why'. Ada satu kata yang dipakai dua kali."
+      },
+      "scoring": "deterministic",
+      "text": "Intan: \"When ___ you and your wife meet?\"\nMan: \"In 2001. She sold fish here.\"\nIntan: \"___ did you buy from her?\"\nMan: \"Two big fish.\"\nIntan: \"___ you talk to her that day?\"\nMan: \"No, I didn't. I was nervous.\"\nIntan: \"___ did you go back?\"\nMan: \"Because I liked her, and the fish was good!\"\nIntan: \"And when did you ___ married?\"\nMan: \"One year and a lot of fish later.\"",
+      "answers": [
+        [
+          "did"
+        ],
+        [
+          "What"
+        ],
+        [
+          "Did"
+        ],
+        [
+          "Why"
+        ],
+        [
+          "get"
+        ]
+      ],
+      "explanation": {
+        "en": "Every past question here needs 'did'. The answer 'Because ...' tells you the question word is 'why'. After 'did', say 'get', not 'got'.",
+        "id": "Semua pertanyaan lampau ini memakai 'did'. Jawaban 'Because ...' menunjukkan kata tanyanya 'why'. Setelah 'did' pakai 'get', bukan 'got'."
+      }
+    },
+    {
+      "id": "a12-read-aloud-bus",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-and-vowels"
+      ],
+      "instructions": {
+        "en": "Read aloud. Say 'v' in 'lived', 'loved' and 'moved', and say 'back' and 'met' with different vowels.",
+        "id": "Bacalah dengan suara keras. Ucapkan bunyi v dalam 'lived', 'loved', dan 'moved', serta bedakan vokal 'back' dan 'met'."
+      },
+      "scoring": "pron",
+      "text": "We met at the back of the school bus. I loved her funny stories, and we lived in the same village. Then she moved away, but I never forgot her.",
+      "focus_phonemes": [
+        "V",
+        "AE",
+        "EH"
+      ]
+    },
+    {
+      "id": "a13-roleplay-mateo",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-interview-couple"
+      ],
+      "instructions": {
+        "en": "Interview your neighbour, Mateo.",
+        "id": "Wawancarai tetanggamu, Mateo."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You make a small book of stories about the people in your street. Today you interview Mateo. He is 71, he comes from Spain, and he lives in Yogyakarta with his wife, Rahayu. Ask him how they met and what happened after that.",
+        "id": "Kamu membuat buku kecil berisi cerita warga di jalanmu. Hari ini kamu mewawancarai Mateo. Usianya 71 tahun, dia berasal dari Spanyol, dan tinggal di Yogyakarta bersama istrinya, Rahayu. Tanyakan bagaimana mereka bertemu dan apa yang terjadi setelah itu."
+      },
+      "tutor_role": "Mateo, 71, a warm man who enjoys his memories and speaks in short, simple sentences. His story: in 1979 he was a tourist. He got off a bus in the wrong village. Rahayu lived there, and she drew a map for him. He went home to Spain, but he missed her. He wrote her a letter. Small surprise: the letter came back because the address was wrong, so he wrote to the bus company, and the driver took the letter to her. They wrote to each other for three years. He came back in 1982, and they got married in 1983. He still has the map. Mateo gives only one part of the story in each turn, so that the learner has to ask for the next part. If the learner only says 'OK' or 'good', he waits and says, 'You can ask me more!' In the middle he asks one question back: 'And you? How did you meet your best friend?' He uses the past simple and does not use harder past forms.",
+      "learner_role": {
+        "en": "Yourself, a friendly neighbour with a notebook",
+        "id": "Dirimu sendiri, seorang tetangga yang ramah dengan buku catatan"
+      },
+      "goals": [
+        {
+          "en": "Ask how they met: 'How did you two meet?'",
+          "id": "Tanyakan bagaimana mereka bertemu: 'How did you two meet?'"
+        },
+        {
+          "en": "Ask for the next part: 'What happened next?'",
+          "id": "Minta kelanjutan ceritanya: 'What happened next?'"
+        },
+        {
+          "en": "Ask how they stayed in touch",
+          "id": "Tanyakan bagaimana mereka tetap berhubungan"
+        },
+        {
+          "en": "Ask one question with 'why'",
+          "id": "Ajukan satu pertanyaan dengan 'why'"
+        },
+        {
+          "en": "Find out when they got married",
+          "id": "Cari tahu kapan mereka menikah"
+        },
+        {
+          "en": "Answer Mateo's question about your best friend",
+          "id": "Jawab pertanyaan Mateo tentang sahabatmu"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-past-simple-questions",
+        "g-past-simple-irregular",
+        "g-because-so"
+      ],
+      "target_vocab_ids": [
+        "v-stay-in-touch",
+        "v-get-married",
+        "v-miss",
+        "v-letter",
+        "v-best-friend"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-listen-grandma",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-grandparent-story"
+      ],
+      "instructions": {
+        "en": "A grandmother shows her family an old photo. Listen, then answer the questions.",
+        "id": "Seorang nenek menunjukkan foto lama kepada keluarganya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Do you see the girl next to me? That's Wati. We met at school in Solo because we had the same bag. One day I took her bag home, and she took mine! After that we always sat together. Two years later her family moved away to Medan, and I gave her my bag. At first we wrote to each other every month, but then I got married, and we lost touch. Last year my grandson found her on the internet. And do you know what? She still has my bag!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "How did the two girls become friends?",
+          "options": [
+            "They took the wrong bags home.",
+            "Their families lived in the same house.",
+            "Wati gave her a new bag."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The bags were the same. Each girl took the other girl's bag, and after that they sat together.",
+            "id": "Tas mereka sama, jadi keduanya salah membawa pulang tas. Setelah kejadian itu, mereka selalu duduk bersama."
+          }
+        },
+        {
+          "stem": "Put the events in order.",
+          "options": [
+            "the letters, Wati goes to Medan, the wedding",
+            "Wati goes to Medan, the wedding, the letters",
+            "Wati goes to Medan, the letters, the wedding"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Wati's family moved first. Then the girls wrote letters. After the wedding there were no more letters.",
+            "id": "Keluarga Wati pindah dulu, lalu mereka berkirim surat. Setelah Nenek menikah, mereka kehilangan kontak."
+          }
+        },
+        {
+          "stem": "How did Grandma find Wati again?",
+          "options": [
+            "She went back to their old school.",
+            "Somebody in the family looked online.",
+            "Wati sent a letter to her old address."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Her grandson found Wati on the internet.",
+            "id": "'Grandson' berarti cucu laki-laki. Dialah yang menemukan Wati lewat internet."
+          }
+        },
+        {
+          "stem": "Where is Grandma's old school bag now?",
+          "options": [
+            "In Solo",
+            "Nobody knows",
+            "With Wati"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She gave Wati the bag, and Wati still has it.",
+            "id": "Nenek memberikan tasnya kepada Wati sebelum Wati pindah, dan Wati masih menyimpannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-read-album",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-love-story",
+        "o6-write-album-story"
+      ],
+      "instructions": {
+        "en": "Read this page from a photo album. Choose the right text for photo 2.",
+        "id": "Bacalah satu halaman album foto ini. Pilih teks yang tepat untuk foto 2."
+      },
+      "scoring": "deterministic",
+      "passage": "PHOTO 1, 1988\nThe school library. We were in the same class, but we weren't friends. He always talked, and I liked quiet places!\n\nPHOTO 2, 1990\n?\n\nPHOTO 3, 1994\nOur wedding day in Malang. It rained all day, so all our guests had wet shoes.",
+      "stem": "Which text goes with photo 2?",
+      "options": [
+        "Our first home. We didn't have any chairs, so we always ate on the floor.",
+        "Our last day at school. He asked for my address, and I gave it to him.",
+        "My first day in his class. I didn't know anybody there."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "In 1988 they were in the same class. In 1994 they got married. The address comes between the two, and their first home comes later.",
+        "id": "Tahun 1988 mereka sudah sekelas, dan tahun 1994 mereka menikah. Meminta alamat cocok di antara keduanya. Rumah pertama mereka baru ada setelah menikah."
+      }
+    },
+    {
+      "id": "a16-speak-how-they-met",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-tell-how-met"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a friend the story of how two people met. They can be your parents, two friends, or you and your best friend. Say when and where they met, what happened at first, what happened later, and one reason with 'because' or 'so'. You can also invent the story.",
+        "id": "Ceritakan kepada seorang teman bagaimana dua orang bertemu. Mereka boleh orang tuamu, dua temanmu, atau kamu dan sahabatmu. Sebutkan kapan dan di mana mereka bertemu, bagaimana awalnya, apa yang terjadi kemudian, dan satu alasan dengan 'because' atau 'so'. Kamu juga boleh mengarang ceritanya."
+      },
+      "content_points": [
+        "when and where the two people met",
+        "what happened at first",
+        "what happened later or in the end",
+        "one reason with 'because' or 'so'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My father meet my mother in bus. My mother is beautiful. They married. Now have three child."
+        },
+        {
+          "band": "at",
+          "text": "My parents met in 1995 at a bakery in Bogor. My mother worked there. My father came every morning, but at first he only bought bread and said thank you. One day it rained a lot, so he stayed and they talked. Two years later they got married. He still buys bread there."
+        },
+        {
+          "band": "above",
+          "text": "This is the story of my best friend, Rini, and me. We met in 2010 on our first day at university in Bandung. At first I didn't like her because she always asked questions in class, and I was tired and hungry. But one day I was ill, and she came to my room with soup and all her notes. We talked for hours and found out that we loved the same old songs. After university she moved away to Japan, so we hardly ever see each other now. But we stayed in touch, and last month she phoned me and said, 'I got married!' I cried because I was so happy."
+        }
+      ],
+      "min_words": 25,
+      "max_words": 140
+    },
+    {
+      "id": "a17-fix-did-met",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o1-interview-couple",
+        "o6-write-album-story"
+      ],
+      "instructions": {
+        "en": "This question has one mistake. Write it correctly.",
+        "id": "Pertanyaan ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Where did your grandparents met?",
+      "accepted_answers": [
+        "Where did your grandparents meet?"
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "'Did' already shows the past, so the verb is 'meet'.",
+        "id": "'Did' sudah menunjukkan waktu lampau, jadi kata kerjanya kembali ke bentuk dasar, yaitu 'meet'."
+      }
+    },
+    {
+      "id": "a18-write-album",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-album-story"
+      ],
+      "instructions": {
+        "en": "Write a short story for a family album.",
+        "id": "Tulislah cerita pendek untuk album keluarga."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your family makes a photo album for the children in the family. Write the text for one old photo of two people: a couple or two friends. Write when and where they met, what happened next, why it happened, and how they are now. You can use a true story or invent one.",
+        "id": "Keluargamu membuat album foto untuk anak-anak di keluarga kalian. Tulis teks untuk satu foto lama berisi dua orang: pasangan atau dua sahabat. Tulis kapan dan di mana mereka bertemu, apa yang terjadi selanjutnya, alasannya, dan keadaan mereka sekarang. Kamu boleh memakai kisah nyata atau mengarangnya."
+      },
+      "content_points": [
+        "when and where the two people met",
+        "what happened next",
+        "a reason with 'because' or 'so'",
+        "how the two people are now"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "This is my uncle and his wife. They meet in market. My uncle like her. They married in 2000."
+        },
+        {
+          "band": "at",
+          "text": "This is Grandpa Karim and his best friend, Tomi. They met in 1970 at a football match in Surabaya. Grandpa lost his shoe, so Tomi gave him one of his. They laughed and became friends. Tomi moved away to Bali, but they wrote letters every month. Now they are old, and they still watch football together on the phone."
+        },
+        {
+          "band": "above",
+          "text": "Look at this photo carefully, children. The young woman with the big umbrella is your grandmother, and the man without an umbrella is me! We met in 1981 outside the cinema in Medan. It rained, and I didn't have an umbrella because I was always forgetful. She said, 'Come here, you silly man.' At first I didn't know her name, so I went back to the cinema every Saturday for a month. In the end I saw her again. We fell in love, got married and moved to this house. She still carries the umbrella, and I still forget mine."
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-ferry",
+      "a11-gap-interview",
+      "a14-listen-grandma",
+      "a10-read-piano",
+      "a16-speak-how-they-met",
+      "a17-fix-did-met",
+      "a18-write-album"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-past-simple-questions",
+      "g-past-simple-irregular",
+      "g-past-simple-regular",
+      "g-because-so",
+      "g-frequency-adverbs"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-fall-in-love"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-get-married"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-move-away"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stay-in-touch"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lose-touch"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-miss"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-each-other"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-keep"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-at-first"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-later"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-in-the-end"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-irregular"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-because-so"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-v-loved"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ae-eh"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. 'What happened next?' is a fixed phrase. Indonesian leads the learner wrong in three places: no past form after 'dulu', 'did you met' with the past shown twice, and 'get married with' from 'menikah dengan'."
+  }
+}
