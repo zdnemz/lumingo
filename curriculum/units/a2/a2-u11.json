@@ -1,0 +1,1379 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u11",
+  "level": "A2",
+  "sequence": 11,
+  "title": {
+    "en": "I'd like a haircut, please",
+    "id": "Saya mau potong rambut"
+  },
+  "theme": "at_the_hairdresser",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u10"
+  ],
+  "objectives": [
+    {
+      "id": "o1-make-appointment",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can make an appointment and explain politely what I would like.",
+        "id": "Saya bisa membuat janji dan menjelaskan dengan sopan apa yang saya inginkan."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-describe-haircut",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe the haircut I want with the help of a photo.",
+        "id": "Saya bisa menggambarkan potongan rambut yang saya inginkan dengan bantuan foto."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-day-time-price",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand the day, the time and the price when someone books a haircut by phone.",
+        "id": "Saya bisa memahami hari, jam, dan harga saat seseorang memesan jadwal potong rambut lewat telepon."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-sh-and-u-vowels",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'sh' sound in 'short', and hear the different vowels in 'could' and 'shampoo'.",
+        "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'short', serta membedakan bunyi vokal dalam 'could' dan 'shampoo'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-choose-place",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a price list and customer reviews, and choose a place for a haircut.",
+        "id": "Saya bisa membaca daftar harga dan ulasan pelanggan, lalu memilih tempat potong rambut."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-change-time",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a polite message to change the time of an appointment.",
+        "id": "Saya bisa menulis pesan sopan untuk mengubah jam janji temu."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-haircut",
+        "lemma": "haircut",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "potong rambut, potongan rambut"
+        },
+        "example": "Nice haircut! Where did you go?"
+      },
+      {
+        "id": "v-hairdresser",
+        "lemma": "hairdresser",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penata rambut"
+        },
+        "example": "My hairdresser always asks about my children."
+      },
+      {
+        "id": "v-barber",
+        "lemma": "barber",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tukang cukur"
+        },
+        "example": "The barber near the station opens at seven."
+      },
+      {
+        "id": "v-make-an-appointment",
+        "lemma": "make an appointment",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "membuat janji (jadwal)"
+        },
+        "example": "I phoned the salon and made an appointment."
+      },
+      {
+        "id": "v-book",
+        "lemma": "book",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memesan (jadwal, tempat)"
+        },
+        "example": "You can book by phone or online."
+      },
+      {
+        "id": "v-available",
+        "lemma": "available",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tersedia, masih kosong"
+        },
+        "example": "Is four o'clock still available?"
+      },
+      {
+        "id": "v-change-the-time",
+        "lemma": "change the time",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengubah jam"
+        },
+        "example": "Could we change the time to half past three?"
+      },
+      {
+        "id": "v-review",
+        "lemma": "review",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "ulasan"
+        },
+        "example": "The salon has a lot of good reviews."
+      },
+      {
+        "id": "v-fringe",
+        "lemma": "fringe",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "poni"
+        },
+        "example": "Her fringe is always in her eyes."
+      },
+      {
+        "id": "v-curly",
+        "lemma": "curly",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "keriting, ikal"
+        },
+        "example": "All three brothers have curly hair."
+      },
+      {
+        "id": "v-straight",
+        "lemma": "straight",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lurus"
+        },
+        "example": "My hair is straight, but my son's isn't."
+      },
+      {
+        "id": "v-beard",
+        "lemma": "beard",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "janggut, jenggot"
+        },
+        "example": "My grandfather has a short white beard."
+      },
+      {
+        "id": "v-shampoo",
+        "lemma": "shampoo",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sampo, keramas"
+        },
+        "example": "Is a shampoo free with the haircut?"
+      },
+      {
+        "id": "v-scissors",
+        "lemma": "scissors",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "gunting"
+        },
+        "example": "The scissors are next to the mirror."
+      },
+      {
+        "id": "v-mirror",
+        "lemma": "mirror",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "cermin, kaca"
+        },
+        "example": "He looked in the mirror and laughed."
+      },
+      {
+        "id": "v-dye",
+        "lemma": "dye",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mengecat (rambut)"
+        },
+        "example": "She dyes her hair red every December."
+      },
+      {
+        "id": "v-trim",
+        "lemma": "trim",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "potong rambut sedikit, merapikan rambut"
+        },
+        "example": "It's only a trim, so it's cheaper."
+      },
+      {
+        "id": "v-a-bit",
+        "lemma": "a bit shorter",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sedikit lebih pendek"
+        },
+        "example": "This side is a bit shorter than that one."
+      },
+      {
+        "id": "v-on-top",
+        "lemma": "on top",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "di bagian atas"
+        },
+        "example": "It's longer on top now."
+      },
+      {
+        "id": "v-at-the-back",
+        "lemma": "at the back",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "di bagian belakang"
+        },
+        "example": "Is my hair straight at the back?"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-would-like",
+        "name": "I'd like ... and Would you like ...?",
+        "pattern": "I'd like + thing: I'd like a trim, please. I'd like to + verb: I'd like to make an appointment. What would you like? Would you like + thing? Yes, please. / No, thank you. 'd = would.",
+        "note": {
+          "en": "'I'd like' is a polite 'I want'. 'I like' is different: it is about things you enjoy.",
+          "id": "'I'd like' adalah cara sopan untuk berkata 'saya mau'. 'I like' berbeda, artinya 'saya suka'."
+        }
+      },
+      {
+        "id": "g-could-requests",
+        "name": "Could you ...? and Could I ...?",
+        "pattern": "Could you + verb, please? Could you wash it first, please? Could I / we + verb? Could I come on Friday? Answers: Of course. / Sure. / I'm sorry, but ...",
+        "note": {
+          "en": "'Could you' asks another person to do something. 'Could I' asks for something for you. No 'to' after 'could'.",
+          "id": "'Could you' meminta orang lain melakukan sesuatu, seperti 'bisa tolong'. 'Could I' meminta izin atau kesempatan untuk dirimu sendiri. Jangan memakai 'to' setelah 'could'."
+        }
+      },
+      {
+        "id": "g-comparatives",
+        "name": "shorter, longer, more expensive",
+        "pattern": "short adjective + -er: shorter, longer, straighter. adjective ending in -y: curlier. long adjective: more expensive. + than: shorter than this. a bit + comparative: a bit longer.",
+        "note": {
+          "en": "Use the comparative for a change: 'a bit shorter, please'.",
+          "id": "Di salon, perbandingan dipakai untuk meminta perubahan: 'a bit shorter' berarti sedikit lebih pendek dari sekarang."
+        }
+      },
+      {
+        "id": "g-this-that-these-those",
+        "name": "this photo, that style",
+        "pattern": "this / that + one thing: this photo, that mirror. these / those + two or more: these scissors, those photos. this one, that one.",
+        "note": {
+          "en": "'This' and 'these' are near you. 'That' and 'those' are not near. 'Scissors' is plural: these scissors.",
+          "id": "'This' dan 'these' untuk yang dekat, 'that' dan 'those' untuk yang jauh. Satu gunting pun tetap jamak: 'these scissors'."
+        }
+      }
+    ],
+    "functions": [
+      "making_an_appointment",
+      "asking_politely"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-sh-short",
+        "focus": "The 'sh' sound in 'short' and 'shampoo', not 's'",
+        "phonemes": [
+          "SH"
+        ],
+        "examples": [
+          "short",
+          "shampoo",
+          "shoulder",
+          "wash"
+        ]
+      },
+      {
+        "id": "p-uh-uw",
+        "focus": "The short vowel in 'could' and the long vowel at the end of 'shampoo'",
+        "phonemes": [
+          "UH",
+          "UW"
+        ],
+        "examples": [
+          "could",
+          "look",
+          "shampoo",
+          "two"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-people-places",
+      "kind": "explanation",
+      "text": {
+        "en": "A hairdresser cuts, washes and dyes hair in a salon. A barber cuts men's hair and beards. 'A trim' is a small haircut.",
+        "id": "'Hairdresser' bekerja di salon, sedangkan 'barber' adalah tukang cukur pria. 'A trim' berarti rambut hanya dirapikan sedikit, bukan dipotong pendek."
+      },
+      "examples": [
+        {
+          "en": "I go to the same barber every month.",
+          "id": "Saya pergi ke tukang cukur yang sama setiap bulan."
+        },
+        {
+          "en": "Just a trim today, please.",
+          "id": "Hari ini dirapikan sedikit saja."
+        }
+      ]
+    },
+    {
+      "id": "pr-i-had-a-haircut",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I had a haircut' or 'I'd like a haircut'. 'I cut my hair' says that you did it, with your own scissors!",
+        "id": "Dalam bahasa Indonesia, 'saya potong rambut' biasanya berarti tukang cukur yang memotong. Dalam bahasa Inggris, 'I cut my hair' berarti kamu memotongnya sendiri. Jadi, pakai 'I had a haircut'."
+      },
+      "examples": [
+        {
+          "en": "I had a haircut on Saturday.",
+          "id": "Hari Sabtu saya potong rambut."
+        }
+      ]
+    },
+    {
+      "id": "pr-id-like",
+      "kind": "explanation",
+      "text": {
+        "en": "'I want a haircut' is not very polite. Say 'I'd like a haircut, please'. Before a verb, add 'to': 'I'd like to book'.",
+        "id": "'I want ...' terdengar kurang sopan di tempat layanan. Pakai 'I'd like' + benda, atau 'I'd like to' + kata kerja. Bunyi 'd' di sini pelan sekali, tetapi jangan dihilangkan saat menulis."
+      },
+      "examples": [
+        {
+          "en": "I'd like to see some photos first.",
+          "id": "Saya mau lihat beberapa foto dulu."
+        },
+        {
+          "en": "Would you like a cup of tea? Yes, please.",
+          "id": "Mau minum teh? Mau, terima kasih."
+        }
+      ]
+    },
+    {
+      "id": "pr-could",
+      "kind": "explanation",
+      "text": {
+        "en": "'Could you ...?' and 'Could I ...?' are more polite than 'can'. Here 'could' is about now or a later time, not about the past.",
+        "id": "'Could' terdengar lebih sopan daripada 'can'. Di sini 'could' bukan bentuk lampau. Mulai dengan 'Could you' kalau orang lain yang melakukan, dan 'Could I' kalau kamu sendiri."
+      },
+      "examples": [
+        {
+          "en": "Could you cut the fringe first, please?",
+          "id": "Bisa tolong potong poninya dulu?"
+        },
+        {
+          "en": "Could I pay by card?",
+          "id": "Boleh saya bayar dengan kartu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-a-bit-shorter",
+      "kind": "explanation",
+      "text": {
+        "en": "Say how and where: 'a bit shorter at the back', 'longer on top'. Show a photo and say 'like this' or 'shorter than this'.",
+        "id": "Sebutkan perubahannya, lalu tempatnya: 'a bit shorter at the back'. Kalau membawa foto, katakan 'like this' (seperti ini) atau 'shorter than this' (lebih pendek dari ini)."
+      },
+      "examples": [
+        {
+          "en": "Could you make it a bit straighter on this side?",
+          "id": "Bisa dibuat sedikit lebih lurus di sisi ini?"
+        },
+        {
+          "en": "I'd like it longer than in that photo.",
+          "id": "Saya mau lebih panjang daripada di foto itu."
+        }
+      ]
+    },
+    {
+      "id": "pr-phone-steps",
+      "kind": "explanation",
+      "text": {
+        "en": "On the phone: say what you'd like, ask for a day, listen to the times, say your name, and say the day and time again.",
+        "id": "Saat menelepon salon: sebutkan keperluanmu, tanyakan harinya, dengarkan jam yang tersedia, sebutkan nama, lalu ulangi hari dan jamnya. Ingat, 'half past two' berarti setengah tiga."
+      },
+      "examples": [
+        {
+          "en": "So that's Friday at half past two. Thank you!",
+          "id": "Jadi, hari Jumat jam setengah tiga. Terima kasih!"
+        }
+      ]
+    },
+    {
+      "id": "pr-say-sorry",
+      "kind": "tip",
+      "text": {
+        "en": "To change a time, say sorry, give a short reason, and ask with 'Could I ...?'. A small reason is fine.",
+        "id": "Untuk mengubah jam janji temu, minta maaf, beri alasan singkat, lalu bertanya dengan 'Could I ...?'. Alasannya tidak perlu panjang."
+      },
+      "examples": [
+        {
+          "en": "I'm sorry, but I have a class at four. Could I come at five?",
+          "id": "Maaf, saya ada kelas jam empat. Boleh saya datang jam lima?"
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "Make your lips round for 'sh' in 'short'. 'Could' has a short vowel, and the 'l' is silent. 'Shampoo' ends with a long 'oo'.",
+        "id": "Untuk 'sh' dalam 'short', bulatkan bibir seperti saat menyuruh orang diam. Vokal 'could' pendek, dan huruf l-nya tidak dibaca. Akhir kata 'shampoo' panjang, tidak seperti 'sampo'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-by-phone",
+      "title": "A call to the salon",
+      "context": {
+        "en": "Fiona phones Lena's Salon in Denpasar. Wayan answers the phone.",
+        "id": "Fiona menelepon Lena's Salon di Denpasar. Wayan yang menerima teleponnya."
+      },
+      "turns": [
+        {
+          "speaker": "Wayan",
+          "text": "Good morning, Lena's Salon. This is Wayan."
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Good morning. I'd like to make an appointment for a haircut, please."
+        },
+        {
+          "speaker": "Wayan",
+          "text": "Of course. When would you like to come?"
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Could I come on Thursday afternoon?"
+        },
+        {
+          "speaker": "Wayan",
+          "text": "I'm sorry, we're full on Thursday. Friday is quieter. Half past two and four o'clock are available."
+        },
+        {
+          "speaker": "Fiona",
+          "text": "Half past two, please."
+        },
+        {
+          "speaker": "Wayan",
+          "text": "Could I have your name and phone number?"
+        },
+        {
+          "speaker": "Fiona",
+          "text": "It's Fiona, and my number is five five five, zero one four two."
+        },
+        {
+          "speaker": "Wayan",
+          "text": "Thank you, Fiona. See you on Friday at half past two."
+        }
+      ]
+    },
+    {
+      "id": "d-wrong-photo",
+      "title": "The wrong photo",
+      "context": {
+        "en": "Yudi is in Lena's chair. He has a photo on his phone.",
+        "id": "Yudi sudah duduk di kursi salon Lena. Dia membawa foto di ponselnya."
+      },
+      "turns": [
+        {
+          "speaker": "Lena",
+          "text": "Hello, Yudi! What would you like today?"
+        },
+        {
+          "speaker": "Yudi",
+          "text": "I'd like a new haircut, please. Could you cut it like this?"
+        },
+        {
+          "speaker": "Lena",
+          "text": "Er, Yudi, that's a cat."
+        },
+        {
+          "speaker": "Yudi",
+          "text": "Oh no, wrong photo! This one, please."
+        },
+        {
+          "speaker": "Lena",
+          "text": "Ah, that's nice. His hair is straight, and yours is curly, so it's a bit different."
+        },
+        {
+          "speaker": "Yudi",
+          "text": "Is that a problem?"
+        },
+        {
+          "speaker": "Lena",
+          "text": "No, but curly hair always looks shorter. Would you like it longer on top?"
+        },
+        {
+          "speaker": "Yudi",
+          "text": "Yes, please. And could you cut it shorter at the back? It's so hot this month."
+        },
+        {
+          "speaker": "Lena",
+          "text": "Sure. Would you like a shampoo first?"
+        },
+        {
+          "speaker": "Yudi",
+          "text": "How much is it?"
+        },
+        {
+          "speaker": "Lena",
+          "text": "It's free with a haircut."
+        },
+        {
+          "speaker": "Yudi",
+          "text": "Then yes, please!"
+        },
+        {
+          "speaker": "Lena",
+          "text": "Here's the mirror. Is it OK at the back?"
+        },
+        {
+          "speaker": "Yudi",
+          "text": "It's great! Could you take a photo for next time?"
+        },
+        {
+          "speaker": "Lena",
+          "text": "Good idea. Then you have a photo without a cat."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-describe-haircut"
+      ],
+      "instructions": {
+        "en": "What is it? Match each sentence with the word.",
+        "id": "Apa ini? Pasangkan setiap kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You cut hair or paper with them.",
+          "right": "scissors"
+        },
+        {
+          "left": "You wash your hair with it.",
+          "right": "shampoo"
+        },
+        {
+          "left": "You can see your face in it.",
+          "right": "mirror"
+        },
+        {
+          "left": "It's the short hair above your eyes.",
+          "right": "fringe"
+        },
+        {
+          "left": "It's the hair on a man's face.",
+          "right": "beard"
+        },
+        {
+          "left": "It's a very small haircut.",
+          "right": "trim"
+        },
+        {
+          "left": "He cuts men's hair in a small shop.",
+          "right": "barber"
+        },
+        {
+          "left": "A customer writes it about a shop or a salon.",
+          "right": "review"
+        }
+      ]
+    },
+    {
+      "id": "a02-choose-id-like",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-make-appointment"
+      ],
+      "instructions": {
+        "en": "You are at the salon. Choose the right answer for Lena.",
+        "id": "Kamu sedang di salon. Pilih jawaban yang tepat untuk Lena."
+      },
+      "scoring": "deterministic",
+      "stem": "Lena: \"Hello! What would you like today?\"\nYou: \"___\"",
+      "options": [
+        "I like a trim, please.",
+        "I'd like a trim, please.",
+        "I would a trim, please."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Lena asks 'What would you like?', so answer with 'I'd like'. 'I like' is about things you enjoy.",
+        "id": "Pertanyaannya 'What would you like?', jadi jawabannya 'I'd like ...'. 'I like a trim' berarti kamu suka, bukan meminta. 'Would' juga tidak bisa dipakai tanpa 'like'."
+      }
+    },
+    {
+      "id": "a03-shadow-phone",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-make-appointment",
+        "o4-sh-and-u-vowels"
+      ],
+      "instructions": {
+        "en": "Listen to the phone call. Repeat each line.",
+        "id": "Dengarkan percakapan telepon ini, lalu tirukan setiap baris."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-by-phone"
+    },
+    {
+      "id": "a04-gap-polite",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-make-appointment"
+      ],
+      "instructions": {
+        "en": "Complete the conversation at the barber's. Type 'could', 'like' or 'would'. You need each word two times.",
+        "id": "Lengkapi percakapan di tempat cukur ini. Ketik 'could', 'like', atau 'would'. Setiap kata dipakai dua kali."
+      },
+      "scoring": "deterministic",
+      "text": "Barber: \"Good afternoon! What ___ you like?\"\nRudi: \"I'd ___ a haircut for my son, please.\"\nBarber: \"Of course. ___ he like it short?\"\nRudi: \"Yes, but not very short. ___ you cut it like this photo?\"\nBarber: \"No problem.\"\nRudi: \"And I'd ___ to wait here with him. ___ I sit on this chair?\"\nBarber: \"Sure.\"",
+      "answers": [
+        [
+          "would"
+        ],
+        [
+          "like"
+        ],
+        [
+          "Would"
+        ],
+        [
+          "Could"
+        ],
+        [
+          "like"
+        ],
+        [
+          "Could"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'would' with 'like'. Use 'could' with another verb, such as 'cut' or 'sit', to ask politely.",
+        "id": "'Would' berpasangan dengan 'like'. Untuk meminta dengan kata kerja lain seperti 'cut' atau 'sit', pakai 'could'."
+      }
+    },
+    {
+      "id": "a05-dictation-back",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o2-describe-haircut",
+        "o4-sh-and-u-vowels"
+      ],
+      "instructions": {
+        "en": "Listen to a customer. Write the sentence.",
+        "id": "Dengarkan seorang pelanggan, lalu tulis kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Could you make it a bit shorter at the back, please?",
+      "accepted_answers": [
+        "Could you make it a bit shorter at the back, please?",
+        "Could you make it a bit shorter at the back please?"
+      ]
+    },
+    {
+      "id": "a06-read-rafi",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o6-change-time"
+      ],
+      "instructions": {
+        "en": "Read the two messages. Then complete the sentence.",
+        "id": "Bacalah dua pesan ini, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Lena. This is Rafi. I have an appointment with you tomorrow, on Tuesday, at ten. I'm sorry, but my boss changed the time of our meeting, so I'm not free. Could I come at the same time on Wednesday?\n\nHello, Rafi. No problem! But I'm with another customer from nine to eleven on Wednesday, and then I have lunch for an hour. Could you come after my lunch?\nLena",
+      "stem": "Lena would like to see Rafi on Wednesday at ___.",
+      "options": [
+        "ten",
+        "eleven",
+        "twelve"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Lena is with a customer from nine to eleven, and then she has lunch for an hour. So she is free at twelve.",
+        "id": "Lena melayani pelanggan lain sampai jam sebelas, lalu makan siang selama satu jam. Jadi, dia baru bisa jam dua belas, bukan jam sepuluh seperti permintaan Rafi."
+      }
+    },
+    {
+      "id": "a07-gap-salon-words",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-describe-haircut",
+        "o5-choose-place"
+      ],
+      "instructions": {
+        "en": "Fiona talks about her new salon. Fill the gaps with these words. Use each one time: 'available', 'booked', 'curly', 'dye', 'haircut', 'straight'.",
+        "id": "Fiona bercerita tentang salon barunya. Isi bagian kosong dengan kata-kata berikut, masing-masing satu kali: 'available', 'booked', 'curly', 'dye', 'haircut', 'straight'."
+      },
+      "scoring": "deterministic",
+      "text": "Last week I had a ___ at a new salon. I ___ online, and it was easy. Friday was full, but Saturday was still ___. My sister came with me. My hair is very ___, like dry spaghetti. Her hair is ___, like cooked noodles, and it's always bigger in wet weather! She didn't ___ it this time, so it's still black.",
+      "answers": [
+        [
+          "haircut"
+        ],
+        [
+          "booked"
+        ],
+        [
+          "available"
+        ],
+        [
+          "straight"
+        ],
+        [
+          "curly"
+        ],
+        [
+          "dye"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'have a haircut' and 'book online'. Dry spaghetti is straight, and cooked noodles are curly. After 'didn't', use the short verb 'dye'.",
+        "id": "Frasanya 'have a haircut' dan 'book online'. Spageti kering itu lurus, sedangkan mi matang keriting. Setelah 'didn't', pakai bentuk dasar 'dye'."
+      }
+    },
+    {
+      "id": "a08-listen-meutia",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-day-time-price"
+      ],
+      "instructions": {
+        "en": "Meutia phones a hairdresser. You hear only Meutia, not the hairdresser. Listen, then answer the questions.",
+        "id": "Meutia menelepon seorang penata rambut. Kamu hanya mendengar suara Meutia. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, this is Meutia. I'd like to book a haircut for my son, please. Could we come on Thursday? Oh, you're closed. Then Friday? Sorry, one o'clock is bad, because he's at school. Three o'clock is better. How much is it for a child? Forty thousand? And for me? I'd like a trim, too. Sixty thousand, OK. So that's two people on Friday at three. Could you say the name of your street again, please? Thank you. Goodbye!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Why don't they go on Thursday?",
+          "options": [
+            "The salon isn't open.",
+            "Her son has school.",
+            "Meutia works that day."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She says, 'Oh, you're closed.' School is the problem on Friday at one.",
+            "id": "Meutia berkata 'Oh, you're closed.' Sekolah anaknya menjadi alasan untuk hari Jumat jam satu, bukan hari Kamis."
+          }
+        },
+        {
+          "stem": "When is the appointment?",
+          "options": [
+            "On Thursday at three",
+            "On Friday at one",
+            "On Friday at three"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She says no to one o'clock on Friday, and then she takes three o'clock.",
+            "id": "Jam satu tidak bisa karena anaknya masih di sekolah, jadi dia memilih jam tiga pada hari Jumat."
+          }
+        },
+        {
+          "stem": "How much do they pay together?",
+          "options": [
+            "Forty thousand rupiah",
+            "One hundred thousand rupiah",
+            "Sixty thousand rupiah"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Forty thousand for her son and sixty thousand for Meutia make one hundred thousand.",
+            "id": "Empat puluh ribu untuk anaknya ditambah enam puluh ribu untuk Meutia sama dengan seratus ribu."
+          }
+        },
+        {
+          "stem": "Why does Meutia ask a question at the end?",
+          "options": [
+            "She isn't sure about the place.",
+            "She'd like a different day.",
+            "She isn't sure about the price."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She asks for the name of the street again, so the place isn't clear.",
+            "id": "Dia meminta nama jalannya diulangi, jadi yang belum jelas baginya adalah tempatnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a09-reorder-appointment",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-make-appointment"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a polite sentence for a phone call.",
+        "id": "Susun kata-kata berikut menjadi kalimat sopan untuk percakapan telepon."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "an",
+        "my",
+        "like",
+        "make",
+        "mother",
+        "appointment",
+        "to",
+        "I'd",
+        "for"
+      ],
+      "answer": "I'd like to make an appointment for my mother",
+      "explanation": {
+        "en": "After 'I'd like', use 'to' and a verb. 'For my mother' comes at the end.",
+        "id": "Setelah 'I'd like', pakai 'to' + kata kerja. 'For my mother' menjelaskan untuk siapa janji itu, jadi letaknya di akhir."
+      }
+    },
+    {
+      "id": "a10-match-situations",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-make-appointment",
+        "o2-describe-haircut"
+      ],
+      "instructions": {
+        "en": "What do you say? Match each situation with a polite sentence.",
+        "id": "Apa yang kamu ucapkan? Pasangkan setiap situasi dengan kalimat yang sopan."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You didn't hear the price.",
+          "right": "Could you say that again, please?"
+        },
+        {
+          "left": "You're thirsty.",
+          "right": "Could I have some water, please?"
+        },
+        {
+          "left": "The photo on the hairdresser's phone is very small.",
+          "right": "Could I see that photo on a bigger screen?"
+        },
+        {
+          "left": "Your fringe is in your eyes.",
+          "right": "I'd like it a bit shorter here, please."
+        },
+        {
+          "left": "Your last haircut was very short.",
+          "right": "I'd like it longer than last time, please."
+        },
+        {
+          "left": "You are the hairdresser, and your customer is hot.",
+          "right": "Would you like a cold drink?"
+        }
+      ]
+    },
+    {
+      "id": "a11-read-aloud-shampoo",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-and-u-vowels"
+      ],
+      "instructions": {
+        "en": "Read aloud. Round your lips for 'sh'. Say a short vowel in 'could' and 'look', and a long one in 'shampoo'.",
+        "id": "Bacalah dengan suara keras. Bulatkan bibir untuk 'sh'. Ucapkan vokal pendek dalam 'could' dan 'look', serta vokal panjang dalam 'shampoo'."
+      },
+      "scoring": "pron",
+      "text": "Could you look at this photo? She has short hair. I'd like a shampoo first, and then could you cut mine a bit shorter, too?",
+      "focus_phonemes": [
+        "SH",
+        "UH",
+        "UW"
+      ]
+    },
+    {
+      "id": "a12-speak-photo",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-describe-haircut"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You are in the hairdresser's chair. In your hand there is a photo of a haircut (you can invent it). Tell the hairdresser about your hair now and the hair in the photo. Then say what you'd like: at the back, on top or at the front. Ask for one thing with 'Could you ...?'",
+        "id": "Kamu duduk di kursi salon dan memegang foto potongan rambut (boleh kamu bayangkan sendiri). Jelaskan kepada penata rambut seperti apa rambutmu sekarang dan rambut di foto itu. Lalu sebutkan apa yang kamu inginkan: di belakang, di atas, atau di depan. Minta satu hal dengan 'Could you ...?'"
+      },
+      "content_points": [
+        "the speaker's hair now",
+        "the hair in the photo, with a comparison such as 'shorter than mine'",
+        "what the speaker would like, and where",
+        "one polite request with 'Could you'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I want hair like photo. My hair long. Photo short. Cut here please."
+        },
+        {
+          "band": "at",
+          "text": "Hello. I'd like a haircut like this photo, please. My hair is long and straight now. Her hair is shorter than mine, and she has a fringe. I'd like it a bit longer than this at the back. Could you wash it first, please?"
+        },
+        {
+          "band": "above",
+          "text": "Good morning! Could you have a look at this photo, please? It's my cousin, and I love her new haircut. My hair is curlier than hers, so maybe it's a bit more difficult. I'd like it short at the back, but could you leave it longer on top? I had a very short fringe last year, and I looked like a little boy, so no fringe this time, please. I'd also like a different colour, but dye is expensive here. How much is it for only the front?"
+        }
+      ],
+      "min_words": 20,
+      "max_words": 120
+    },
+    {
+      "id": "a13-gap-compare-this",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-haircut"
+      ],
+      "instructions": {
+        "en": "Lena and a customer look at photos. Lena has one photo in her hand, and two more photos are on the wall. Type 'this' or 'those', or change the word in brackets.",
+        "id": "Lena dan seorang pelanggan melihat foto. Satu foto ada di tangan Lena, dan dua foto lain ada di dinding. Ketik 'this' atau 'those', atau ubah kata dalam kurung."
+      },
+      "scoring": "deterministic",
+      "text": "Lena: \"Look at ___ photo here in my hand. Do you like it?\"\nCustomer: \"It's nice, but I'd like it a bit ___ (long) than that.\"\nLena: \"Then look at ___ two photos on the wall.\"\nCustomer: \"The first one is good. Her hair is ___ (curly) than mine, but I like the fringe. How much is it?\"\nLena: \"It's a bit ___ (expensive) than a trim. It's ninety thousand.\"",
+      "answers": [
+        [
+          "this"
+        ],
+        [
+          "longer"
+        ],
+        [
+          "those"
+        ],
+        [
+          "curlier",
+          "more curly"
+        ],
+        [
+          "more expensive"
+        ]
+      ],
+      "explanation": {
+        "en": "One photo in her hand: 'this'. Two photos on the wall: 'those'. Short words take -er, 'curly' becomes 'curlier', and 'expensive' takes 'more'.",
+        "id": "Satu foto di tangan memakai 'this', dua foto yang jauh memakai 'those'. Kata pendek diberi -er, 'curly' menjadi 'curlier', dan 'expensive' memakai 'more'."
+      }
+    },
+    {
+      "id": "a14-read-three-places",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-choose-place"
+      ],
+      "instructions": {
+        "en": "Read about three places on the same street. Then answer the questions.",
+        "id": "Bacalah keterangan tentang tiga tempat di jalan yang sama, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "HAIRCUTS ON KENANGA STREET\n\nBARBER 21\nHaircut 35,000. Beard trim 15,000.\nEvery day, 10.00 to 9.00. No appointments.\n* \"Quick, cheap and friendly, but I waited for an hour on Sunday!\" Bayu\n* \"Good for short hair. My curly hair looked like a hat.\" Dimas\n\nSALON TERATAI\nHaircut with shampoo 90,000. Hair dye from 250,000.\nTuesday to Sunday, 10.00 to 6.00. Please book by phone.\n* \"Ida understands curly hair. More expensive than other places, but I always come back.\" Nadia\n* \"My appointment was at two, and at two I was in the chair.\" Grace\n\nHAIR BY TONI\nHaircut 60,000. Shampoo 20,000. Children 40,000.\nMonday to Friday, 1.00 to 8.00. Book online.\n* \"Toni has a box of toys and a lot of time for children. My daughter didn't cry!\" Hendra\n* \"Nice haircut, but he started thirty minutes late.\" Mei",
+      "questions": [
+        {
+          "stem": "Dimas would like a better haircut. Where does he go next time?",
+          "options": [
+            "To Barber 21",
+            "To Salon Teratai",
+            "To Hair by Toni"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Dimas has curly hair, and Nadia writes that Ida understands curly hair.",
+            "id": "Rambut Dimas keriting. Menurut Nadia, Ida di Salon Teratai paham cara memotong rambut keriting."
+          }
+        },
+        {
+          "stem": "Bayu would like a haircut and a beard trim. How much does he pay at Barber 21?",
+          "options": [
+            "50,000 rupiah",
+            "35,000 rupiah",
+            "60,000 rupiah"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The haircut is 35,000 and the beard trim is 15,000. Together that's 50,000.",
+            "id": "Potong rambut 35.000 ditambah rapikan janggut 15.000 menjadi 50.000."
+          }
+        },
+        {
+          "stem": "It's Monday, and Sari finishes work at six. She'd like to book a time for this evening. Which place is right for her?",
+          "options": [
+            "Salon Teratai",
+            "Barber 21",
+            "Hair by Toni"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The salon is closed on Monday, and you can't book at Barber 21. Toni is open until 8.00.",
+            "id": "Salon Teratai tutup pada hari Senin, dan Barber 21 tidak menerima janji. Toni buka sampai jam delapan malam dan bisa dipesan."
+          }
+        },
+        {
+          "stem": "Grace and Mei write about the same thing. What is it?",
+          "options": [
+            "The price",
+            "The time",
+            "The colour"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Grace's appointment started on time. Mei's started late.",
+            "id": "Janji Grace dimulai tepat waktu, sedangkan Mei harus menunggu tiga puluh menit. Keduanya bicara soal waktu."
+          }
+        },
+        {
+          "stem": "Which sentence is true?",
+          "options": [
+            "Toni's haircut with a shampoo is cheaper than the one at Salon Teratai.",
+            "Nadia doesn't go to Salon Teratai now because it's expensive.",
+            "Hendra's daughter was unhappy at Hair by Toni."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Toni: 60,000 and 20,000 make 80,000. Salon Teratai: 90,000 for both. Nadia always goes back, and Hendra's daughter didn't cry.",
+            "id": "Di tempat Toni, 60.000 ditambah 20.000 menjadi 80.000, lebih murah daripada 90.000 di Salon Teratai. Nadia tetap datang lagi walaupun mahal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-pairs-sh-u",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-sh-and-u-vowels"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "shave",
+          "b": "save",
+          "focus": "SH and S"
+        },
+        {
+          "a": "short",
+          "b": "sort",
+          "focus": "SH and S"
+        },
+        {
+          "a": "show",
+          "b": "so",
+          "focus": "SH and S"
+        },
+        {
+          "a": "full",
+          "b": "fool",
+          "focus": "UH and UW"
+        },
+        {
+          "a": "pull",
+          "b": "pool",
+          "focus": "UH and UW"
+        }
+      ]
+    },
+    {
+      "id": "a16-roleplay-booking",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-make-appointment"
+      ],
+      "instructions": {
+        "en": "Phone a salon and make an appointment.",
+        "id": "Telepon sebuah salon dan buatlah janji."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You'd like a new haircut this week. Phone Salon Teratai and make an appointment with Ida. Explain what you'd like, ask about the price, and find a good time.",
+        "id": "Kamu ingin potongan rambut baru minggu ini. Telepon Salon Teratai dan buat janji dengan Ida. Jelaskan apa yang kamu inginkan, tanyakan harganya, dan temukan jam yang cocok."
+      },
+      "tutor_role": "Ida, a hairdresser at Salon Teratai. She answers the phone, speaks politely and uses short sentences. First she asks 'What would you like?' and then asks one simple question about the hair: 'Is your hair straight or curly?' or 'Would you like it a bit shorter or a lot shorter?' The salon is closed on Monday and full on Saturday. On other days eleven o'clock and four o'clock are available. A haircut with a shampoo is ninety thousand rupiah, and hair dye is more expensive, from two hundred and fifty thousand. Small surprise: near the end she sees in her book that the learner's time is not available, says sorry, and gives a time half an hour later. At the end she asks for the learner's name and says the day and the time again. If the learner says 'I want', she does not correct it, but she repeats the idea politely: 'So you'd like a trim.'",
+      "learner_role": {
+        "en": "Yourself, a new customer",
+        "id": "Dirimu sendiri, seorang pelanggan baru"
+      },
+      "goals": [
+        {
+          "en": "Say why you're phoning: 'I'd like to make an appointment.'",
+          "id": "Sampaikan keperluanmu: 'I'd like to make an appointment.'"
+        },
+        {
+          "en": "Say what haircut you'd like",
+          "id": "Jelaskan potongan rambut yang kamu inginkan"
+        },
+        {
+          "en": "Ask for a day and a time: 'Could I come on ...?'",
+          "id": "Minta hari dan jam: 'Could I come on ...?'"
+        },
+        {
+          "en": "Ask about the price",
+          "id": "Tanyakan harganya"
+        },
+        {
+          "en": "Answer politely when the time changes",
+          "id": "Tanggapi dengan sopan saat jamnya berubah"
+        },
+        {
+          "en": "Say the day and the time again at the end",
+          "id": "Ulangi hari dan jamnya di akhir"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-would-like",
+        "g-could-requests",
+        "g-comparatives"
+      ],
+      "target_vocab_ids": [
+        "v-make-an-appointment",
+        "v-haircut",
+        "v-a-bit",
+        "v-available",
+        "v-trim"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a17-write-change",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-change-time"
+      ],
+      "instructions": {
+        "en": "Write a polite message to your hairdresser.",
+        "id": "Tulislah pesan sopan kepada penata rambutmu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You have an appointment with Lena on Friday at half past two, but you can't come at that time. Write her a message. Say hello and who you are. Say which appointment you have. Say sorry and give a reason. Ask for a new day or time. Thank her at the end.",
+        "id": "Kamu punya janji dengan Lena hari Jumat jam setengah tiga, tetapi kamu tidak bisa datang pada jam itu. Tulis pesan untuknya. Sapa dia dan sebutkan namamu. Sebutkan janji yang kamu punya. Minta maaf dan beri alasan. Minta hari atau jam yang baru. Tutup dengan ucapan terima kasih."
+      },
+      "content_points": [
+        "a greeting and the writer's name",
+        "the day and time of the old appointment",
+        "an apology and a reason",
+        "a polite question about a new day or time",
+        "thanks"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Lena I can't come friday. I busy. I want saturday. thanks"
+        },
+        {
+          "band": "at",
+          "text": "Hello, Lena. This is Vina. I have an appointment for a haircut on Friday at half past two. I'm very sorry, but I have a meeting at my son's school then. Could I come on Saturday morning? Any time before twelve is good for me. Thank you!"
+        },
+        {
+          "band": "above",
+          "text": "Dear Lena, This is Vina Tan. I booked a haircut and a shampoo for this Friday at half past two. I'm really sorry, but my boss changed our meeting, and now it starts at two. Could we change the time, please? I'm free on Friday after five or on Saturday morning before eleven. Next week is fine, too, because my hair isn't very long now. I'd still like the haircut from that photo. Thank you very much for your help, and sorry again. Best wishes, Vina"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 120
+    },
+    {
+      "id": "a18-fix-could",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-change-time",
+        "o1-make-appointment"
+      ],
+      "instructions": {
+        "en": "This question has one mistake. Write it correctly.",
+        "id": "Pertanyaan ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Could I to change the time of my appointment, please?",
+      "accepted_answers": [
+        "Could I change the time of my appointment, please?",
+        "Could I change the time of my appointment please?"
+      ],
+      "error_category": "modal",
+      "explanation": {
+        "en": "After 'could', use the verb without 'to'. Say 'to' after 'I'd like': 'I'd like to change the time'.",
+        "id": "Setelah 'could', kata kerjanya tanpa 'to'. 'To' dipakai setelah 'I'd like': 'I'd like to change the time'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-polite",
+      "a13-gap-compare-this",
+      "a08-listen-meutia",
+      "a14-read-three-places",
+      "a12-speak-photo",
+      "a17-write-change",
+      "a18-fix-could"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-would-like",
+      "g-could-requests",
+      "g-comparatives",
+      "g-this-that-these-those"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-haircut"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hairdresser"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-make-an-appointment"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-book"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-available"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fringe"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-curly"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-straight"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-trim"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-dye"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-a-bit"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-would-like"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-could-requests"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-sh-short"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-uh-uw"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. 'I'd like to' + verb belongs to the point 'would like' here; other verbs with 'to' come in unit 14. Indonesian leads the learner wrong in three places: 'I like' or 'I want' for a polite 'saya mau', 'could' with 'to', and 'I cut my hair' from 'saya potong rambut'."
+  }
+}
