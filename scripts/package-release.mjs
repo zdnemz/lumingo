@@ -1,25 +1,24 @@
 // The release packaging script.
 //
-// Writes <out>/lumingo-<version>-<platform>.zip and, next to it,
-// <out>/checksums.txt.
+// Writes <out>/lumingo-<version>-<platform>.zip: the program, the lessons and
+// what has to travel with them. On Windows and Linux the program looks for
+// `curriculum/` and `models/` next to itself. For macOS the same files become
+// `Lumingo.app`, signed on the spot without an identity: a Mac with an Apple
+// chip refuses a program that has no signature at all.
 //
-// The archive is written here, byte by byte: no platform zip tool, so the
-// same code produces the same archive on Linux and on Windows. Every entry
-// carries a fixed timestamp (1980-01-01 00:00:00), so the same inputs always
-// give a byte-identical zip.
+// The archive is written here, byte by byte: no platform zip tool, so every
+// system makes it the same way, and the program keeps its right to run. Every
+// entry carries a fixed timestamp (1980-01-01 00:00:00), so the same inputs
+// always give a byte-identical zip.
 //
-// The archive is flat and holds exactly five members: '.env.example',
-// 'LICENSE' and 'NOTICE' from the repository root, 'README.md' from
-// --readme, and 'lumingo.exe' from --exe.
-//
-// The script reads those five files and nothing else: no secret file, no
+// The script reads the files it lists and nothing else: no secret file, no
 // network, and nothing is written outside --out.
 //
-// Exit codes: 0 the zip and the checksums were written; 1 a usage or input
-// error (a missing flag, a file that does not exist, an unwritable output
-// directory); 2 an internal error.
-import { createHash } from "node:crypto";
-import { mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+// Exit codes: 0 the zip was written; 1 a usage or input error (a missing flag,
+// a file that does not exist, an unwritable output directory); 2 an internal
+// error.
+import { execFileSync } from "node:child_process";
+import { mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { crc32, deflateRawSync } from "node:zlib";
@@ -34,13 +33,14 @@ const USAGE = `Usage:
   node scripts/package-release.mjs --exe <path> --readme <path> --out <dir> --version <string> --platform <string>
 
 Flags:
-  --exe <path>        the executable; it goes into the zip as lumingo.exe
+  --exe <path>        the program
   --readme <path>     the README source; it goes into the zip as README.md
   --out <dir>         the output directory; it is created if it is missing
   --version <string>  the version; it is part of the zip's name
-  --platform <string> the platform; it is part of the zip's name
+  --platform <string> the platform; it is part of the zip's name, and it starts
+                      with windows, linux or macos
 
-Writes <out>/lumingo-<version>-<platform>.zip and <out>/checksums.txt.
+Writes <out>/lumingo-<version>-<platform>.zip.
 `;
 
 // 1980-01-01 00:00:00, the oldest timestamp a zip entry can carry. A fixed
@@ -130,7 +130,7 @@ function buildZip(entries) {
 
     const central = Buffer.alloc(46);
     central.writeUInt32LE(0x02014b50, 0); // central file header signature
-    central.writeUInt16LE(20, 4); // version made by
+    central.writeUInt16LE((3 << 8) | 20, 4); // version made by: Unix, so the mode below counts
     central.writeUInt16LE(20, 6); // version needed to extract
     central.writeUInt16LE(0, 8); // general purpose flags
     central.writeUInt16LE(method, 10);
@@ -144,7 +144,7 @@ function buildZip(entries) {
     central.writeUInt16LE(0, 32); // comment length
     central.writeUInt16LE(0, 34); // disk number start
     central.writeUInt16LE(0, 36); // internal file attributes
-    central.writeUInt32LE(0, 38); // external file attributes
+    central.writeUInt32LE(((entry.run ? 0o100755 : 0o100644) << 16) >>> 0, 38); // file mode
     central.writeUInt32LE(offset, 42); // offset of the local header
     directory.push(central, name);
 
@@ -167,25 +167,77 @@ function buildZip(entries) {
   return Buffer.concat([...parts, centralDirectory, end]);
 }
 
-/** The members, in ascending byte order of their names. */
+/**
+ * What is in the zip, as it lies there on Windows. The document check and the
+ * licence register read this list, so it holds plain names.
+ */
 function collectMembers(options) {
   const members = [
-    { name: '.env.example', data: readSource(join(REPO_ROOT, '.env.example'), "the environment template") },
-    { name: "LICENSE", data: readSource(join(REPO_ROOT, "LICENSE"), "the licence") },
-    { name: "NOTICE", data: readSource(join(REPO_ROOT, "NOTICE"), "the notice") },
-    { name: "README.md", data: readSource(resolve(options["--readme"]), "the README") },
-    { name: "lumingo.exe", data: readSource(resolve(options["--exe"]), "the executable") },
+    { name: ".env.example", from: ".env.example" },
+    { name: "LICENSE", from: "LICENSE" },
+    { name: "LICENSE-CONTENT", from: "LICENSE-CONTENT" },
+    { name: "NOTICE", from: "NOTICE" },
+    { name: "README.md", from: resolve(options["--readme"]) },
+    { name: "curriculum/catalogs", from: "curriculum/catalogs" },
+    { name: "curriculum/units", from: "curriculum/units" },
+    { name: "lumingo.exe", from: resolve(options["--exe"]), run: true },
+    { name: "models/manifest.toml", from: "models/manifest.toml" },
   ];
-  return members.sort((a, b) => Buffer.compare(Buffer.from(a.name), Buffer.from(b.name)));
+  const files = members.flatMap(({ name, from, run }) => {
+    const path = resolve(REPO_ROOT, from);
+    if (!statSync(path, { throwIfNoEntry: false })?.isDirectory()) return [{ name, data: readSource(path, name), run }];
+    const inside = filesIn(path);
+    if (inside.length === 0) fail(`${name} is empty`);
+    return inside.map((file) => ({ name: `${name}/${file}`, data: readSource(join(path, file), name) }));
+  });
+
+  const platform = options["--platform"];
+  if (platform.startsWith("windows")) return files;
+  if (platform.startsWith("linux")) return files.map((file) => (file.run ? { ...file, name: "lumingo" } : file));
+  if (platform.startsWith("macos")) return macApp(files, options);
+  return fail(`--platform has to start with windows, linux or macos: ${platform}`);
 }
 
-/** The checksum file: the sha256sum format, one line per member. */
-function buildChecksums(members) {
-  const lines = members.map((member) => {
-    const digest = createHash("sha256").update(member.data).digest("hex");
-    return `${digest}  ${member.name}`;
-  });
-  return `${lines.join("\n")}\n`;
+/** The files under a folder, as paths with `/`. */
+function filesIn(dir) {
+  return readdirSync(dir, { recursive: true, withFileTypes: true })
+    .filter((entry) => entry.isFile() && entry.name !== ".gitkeep")
+    .map((entry) => join(entry.parentPath, entry.name).slice(dir.length + 1).replaceAll("\\", "/"));
+}
+
+/** The same files as a macOS app, with the README next to it. */
+function macApp(files, options) {
+  const place = (file) => {
+    if (file.run) return "Lumingo.app/Contents/MacOS/lumingo";
+    return file.name === "README.md" ? file.name : `Lumingo.app/Contents/Resources/${file.name}`;
+  };
+  // An app opened from the Finder never reads a file next to itself.
+  const app = files.filter((file) => file.name !== ".env.example").map((file) => ({ ...file, name: place(file) }));
+  const desktop = join(REPO_ROOT, "apps/desktop");
+  // macOS wants plain numbers there. The zip's name has the whole version.
+  const version = options["--version"].match(/^\d+(\.\d+){0,2}/)?.[0] ?? "0.0.0";
+  const plist = readSource(join(desktop, "Info.plist"), "Info.plist").toString().replaceAll("@VERSION@", version);
+  app.push({ name: "Lumingo.app/Contents/Info.plist", data: Buffer.from(plist) });
+  app.push({ name: "Lumingo.app/Contents/Resources/icon.icns", data: readSource(join(desktop, "icon.icns"), "the icon") });
+  if (process.platform !== "darwin") {
+    process.stderr.write("warning: not on a Mac, so the app is not signed and an Apple chip will refuse it\n");
+    return app;
+  }
+
+  const stage = join(resolve(options["--out"]), "stage");
+  rmSync(stage, { recursive: true, force: true });
+  for (const { name, data, run } of app) {
+    mkdirSync(dirname(join(stage, name)), { recursive: true });
+    writeFileSync(join(stage, name), data, { mode: run ? 0o755 : 0o644 });
+  }
+  execFileSync("codesign", ["--force", "--sign", "-", join(stage, "Lumingo.app")], { stdio: "inherit" });
+  const signed = filesIn(stage).map((name) => ({
+    name,
+    data: readFileSync(join(stage, name)),
+    run: name.startsWith("Lumingo.app/Contents/MacOS/"),
+  }));
+  rmSync(stage, { recursive: true });
+  return signed;
 }
 
 function run(argv) {
@@ -203,16 +255,13 @@ function run(argv) {
 
   const outDir = resolve(options["--out"]);
   const zipPath = join(outDir, `lumingo-${version}-${platform}.zip`);
-  const checksumsPath = join(outDir, "checksums.txt");
 
-  const members = collectMembers(options);
+  const members = collectMembers(options).sort((a, b) => Buffer.compare(Buffer.from(a.name), Buffer.from(b.name)));
   const zip = buildZip(members);
-  const checksums = buildChecksums(members);
 
   try {
     mkdirSync(outDir, { recursive: true });
     writeFileSync(zipPath, zip);
-    writeFileSync(checksumsPath, checksums, "utf8");
   } catch {
     fail(`the output directory cannot be written: ${outDir}`);
   }
@@ -221,7 +270,6 @@ function run(argv) {
     `zip: ${zipPath}`,
     `size: ${zip.length} bytes`,
     ...members.map((member) => `${member.name}: ${member.data.length} bytes`),
-    `checksums: ${checksumsPath}`,
   ];
   process.stdout.write(`${report.join("\n")}\n`);
   return 0;

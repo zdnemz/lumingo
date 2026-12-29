@@ -10,7 +10,6 @@ permissions:
 
 env:
   CARGO_TERM_COLOR: always
-  NEXT_TELEMETRY_DISABLED: "1"
 
 jobs:
   rust:
@@ -33,14 +32,6 @@ jobs:
       - name: Tests
         run: cargo test --workspace
 
-      - name: Generated TypeScript types are up to date
-        shell: bash
-        run: |
-          # The tests above regenerate apps/web/src/generated. A diff or a new
-          # file means someone changed a Rust API type without committing it.
-          git add --intent-to-add apps/web/src/generated
-          git diff --exit-code -- apps/web/src/generated
-
       - uses: taiki-e/install-action@v2
         with:
           tool: cargo-deny
@@ -48,100 +39,34 @@ jobs:
       - name: Licenses
         run: cargo deny check licenses
 
-      # The license register must name every dependency the build ships, with
-      # the status `ok`. The Rust side comes from the lockfile and needs no
-      # build and no network; the JavaScript side comes from the web app's
-      # lockfile and needs pnpm's metadata, so the web dependencies are
-      # installed here. The check goes in this job because the Rust tree is
-      # already here; the web job would have to download all of it.
-      - uses: pnpm/action-setup@v4
-        with:
-          package_json_file: apps/web/package.json
-
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: pnpm
-          cache-dependency-path: apps/web/pnpm-lock.yaml
 
-      - run: pnpm --dir apps/web install --frozen-lockfile
-
+      # The license register must name every dependency the app ships, with the
+      # status `ok`. The list comes from the lockfile: no build, no network.
       - name: License register
-        working-directory: ${{ github.workspace }}
         run: node scripts/check-license-register.mjs
 
-  web:
-    runs-on: windows-latest
-    defaults:
-      run:
-        working-directory: apps/web
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: pnpm/action-setup@v4
-        with:
-          package_json_file: apps/web/package.json
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: pnpm
-          cache-dependency-path: apps/web/pnpm-lock.yaml
-
-      # TypeScript strips the extension before resolving an import, so a
-      # `KeyGuide.tsx` next to a `keyGuide.ts` gives one module two spellings and
-      # tsc fails on Windows (TS2724, TS1149). The pre-commit hook runs the same
-      # check, but it can be skipped with --no-verify.
+      # Two paths that differ only in case are one file on Windows. The
+      # pre-commit hook runs the same check, but it can be skipped with
+      # --no-verify.
       - name: No two tracked paths differ only in case
-        working-directory: ${{ github.workspace }}
         run: node scripts/check-case-collisions.mjs
-
-      - run: pnpm install --frozen-lockfile
-
-      - name: Lint
-        run: pnpm lint
-
-      - name: Typecheck
-        run: pnpm typecheck
-
-      - name: Tests
-        run: pnpm test
-
-      # The web app is a static export and the Rust server embeds it, so
-      # nothing in apps/web may need a Node server at run time: no route
-      # handlers, no server actions, no middleware, no rewrites, no redirects
-      # and no image optimiser. The build below is the export that must not
-      # need one.
-      - name: The web export must not need a server feature
-        working-directory: ${{ github.workspace }}
-        run: node scripts/check-export-only.mjs
 
       # The release documents state facts about the code, so they must still
       # say the truth. The check reads the documents and the code the facts
       # come from, and reports where the two disagree.
       - name: The release documents match the code
-        working-directory: ${{ github.workspace }}
         run: node scripts/check-docs.mjs
 
       # The benchmark report holds one row per PRD target, with a verdict the
-      # plan allows and every cell filled, and the numbers its soak section,
-      # its end-to-end section and its closing table's Measured column quote
-      # are held to the result files they were read from. The check reads the
-      # table's shape and the result files the report names.
+      # plan allows and every cell filled, and the numbers it quotes are held
+      # to the result files they were read from.
       - name: The benchmark report covers every PRD target
-        working-directory: ${{ github.workspace }}
         run: node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
 
       # The benchmark harness and the app share the latency metric names and
-      # the floor rule, and the app cannot import the harness's copy of
-      # either. The check reads both sides and compares them with each other,
-      # so a drift in one of them fails here.
+      # the floor rule, and each keeps its own copy. The check compares them.
       - name: The benchmark harness and the app agree on their contract
-        working-directory: ${{ github.workspace }}
         run: node scripts/check-bench-contract.mjs
-
-      - name: Static export builds
-        run: pnpm build
-
-      - name: JavaScript licenses
-        run: pnpm run check:licenses
