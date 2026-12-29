@@ -1,0 +1,1302 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u23",
+  "level": "A1",
+  "sequence": 23,
+  "title": {
+    "en": "How do you get to work?",
+    "id": "Naik apa ke tempat kerja?"
+  },
+  "theme": "transport",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u22"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-transport",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask how to travel to a place and tell a passenger which bus or train to take.",
+        "id": "Saya bisa menanyakan cara pergi ke suatu tempat dan memberi tahu penumpang harus naik bus atau kereta apa."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-my-journey",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe my trip to work, to school or to the market.",
+        "id": "Saya bisa menceritakan perjalanan saya ke tempat kerja, sekolah, atau pasar."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-station-announcement",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can catch the platform and the time in a station announcement.",
+        "id": "Saya bisa menangkap nomor peron dan jam dalam pengumuman di stasiun."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-station-ticket-seat",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'sh' sound in 'station', and hear and say the difference between the vowels in 'ticket' and 'seat'.",
+        "id": "Saya bisa mengucapkan bunyi 'sh' dalam 'station', serta membedakan dan mengucapkan bunyi vokal dalam 'ticket' dan 'seat'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-bus-times",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can use a bus timetable to find the right bus and its times.",
+        "id": "Saya bisa memakai jadwal bus untuk menemukan bus yang tepat dan jamnya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-family-travel",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short post about how people in my family travel every day.",
+        "id": "Saya bisa menulis unggahan singkat tentang cara anggota keluarga saya bepergian setiap hari."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-bus",
+        "lemma": "bus",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bus"
+        },
+        "example": "The bus to the market is blue."
+      },
+      {
+        "id": "v-train",
+        "lemma": "train",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kereta"
+        },
+        "example": "Our train is on platform six."
+      },
+      {
+        "id": "v-taxi",
+        "lemma": "taxi",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "taksi"
+        },
+        "example": "I take a taxi at night."
+      },
+      {
+        "id": "v-car",
+        "lemma": "car",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mobil"
+        },
+        "example": "My car is old, but it is clean."
+      },
+      {
+        "id": "v-boat",
+        "lemma": "boat",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "perahu, kapal"
+        },
+        "example": "We go to the market by boat."
+      },
+      {
+        "id": "v-plane",
+        "lemma": "plane",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pesawat"
+        },
+        "example": "My husband goes to Medan by plane."
+      },
+      {
+        "id": "v-ticket",
+        "lemma": "ticket",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tiket"
+        },
+        "example": "How much is a ticket to Bogor?"
+      },
+      {
+        "id": "v-seat",
+        "lemma": "seat",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tempat duduk"
+        },
+        "example": "Excuse me, is this seat free?"
+      },
+      {
+        "id": "v-platform",
+        "lemma": "platform",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "peron"
+        },
+        "example": "Go to platform two, please."
+      },
+      {
+        "id": "v-by-bus",
+        "lemma": "by bus",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "naik bus, dengan bus"
+        },
+        "example": "My son goes to school by bus."
+      },
+      {
+        "id": "v-on-foot",
+        "lemma": "on foot",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berjalan kaki"
+        },
+        "example": "I go to the market on foot."
+      },
+      {
+        "id": "v-walk",
+        "lemma": "walk",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berjalan kaki"
+        },
+        "example": "We walk to the mosque on Friday."
+      },
+      {
+        "id": "v-take",
+        "lemma": "take",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "naik (kendaraan umum)"
+        },
+        "example": "I take the train every morning."
+      },
+      {
+        "id": "v-get-on",
+        "lemma": "get on",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "naik (ke dalam kendaraan)"
+        },
+        "example": "Get on the bus at the school."
+      },
+      {
+        "id": "v-get-off",
+        "lemma": "get off",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "turun (dari kendaraan)"
+        },
+        "example": "Get off at the next bus stop."
+      },
+      {
+        "id": "v-leave",
+        "lemma": "leave",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berangkat"
+        },
+        "example": "The last bus leaves at nine."
+      },
+      {
+        "id": "v-arrive",
+        "lemma": "arrive",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tiba, sampai"
+        },
+        "example": "My train arrives at twelve o'clock."
+      },
+      {
+        "id": "v-minute",
+        "lemma": "minute",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menit"
+        },
+        "example": "My office is ten minutes from here."
+      },
+      {
+        "id": "v-hour",
+        "lemma": "hour",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jam (lamanya)"
+        },
+        "example": "There are sixty minutes in an hour."
+      },
+      {
+        "id": "v-journey",
+        "lemma": "journey",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "perjalanan"
+        },
+        "example": "The journey is two hours by train."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-prepositions-travel",
+        "name": "by bus, on foot",
+        "pattern": "go + to + place + by + bus / train / taxi / car / motorbike / boat / plane. go + to + place + on foot. get on / get off + the bus. arrive at + the station.",
+        "note": {
+          "en": "Say 'by bus', but say 'on foot'.",
+          "id": "Pakai 'by bus' (naik bus), tetapi 'on foot' (jalan kaki)."
+        }
+      },
+      {
+        "id": "g-present-simple-wh",
+        "name": "How do you get to work? What time does it leave?",
+        "pattern": "How / Where / What time + do + I / you / we / they + verb? How / Where / What time + does + he / she / it + verb? How do you get to work? Where do I get off?",
+        "note": {
+          "en": "The question word is first. Then use 'do' or 'does'.",
+          "id": "Kata tanya ada di depan, lalu 'do' atau 'does'. Kata kerjanya tanpa -s."
+        }
+      },
+      {
+        "id": "g-present-simple-does-questions",
+        "name": "Does this bus go to ...?",
+        "pattern": "Does + this bus / the train / she + verb? Yes, it does. / No, it doesn't.",
+        "note": {
+          "en": "No -s on the verb: Does this bus go to the market?",
+          "id": "Setelah 'does', kata kerjanya tanpa -s: 'Does this bus go ...?'"
+        }
+      },
+      {
+        "id": "g-imperatives",
+        "name": "Take the number five bus. Get off at the bank.",
+        "pattern": "Take + the number five bus / the train to Bogor / a taxi. Get on / Get off + at + the + place. Fixed phrase: Have a good journey!",
+        "note": {
+          "en": "Start with the verb to tell a person the way.",
+          "id": "Mulailah dengan kata kerja untuk memberi tahu cara pergi ke suatu tempat."
+        }
+      }
+    ],
+    "functions": [
+      "asking_about_transport",
+      "describing_a_journey"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-sh-station",
+        "focus": "The 'sh' sound in 'station', not 's'",
+        "phonemes": [
+          "SH"
+        ],
+        "examples": [
+          "station",
+          "she",
+          "shop"
+        ]
+      },
+      {
+        "id": "p-ih-iy-ticket-seat",
+        "focus": "The short sound in 'ticket' and the long sound in 'seat'",
+        "phonemes": [
+          "IH",
+          "IY"
+        ],
+        "examples": [
+          "ticket",
+          "minute",
+          "seat",
+          "leave"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-by-on-foot",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'by' and then the bus, the train or the car, but do not say 'a' or 'the'. When you walk, say 'on foot'.",
+        "id": "Untuk 'naik' atau 'dengan' kendaraan, pakai 'by', bukan 'with'. Setelah 'by', jangan pakai 'a' atau 'the'. Untuk jalan kaki, pakai 'on foot'."
+      },
+      "examples": [
+        {
+          "en": "I go to work by motorbike.",
+          "id": "Saya pergi kerja naik sepeda motor."
+        },
+        {
+          "en": "My children go to school on foot.",
+          "id": "Anak-anak saya ke sekolah berjalan kaki."
+        }
+      ]
+    },
+    {
+      "id": "pr-take-walk",
+      "kind": "explanation",
+      "text": {
+        "en": "'Take' needs 'a' or 'the': take the bus, take a taxi. 'I walk to work' and 'I go to work on foot' are the same.",
+        "id": "Ada dua cara untuk mengatakan hal yang sama. 'Take' diikuti 'a' atau 'the', sedangkan 'by' tidak. 'Walk' adalah kata kerja, jadi cukup 'I walk', tanpa 'go'."
+      },
+      "examples": [
+        {
+          "en": "I take the bus to work.",
+          "id": "Saya naik bus ke tempat kerja."
+        },
+        {
+          "en": "Sinta walks to the station.",
+          "id": "Sinta berjalan kaki ke stasiun."
+        }
+      ]
+    },
+    {
+      "id": "pr-get",
+      "kind": "explanation",
+      "text": {
+        "en": "Three phrases with 'get': 'get to work' is go there and arrive, 'get on' is start the journey, and 'get off' is finish it. We get on and get off a bus, a train, a boat or a plane, but not a car.",
+        "id": "Kata 'get' punya banyak arti. 'Get to' berarti pergi sampai ke suatu tempat, 'get on' berarti naik ke kendaraan, dan 'get off' berarti turun. 'Get on' dan 'get off' dipakai untuk bus, kereta, kapal, dan pesawat, bukan untuk mobil."
+      },
+      "examples": [
+        {
+          "en": "Get on at the school, and get off at the bank.",
+          "id": "Naik di sekolah, lalu turun di bank."
+        }
+      ]
+    },
+    {
+      "id": "pr-how-do-you-get",
+      "kind": "explanation",
+      "text": {
+        "en": "First 'How', 'Where' or 'What time'. Then 'do' or 'does'. Then the person or the bus, and the verb.",
+        "id": "Urutannya: kata tanya, 'do' atau 'does', orang atau kendaraannya, lalu kata kerja. Bahasa Indonesia tidak punya 'do' dan 'does', jadi kata itu sering terlupa."
+      },
+      "examples": [
+        {
+          "en": "How do you get to work?",
+          "id": "Kamu naik apa ke tempat kerja?"
+        },
+        {
+          "en": "What time does the train leave?",
+          "id": "Keretanya berangkat jam berapa?"
+        },
+        {
+          "en": "Where do I get off?",
+          "id": "Saya turun di mana?"
+        }
+      ]
+    },
+    {
+      "id": "pr-does-this-bus",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask before you get on: 'Does this bus go to the hospital?' Say 'Yes, it does' or 'No, it doesn't'.",
+        "id": "Tanyakan dulu sebelum naik. Bus itu satu benda ('it'), jadi pakai 'does'. Kata kerjanya 'go', bukan 'goes'."
+      },
+      "examples": [
+        {
+          "en": "Does this bus go to the park? Yes, it does.",
+          "id": "Apakah bus ini pergi ke taman? Ya."
+        }
+      ]
+    },
+    {
+      "id": "pr-take-number-five",
+      "kind": "explanation",
+      "text": {
+        "en": "To help a person, start with the verb. Say 'the number five bus', with the number before 'bus'.",
+        "id": "Untuk memberi tahu orang lain, langsung pakai kata kerja. Kita berkata 'bus nomor lima', tetapi bahasa Inggris menaruh nomornya di depan: 'the number five bus'."
+      },
+      "examples": [
+        {
+          "en": "Take the number five bus.",
+          "id": "Naik bus nomor lima."
+        },
+        {
+          "en": "Get off at the traffic lights.",
+          "id": "Turun di lampu lalu lintas."
+        }
+      ]
+    },
+    {
+      "id": "pr-leave-arrive",
+      "kind": "explanation",
+      "text": {
+        "en": "'Leave' is the start of the journey, and 'arrive' is the end. Say 'arrive at the station', not 'arrive to'.",
+        "id": "'Leave' berarti berangkat dan 'arrive' berarti tiba. 'Tiba di stasiun' menjadi 'arrive at the station', bukan 'arrive to'. Ingat -s untuk 'the bus' dan 'the train'."
+      },
+      "examples": [
+        {
+          "en": "The bus leaves at seven o'clock and arrives at half past seven.",
+          "id": "Busnya berangkat jam tujuh dan tiba jam setengah delapan."
+        }
+      ]
+    },
+    {
+      "id": "pr-minutes-hours",
+      "kind": "tip",
+      "text": {
+        "en": "Use 'hour' for how long: two hours. Use 'o'clock' for the time now: two o'clock. We do not say the 'h' in 'hour', so say 'an hour'.",
+        "id": "Kata 'jam' punya dua arti. 'Dua jam' (lamanya) adalah 'two hours', sedangkan 'jam dua' adalah 'two o'clock'. Huruf h dalam 'hour' tidak dibaca, jadi pakai 'an hour'."
+      },
+      "examples": [
+        {
+          "en": "The journey is an hour and ten minutes.",
+          "id": "Perjalanannya satu jam sepuluh menit."
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "In 'station', the letters 'ti' have a 'sh' sound. 'Ticket' has a short sound, and 'seat' has a long sound.",
+        "id": "Huruf 'ti' dalam 'station' dibaca 'sh', mirip 'sy' pada 'syarat'. Vokal i dalam 'ticket' pendek. Untuk 'seat', tarik bibirmu seperti tersenyum dan ucapkan i yang panjang."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-number-five-bus",
+      "title": "The number five bus",
+      "context": {
+        "en": "Sinta is at a bus stop. She asks Dodi how to get to the hospital.",
+        "id": "Sinta ada di halte bus. Dia bertanya kepada Dodi cara pergi ke rumah sakit."
+      },
+      "turns": [
+        {
+          "speaker": "Sinta",
+          "text": "Excuse me. Does this bus go to the hospital?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "No, it doesn't. It goes to the market."
+        },
+        {
+          "speaker": "Sinta",
+          "text": "Oh. How do I get to the hospital?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "Take the number five bus."
+        },
+        {
+          "speaker": "Sinta",
+          "text": "What time does it leave?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "At quarter past eight, from this bus stop."
+        },
+        {
+          "speaker": "Sinta",
+          "text": "Good! And where do I get off?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "Get off at the post office. The hospital is opposite."
+        },
+        {
+          "speaker": "Sinta",
+          "text": "Thank you. Do you take the number five bus too?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "No, I don't. I work at the school on the corner."
+        },
+        {
+          "speaker": "Sinta",
+          "text": "How do you get to work?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "I walk. It's ten minutes on foot from my flat."
+        },
+        {
+          "speaker": "Sinta",
+          "text": "That's nice! Oh, here's the number five."
+        },
+        {
+          "speaker": "Dodi",
+          "text": "Have a good journey!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-travel",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-journey"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "boat",
+          "right": "perahu"
+        },
+        {
+          "left": "plane",
+          "right": "pesawat"
+        },
+        {
+          "left": "platform",
+          "right": "peron"
+        },
+        {
+          "left": "seat",
+          "right": "tempat duduk"
+        },
+        {
+          "left": "journey",
+          "right": "perjalanan"
+        },
+        {
+          "left": "leave",
+          "right": "berangkat"
+        },
+        {
+          "left": "arrive",
+          "right": "tiba"
+        },
+        {
+          "left": "get off",
+          "right": "turun"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-ask-transport"
+      ],
+      "instructions": {
+        "en": "A man at the station asks you a question. Listen and choose a good answer.",
+        "id": "Seorang pria di stasiun bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Excuse me. Does this train go to Bogor?",
+      "stem": "You: \"___\"",
+      "options": [
+        "Yes, I do. By train.",
+        "Yes, it does. Get on here.",
+        "Yes, it is. It's a new train."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "He asks 'Does this train ...?', so answer 'Yes, it does'. 'It' is the train.",
+        "id": "Pertanyaannya 'Does this train ...?', jadi jawabannya 'Yes, it does'. 'Yes, I do' menjawab 'Do you ...?', dan 'Yes, it is' menjawab 'Is it ...?'."
+      }
+    },
+    {
+      "id": "a03-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o3-station-announcement"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It goes on water.",
+          "right": "boat"
+        },
+        {
+          "left": "It's sixty minutes.",
+          "right": "hour"
+        },
+        {
+          "left": "You buy it before you get on the train.",
+          "right": "ticket"
+        },
+        {
+          "left": "It's a car with a driver, but it isn't your car.",
+          "right": "taxi"
+        },
+        {
+          "left": "You're at the station, and your train leaves from here.",
+          "right": "platform"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-by-foot",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-journey",
+        "o6-write-family-travel"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'by', 'foot', 'take' or 'walk'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'by', 'foot', 'take', atau 'walk'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Heru: \"I go to work ___ train. My two sons ___ the number six bus to school. The market is near our house, so my parents ___ there every morning. My wife's shop is on our street, and she goes there on ___ too.\"",
+      "answers": [
+        [
+          "by"
+        ],
+        [
+          "take"
+        ],
+        [
+          "walk"
+        ],
+        [
+          "foot"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'by train' and 'on foot'. 'Take' has 'the' or 'a' after it. 'Walk' does not need 'go'.",
+        "id": "Ucapkan 'by train' dan 'on foot'. Setelah 'take' ada nama kendaraan dengan 'the' atau 'a'. 'Walk' sudah berarti pergi berjalan kaki."
+      }
+    },
+    {
+      "id": "a05-gap-do-does",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-transport"
+      ],
+      "instructions": {
+        "en": "Type 'do' or 'does'.",
+        "id": "Ketik 'do' atau 'does'."
+      },
+      "scoring": "deterministic",
+      "text": "What time ___ the next bus leave?\nWhere ___ I get off?\nHow ___ your sister get to school?\n___ this boat go to the market?",
+      "answers": [
+        [
+          "does"
+        ],
+        [
+          "do"
+        ],
+        [
+          "does"
+        ],
+        [
+          "Does"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'do' with 'I'. Use 'does' for one bus, one boat or one other person.",
+        "id": "Pakai 'do' dengan 'I'. Pakai 'does' untuk satu bus, satu perahu, atau satu orang lain."
+      }
+    },
+    {
+      "id": "a06-gap-verb-form",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-transport",
+        "o5-read-bus-times"
+      ],
+      "instructions": {
+        "en": "Type the verb in brackets. Add -s where you need it.",
+        "id": "Ketik kata kerja dalam kurung. Tambahkan -s jika perlu."
+      },
+      "scoring": "deterministic",
+      "text": "Sinta: \"What time does the train ___ (leave)?\"\nHeru: \"It ___ (leave) at half past eight and ___ (arrive) at eleven o'clock.\"\nSinta: \"Does your brother ___ (take) this train too?\"",
+      "answers": [
+        [
+          "leave"
+        ],
+        [
+          "leaves"
+        ],
+        [
+          "arrives"
+        ],
+        [
+          "take"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'does' and the person or the train, there is no -s. In Heru's answer, 'it' needs -s.",
+        "id": "Dalam pertanyaan dengan 'does', kata kerjanya tanpa -s. Dalam jawaban Heru, 'it' memerlukan -s: 'leaves', 'arrives'."
+      }
+    },
+    {
+      "id": "a07-gap-question-words",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-transport"
+      ],
+      "instructions": {
+        "en": "Read the answers. Then type 'How', 'What time' or 'Where'. Use each one time.",
+        "id": "Bacalah jawabannya. Lalu ketik 'How', 'What time', atau 'Where'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Dodi: \"___ do you get to the office?\"\nHeru: \"By train.\"\nDodi: \"___ do you leave home?\"\nHeru: \"At quarter to seven.\"\nDodi: \"And ___ do you have breakfast?\"\nHeru: \"In a small cafe near the bridge.\"",
+      "answers": [
+        [
+          "How"
+        ],
+        [
+          "What time"
+        ],
+        [
+          "where"
+        ]
+      ],
+      "explanation": {
+        "en": "'By train' answers 'How'. A time answers 'What time'. A place answers 'Where'.",
+        "id": "'By train' menjawab 'How', jam menjawab 'What time', dan tempat menjawab 'Where'."
+      }
+    },
+    {
+      "id": "a08-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-transport",
+        "o3-station-announcement"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "train",
+        "does",
+        "leave",
+        "time",
+        "your",
+        "What"
+      ],
+      "answer": "What time does your train leave",
+      "explanation": {
+        "en": "'What time' is first, then 'does' and the train. The verb is at the end.",
+        "id": "Mulai dengan 'What time', lalu 'does' dan 'your train'. Kata kerjanya ada di akhir, tanpa -s."
+      }
+    },
+    {
+      "id": "a09-pairs-ih-iy",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-station-ticket-seat"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "it",
+          "b": "eat",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "bit",
+          "b": "beat",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "list",
+          "b": "least",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "hit",
+          "b": "heat",
+          "focus": "IH and IY"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-station",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-station-ticket-seat"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'sh' in 'station', a short sound in 'ticket' and a long sound in 'seat' and 'leaves'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'sh' dalam 'station', vokal pendek dalam 'ticket', dan vokal panjang dalam 'seat' dan 'leaves'."
+      },
+      "scoring": "pron",
+      "text": "Here is your ticket. Your seat is next to the window. My sister is on this train too. She leaves the station at six.",
+      "focus_phonemes": [
+        "SH",
+        "IH",
+        "IY"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-transport",
+        "o4-station-ticket-seat"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-number-five-bus"
+    },
+    {
+      "id": "a12-speak-my-journey",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-my-journey"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a new friend about your journey to work, to school or to the market. Say how you get there, such as 'by motorbike' or 'on foot'. Say what time you leave home and what time you arrive. Then say how many minutes or hours the journey is.",
+        "id": "Ceritakan perjalananmu ke tempat kerja, sekolah, atau pasar kepada teman baru. Sebutkan cara kamu pergi, misalnya 'by motorbike' atau 'on foot'. Sebutkan jam kamu berangkat dari rumah dan jam kamu tiba. Lalu sebutkan berapa menit atau jam perjalanannya."
+      },
+      "content_points": [
+        "the place and how the speaker gets there",
+        "what time the speaker leaves home",
+        "what time the speaker arrives",
+        "how many minutes or hours the journey is"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I go work with bus. Seven o'clock. Thirty minute."
+        },
+        {
+          "band": "at",
+          "text": "I go to work by bus. I leave home at seven o'clock, and I arrive at half past seven. The journey is thirty minutes."
+        },
+        {
+          "band": "above",
+          "text": "I work in an office in the city, and I take the train from Monday to Friday. I leave home at half past six and walk to the station. It's ten minutes on foot. My train leaves at quarter to seven, and it's very busy, so I don't have a seat every day. I get off at the big market and arrive at the office at eight o'clock. The journey is an hour and thirty minutes."
+        }
+      ],
+      "min_words": 15,
+      "max_words": 90
+    },
+    {
+      "id": "a13-roleplay-bus-stop",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-transport"
+      ],
+      "instructions": {
+        "en": "Talk with Mrs. Harris at the bus stop.",
+        "id": "Berbicaralah dengan Mrs. Harris di halte bus."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You are at a bus stop near your home. Mrs. Harris is a new teacher from London, and she is lost. Help her. On Saturday you have an English class at her school, so ask her about her journey and the way to the school. You know these buses. Number 3: to the market, leaves at 9.15. Number 8: to the station, leaves at 9.30. The number 3 bus is at the bus stop now.",
+        "id": "Kamu ada di halte bus dekat rumahmu. Mrs. Harris adalah guru baru dari London, dan dia tersesat. Bantulah dia. Hari Sabtu kamu ada kelas bahasa Inggris di sekolahnya, jadi tanyakan juga perjalanannya dan cara ke sekolah itu. Kamu tahu jadwal bus di sini. Nomor 3: ke pasar, berangkat jam 9.15. Nomor 8: ke stasiun, berangkat jam 9.30. Bus yang ada di halte sekarang adalah bus nomor 3."
+      },
+      "tutor_role": "Mrs. Harris, a friendly English teacher from London who is new in the city. She speaks slowly and uses short sentences. A number 3 bus is at the bus stop now, but she needs the station. She asks one question at a time, in this order: 'Excuse me. Does this bus go to the station?', 'Oh. How do I get there?', 'What time does it leave?' If the learner gives a wrong bus or time, she asks the question again. She works at a school near the park and goes there on foot from her flat. The learner can get to the school like this: take the number 12 bus from the station and get off at the park. She says these things only when the learner asks. At the end she says thank you and goodbye.",
+      "learner_role": {
+        "en": "Yourself, on your street",
+        "id": "Dirimu sendiri, di jalan tempat kamu tinggal"
+      },
+      "goals": [
+        {
+          "en": "Answer her question about the bus: 'No, it doesn't.'",
+          "id": "Jawab pertanyaannya tentang bus itu: 'No, it doesn't.'"
+        },
+        {
+          "en": "Tell her the right bus: 'Take the number eight bus.'",
+          "id": "Beri tahu bus yang benar: 'Take the number eight bus.'"
+        },
+        {
+          "en": "Say what time it leaves",
+          "id": "Sebutkan jam berangkatnya"
+        },
+        {
+          "en": "Ask about her journey: 'How do you get to work?'",
+          "id": "Tanyakan perjalanannya: 'How do you get to work?'"
+        },
+        {
+          "en": "Ask the way to her school: 'How do I get to your school?'",
+          "id": "Tanyakan cara ke sekolahnya: 'How do I get to your school?'"
+        },
+        {
+          "en": "Say goodbye: 'Have a good journey!'",
+          "id": "Ucapkan salam perpisahan: 'Have a good journey!'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-present-simple-does-questions",
+        "g-present-simple-wh",
+        "g-imperatives",
+        "g-prepositions-travel"
+      ],
+      "target_vocab_ids": [
+        "v-bus",
+        "v-take",
+        "v-leave",
+        "v-on-foot",
+        "v-journey"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-ticket",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-bus-times"
+      ],
+      "instructions": {
+        "en": "Read Heru's train ticket. Then complete his sentence.",
+        "id": "Bacalah tiket kereta Heru. Lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "TRAIN TICKET\nName: Heru Wijaya\nFrom: Malang\nTo: Surabaya\nDay: Saturday\nPlatform: 2\nLeaves: 8.15\nArrives: 10.30\nSeat: 7A (window)",
+      "stem": "Heru: \"The journey is ___.\"",
+      "options": [
+        "two hours and thirty minutes",
+        "one hour and fifteen minutes",
+        "two hours and fifteen minutes"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "From 8.15 to 10.15 is two hours. From 10.15 to 10.30 is fifteen minutes.",
+        "id": "Dari 8.15 sampai 10.15 ada dua jam. Lalu masih ada lima belas menit sampai 10.30."
+      }
+    },
+    {
+      "id": "a15-read-set-timetable",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-bus-times"
+      ],
+      "instructions": {
+        "en": "This is a bus timetable. Read it. Then answer the questions.",
+        "id": "Ini jadwal bus. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "KENARI BUS STATION: MORNING TIMETABLE\n\nBus 2: to the hospital\nLeaves: 6.00, 7.00, 8.00\nThe journey is 20 minutes.\n\nBus 4: to the train station\nLeaves: 6.30, 7.30, 8.30\nThe journey is 30 minutes.\n\nBus 9: to the library\nLeaves: 9.00, 10.00, 11.00\nThe journey is 15 minutes.\nNo number 9 buses on Sunday.\n\nTICKETS\nAll buses: 5,000 rupiah\nChildren: 3,000 rupiah\n\nPlease buy your ticket here before you get on the bus. For your bag, there's a place under your seat. Have a good journey!",
+      "questions": [
+        {
+          "stem": "Dodi's wife is a nurse. She starts work at the hospital at 7.30. Her bus leaves at ___.",
+          "options": [
+            "7.00",
+            "7.30",
+            "8.00"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The 7.00 bus arrives at 7.20. The bus at 8.00 is late for her, and the 7.30 bus goes to the train station.",
+            "id": "Bus jam 7.00 tiba jam 7.20, jadi dia tidak terlambat. Bus jam 8.00 terlalu siang, dan bus jam 7.30 pergi ke stasiun kereta."
+          }
+        },
+        {
+          "stem": "Dodi's train leaves at 8.15. He takes the bus at 7.30 and arrives at the train station at ___.",
+          "options": [
+            "7.45",
+            "8.30",
+            "8.00"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The number 4 bus leaves at 7.30. The journey is 30 minutes, so he arrives at 8.00.",
+            "id": "Bus nomor 4 berangkat jam 7.30. Perjalanannya 30 menit, jadi Dodi tiba jam 8.00, sebelum keretanya berangkat."
+          }
+        },
+        {
+          "stem": "It's Sunday. There isn't a bus to ___.",
+          "options": [
+            "the hospital",
+            "the library",
+            "the train station"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The number 9 bus goes to the library, but not on Sunday.",
+            "id": "Bus nomor 9 pergi ke perpustakaan, tetapi tidak ada pada hari Minggu."
+          }
+        },
+        {
+          "stem": "Heru and his daughter take the number 2 bus. She's seven years old. Their two tickets are ___.",
+          "options": [
+            "8,000 rupiah",
+            "10,000 rupiah",
+            "6,000 rupiah"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Heru's ticket is 5,000 rupiah, and his daughter's ticket is 3,000 rupiah.",
+            "id": "Tiket Heru 5.000 rupiah dan tiket anaknya 3.000 rupiah, jadi semuanya 8.000 rupiah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-station",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-station-announcement"
+      ],
+      "instructions": {
+        "en": "This is an announcement at a train station. Listen, then answer the questions.",
+        "id": "Ini pengumuman di stasiun kereta. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning. The train to Solo leaves at quarter past nine from platform three. The train to Surabaya is late today. It leaves at ten o'clock, not at half past nine. It leaves from platform five. The train from Bandung arrives at quarter to ten on platform one. Please have your ticket with you. Thank you.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "You have a ticket to Solo. Go to platform ___.",
+          "options": [
+            "one",
+            "five",
+            "three"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The train to Solo leaves from platform three.",
+            "id": "Kereta ke Solo berangkat dari peron tiga. Peron lima untuk kereta ke Surabaya."
+          }
+        },
+        {
+          "stem": "Heru: \"I have a ticket to Surabaya. My train leaves at ___ today.\"",
+          "options": [
+            "9.30",
+            "10.00",
+            "9.15"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The train is late today. It leaves at ten o'clock, not at half past nine.",
+            "id": "Keretanya terlambat hari ini. Kereta itu berangkat jam sepuluh, bukan setengah sepuluh."
+          }
+        },
+        {
+          "stem": "Dodi's mother is on the train from Bandung. She arrives at ___.",
+          "options": [
+            "9.45",
+            "10.15",
+            "9.15"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The train from Bandung arrives at quarter to ten. That is 9.45.",
+            "id": "Kereta dari Bandung tiba 'at quarter to ten', yaitu jam sepuluh kurang seperempat atau 9.45."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-family-post",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-family-travel"
+      ],
+      "instructions": {
+        "en": "Write a short post for your English class.",
+        "id": "Tulislah unggahan singkat untuk kelas bahasa Inggrismu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "There is a question on your class page: 'How do the people in your family get to work or school?' Write a short post for your classmates. Write how you get to work, to school or to the market. Write how two people in your family go to a place every day, such as 'My sister goes to school by bus'. Write one time or how many minutes one journey is.",
+        "id": "Di halaman kelasmu ada pertanyaan: 'How do the people in your family get to work or school?' Tulis unggahan singkat untuk teman-teman sekelasmu. Tulis cara kamu pergi ke tempat kerja, sekolah, atau pasar. Tulis cara dua anggota keluargamu bepergian, misalnya 'My sister goes to school by bus'. Tulis juga jam berangkat seseorang atau berapa menit salah satu perjalanan itu."
+      },
+      "content_points": [
+        "how the writer gets to a place",
+        "how two people in the family go to a place, with -s or -es on the verb",
+        "one time, or how many minutes a journey is"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "i go work motorbike. my mother market walk. my brother bus"
+        },
+        {
+          "band": "at",
+          "text": "I go to work by motorbike. My mother walks to the market. My brother goes to school by bus. He leaves home at half past six."
+        },
+        {
+          "band": "above",
+          "text": "There are five people in our family, and we're all busy. My father is a teacher, and he goes to school on foot. The journey is only five minutes! My mother works in a hospital. She takes the number four bus at seven o'clock and gets off opposite the hospital. My two sisters go to school by bike. And I take the train to my office. The journey is an hour, but I read a book on the train."
+        }
+      ],
+      "min_words": 15,
+      "max_words": 90
+    },
+    {
+      "id": "a18-fix-with-bus",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-family-travel",
+        "o2-my-journey"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My brother goes to work with bus.",
+      "accepted_answers": [
+        "My brother goes to work by bus.",
+        "My brother goes to work on the bus.",
+        "My brother goes to work on a bus.",
+        "My brother takes the bus to work.",
+        "My brother takes a bus to work."
+      ],
+      "error_category": "preposition",
+      "explanation": {
+        "en": "For a bus, a train or a car, use 'by', not 'with'.",
+        "id": "'Dengan bus' atau 'naik bus' menjadi 'by bus', bukan 'with bus'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-do-does",
+      "a06-gap-verb-form",
+      "a16-listen-set-station",
+      "a15-read-set-timetable",
+      "a12-speak-my-journey",
+      "a17-write-family-post",
+      "a18-fix-with-bus"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-prepositions-travel",
+      "g-present-simple-wh",
+      "g-present-simple-does-questions",
+      "g-imperatives"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-by-bus"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-on-foot"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-walk"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-take"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-get-on"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-get-off"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-leave"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-arrive"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hour"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-travel"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-wh"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-does-questions"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-sh-station"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ih-iy-ticket-seat"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
