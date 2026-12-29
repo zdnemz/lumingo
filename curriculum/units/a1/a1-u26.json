@@ -1,0 +1,1366 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u26",
+  "level": "A1",
+  "sequence": 26,
+  "title": {
+    "en": "I have a headache",
+    "id": "Kepala saya sakit"
+  },
+  "theme": "feeling_unwell",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u25"
+  ],
+  "objectives": [
+    {
+      "id": "o1-say-whats-wrong",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can say what is wrong with me and understand simple advice from another person.",
+        "id": "Saya bisa menyebutkan keluhan saya dan memahami saran sederhana dari orang lain."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-give-advice",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can tell a friend who has a cold what to do and what not to do.",
+        "id": "Saya bisa memberi tahu teman yang sedang pilek apa yang perlu dilakukan dan dihindari."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-take-medicine",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand when and how to take a medicine when a pharmacist explains it.",
+        "id": "Saya bisa memahami kapan dan bagaimana minum obat saat apoteker menjelaskannya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-bad-and-head",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowels in 'bad' and 'head', and say the last 'd' in both words.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'bad' dan 'head', serta mengucapkan bunyi 'd' di akhir keduanya."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-clinic-notice",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a notice in a clinic with tips for a cold.",
+        "id": "Saya bisa membaca pengumuman di klinik berisi tips saat pilek."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-ill-email",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short email to my teacher or manager to say that I am ill today.",
+        "id": "Saya bisa menulis email singkat kepada guru atau atasan untuk mengabarkan bahwa saya sakit hari ini."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-head",
+        "lemma": "head",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kepala"
+        },
+        "example": "My head hurts today."
+      },
+      {
+        "id": "v-eye",
+        "lemma": "eye",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mata"
+        },
+        "example": "The baby has big eyes."
+      },
+      {
+        "id": "v-ear",
+        "lemma": "ear",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "telinga"
+        },
+        "example": "My left ear hurts."
+      },
+      {
+        "id": "v-nose",
+        "lemma": "nose",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hidung"
+        },
+        "example": "My nose is red. I have a cold."
+      },
+      {
+        "id": "v-throat",
+        "lemma": "throat",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tenggorokan"
+        },
+        "example": "My throat hurts, and I can't sing."
+      },
+      {
+        "id": "v-stomach",
+        "lemma": "stomach",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "perut"
+        },
+        "example": "My stomach hurts after breakfast."
+      },
+      {
+        "id": "v-back",
+        "lemma": "back",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "punggung"
+        },
+        "example": "I work in a factory, and my back hurts."
+      },
+      {
+        "id": "v-arm",
+        "lemma": "arm",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lengan"
+        },
+        "example": "His arm hurts, and he can't play badminton."
+      },
+      {
+        "id": "v-leg",
+        "lemma": "leg",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kaki (dari paha sampai pergelangan)"
+        },
+        "example": "My legs hurt after football."
+      },
+      {
+        "id": "v-hand",
+        "lemma": "hand",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tangan (telapak dan jari)"
+        },
+        "example": "Wash your hands before lunch."
+      },
+      {
+        "id": "v-headache",
+        "lemma": "headache",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sakit kepala"
+        },
+        "example": "I have a headache this morning."
+      },
+      {
+        "id": "v-stomach-ache",
+        "lemma": "stomach ache",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sakit perut"
+        },
+        "example": "My son has a stomach ache."
+      },
+      {
+        "id": "v-cold",
+        "lemma": "cold",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pilek"
+        },
+        "example": "My sister has a cold."
+      },
+      {
+        "id": "v-cough",
+        "lemma": "cough",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "batuk"
+        },
+        "example": "My grandfather has a cough."
+      },
+      {
+        "id": "v-medicine",
+        "lemma": "medicine",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "obat"
+        },
+        "example": "Do you have any medicine for a cough?"
+      },
+      {
+        "id": "v-tablet",
+        "lemma": "tablet",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tablet, pil"
+        },
+        "example": "Take this tablet with some water."
+      },
+      {
+        "id": "v-rest",
+        "lemma": "rest",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "beristirahat"
+        },
+        "example": "Go home and rest."
+      },
+      {
+        "id": "v-stay-in-bed",
+        "lemma": "stay in bed",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tetap berbaring di tempat tidur"
+        },
+        "example": "Stay in bed today, please."
+      },
+      {
+        "id": "v-feel",
+        "lemma": "feel",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "merasa"
+        },
+        "example": "I feel very tired today."
+      },
+      {
+        "id": "v-ill",
+        "lemma": "ill",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sakit (tidak sehat)"
+        },
+        "example": "Our teacher is ill today."
+      },
+      {
+        "id": "v-hurt",
+        "lemma": "hurt",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "terasa sakit"
+        },
+        "example": "My eyes hurt at night."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-imperatives-dont",
+        "name": "Don't + verb",
+        "pattern": "Don't + verb: Don't go to work. Don't drink coffee. Full form: Do not go to work.",
+        "note": {
+          "en": "Use 'Don't' and a verb to say 'jangan'. It is the same for one person and for two.",
+          "id": "'Don't' di awal kalimat berarti 'jangan'. Setelahnya langsung kata kerja, tanpa akhiran."
+        }
+      },
+      {
+        "id": "g-imperatives",
+        "name": "Rest. Take ... Stay ...",
+        "pattern": "Verb first: Rest at home. Stay in bed. Take this medicine after lunch. Drink some water.",
+        "note": {
+          "en": "Start with the verb to give advice.",
+          "id": "Untuk memberi saran sederhana, mulai dengan kata kerjanya."
+        }
+      },
+      {
+        "id": "g-object-pronouns",
+        "name": "Take it. Take them.",
+        "pattern": "it = this medicine. them = these tablets. Take it at night. Take them with water. Call me. I can help you.",
+        "note": {
+          "en": "Use 'it' for one thing and 'them' for two or more.",
+          "id": "'It' menggantikan satu benda, 'them' menggantikan dua benda atau lebih."
+        }
+      },
+      {
+        "id": "g-some-any",
+        "name": "some medicine, any tablets",
+        "pattern": "Do you have any medicine? I don't have any tablets. I have some tablets. Drink some water.",
+        "note": {
+          "en": "Use 'any' in questions and with 'don't have'.",
+          "id": "Pakai 'any' dalam pertanyaan dan setelah 'don't have', 'some' dalam kalimat positif."
+        }
+      },
+      {
+        "id": "g-be-i-am",
+        "name": "I'm ill, but I have a headache",
+        "pattern": "I'm + ill / tired / cold. I have a + headache / stomach ache / cold / cough. Also: I feel ill. My head hurts. My legs hurt. Fixed phrase: What's wrong?",
+        "note": {
+          "en": "Say 'I'm ill', but 'I have a headache'.",
+          "id": "'I'm' diikuti kata sifat, 'I have a' diikuti nama keluhannya."
+        }
+      }
+    ],
+    "functions": [
+      "saying_what_is_wrong",
+      "giving_simple_advice"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ae-eh-bad-head",
+        "focus": "The vowels in 'bad' and 'head'",
+        "phonemes": [
+          "AE",
+          "EH"
+        ],
+        "examples": [
+          "bad",
+          "hand",
+          "head",
+          "leg"
+        ]
+      },
+      {
+        "id": "p-final-d",
+        "focus": "The last 'd' in 'bad' and 'head', not 't'",
+        "phonemes": [
+          "D"
+        ],
+        "examples": [
+          "bad",
+          "head",
+          "cold",
+          "bed"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-body",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'my': my head, my eyes. You have two arms, two hands and two legs.",
+        "id": "Hati-hati dengan 'tangan' dan 'kaki'. 'Hand' adalah telapak dan jari, 'arm' adalah lengan. 'Leg' adalah tungkai kaki."
+      },
+      "examples": [
+        {
+          "en": "My hands are cold.",
+          "id": "Tangan saya dingin."
+        },
+        {
+          "en": "His legs hurt after football.",
+          "id": "Kakinya sakit setelah bermain bola."
+        }
+      ]
+    },
+    {
+      "id": "pr-have-a",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'I have a': I have a headache, a stomach ache, a cold, a cough. For another person, say 'has': She has a cold.",
+        "id": "Kita berkata 'saya sakit kepala', tetapi dalam bahasa Inggris kita 'punya' sakit kepala: 'I have a headache'. Jangan lupakan 'a'."
+      },
+      "examples": [
+        {
+          "en": "I have a stomach ache.",
+          "id": "Saya sakit perut."
+        },
+        {
+          "en": "Fandi has a cough.",
+          "id": "Fandi batuk."
+        }
+      ]
+    },
+    {
+      "id": "pr-hurts",
+      "kind": "explanation",
+      "text": {
+        "en": "One thing: My back hurts. Two things: My legs hurt.",
+        "id": "'Hurt' adalah kata kerja, jadi tidak memakai 'is'. Tambahkan -s kalau yang sakit hanya satu."
+      },
+      "examples": [
+        {
+          "en": "My throat hurts.",
+          "id": "Tenggorokan saya sakit."
+        },
+        {
+          "en": "My eyes hurt.",
+          "id": "Mata saya sakit."
+        }
+      ]
+    },
+    {
+      "id": "pr-ill-cold",
+      "kind": "explanation",
+      "text": {
+        "en": "'I'm ill' and 'I feel ill' are the same. Be careful with 'cold'. 'I'm cold': you need a jacket. 'I have a cold': you're ill.",
+        "id": "'I'm cold' berarti saya kedinginan, sedangkan 'I have a cold' berarti saya pilek. Kalau badanmu tidak enak, kamu bisa berkata 'I'm ill' atau 'I feel ill'."
+      },
+      "examples": [
+        {
+          "en": "I feel ill, and I'm very tired.",
+          "id": "Badan saya tidak enak, dan saya lelah sekali."
+        },
+        {
+          "en": "She has a cold.",
+          "id": "Dia pilek."
+        }
+      ]
+    },
+    {
+      "id": "pr-whats-wrong",
+      "kind": "explanation",
+      "text": {
+        "en": "A friend isn't OK. Ask: 'What's wrong?' Then say 'Oh no!' and help.",
+        "id": "'What's wrong?' berarti 'Kamu kenapa?' atau 'Ada apa?'. Setelah mendengar jawabannya, 'Oh no!' menunjukkan bahwa kamu ikut prihatin."
+      },
+      "examples": [
+        {
+          "en": "What's wrong? I have a headache.",
+          "id": "Kamu kenapa? Saya sakit kepala."
+        },
+        {
+          "en": "Do you have any medicine? No, I don't.",
+          "id": "Kamu punya obat? Tidak."
+        }
+      ]
+    },
+    {
+      "id": "pr-do-this",
+      "kind": "explanation",
+      "text": {
+        "en": "Start with the verb: Rest. Stay in bed. Drink some water.",
+        "id": "Untuk memberi saran, mulai dengan kata kerjanya. Tidak perlu menambahkan 'you'."
+      },
+      "examples": [
+        {
+          "en": "Go home and rest.",
+          "id": "Pulanglah dan beristirahatlah."
+        },
+        {
+          "en": "Drink some hot tea.",
+          "id": "Minumlah teh hangat."
+        }
+      ]
+    },
+    {
+      "id": "pr-dont",
+      "kind": "explanation",
+      "text": {
+        "en": "For 'jangan', say 'Don't' and a verb: Don't go to work. Don't say 'No go' or 'Not go'.",
+        "id": "'Jangan' menjadi 'Don't', bukan 'No' atau 'Not'. Bentuknya selalu sama, baik untuk satu orang maupun banyak orang."
+      },
+      "examples": [
+        {
+          "en": "Don't drink coffee today.",
+          "id": "Jangan minum kopi hari ini."
+        },
+        {
+          "en": "Don't wait for me. I'm ill.",
+          "id": "Jangan tunggu saya. Saya sakit."
+        }
+      ]
+    },
+    {
+      "id": "pr-take-medicine",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'take medicine', not 'drink medicine'. This medicine: take it. These tablets: take them.",
+        "id": "'Minum obat' adalah 'take medicine', bukan 'drink medicine'. Sebutkan juga kapan dan dengan apa obat itu diminum."
+      },
+      "examples": [
+        {
+          "en": "Take one tablet after lunch.",
+          "id": "Minum satu tablet setelah makan siang."
+        },
+        {
+          "en": "Take them with water.",
+          "id": "Minum tablet-tablet itu dengan air."
+        }
+      ]
+    },
+    {
+      "id": "pr-ae-eh-d",
+      "kind": "tip",
+      "text": {
+        "en": "For 'bad' and 'hand', your mouth is very open. For 'head' and 'leg', it isn't very open. Use your voice for the last 'd'.",
+        "id": "Untuk 'bad' dan 'hand', buka mulutmu lebar. Untuk 'head' dan 'leg', bukaannya lebih kecil, seperti e pada 'bebek'. Huruf d di akhir 'bad' dan 'head' tetap bersuara, jangan dibaca t."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-go-home",
+      "title": "Go home and rest",
+      "context": {
+        "en": "Fandi and Ratih are at their English school. Their class is at two o'clock.",
+        "id": "Fandi dan Ratih ada di tempat kursus bahasa Inggris. Kelas mereka mulai jam dua."
+      },
+      "turns": [
+        {
+          "speaker": "Ratih",
+          "text": "Hi, Fandi! Are you OK?"
+        },
+        {
+          "speaker": "Fandi",
+          "text": "No, I'm not. I feel ill."
+        },
+        {
+          "speaker": "Ratih",
+          "text": "Oh no! What's wrong?"
+        },
+        {
+          "speaker": "Fandi",
+          "text": "I have a headache, and my throat hurts."
+        },
+        {
+          "speaker": "Ratih",
+          "text": "Do you have any medicine at home?"
+        },
+        {
+          "speaker": "Fandi",
+          "text": "Yes, I have some tablets from the doctor."
+        },
+        {
+          "speaker": "Ratih",
+          "text": "When do you take them?"
+        },
+        {
+          "speaker": "Fandi",
+          "text": "After lunch, with some water."
+        },
+        {
+          "speaker": "Ratih",
+          "text": "OK. Go home, have lunch and rest. Don't go to class today."
+        },
+        {
+          "speaker": "Fandi",
+          "text": "But I have homework for our teacher!"
+        },
+        {
+          "speaker": "Ratih",
+          "text": "Don't do it today. Stay in bed!"
+        },
+        {
+          "speaker": "Fandi",
+          "text": "OK. You're very kind, Ratih."
+        },
+        {
+          "speaker": "Ratih",
+          "text": "And don't use your phone in bed!"
+        },
+        {
+          "speaker": "Fandi",
+          "text": "Yes, Doctor Ratih!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-body",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-say-whats-wrong"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "ear",
+          "right": "telinga"
+        },
+        {
+          "left": "nose",
+          "right": "hidung"
+        },
+        {
+          "left": "throat",
+          "right": "tenggorokan"
+        },
+        {
+          "left": "stomach",
+          "right": "perut"
+        },
+        {
+          "left": "back",
+          "right": "punggung"
+        },
+        {
+          "left": "arm",
+          "right": "lengan"
+        },
+        {
+          "left": "hand",
+          "right": "tangan"
+        },
+        {
+          "left": "leg",
+          "right": "kaki"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-advice",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-say-whats-wrong",
+        "o2-give-advice"
+      ],
+      "instructions": {
+        "en": "Fandi calls you. Listen and choose good advice for Fandi.",
+        "id": "Fandi meneleponmu. Dengarkan, lalu pilih saran yang baik untuknya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Fandi. I have a cold, and I feel very tired. It's six o'clock now, and I start work at seven. What can I do?",
+      "stem": "You: \"Oh no! ___\"",
+      "options": [
+        "Go to work, and don't rest.",
+        "Don't stay in bed. Go to work early.",
+        "Don't go to work. Stay in bed."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Fandi is ill and tired, so he needs rest. Read the words after 'Don't': 'Don't go to work.'",
+        "id": "Fandi sakit dan lelah, jadi dia perlu istirahat. Perhatikan letak 'don't': 'Don't stay in bed' justru berarti jangan berbaring di tempat tidur."
+      }
+    },
+    {
+      "id": "a03-match-problem-advice",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-say-whats-wrong",
+        "o2-give-advice"
+      ],
+      "instructions": {
+        "en": "What's wrong? Match the problem with the advice.",
+        "id": "Kenapa? Pasangkan keluhan ('problem') dengan sarannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "My eyes hurt.",
+          "right": "Don't watch TV now."
+        },
+        {
+          "left": "My legs hurt.",
+          "right": "Don't walk home. Take a taxi."
+        },
+        {
+          "left": "My throat hurts.",
+          "right": "Don't sing today."
+        },
+        {
+          "left": "My hand hurts.",
+          "right": "Don't play the guitar this evening."
+        },
+        {
+          "left": "I have a stomach ache.",
+          "right": "Don't eat five sandwiches for lunch!"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-have-hurt",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-say-whats-wrong",
+        "o6-write-ill-email"
+      ],
+      "instructions": {
+        "en": "Yohanes writes to a friend. Type 'am', 'have a', 'hurt' or 'hurts'. Use each one time.",
+        "id": "Yohanes menulis pesan untuk seorang teman. Ketik 'am', 'have a', 'hurt', atau 'hurts'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "I ___ ill today. I ___ cough, and my throat ___. My arms and my legs ___ too.",
+      "answers": [
+        [
+          "am"
+        ],
+        [
+          "have a"
+        ],
+        [
+          "hurts"
+        ],
+        [
+          "hurt"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'I am ill', but 'I have a cough'. For one thing, say 'hurts'. For two or more things, say 'hurt'.",
+        "id": "'Ill' adalah kata sifat, jadi pakai 'am'. Untuk batuk, pakai 'have a'. 'My throat' hanya satu, jadi 'hurts', sedangkan 'arms' dan 'legs' lebih dari satu, jadi 'hurt'."
+      }
+    },
+    {
+      "id": "a05-match-meaning",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-say-whats-wrong"
+      ],
+      "instructions": {
+        "en": "Match the sentences. Be careful with 'cold'.",
+        "id": "Pasangkan kalimat dengan artinya. Hati-hati dengan kata 'cold'."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "I'm cold.",
+          "right": "Saya kedinginan."
+        },
+        {
+          "left": "I have a cold.",
+          "right": "Saya pilek."
+        },
+        {
+          "left": "I have a cough.",
+          "right": "Saya batuk."
+        },
+        {
+          "left": "I have a headache.",
+          "right": "Saya sakit kepala."
+        },
+        {
+          "left": "I have a stomach ache.",
+          "right": "Saya sakit perut."
+        },
+        {
+          "left": "My back hurts.",
+          "right": "Punggung saya sakit."
+        },
+        {
+          "left": "I feel tired.",
+          "right": "Saya merasa lelah."
+        }
+      ]
+    },
+    {
+      "id": "a06-gap-do-or-dont",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-give-advice"
+      ],
+      "instructions": {
+        "en": "Siska has a cold. Read Ratih's list. Then complete the message to Siska with the verbs. Use 'Don't' for 'no'.",
+        "id": "Siska pilek. Bacalah daftar Ratih, lalu lengkapi pesan untuk Siska dengan kata kerja dalam kurung. Pakai 'Don't' untuk 'no'."
+      },
+      "scoring": "deterministic",
+      "text": "FOR SISKA\nGo to work: no\nStay in bed: yes\nDrink coffee: no\nTake the medicine: yes\n\nHi, Siska!\n___ (go) to work today.\n___ (stay) in bed.\n___ (drink) coffee.\n___ (take) the medicine after dinner.\nRatih",
+      "answers": [
+        [
+          "Don't go",
+          "Do not go"
+        ],
+        [
+          "Stay"
+        ],
+        [
+          "Don't drink",
+          "Do not drink"
+        ],
+        [
+          "Take"
+        ]
+      ],
+      "explanation": {
+        "en": "For 'yes', start with the verb. For 'no', say 'Don't' and the verb.",
+        "id": "Untuk 'yes', langsung mulai dengan kata kerjanya. Untuk 'no', tambahkan 'Don't' di depannya."
+      }
+    },
+    {
+      "id": "a07-gap-it-them-any",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o3-take-medicine",
+        "o1-say-whats-wrong"
+      ],
+      "instructions": {
+        "en": "Yohanes is in a pharmacy. Type 'any', 'it', 'some' or 'them'. Use 'any' two times.",
+        "id": "Yohanes ada di apotek. Ketik 'any', 'it', 'some', atau 'them'. Pakai 'any' dua kali."
+      },
+      "scoring": "deterministic",
+      "text": "Yohanes: \"Do you have ___ tablets for a headache?\"\nSiska: \"Yes. Here are ___ tablets. Take ___ with water.\"\nYohanes: \"Thank you. And I have a cough, but I don't have ___ medicine at home.\"\nSiska: \"This medicine is for a cough. Take ___ at night.\"",
+      "answers": [
+        [
+          "any"
+        ],
+        [
+          "some"
+        ],
+        [
+          "them"
+        ],
+        [
+          "any"
+        ],
+        [
+          "it"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'any' in a question and after 'don't have'. The tablets are 'them'. The medicine is 'it'.",
+        "id": "Pakai 'any' dalam pertanyaan dan setelah 'don't have'. 'Tablets' lebih dari satu, jadi 'them'. 'This medicine' digantikan 'it'."
+      }
+    },
+    {
+      "id": "a08-reorder-dont-take",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-give-advice",
+        "o3-take-medicine"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Start with 'Don't'.",
+        "id": "Susun kata-kata berikut menjadi satu kalimat. Mulai dengan 'Don't'."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "medicine",
+        "night",
+        "Don't",
+        "at",
+        "this",
+        "take"
+      ],
+      "answer": "Don't take this medicine at night",
+      "explanation": {
+        "en": "Say 'Don't', then the verb 'take', then 'this medicine'.",
+        "id": "'Jangan minum obat ini' adalah 'Don't take this medicine'. Waktunya, 'at night', ada di akhir."
+      }
+    },
+    {
+      "id": "a09-pairs-ae-eh-d",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-bad-and-head"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "band",
+          "b": "bend",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "mat",
+          "b": "met",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "pat",
+          "b": "pet",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "ride",
+          "b": "right",
+          "focus": "final D and T"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-bad-head",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-bad-and-head"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say the last 'd' in 'bad', 'cold', 'head' and 'bed'. The vowels in 'bad' and 'head' are different.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi d di akhir 'bad', 'cold', 'head', dan 'bed'. Bedakan juga vokal 'bad' dan 'head'."
+      },
+      "scoring": "pron",
+      "text": "I have a bad cold. My head hurts, and my hands are cold. My back hurts too. I'm in bed today.",
+      "focus_phonemes": [
+        "AE",
+        "EH",
+        "D"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-say-whats-wrong",
+        "o4-bad-and-head"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-go-home"
+    },
+    {
+      "id": "a12-speak-advice",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-give-advice"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Siska has a cold and is at home. Make a voice message for Siska. Say hello. Say two things to do, such as 'Drink some water'. Then say two things not to do, with 'Don't'.",
+        "id": "Temanmu, Siska, sedang pilek dan ada di rumah. Buat pesan suara untuk Siska. Sapa dia. Sebutkan dua hal yang perlu dilakukan, misalnya 'Drink some water'. Lalu sebutkan dua hal yang jangan dilakukan dengan 'Don't'."
+      },
+      "content_points": [
+        "a greeting to Siska",
+        "two things to do, with the verb first",
+        "two things not to do, with 'Don't'"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Siska, rest. Drink water. No work."
+        },
+        {
+          "band": "at",
+          "text": "Hi, Siska! Stay in bed today, and drink some hot tea. Don't go to work, and don't use your computer. See you!"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Siska! Oh no, you have a cold! How do you feel today? Stay in bed, and drink water or hot tea every hour. Eat some fruit too. Do you have any medicine? Take it after lunch, and take it with water. Don't go to the office, and don't read your work emails. Don't cook this evening! I can bring you some chicken soup at six o'clock. Call me, please."
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-nurse",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-say-whats-wrong"
+      ],
+      "instructions": {
+        "en": "Talk with Ratih, a nurse at your work.",
+        "id": "Berbicaralah dengan Ratih, perawat di tempat kerjamu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're at work, but you feel ill today. There's a nurse in your building. Her name is Ratih. Tell her what's wrong, and listen to her advice.",
+        "id": "Kamu sedang di tempat kerja, tetapi badanmu tidak enak. Di gedungmu ada seorang perawat bernama Ratih. Ceritakan keluhanmu dan dengarkan sarannya."
+      },
+      "tutor_role": "Ratih, a kind nurse in an office building who speaks slowly and uses short sentences. She asks one question at a time: 'What's wrong?', 'Do you have a cough too?', 'Do you have any medicine at home?' and 'How do you get home?' She waits for two problems before she gives advice. Then she gives one or two short pieces of advice at a time, with a verb or with 'Don't': 'Go home and rest.', 'Drink some water.', 'Don't work this evening.' If the learner has no medicine, she gives one tablet and says 'Take it after lunch.' She never says the name of a medicine, and she never gives more than one tablet. If the learner names a medicine, she gives no advice about it and says 'Call your doctor.' If the learner talks about a big problem, she says 'See a doctor today.' She does not use 'should', 'must', 'have to' or 'will'.",
+      "learner_role": {
+        "en": "A worker who feels ill today. You choose what's wrong.",
+        "id": "Karyawan yang badannya tidak enak hari ini. Kamu bebas memilih keluhannya."
+      },
+      "goals": [
+        {
+          "en": "Say how you feel: 'I feel ill.'",
+          "id": "Katakan perasaanmu: 'I feel ill.'"
+        },
+        {
+          "en": "Say what's wrong: 'I have a headache.'",
+          "id": "Sebutkan keluhanmu: 'I have a headache.'"
+        },
+        {
+          "en": "Say one more thing: 'My back hurts.'",
+          "id": "Sebutkan satu keluhan lagi: 'My back hurts.'"
+        },
+        {
+          "en": "Talk about medicine: 'I don't have any medicine at home.'",
+          "id": "Bicarakan obat: 'I don't have any medicine at home.'"
+        },
+        {
+          "en": "Ask about the medicine: 'When do I take it?'",
+          "id": "Tanyakan soal obatnya: 'When do I take it?'"
+        },
+        {
+          "en": "Say thank you and goodbye",
+          "id": "Ucapkan terima kasih dan salam perpisahan"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-be-i-am",
+        "g-some-any",
+        "g-object-pronouns",
+        "g-imperatives-dont"
+      ],
+      "target_vocab_ids": [
+        "v-headache",
+        "v-feel",
+        "v-hurt",
+        "v-medicine"
+      ],
+      "max_turns": 12,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-message",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-clinic-notice",
+        "o1-say-whats-wrong"
+      ],
+      "instructions": {
+        "en": "Read the message from Yohanes. Then complete Fandi's answer.",
+        "id": "Bacalah pesan dari Yohanes. Lalu lengkapi jawaban Fandi."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Fandi!\nI'm sorry, but I can't play football with you today. I don't have a cold, and I don't have a headache. I'm at home on the sofa. I can read and play the guitar, but I can't walk very well.\nSee you next week!\nYohanes",
+      "stem": "Fandi: \"Oh no! Do your ___ hurt?\"",
+      "options": [
+        "hands",
+        "legs",
+        "eyes"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Yohanes can read and play the guitar, so his eyes and hands are OK. He can't walk well.",
+        "id": "Yohanes masih bisa membaca dan bermain gitar, jadi mata dan tangannya tidak apa-apa. Dia sulit berjalan, jadi yang sakit kakinya."
+      }
+    },
+    {
+      "id": "a15-read-set-clinic",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-clinic-notice"
+      ],
+      "instructions": {
+        "en": "This is a notice in a clinic. Read it. Then answer the questions.",
+        "id": "Ini pengumuman di sebuah klinik ('clinic'). Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "MELATI CLINIC\nDO YOU HAVE A COLD?\n\n- Rest at home for two days. Don't go to work or to school.\n- Drink some water every hour.\n- Take your medicine after food, not before.\n- Don't use your family's cups or towels.\n- Don't visit babies or your grandparents. Call them!\n\nIs it day three, and do you feel very ill? Don't wait! Come to the clinic, and see our doctor. We're open every day from eight in the morning to eight in the evening. Our phone number is 555 0138.",
+      "questions": [
+        {
+          "stem": "Siska has a cold. She has dinner at seven o'clock and finishes at 7.20. A good time for her medicine is ___.",
+          "options": [
+            "6.45",
+            "7.00",
+            "7.30"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Take the medicine after food. She finishes dinner at 7.20, so 7.30 is good.",
+            "id": "Obat diminum setelah makan. Siska selesai makan malam jam 7.20, jadi waktu yang cocok adalah jam 7.30."
+          }
+        },
+        {
+          "stem": "Fandi has a cold. Today is his grandfather's birthday. Ratih: \"___\"",
+          "options": [
+            "Don't visit him. Call him today.",
+            "Bring him a cake, and have dinner with him.",
+            "Visit him, but don't eat there."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The notice says: don't visit your grandparents. Call them.",
+            "id": "Pengumuman itu berkata: jangan mengunjungi kakek-nenek, telepon saja mereka."
+          }
+        },
+        {
+          "stem": "Fandi lives with his wife. He has a cold, and his wife is fine. In the bathroom they need ___.",
+          "options": [
+            "one big towel",
+            "two towels",
+            "some cups"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Fandi can't use his wife's towel, so they need one for him and one for her.",
+            "id": "Orang yang pilek jangan memakai handuk keluarganya. Jadi, mereka perlu dua handuk, satu untuk Fandi dan satu untuk istrinya."
+          }
+        },
+        {
+          "stem": "It's day three, and Yohanes feels very ill. It's seven o'clock in the evening. Siska: \"___\"",
+          "options": [
+            "Rest at home for two days.",
+            "The clinic is closed now. Go there tomorrow.",
+            "Go to the clinic now. It's open."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "On day three, don't wait. The clinic is open from eight in the morning to eight in the evening.",
+            "id": "Pada hari ketiga, jangan menunggu lagi. Jam tujuh malam klinik masih buka, karena tutupnya jam delapan malam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-pharmacy",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-take-medicine"
+      ],
+      "instructions": {
+        "en": "Siska works in a pharmacy. She talks to Yohanes about his medicine. Listen, then answer the questions.",
+        "id": "Siska bekerja di apotek. Dia menjelaskan obat kepada Yohanes. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning, Yohanes. Here's your medicine. These tablets are for your headache. Take one tablet after lunch. Take it with water, not with coffee or tea. This bottle is for your cough. Don't take it in the morning. Take it at night, before you go to bed. And please don't drive today. Go home and rest.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "It's one o'clock, and Yohanes finishes his lunch. Now he takes ___.",
+          "options": [
+            "one tablet",
+            "two tablets",
+            "the medicine in the bottle"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Siska says 'Take one tablet after lunch'. The bottle is for the night.",
+            "id": "Siska berkata 'Take one tablet after lunch'. Obat dalam botol diminum pada malam hari."
+          }
+        },
+        {
+          "stem": "Yohanes takes the tablet with ___.",
+          "options": [
+            "coffee",
+            "tea",
+            "water"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Siska says 'with water, not with coffee or tea'.",
+            "id": "Siska berkata 'with water, not with coffee or tea', jadi dengan air, bukan kopi atau teh."
+          }
+        },
+        {
+          "stem": "Yohanes goes to bed at ten o'clock. He takes the medicine for his cough at ___.",
+          "options": [
+            "8.00 in the morning",
+            "9.45 at night",
+            "1.00 in the afternoon"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He takes it at night, before he goes to bed. 9.45 is before ten o'clock.",
+            "id": "Obat batuk diminum malam hari sebelum tidur. Dia tidur jam sepuluh, jadi jam 9.45 malam cocok."
+          }
+        },
+        {
+          "stem": "Yohanes: \"How do I get home?\" Siska: \"___\"",
+          "options": [
+            "Take a taxi, and then rest.",
+            "Drive home, and then rest.",
+            "Go to work, and then drive home."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Siska says 'don't drive' and 'go home and rest'. A taxi is a good idea.",
+            "id": "Siska berkata 'don't drive', jadi Yohanes jangan menyetir. Naik taksi adalah pilihan yang aman."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-ill-email",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-ill-email"
+      ],
+      "instructions": {
+        "en": "Write a short email. You're ill today.",
+        "id": "Tulislah email singkat. Hari ini kamu sakit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're ill today, and you can't go to class or to work. Write a short email to your teacher or your manager, Mrs. Siska. Say hello. Say that you're ill. Write what's wrong, such as 'I have a cold'. Say 'I can't come to class today' or 'I can't come to work today'. End with 'Thank you' and your name.",
+        "id": "Hari ini kamu sakit dan tidak bisa masuk kelas atau kerja. Tulis email singkat kepada guru atau atasanmu, Mrs. Siska. Sapa dia. Katakan bahwa kamu sakit dan sebutkan keluhanmu, misalnya 'I have a cold'. Lalu tulis 'I can't come to class today' atau 'I can't come to work today'. Tutup dengan 'Thank you' dan namamu."
+      },
+      "content_points": [
+        "a greeting to Mrs. Siska",
+        "the writer is ill today",
+        "what's wrong, such as a cold or a headache",
+        "the writer can't come to class or to work today",
+        "'Thank you' and a name at the end"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "mrs siska i ill. headache. no come class"
+        },
+        {
+          "band": "at",
+          "text": "Good morning, Mrs. Siska. I'm ill today. I have a cold, and my throat hurts. I'm sorry, but I can't come to class. Thank you. Arif"
+        },
+        {
+          "band": "above",
+          "text": "Good morning, Mrs. Siska. I'm very sorry, but I can't come to work today. I feel ill. I have a headache and a cough, and my back hurts too. I have some medicine from the doctor, and I need rest. Dina can go to the meeting at ten o'clock. You can call me in the afternoon. Thank you very much. Lestari"
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-no-drink",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o2-give-advice"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "No drink coffee this evening.",
+      "accepted_answers": [
+        "Don't drink coffee this evening.",
+        "Do not drink coffee this evening."
+      ],
+      "error_category": "negation",
+      "explanation": {
+        "en": "For 'jangan', use 'Don't' before the verb.",
+        "id": "'Jangan minum' adalah 'Don't drink'. 'No' tidak dipakai di depan kata kerja."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-have-hurt",
+      "a06-gap-do-or-dont",
+      "a16-listen-set-pharmacy",
+      "a15-read-set-clinic",
+      "a12-speak-advice",
+      "a17-write-ill-email",
+      "a18-fix-no-drink"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-imperatives-dont",
+      "g-imperatives",
+      "g-object-pronouns",
+      "g-some-any",
+      "g-be-i-am"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-head"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-throat"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stomach"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-leg"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-headache"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cold"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cough"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-medicine"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-rest"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-feel"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hurt"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-imperatives-dont"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-be-i-am"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ae-eh-bad-head"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
