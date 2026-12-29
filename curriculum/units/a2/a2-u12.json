@@ -1,0 +1,1342 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u12",
+  "level": "A2",
+  "sequence": 12,
+  "title": {
+    "en": "I'm going to grow my own chillies",
+    "id": "Saya mau tanam cabai sendiri"
+  },
+  "theme": "growing_vegetables_at_home",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u11"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-neighbour",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a neighbour what they are going to plant and get some simple tips.",
+        "id": "Saya bisa menanyakan apa yang mau ditanam tetangga dan meminta beberapa tips sederhana."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-explain-plan",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can explain what I am going to grow, where, and what I need for it.",
+        "id": "Saya bisa menjelaskan apa yang mau saya tanam, di mana, dan apa saja yang saya perlukan."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-water-and-sun",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand how much water and sun a plant needs from a short talk.",
+        "id": "Saya bisa memahami seberapa banyak air dan sinar matahari yang diperlukan tanaman dari penjelasan singkat."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-chilli-leaf-month",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the first vowel in 'chilli' and the vowel in 'leaf', and say the 'th' sound in 'month'.",
+        "id": "Saya bisa membedakan dan mengucapkan vokal pertama dalam 'chilli' dan vokal dalam 'leaf', serta mengucapkan bunyi 'th' dalam 'month'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-packet",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read the instructions on a packet of seeds and make a plan.",
+        "id": "Saya bisa membaca petunjuk pada bungkus benih dan membuat rencana."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-garden-plan",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to a friend about my plan for a small garden and the reasons for it.",
+        "id": "Saya bisa menulis pesan kepada teman tentang rencana kebun kecil saya beserta alasannya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-seed",
+        "lemma": "seed",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "benih, biji"
+        },
+        "example": "These seeds are smaller than rice."
+      },
+      {
+        "id": "v-packet-of-seeds",
+        "lemma": "a packet of seeds",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sebungkus benih"
+        },
+        "example": "A packet of seeds costs ten thousand rupiah."
+      },
+      {
+        "id": "v-soil",
+        "lemma": "soil",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tanah (untuk menanam)"
+        },
+        "example": "The soil in our garden is very dry."
+      },
+      {
+        "id": "v-flowerpot",
+        "lemma": "flowerpot",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pot tanaman"
+        },
+        "example": "There are six flowerpots near the front door."
+      },
+      {
+        "id": "v-leaf",
+        "lemma": "leaf",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "daun"
+        },
+        "example": "One leaf is yellow, but the other leaves are green."
+      },
+      {
+        "id": "v-root",
+        "lemma": "root",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "akar"
+        },
+        "example": "The roots of this tree are under the wall."
+      },
+      {
+        "id": "v-sunlight",
+        "lemma": "sunlight",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sinar matahari"
+        },
+        "example": "My kitchen window gets a lot of sunlight."
+      },
+      {
+        "id": "v-in-the-shade",
+        "lemma": "in the shade",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "di tempat teduh"
+        },
+        "example": "We had our picnic in the shade."
+      },
+      {
+        "id": "v-insect",
+        "lemma": "insect",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "serangga"
+        },
+        "example": "There was a green insect on my salad!"
+      },
+      {
+        "id": "v-spinach",
+        "lemma": "spinach",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bayam"
+        },
+        "example": "My children only eat spinach in soup."
+      },
+      {
+        "id": "v-cucumber",
+        "lemma": "cucumber",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mentimun, timun"
+        },
+        "example": "Would you like some cucumber with your rice?"
+      },
+      {
+        "id": "v-plant",
+        "lemma": "plant",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menanam"
+        },
+        "example": "We planted a mango tree last year."
+      },
+      {
+        "id": "v-water",
+        "lemma": "water",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menyiram"
+        },
+        "example": "My son watered the flowers yesterday."
+      },
+      {
+        "id": "v-grow",
+        "lemma": "grow",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menanam (sampai besar), tumbuh"
+        },
+        "example": "My uncle grows tomatoes behind his shop."
+      },
+      {
+        "id": "v-pick",
+        "lemma": "pick",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memetik"
+        },
+        "example": "She picked three red chillies for dinner."
+      },
+      {
+        "id": "v-dig-a-hole",
+        "lemma": "dig a hole",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "menggali lubang"
+        },
+        "example": "Our dog dug a hole in the garden."
+      },
+      {
+        "id": "v-cover",
+        "lemma": "cover",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menutup, menutupi"
+        },
+        "example": "Cover the rice, please. There are insects."
+      },
+      {
+        "id": "v-balcony",
+        "lemma": "balcony",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "balkon"
+        },
+        "example": "We drink coffee on the balcony on Sundays."
+      },
+      {
+        "id": "v-space",
+        "lemma": "space",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ruang, tempat kosong"
+        },
+        "example": "There isn't much space in my flat."
+      },
+      {
+        "id": "v-tip",
+        "lemma": "tip",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "saran, kiat"
+        },
+        "example": "My aunt gave me a good tip about tomatoes."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-going-to",
+        "name": "be going to for plans",
+        "pattern": "am / is / are + going to + verb: I'm going to plant chillies. am / is / are + not + going to + verb: She isn't going to buy any seeds. Question: Are you going to grow spinach? Yes, I am. / No, I'm not. What are you going to plant?",
+        "note": {
+          "en": "Use it for a plan that you have now. Always use 'am', 'is' or 'are' before 'going to'.",
+          "id": "Dipakai untuk rencana yang sudah kamu putuskan, seperti 'mau' atau 'akan'. Karena 'mau' hanya satu kata, 'am', 'is', atau 'are' sering terlupa."
+        }
+      },
+      {
+        "id": "g-much-many-a-lot-of",
+        "name": "much, many, a lot of",
+        "pattern": "How much + no plural: How much water? How many + plural: How many seeds? a lot of + both: a lot of water, a lot of seeds. not much water, not many leaves.",
+        "note": {
+          "en": "You can count seeds, pots and leaves. You can't count water, soil and sunlight.",
+          "id": "Bahasa Indonesia memakai 'berapa banyak' dan 'banyak' untuk semuanya. Dalam bahasa Inggris, periksa dulu: bisa dihitung satu per satu atau tidak?"
+        }
+      },
+      {
+        "id": "g-a-few-a-little",
+        "name": "a few, a little",
+        "pattern": "a few + plural: a few seeds, a few leaves. a little + no plural: a little water, a little soil.",
+        "note": {
+          "en": "Both say 'some, but not a lot'. Use 'a few' for things you can count.",
+          "id": "Pakai 'a few' (beberapa) untuk benda yang bisa dihitung dan 'a little' (sedikit) untuk yang tidak bisa dihitung."
+        }
+      },
+      {
+        "id": "g-because-so",
+        "name": "because and so with plans",
+        "pattern": "plan + because + reason: I'm going to grow mint because my family drinks a lot of tea. reason + , so + plan: My balcony is small, so I'm going to use three pots.",
+        "note": {
+          "en": "Give a reason for your plan with 'because'. Give the plan after 'so'.",
+          "id": "Rencana terdengar lebih meyakinkan dengan alasan. Setelah 'because' ada alasan, setelah 'so' ada rencananya."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_intentions",
+      "explaining_a_plan"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ih-iy",
+        "focus": "The short vowel in 'chilli' (first part) and the long vowel in 'leaf'",
+        "phonemes": [
+          "IH",
+          "IY"
+        ],
+        "examples": [
+          "chilli",
+          "dig",
+          "leaf",
+          "seed"
+        ]
+      },
+      {
+        "id": "p-th-month",
+        "focus": "The 'th' sound at the end of 'month', not 't'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "month",
+          "three",
+          "think"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-garden-words",
+      "kind": "explanation",
+      "text": {
+        "en": "Seeds go into the soil in a flowerpot. The roots grow down in the soil, and the leaves grow above it. Say 'one leaf', but 'two leaves'.",
+        "id": "Benih ditanam di tanah dalam pot. Akar ('roots') tumbuh di dalam tanah, daun ('leaves') tumbuh di atasnya. Perhatikan bentuk jamaknya: 'leaf' menjadi 'leaves'. 'Spinach' biasa diterjemahkan 'bayam', walaupun bayam yang umum di Indonesia sebenarnya tanaman yang berbeda."
+      },
+      "examples": [
+        {
+          "en": "There are a few new leaves on my chilli plant.",
+          "id": "Ada beberapa daun baru di tanaman cabai saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-plant-grow-water",
+      "kind": "explanation",
+      "text": {
+        "en": "You plant a seed on one day. You grow vegetables for weeks. 'Water' can be a verb: 'I water my plants every day'.",
+        "id": "'Plant' berarti memasukkan benih atau tanaman muda ke tanah. 'Grow' berarti menanam dan merawat sampai besar, atau tumbuh. 'Water' juga bisa menjadi kata kerja: menyiram."
+      },
+      "examples": [
+        {
+          "en": "We planted the seeds on Monday.",
+          "id": "Kami menanam benihnya hari Senin."
+        },
+        {
+          "en": "My neighbour grows cucumbers on the roof.",
+          "id": "Tetangga saya menanam mentimun di atap."
+        },
+        {
+          "en": "Could you water my plants this weekend?",
+          "id": "Bisa tolong siram tanaman saya akhir pekan ini?"
+        }
+      ]
+    },
+    {
+      "id": "pr-going-to",
+      "kind": "explanation",
+      "text": {
+        "en": "You have a plan. Say: am, is or are + 'going to' + verb. 'I'm going to plant', 'she's going to plant', 'they're going to plant'.",
+        "id": "Untuk rencana, pakai 'am', 'is', atau 'are' + 'going to' + kata kerja dasar. Jangan berkata 'I going to plant'. 'Going to' di sini tidak berarti pergi ke suatu tempat."
+      },
+      "examples": [
+        {
+          "en": "I'm going to grow mint in old cups.",
+          "id": "Saya mau menanam mint di cangkir bekas."
+        },
+        {
+          "en": "My brother is going to help me on Saturday.",
+          "id": "Kakak saya akan membantu saya hari Sabtu."
+        }
+      ]
+    },
+    {
+      "id": "pr-going-to-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "For a question, put 'are' or 'is' first: 'Are you going to ...?' For 'no', add 'not': 'I'm not going to ...'",
+        "id": "Untuk bertanya, pindahkan 'are' atau 'is' ke depan. Tidak perlu 'do': jangan berkata 'Do you going to ...?'."
+      },
+      "examples": [
+        {
+          "en": "What are you going to do with these old bottles?",
+          "id": "Botol-botol bekas ini mau kamu apakan?"
+        },
+        {
+          "en": "We aren't going to buy vegetables this month.",
+          "id": "Bulan ini kami tidak akan membeli sayur."
+        }
+      ]
+    },
+    {
+      "id": "pr-how-much-how-many",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask 'How many seeds?' and 'How much water?' For a small number, say 'a few seeds'. For a small amount, say 'a little water'.",
+        "id": "Benih, pot, dan daun bisa dihitung: 'many', 'a few'. Air, tanah, dan sinar matahari tidak dihitung satu per satu: 'much', 'a little'."
+      },
+      "examples": [
+        {
+          "en": "How much soil do I need for this pot? Only a little.",
+          "id": "Berapa banyak tanah yang saya perlukan untuk pot ini? Sedikit saja."
+        },
+        {
+          "en": "How many cucumbers did you pick? Only a few.",
+          "id": "Berapa banyak mentimun yang kamu petik? Hanya beberapa."
+        }
+      ]
+    },
+    {
+      "id": "pr-reasons",
+      "kind": "explanation",
+      "text": {
+        "en": "A good plan has a reason: 'because chillies are expensive'. Or start with the reason and add 'so'.",
+        "id": "Jelaskan alasan rencanamu dengan 'because', atau mulai dari alasannya lalu sambung dengan 'so'. Jangan memakai keduanya sekaligus."
+      },
+      "examples": [
+        {
+          "en": "I'm going to put it near the window because it needs sunlight.",
+          "id": "Saya mau menaruhnya dekat jendela karena tanaman itu perlu sinar matahari."
+        }
+      ]
+    },
+    {
+      "id": "pr-ask-for-tips",
+      "kind": "tip",
+      "text": {
+        "en": "Neighbours love questions about their garden. Ask 'How often do you water them?' or 'Do you have any tips for me?'",
+        "id": "Tetangga biasanya senang ditanya soal kebunnya. Untuk meminta saran, tanyakan 'Do you have any tips for me?'."
+      },
+      "examples": [
+        {
+          "en": "Thanks for the tip! I'm going to try it tomorrow.",
+          "id": "Terima kasih sarannya! Besok mau saya coba."
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "The first vowel in 'chilli' is short. The vowel in 'leaf' and 'seed' is long. For 'month', put your tongue between your teeth at the end.",
+        "id": "Vokal pertama 'chilli' pendek dan santai, sedangkan vokal 'leaf' dan 'seed' panjang dengan bibir melebar. Di akhir 'month', ujung lidah ada di antara gigi, bukan bunyi t."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-chilli-pots",
+      "title": "Eight empty flowerpots",
+      "context": {
+        "en": "Ratna sees her neighbour Joel in front of his house. There are eight flowerpots next to him.",
+        "id": "Ratna melihat tetangganya, Joel, di depan rumah. Di sampingnya ada delapan pot kosong."
+      },
+      "turns": [
+        {
+          "speaker": "Ratna",
+          "text": "Hi, Joel! What are you going to do with all those flowerpots?"
+        },
+        {
+          "speaker": "Joel",
+          "text": "I'm going to grow my own chillies."
+        },
+        {
+          "speaker": "Ratna",
+          "text": "Really? Why? The market is only five minutes away."
+        },
+        {
+          "speaker": "Joel",
+          "text": "Because chillies were so expensive last month!"
+        },
+        {
+          "speaker": "Ratna",
+          "text": "True. Are you going to buy young plants?"
+        },
+        {
+          "speaker": "Joel",
+          "text": "No, I'm not. I'm going to use the seeds from a few old chillies."
+        },
+        {
+          "speaker": "Ratna",
+          "text": "Good idea. Are you going to put the pots here?"
+        },
+        {
+          "speaker": "Joel",
+          "text": "Yes. There isn't much space, but there's a lot of sunlight."
+        },
+        {
+          "speaker": "Ratna",
+          "text": "How much water are you going to give them?"
+        },
+        {
+          "speaker": "Joel",
+          "text": "A lot! Three times a day!"
+        },
+        {
+          "speaker": "Ratna",
+          "text": "Oh no, that's bad for the roots. Give them a little water every morning."
+        },
+        {
+          "speaker": "Joel",
+          "text": "Thanks! Do you have any other tips?"
+        },
+        {
+          "speaker": "Ratna",
+          "text": "Yes. Look under the leaves every week, because insects love chilli plants."
+        },
+        {
+          "speaker": "Joel",
+          "text": "I'm going to write that down."
+        },
+        {
+          "speaker": "Ratna",
+          "text": "So how many chillies do you eat in a week?"
+        },
+        {
+          "speaker": "Joel",
+          "text": "Me? I never eat chillies! They're for my mother. She puts them in everything."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-garden",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-packet"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "seed",
+          "right": "benih"
+        },
+        {
+          "left": "soil",
+          "right": "tanah"
+        },
+        {
+          "left": "leaf",
+          "right": "daun"
+        },
+        {
+          "left": "root",
+          "right": "akar"
+        },
+        {
+          "left": "sunlight",
+          "right": "sinar matahari"
+        },
+        {
+          "left": "insect",
+          "right": "serangga"
+        },
+        {
+          "left": "spinach",
+          "right": "bayam"
+        },
+        {
+          "left": "flowerpot",
+          "right": "pot tanaman"
+        }
+      ]
+    },
+    {
+      "id": "a02-read-packet",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-packet"
+      ],
+      "instructions": {
+        "en": "Read the back of a packet of seeds. Then answer the questions.",
+        "id": "Bacalah bagian belakang bungkus benih ini, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "GREEN HILL SPINACH\nAbout 60 seeds. Easy for a first garden!\n\nYou need: a flowerpot (20 cm deep or more), good soil and a sunny place.\n\n1. Put the soil in the pot and give it a little water.\n2. Put the seeds on the soil, with 5 cm between them. Cover them with a little more soil.\n3. Week 1: keep the pot in the shade. From week 2: put it in the sun for about four hours a day.\n4. Water it every morning, but don't use a lot of water. The roots don't like very wet soil.\n5. Week 3: take out a few small plants. The others need more space. Don't throw the small ones away. They're good in a salad!\n6. After six weeks, pick the big leaves, but leave the small ones on the plant. A week later you can pick again.\n\nSmall holes in the leaves? Look for insects in the evening and take them off by hand.",
+      "questions": [
+        {
+          "stem": "Dian put her seeds in the soil ten days ago. Where is the pot today?",
+          "options": [
+            "In the shade all day",
+            "In the sun for some hours",
+            "In the kitchen, next to a lamp"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Ten days is week 2. From week 2, the plants need about four hours of sun a day.",
+            "id": "Sepuluh hari berarti sudah minggu kedua. Mulai minggu kedua, pot itu perlu kena sinar matahari kira-kira empat jam sehari."
+          }
+        },
+        {
+          "stem": "Why do you take out some plants in week 3?",
+          "options": [
+            "Because they're ill",
+            "Because insects are on them",
+            "Because the pot is full"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The other plants need more space. The small ones aren't ill, and you can eat them.",
+            "id": "Tanaman yang lain memerlukan ruang yang lebih luas. Tanaman kecil yang dicabut tidak sakit, bahkan enak untuk salad."
+          }
+        },
+        {
+          "stem": "Bimo waters his spinach three times a day. What is the problem?",
+          "options": [
+            "The roots are in very wet soil.",
+            "The leaves are very cold.",
+            "The insects drink the water."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "A little water every morning is right. The roots don't like very wet soil.",
+            "id": "Cukup sedikit air setiap pagi. Kalau disiram tiga kali sehari, tanahnya sangat basah, dan itu buruk untuk akar."
+          }
+        },
+        {
+          "stem": "Hesti is going to plant the seeds on 1 March. When can she pick the first big leaves?",
+          "options": [
+            "In the middle of March",
+            "At the end of March",
+            "In the middle of April"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Pick the leaves after six weeks. Six weeks from 1 March is 12 April.",
+            "id": "Enam minggu setelah 1 Maret adalah 12 April, jadi kira-kira pertengahan April."
+          }
+        },
+        {
+          "stem": "Which plan follows the packet?",
+          "options": [
+            "\"I'm going to pick all the leaves on the same day.\"",
+            "\"I'm going to pick some leaves now and some next week.\"",
+            "\"I'm going to wash the insects off with a lot of water.\""
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Pick only the big leaves and leave the small ones. A week later you can pick again.",
+            "id": "Petik daun yang besar saja dan sisakan yang kecil. Seminggu kemudian kamu bisa memetik lagi. Serangga diambil dengan tangan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-steps",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-explain-plan",
+        "o5-read-packet"
+      ],
+      "instructions": {
+        "en": "Hesti tells her son what to do. Fill the gaps with these verbs. Use each one time: 'cover', 'dig', 'pick', 'put', 'water'.",
+        "id": "Hesti memberi tahu anaknya apa yang harus dilakukan. Isi bagian kosong dengan kata kerja berikut, masing-masing satu kali: 'cover', 'dig', 'pick', 'put', 'water'."
+      },
+      "scoring": "deterministic",
+      "text": "First, ___ a small hole in the soil with your finger. Then ___ one seed in the hole and ___ it with soil. ___ it with this small bottle, but don't use it all. And please don't ___ the cucumbers on the other plant. They're still very small!",
+      "answers": [
+        [
+          "dig"
+        ],
+        [
+          "put"
+        ],
+        [
+          "cover"
+        ],
+        [
+          "Water"
+        ],
+        [
+          "pick"
+        ]
+      ],
+      "explanation": {
+        "en": "First you dig a hole, then you put the seed in it and cover it. 'Water' is a verb here. You pick a cucumber from a plant.",
+        "id": "Urutannya: gali lubang ('dig'), masukkan benih ('put'), tutup dengan tanah ('cover'), lalu siram ('water'). 'Pick' berarti memetik."
+      }
+    },
+    {
+      "id": "a04-shadow-chilli",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-neighbour",
+        "o4-chilli-leaf-month"
+      ],
+      "instructions": {
+        "en": "Listen to Ratna and Joel. Repeat each line.",
+        "id": "Dengarkan Ratna dan Joel, lalu tirukan setiap baris."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-chilli-pots"
+    },
+    {
+      "id": "a05-gap-going-to",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-plan",
+        "o6-write-garden-plan"
+      ],
+      "instructions": {
+        "en": "Hesti talks about her family's balcony. Type one word in each gap: a form of 'be', 'to', or one of the verbs 'buy', 'help' and 'plant'. Use each of these three verbs one time.",
+        "id": "Hesti bercerita tentang rencana keluarganya untuk balkon. Ketik satu kata di setiap bagian kosong: bentuk 'be' ('am', 'is', 'are'), 'to', atau salah satu kata kerja 'buy', 'help', dan 'plant'. Ketiga kata kerja itu masing-masing dipakai satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "We have a plan for our balcony. Tomorrow I ___ going to ___ eight flowerpots at the market. On Sunday my husband is going ___ carry the soil upstairs, and our son is going to ___ him, because the bags are heavy. Then we ___ going to ___ the seeds. My daughter ___ not going to do anything, because she has a big exam on Monday.",
+      "answers": [
+        [
+          "am"
+        ],
+        [
+          "buy"
+        ],
+        [
+          "to"
+        ],
+        [
+          "help"
+        ],
+        [
+          "are"
+        ],
+        [
+          "plant"
+        ],
+        [
+          "is"
+        ]
+      ],
+      "explanation": {
+        "en": "The form of 'be' changes with the person: I am, we are, she is. After 'going to', the verb has no -s and no -ing.",
+        "id": "Bentuk 'be' mengikuti orangnya: 'I am', 'we are', 'my daughter is'. Setelah 'going to', kata kerjanya selalu bentuk dasar, tanpa -s atau -ing."
+      }
+    },
+    {
+      "id": "a06-choose-plan",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-neighbour"
+      ],
+      "instructions": {
+        "en": "In which sentence does Joel talk about a plan, not about a place? Choose one.",
+        "id": "Dalam kalimat mana Joel berbicara tentang rencana, bukan tentang tempat tujuan? Pilih satu."
+      },
+      "scoring": "deterministic",
+      "stem": "Joel: \"___\"",
+      "options": [
+        "I'm going to the garden shop now.",
+        "I'm going to my office by bus today.",
+        "I'm going to water the pots tonight."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "After 'going to' there is a verb, 'water', so it is a plan. 'The garden shop' and 'my office' are places.",
+        "id": "Setelah 'going to' ada kata kerja 'water' (menyiram), jadi itu rencana. 'The garden shop' dan 'my office' adalah tempat tujuan."
+      }
+    },
+    {
+      "id": "a07-pairs-ih-iy-th",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-chilli-leaf-month"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "chip",
+          "b": "cheap",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "fill",
+          "b": "feel",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "rich",
+          "b": "reach",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "three",
+          "b": "tree",
+          "focus": "TH and T"
+        },
+        {
+          "a": "thin",
+          "b": "tin",
+          "focus": "TH and T"
+        }
+      ]
+    },
+    {
+      "id": "a08-listen-roof-garden",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-water-and-sun"
+      ],
+      "instructions": {
+        "en": "Teguh has a garden on his roof. He talks to a few visitors. Listen, then answer the questions.",
+        "id": "Teguh punya kebun di atap rumahnya. Dia berbicara kepada beberapa tamu. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Welcome to my roof! I'm going to show you two plants. This one is a chilli plant. It loves the sun, so it's here all day. I give it one bottle of water every morning, but on rainy days I don't water it. And this is mint. It's different. It gets a little sun in the morning, and then I move it into the shade. It's always thirsty, so I give it one glass of water in the morning and one in the evening. Don't give it more than that, because very wet soil is bad for the roots.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "It's raining today. What is Teguh going to do?",
+          "options": [
+            "Water only the chilli plant",
+            "Give the chilli plant no water",
+            "Move the chilli plant into the shade"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "On rainy days he doesn't water the chilli plant.",
+            "id": "Pada hari hujan, Teguh tidak menyiram tanaman cabainya karena sudah kena air hujan."
+          }
+        },
+        {
+          "stem": "How much water does the mint get in one day?",
+          "options": [
+            "One glass",
+            "One bottle",
+            "Two glasses"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "It gets one glass in the morning and one in the evening. That makes two.",
+            "id": "Satu gelas pada pagi hari dan satu gelas pada malam hari, jadi dua gelas. Satu botol adalah untuk tanaman cabai."
+          }
+        },
+        {
+          "stem": "Which place is good for the mint?",
+          "options": [
+            "A window with sun from nine to ten and then shade",
+            "A roof with sun from morning to evening",
+            "A bathroom with no window"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Mint gets a little sun in the morning, and then it is in the shade.",
+            "id": "Mint perlu sedikit sinar matahari pagi, lalu tempat teduh. Tempat yang panas sepanjang hari cocok untuk cabai."
+          }
+        },
+        {
+          "stem": "It's a dry day. What is the same for the two plants?",
+          "options": [
+            "They stay in the sun until the evening.",
+            "They get water in the morning.",
+            "They get water in the evening."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Both plants get water every morning. Only the mint gets water in the evening, and only the chilli plant is in the sun all day.",
+            "id": "Keduanya disiram setiap pagi. Hanya mint yang disiram lagi pada malam hari, dan hanya cabai yang kena sinar matahari sepanjang hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a09-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-neighbour"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question for a neighbour.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan untuk tetangga."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "going",
+        "year",
+        "vegetables",
+        "you",
+        "What",
+        "this",
+        "to",
+        "are",
+        "grow"
+      ],
+      "answer": "What vegetables are you going to grow this year",
+      "explanation": {
+        "en": "Start with 'What vegetables'. Then put 'are' before 'you'. The time is at the end.",
+        "id": "Mulai dengan 'What vegetables', lalu letakkan 'are' sebelum 'you'. Keterangan waktu 'this year' ada di akhir."
+      }
+    },
+    {
+      "id": "a10-speak-my-plan",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-explain-plan"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a friend about your plan for one or two plants at home. Say what you are going to grow and where. Say what you need, with words such as 'a few', 'a little' or 'a lot of'. Give one reason for your plan.",
+        "id": "Ceritakan kepada seorang teman rencanamu menanam satu atau dua tanaman di rumah. Sebutkan apa yang mau kamu tanam dan di mana. Sebutkan apa yang kamu perlukan, dengan kata seperti 'a few', 'a little', atau 'a lot of'. Beri satu alasan untuk rencanamu."
+      },
+      "content_points": [
+        "what the speaker is going to grow",
+        "where the plants are going to be",
+        "what the speaker needs, with an amount or a number",
+        "one reason for the plan"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I going to plant tomato. In my house. I need soil and many water. I like tomato."
+        },
+        {
+          "band": "at",
+          "text": "I'm going to grow spinach on my balcony. It isn't big, but it gets a lot of sunlight in the morning. I need two flowerpots, some soil and a packet of seeds. I'm going to water the plants every day, but only a little. I'm going to do this because my daughter loves spinach soup."
+        },
+        {
+          "band": "above",
+          "text": "Next month I'm going to grow two things, chillies and cucumbers, on the roof of my mother's house. My flat doesn't have much space, but her roof is sunny and it's only ten minutes away by bike. I have a few old buckets, so I'm not going to buy any flowerpots. I need a lot of soil, because cucumbers have long roots, and a packet of seeds. My mother is going to water them in the morning, and I'm going to visit her every evening. The vegetables are important, but dinner with my mother is a better reason!"
+        }
+      ],
+      "min_words": 25,
+      "max_words": 130
+    },
+    {
+      "id": "a11-gap-how-much",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-neighbour",
+        "o3-water-and-sun"
+      ],
+      "instructions": {
+        "en": "Joel asks Ratna for tips. Type 'few', 'little', 'many' or 'much'. Use one of them two times.",
+        "id": "Joel meminta saran kepada Ratna. Ketik 'few', 'little', 'many', atau 'much'. Ada satu kata yang dipakai dua kali."
+      },
+      "scoring": "deterministic",
+      "text": "Joel: \"How ___ seeds do I put in one pot?\"\nRatna: \"Only a ___. Three or four.\"\nJoel: \"And how ___ soil do I need?\"\nRatna: \"Two bags. Then give the seeds a ___ water, about half a glass.\"\nJoel: \"There isn't ___ sun behind my house. Is that a problem?\"\nRatna: \"Yes, it is. Put the pots at the front.\"",
+      "answers": [
+        [
+          "many"
+        ],
+        [
+          "few"
+        ],
+        [
+          "much"
+        ],
+        [
+          "little"
+        ],
+        [
+          "much"
+        ]
+      ],
+      "explanation": {
+        "en": "You can count seeds: many, a few. You can't count soil, water and sun: much, a little.",
+        "id": "'Seeds' bisa dihitung, jadi pakai 'many' dan 'a few'. 'Soil', 'water', dan 'sun' tidak bisa dihitung, jadi pakai 'much' dan 'a little'."
+      }
+    },
+    {
+      "id": "a12-dictation-cucumbers",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-water-and-sun"
+      ],
+      "instructions": {
+        "en": "Listen to a tip about cucumbers. Write the sentence.",
+        "id": "Dengarkan saran tentang mentimun, lalu tulis kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Give your cucumbers a lot of water this week, because it's very hot.",
+      "accepted_answers": [
+        "Give your cucumbers a lot of water this week, because it's very hot.",
+        "Give your cucumbers a lot of water this week because it's very hot.",
+        "Give your cucumbers a lot of water this week, because it is very hot.",
+        "Give your cucumbers a lot of water this week because it is very hot."
+      ]
+    },
+    {
+      "id": "a13-match-reasons",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-explain-plan",
+        "o6-write-garden-plan"
+      ],
+      "instructions": {
+        "en": "Match each plan with its reason, or each reason with its plan.",
+        "id": "Pasangkan setiap rencana dengan alasannya, atau setiap alasan dengan rencananya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "I'm going to cover these plants because",
+          "right": "the birds eat their leaves."
+        },
+        {
+          "left": "I'm not going to buy flowerpots because",
+          "right": "I have a lot of old buckets."
+        },
+        {
+          "left": "We're going to be at my sister's house all week, so",
+          "right": "our neighbour is going to water the garden."
+        },
+        {
+          "left": "My balcony is always in the shade, so",
+          "right": "I'm going to grow mint, not chillies."
+        },
+        {
+          "left": "She's going to pick some cucumbers now because",
+          "right": "she'd like a fresh salad for lunch."
+        }
+      ]
+    },
+    {
+      "id": "a14-read-aloud-month",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-chilli-leaf-month"
+      ],
+      "instructions": {
+        "en": "Read aloud. Say a short vowel in 'chillies' and 'dig', a long one in 'leaf' and 'seeds', and 'th' in 'month'.",
+        "id": "Bacalah dengan suara keras. Ucapkan vokal pendek dalam 'chillies' dan 'dig', vokal panjang dalam 'leaf' dan 'seeds', serta 'th' dalam 'month'."
+      },
+      "scoring": "pron",
+      "text": "This month I'm going to dig the garden and plant three chilli seeds. Next month I'm going to look for the first green leaf.",
+      "focus_phonemes": [
+        "IH",
+        "IY",
+        "TH"
+      ]
+    },
+    {
+      "id": "a15-read-school-garden",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-packet",
+        "o6-write-garden-plan"
+      ],
+      "instructions": {
+        "en": "Read this message to all the parents at a school. Then choose the right answer.",
+        "id": "Bacalah pesan untuk semua orang tua murid di sebuah sekolah, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "passage": "Dear parents,\nOn Saturday we're going to make a vegetable garden behind the school. We start at eight. Mrs. Lim is going to bring seeds for spinach and cucumbers, and the school has a lot of soil. We have only a few flowerpots, so old buckets are very welcome! Don't bring any food, because Mr. Agus is going to cook lunch for everybody.",
+      "stem": "What is a good thing to bring on Saturday?",
+      "options": [
+        "A bucket from your kitchen",
+        "A bag of soil",
+        "Rice and chicken for lunch"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "The school has a lot of soil, and Mr. Agus cooks lunch. There are only a few flowerpots, so a bucket is a help.",
+        "id": "Tanah sudah banyak dan makan siang sudah ada yang memasak. Pot hanya ada beberapa, jadi ember bekas akan sangat membantu."
+      }
+    },
+    {
+      "id": "a16-roleplay-neighbour",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-neighbour"
+      ],
+      "instructions": {
+        "en": "Talk with your neighbour, Mrs. Halim.",
+        "id": "Berbicaralah dengan tetanggamu, Bu Halim."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Mrs. Halim has a beautiful vegetable garden next to your house. Today she is outside with a big bag of soil and a few packets of seeds. You'd like a small garden, too. Ask about her plans and get some tips for your first plants.",
+        "id": "Bu Halim punya kebun sayur yang indah di sebelah rumahmu. Hari ini dia di luar membawa sekarung tanah dan beberapa bungkus benih. Kamu juga mau punya kebun kecil. Tanyakan rencananya dan minta beberapa saran untuk tanaman pertamamu."
+      },
+      "tutor_role": "Mrs. Halim, 60, a cheerful neighbour who loves her garden and speaks in short, simple sentences. Her plan: today she is going to plant cucumbers and spinach. She isn't going to grow tomatoes this year, because insects ate them last year. She says this only when the learner asks about her plans. Her tips: start with one or two plants, give a little water every morning, put the pots in the sun, look under the leaves. She gives one tip at a time and waits for the next question. She asks the learner: 'What are you going to grow?', 'Where are you going to put it?' and 'Why?' Small surprise: she has a lot of spinach seeds and gives the learner a packet, but she asks for something: 'Could you water my garden next weekend? I'm going to visit my son.' If the learner says 'I going to', she answers with the correct form in her own sentence.",
+      "learner_role": {
+        "en": "Yourself, a neighbour with no garden, but with a plan",
+        "id": "Dirimu sendiri, seorang tetangga yang belum punya kebun, tetapi punya rencana"
+      },
+      "goals": [
+        {
+          "en": "Ask about her plan: 'What are you going to plant?'",
+          "id": "Tanyakan rencananya: 'What are you going to plant?'"
+        },
+        {
+          "en": "Ask one question with 'why' or 'why not'",
+          "id": "Ajukan satu pertanyaan dengan 'why' atau 'why not'"
+        },
+        {
+          "en": "Say what you are going to grow and where",
+          "id": "Sebutkan apa yang mau kamu tanam dan di mana"
+        },
+        {
+          "en": "Ask about water: 'How much water ...?' or 'How often ...?'",
+          "id": "Tanyakan soal air: 'How much water ...?' atau 'How often ...?'"
+        },
+        {
+          "en": "Get two tips",
+          "id": "Dapatkan dua saran"
+        },
+        {
+          "en": "Answer her request about next weekend",
+          "id": "Tanggapi permintaannya untuk akhir pekan depan"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-going-to",
+        "g-much-many-a-lot-of",
+        "g-because-so"
+      ],
+      "target_vocab_ids": [
+        "v-plant",
+        "v-grow",
+        "v-tip",
+        "v-soil",
+        "v-water"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a17-fix-going-to",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-garden-plan",
+        "o2-explain-plan"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "We going to plant spinach next month.",
+      "accepted_answers": [
+        "We're going to plant spinach next month.",
+        "We are going to plant spinach next month."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "Use 'are' after 'we': 'We're going to plant'. In Indonesian, 'mau' is only one word.",
+        "id": "Setelah 'we' perlu 'are': 'We're going to plant'. 'Mau' memang satu kata, tetapi 'going to' selalu ditemani 'am', 'is', atau 'are'."
+      }
+    },
+    {
+      "id": "a18-write-garden",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-garden-plan"
+      ],
+      "instructions": {
+        "en": "Write a message to a friend.",
+        "id": "Tulislah pesan untuk seorang teman."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Carlos lives in another city and has a big garden. Write him a message about your plan for a small garden at home. Write what you are going to grow and where, one thing you are not going to do, and two reasons. Ask him for a tip at the end.",
+        "id": "Temanmu, Carlos, tinggal di kota lain dan punya kebun besar. Tulis pesan untuknya tentang rencana kebun kecilmu di rumah. Tulis apa yang mau kamu tanam dan di mana, satu hal yang tidak akan kamu lakukan, dan dua alasan. Di akhir pesan, minta satu saran darinya."
+      },
+      "content_points": [
+        "what the writer is going to grow and where",
+        "one thing the writer is not going to do",
+        "two reasons with 'because' or 'so'",
+        "a question to Carlos for a tip"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hi Carlos I going to make garden. I plant chilli and spinach in pot. Because I like. How are you?"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Carlos! I have a plan. I'm going to grow chillies and spinach on my balcony, because vegetables are expensive this month. I don't have much space, so I'm going to use five small pots. I'm not going to grow tomatoes, because the birds here love them! How often do you water your plants? Do you have a tip for me? Bye, Wulan"
+        },
+        {
+          "band": "above",
+          "text": "Hi, Carlos! How is your beautiful garden? You're going to laugh, but this weekend I'm going to start my own garden. It's only two metres long, behind the kitchen, but it gets a lot of sunlight. I'm going to plant cucumbers, spinach and a few chillies. Why? Because my children think that vegetables come from the supermarket, and because I sit in an office all day. I'm not going to use anything strong against the insects, so I'm going to look for them by hand. My son is very happy about that job! How much space do cucumbers need? And do you have a good tip for dry soil? See you soon, Wulan"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-going-to",
+      "a11-gap-how-much",
+      "a08-listen-roof-garden",
+      "a02-read-packet",
+      "a10-speak-my-plan",
+      "a17-fix-going-to",
+      "a18-write-garden"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-going-to",
+      "g-much-many-a-lot-of",
+      "g-a-few-a-little",
+      "g-because-so"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-seed"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-soil"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-leaf"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sunlight"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-in-the-shade"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-insect"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-plant"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-water"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-grow"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-pick"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-dig-a-hole"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-going-to"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-much-many-a-lot-of"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-a-few-a-little"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ih-iy"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th-month"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. Indonesian leads the learner wrong in three places: 'I going to' without 'am', from the single word 'mau'; 'banyak' and 'sedikit' for things you can and cannot count; and no plural ending in 'a few leaf'."
+  }
+}
