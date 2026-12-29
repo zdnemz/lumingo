@@ -1,0 +1,1275 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u02",
+  "level": "A2",
+  "sequence": 2,
+  "title": {
+    "en": "How was your weekend?",
+    "id": "Akhir pekanmu bagaimana?"
+  },
+  "theme": "monday_small_talk",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u01"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-react",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a colleague about the weekend and react to the answer.",
+        "id": "Saya bisa menanyakan akhir pekan rekan kerja dan menanggapi jawabannya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-my-weekend",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say where I was at the weekend, who was there and how it was.",
+        "id": "Saya bisa menceritakan di mana saya berada pada akhir pekan, siapa saja yang ada di sana, dan bagaimana suasananya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-two-weekends",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand where two people were at the weekend and if it was good or bad.",
+        "id": "Saya bisa memahami di mana dua orang berada pada akhir pekan dan apakah akhir pekan mereka menyenangkan."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-z-was",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'z' sound at the end of 'was' in a whole sentence.",
+        "id": "Saya bisa mengucapkan bunyi 'z' di akhir kata 'was' dalam kalimat utuh."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-posts",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a few posts about the same event and see who liked it.",
+        "id": "Saya bisa membaca beberapa unggahan tentang acara yang sama dan mengetahui siapa yang menyukainya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-message",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short message to a friend about a place where I was last weekend.",
+        "id": "Saya bisa menulis pesan singkat kepada teman tentang tempat yang saya datangi akhir pekan lalu."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-last-weekend",
+        "lemma": "last weekend",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "akhir pekan lalu"
+        },
+        "example": "Last weekend I was at my uncle's house."
+      },
+      {
+        "id": "v-yesterday",
+        "lemma": "yesterday",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kemarin"
+        },
+        "example": "The shops were closed yesterday."
+      },
+      {
+        "id": "v-wedding",
+        "lemma": "wedding",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pernikahan, resepsi pernikahan"
+        },
+        "example": "There were two weddings in our street."
+      },
+      {
+        "id": "v-temple",
+        "lemma": "temple",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pura, kuil, candi"
+        },
+        "example": "The temple is on a small mountain."
+      },
+      {
+        "id": "v-stadium",
+        "lemma": "stadium",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "stadion"
+        },
+        "example": "Our seats were at the back of the stadium."
+      },
+      {
+        "id": "v-swimming-pool",
+        "lemma": "swimming pool",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kolam renang"
+        },
+        "example": "The swimming pool is closed on Mondays."
+      },
+      {
+        "id": "v-shopping-centre",
+        "lemma": "shopping centre",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pusat perbelanjaan, mal"
+        },
+        "example": "There is a cinema in the shopping centre."
+      },
+      {
+        "id": "v-festival",
+        "lemma": "festival",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "festival"
+        },
+        "example": "The river festival is in August."
+      },
+      {
+        "id": "v-everyone",
+        "lemma": "everyone",
+        "pos": "pronoun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "semua orang"
+        },
+        "example": "Everyone was happy at the end of the match."
+      },
+      {
+        "id": "v-crowded",
+        "lemma": "crowded",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penuh sesak, ramai sekali"
+        },
+        "example": "The bus is always crowded at five o'clock."
+      },
+      {
+        "id": "v-noisy",
+        "lemma": "noisy",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berisik, bising"
+        },
+        "example": "Our street is noisy in the morning."
+      },
+      {
+        "id": "v-fun",
+        "lemma": "fun",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "seru, menyenangkan"
+        },
+        "example": "The party was fun."
+      },
+      {
+        "id": "v-tiring",
+        "lemma": "tiring",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "melelahkan"
+        },
+        "example": "A long bus journey is tiring."
+      },
+      {
+        "id": "v-relaxing",
+        "lemma": "relaxing",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "membuat santai"
+        },
+        "example": "A quiet evening at home is relaxing."
+      },
+      {
+        "id": "v-wonderful",
+        "lemma": "wonderful",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "luar biasa, indah sekali"
+        },
+        "example": "The food was wonderful."
+      },
+      {
+        "id": "v-awful",
+        "lemma": "awful",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sangat buruk, tidak enak sekali"
+        },
+        "example": "The weather was awful on Sunday."
+      },
+      {
+        "id": "v-not-bad",
+        "lemma": "not bad",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lumayan, tidak buruk"
+        },
+        "example": "The hotel was old, but it was not bad."
+      },
+      {
+        "id": "v-far-from",
+        "lemma": "far from",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jauh dari"
+        },
+        "example": "The stadium is far from my house."
+      },
+      {
+        "id": "v-sounds-nice",
+        "lemma": "That sounds nice",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Kedengarannya menyenangkan"
+        },
+        "example": "A day at the lake? That sounds nice!"
+      },
+      {
+        "id": "v-lucky-you",
+        "lemma": "Lucky you!",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Beruntung sekali kamu!"
+        },
+        "example": "A free ticket? Lucky you!"
+      },
+      {
+        "id": "v-what-a-pity",
+        "lemma": "What a pity!",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Sayang sekali!"
+        },
+        "example": "The museum was closed? What a pity!"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-past-simple-be",
+        "name": "was, were",
+        "pattern": "I / he / she / it + was: I was at home. you / we / they + were: They were tired. Not: wasn't, weren't. Questions: Was it crowded? Yes, it was. / No, it wasn't. How was ...? Where were you? Who was there?",
+        "note": {
+          "en": "'Was' is the past of 'am' and 'is'. 'Were' is the past of 'are'. Do not leave them out.",
+          "id": "Dalam bahasa Indonesia, kata 'kemarin' sudah cukup. Dalam bahasa Inggris, 'am' dan 'is' berubah menjadi 'was', sedangkan 'are' berubah menjadi 'were'."
+        }
+      },
+      {
+        "id": "g-there-is-are",
+        "name": "There was, there were",
+        "pattern": "There was + one thing: There was a band. There were + two or more: There were four bands. There wasn't a ... / There weren't any ... Question: Was there a ...? Were there any ...?",
+        "note": {
+          "en": "Look at the thing after the verb. One thing: 'there was'. Two or more: 'there were'.",
+          "id": "'Ada' tidak berubah, tetapi di sini kamu harus memilih. Lihat benda sesudahnya: satu memakai 'there was', dua atau lebih memakai 'there were'."
+        }
+      },
+      {
+        "id": "g-prepositions-place",
+        "name": "at, in and other place words",
+        "pattern": "at + the market / the stadium / a wedding / home. in + the park / the garden / bed / a city. next to, behind, between, in front of, far from + place or person. Fixed phrases: at home, at church, in bed.",
+        "note": {
+          "en": "Use 'at' for the place of an event or activity. Use 'in' for 'inside a space or a city'.",
+          "id": "'Di' bisa menjadi 'at' atau 'in'. Pakai 'at' untuk tempat acara atau kegiatan, dan 'in' untuk ruang, taman, atau kota."
+        }
+      },
+      {
+        "id": "g-frequency-adverbs",
+        "name": "always, usually, never with was and were",
+        "pattern": "was / were + always / usually / often / never: The market was never quiet.",
+        "note": {
+          "en": "Put these words after 'was' and 'were', as after 'is' and 'are'.",
+          "id": "Letakkan kata-kata ini setelah 'was' dan 'were', sama seperti setelah 'is' dan 'are'."
+        }
+      }
+    ],
+    "functions": [
+      "making_small_talk",
+      "saying_how_something_was"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-z-was",
+        "focus": "The 'z' sound at the end of 'was', not 's'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "was",
+          "noisy",
+          "music"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-was-were",
+      "kind": "explanation",
+      "text": {
+        "en": "Today: I am, she is, we are. Yesterday: I was, she was, we were. Do not leave the word out.",
+        "id": "Kita bisa berkata 'Kemarin saya di pasar' tanpa kata kerja. Dalam bahasa Inggris, 'was' atau 'were' wajib ada: 'I was at the market yesterday'."
+      },
+      "examples": [
+        {
+          "en": "I was at home on Saturday.",
+          "id": "Hari Sabtu saya di rumah."
+        },
+        {
+          "en": "My parents were in Medan last weekend.",
+          "id": "Akhir pekan lalu orang tua saya di Medan."
+        }
+      ]
+    },
+    {
+      "id": "pr-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "Put 'was' or 'were' first: 'Was it good?' After 'how', 'where' and 'who', it comes next: 'Where were you?'",
+        "id": "Untuk bertanya, pindahkan 'was' atau 'were' ke depan. Kalau ada kata tanya, letakkan sesudahnya. Jawaban singkatnya 'Yes, it was' atau 'No, it wasn't'."
+      },
+      "examples": [
+        {
+          "en": "Was the film good? Yes, it was.",
+          "id": "Filmnya bagus? Ya, bagus."
+        },
+        {
+          "en": "Who was with you?",
+          "id": "Siapa yang bersamamu?"
+        },
+        {
+          "en": "Were your children there? No, they weren't.",
+          "id": "Anak-anakmu ada di sana? Tidak."
+        }
+      ]
+    },
+    {
+      "id": "pr-there-was",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'there was' for one thing and 'there were' for two or more. With 'not': 'there wasn't a chair', 'there weren't any chairs'.",
+        "id": "Untuk 'ada' pada masa lalu, pakai 'there was' untuk satu benda dan 'there were' untuk dua atau lebih. Jangan memakai 'have': bukan 'In the park have many people'."
+      },
+      "examples": [
+        {
+          "en": "There was a cat under my chair.",
+          "id": "Ada kucing di bawah kursi saya."
+        },
+        {
+          "en": "There weren't any taxis at midnight.",
+          "id": "Tidak ada taksi pada tengah malam."
+        }
+      ]
+    },
+    {
+      "id": "pr-at-in",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'at the market', 'at a wedding', 'at home', but 'in the park', 'in the garden', 'in Surabaya'.",
+        "id": "Untuk tempat acara atau kegiatan, pakai 'at'. Untuk taman, kebun, dan kota, pakai 'in'. 'At home' tidak memakai 'the'."
+      },
+      "examples": [
+        {
+          "en": "We were at the stadium.",
+          "id": "Kami di stadion."
+        },
+        {
+          "en": "The children were in the garden.",
+          "id": "Anak-anak ada di kebun."
+        }
+      ]
+    },
+    {
+      "id": "pr-tiring-tired",
+      "kind": "explanation",
+      "text": {
+        "en": "The day is tiring. I am tired. The song is relaxing. I am relaxed. And 'fun' is not 'funny': a funny person makes you laugh.",
+        "id": "'Tiring' berarti melelahkan, sedangkan 'tired' berarti lelah. 'I was tiring' berarti kamu membuat orang lain lelah! 'Fun' berarti seru, sedangkan 'funny' berarti lucu."
+      },
+      "examples": [
+        {
+          "en": "The wedding was tiring, and I was tired.",
+          "id": "Resepsinya melelahkan, dan saya lelah."
+        },
+        {
+          "en": "The game was fun.",
+          "id": "Permainannya seru."
+        }
+      ]
+    },
+    {
+      "id": "pr-react",
+      "kind": "explanation",
+      "text": {
+        "en": "Good news? Say 'Lucky you!' or 'That sounds nice!' Bad news? Say 'Oh no!', 'Poor you!' or 'What a pity!' Then ask one more question.",
+        "id": "Untuk kabar baik, ucapkan 'Lucky you!' atau 'That sounds nice!'. Untuk kabar kurang baik, ucapkan 'Oh no!', 'Poor you!', atau 'What a pity!'. 'Poor you!' berarti 'Kasihan kamu!', bukan 'Kamu miskin'. Lalu ajukan satu pertanyaan lagi supaya obrolan berlanjut."
+      },
+      "examples": [
+        {
+          "en": "What a pity! Was the weather bad?",
+          "id": "Sayang sekali! Cuacanya buruk?"
+        }
+      ]
+    },
+    {
+      "id": "pr-monday",
+      "kind": "culture_note",
+      "text": {
+        "en": "In many offices, 'How was your weekend?' is a friendly Monday question. Give a short answer with one detail, and then ask 'How about you?'",
+        "id": "Di banyak kantor, 'How was your weekend?' adalah basa-basi ramah pada hari Senin. Jawab singkat dengan satu cerita kecil, lalu tanyakan 'How about you?'."
+      }
+    },
+    {
+      "id": "pr-z-was",
+      "kind": "tip",
+      "text": {
+        "en": "The last sound in 'was' is 'z', not 's'. Put your hand on your throat. You can feel your voice.",
+        "id": "Huruf s di akhir 'was' dibaca z. Letakkan tangan di leher: kamu bisa merasakan getarannya. Dalam bahasa Indonesia jarang ada bunyi z di akhir kata, jadi latih pelan-pelan."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-monday-coffee",
+      "title": "Monday morning coffee",
+      "context": {
+        "en": "It's Monday morning. Hesti and Bagus are in the kitchen at their office.",
+        "id": "Senin pagi. Hesti dan Bagus ada di dapur kantor."
+      },
+      "turns": [
+        {
+          "speaker": "Hesti",
+          "text": "Morning, Bagus! How was your weekend?"
+        },
+        {
+          "speaker": "Bagus",
+          "text": "It was wonderful, but very tiring. My cousin's wedding was on Saturday."
+        },
+        {
+          "speaker": "Hesti",
+          "text": "Oh, that sounds nice! Where was it?"
+        },
+        {
+          "speaker": "Bagus",
+          "text": "In Solo, at my uncle's house. There were four hundred guests!"
+        },
+        {
+          "speaker": "Hesti",
+          "text": "Four hundred? Were there chairs for everyone?"
+        },
+        {
+          "speaker": "Bagus",
+          "text": "No, there weren't. I was on my feet next to the kitchen door from ten to four."
+        },
+        {
+          "speaker": "Hesti",
+          "text": "Poor you! Was the food good?"
+        },
+        {
+          "speaker": "Bagus",
+          "text": "It was delicious, and I was near the kitchen. Lucky me! How about you?"
+        },
+        {
+          "speaker": "Hesti",
+          "text": "On Saturday I was at the market with my mother. It's always busy, but this time it was awful."
+        },
+        {
+          "speaker": "Bagus",
+          "text": "Why? Was it crowded?"
+        },
+        {
+          "speaker": "Hesti",
+          "text": "Crowded and wet! There was water on the floor, and my shoes were white."
+        },
+        {
+          "speaker": "Bagus",
+          "text": "What a pity! And Sunday?"
+        },
+        {
+          "speaker": "Hesti",
+          "text": "Sunday was relaxing. We were at church in the morning, and then the children were in the swimming pool all afternoon."
+        },
+        {
+          "speaker": "Bagus",
+          "text": "Lovely. Well, it's Monday again. Coffee?"
+        },
+        {
+          "speaker": "Hesti",
+          "text": "Yes, please. A big one!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-react",
+        "o4-z-was"
+      ],
+      "instructions": {
+        "en": "Listen to Hesti and Bagus. Repeat each line. Listen for the 'z' in 'was'.",
+        "id": "Dengarkan Hesti dan Bagus. Tirukan setiap baris. Perhatikan bunyi z dalam 'was'."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-monday-coffee"
+    },
+    {
+      "id": "a02-match-places",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-weekend"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "There are guests, music and two very happy people in beautiful clothes.",
+          "right": "wedding"
+        },
+        {
+          "left": "Your hair is always wet here.",
+          "right": "swimming pool"
+        },
+        {
+          "left": "Thousands of people watch football here.",
+          "right": "stadium"
+        },
+        {
+          "left": "There are fifty shops in one big building.",
+          "right": "shopping centre"
+        },
+        {
+          "left": "It is a place for prayer, and there are thousands of them in Bali.",
+          "right": "temple"
+        },
+        {
+          "left": "It is in the streets for a few days, often once a year.",
+          "right": "festival"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-was-were",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o6-write-message"
+      ],
+      "instructions": {
+        "en": "Read Ambar's message. Type 'was' or 'were' in each gap.",
+        "id": "Baca pesan Ambar. Ketik 'was' atau 'were' di setiap bagian kosong."
+      },
+      "scoring": "deterministic",
+      "text": "Hi, Nanda! Where ___ you last night? The festival ___ really good. There ___ dancers from Papua, and there ___ a boat with a hundred lamps on it. My children ___ very happy!",
+      "answers": [
+        [
+          "were"
+        ],
+        [
+          "was"
+        ],
+        [
+          "were"
+        ],
+        [
+          "was"
+        ],
+        [
+          "were"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'was' with one thing: the festival, a boat. Use 'were' with 'you' and with two or more: dancers, children.",
+        "id": "'Was' dipakai untuk satu hal: 'the festival', 'a boat'. 'Were' dipakai untuk 'you' dan untuk dua atau lebih: 'dancers', 'children'."
+      }
+    },
+    {
+      "id": "a04-dictation",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-two-weekends"
+      ],
+      "instructions": {
+        "en": "Listen and type the sentence.",
+        "id": "Dengarkan, lalu ketik kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "The mosque was full on Friday, but the market was quiet.",
+      "accepted_answers": [
+        "The mosque was full on Friday, but the market was quiet.",
+        "The mosque was full on Friday but the market was quiet."
+      ]
+    },
+    {
+      "id": "a05-gap-how-it-was",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-weekend"
+      ],
+      "instructions": {
+        "en": "How was it? Type 'awful', 'crowded', 'noisy', 'relaxing' or 'tiring'. Use each word one time.",
+        "id": "Bagaimana suasananya? Ketik 'awful', 'crowded', 'noisy', 'relaxing', atau 'tiring'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "1. Everyone was quiet, but the library was very ___. There were ninety students and only forty chairs.\n2. I was in the garden all day with a good book and a cup of tea. It was ___.\n3. The soup was cold, and there was a fly in it. It was ___.\n4. We were on our feet from six in the morning to ten at night. It was fun, but it was very ___.\n5. My hotel room was next to a big road, and there was a party upstairs. It was very ___.",
+      "answers": [
+        [
+          "crowded"
+        ],
+        [
+          "relaxing"
+        ],
+        [
+          "awful"
+        ],
+        [
+          "tiring"
+        ],
+        [
+          "noisy"
+        ]
+      ],
+      "explanation": {
+        "en": "Ninety students and only forty chairs: crowded. A quiet day: relaxing. Bad food: awful. A long day on your feet: tiring. A road and a party: noisy.",
+        "id": "Sembilan puluh orang dengan empat puluh kursi: 'crowded'. Hari yang santai: 'relaxing'. Makanan yang buruk: 'awful'. Berdiri seharian: 'tiring'. Jalan besar dan pesta: 'noisy'."
+      }
+    },
+    {
+      "id": "a06-mcq-short-answer",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-react"
+      ],
+      "instructions": {
+        "en": "Your colleague asks about your weekend. Choose the answer.",
+        "id": "Rekan kerjamu bertanya tentang akhir pekanmu. Pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "stem": "\"Was your weekend good?\"\n\"___ I was at the beach with my sons.\"",
+      "options": [
+        "Yes, it is.",
+        "Yes, it was.",
+        "Yes, I was.",
+        "Yes, very good it."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The question is about 'your weekend', so the answer is 'it'. The weekend is in the past, so use 'was'.",
+        "id": "Yang ditanyakan adalah 'your weekend', jadi jawabannya memakai 'it', bukan 'I'. Akhir pekannya sudah lewat, jadi pakai 'was'."
+      }
+    },
+    {
+      "id": "a07-match-reactions",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-react"
+      ],
+      "instructions": {
+        "en": "Match what people say with a good answer.",
+        "id": "Pasangkan ucapan dengan tanggapan yang cocok."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "There was rain all weekend, and we were at home.",
+          "right": "What a pity! Is it sunny now?"
+        },
+        {
+          "left": "My sister's wedding was on Saturday.",
+          "right": "How lovely! Was her dress beautiful?"
+        },
+        {
+          "left": "We were at a quiet temple near a lake.",
+          "right": "That sounds nice. Is it far from the city?"
+        },
+        {
+          "left": "I was in bed with a cold.",
+          "right": "Oh no! How do you feel today?"
+        },
+        {
+          "left": "My ticket for the match was free.",
+          "right": "Lucky you! My ticket was very expensive."
+        }
+      ]
+    },
+    {
+      "id": "a08-read-aloud-was",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-was"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'z' at the end of 'was', and in 'music' and 'noisy'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi z di akhir 'was', juga dalam 'music' dan 'noisy'."
+      },
+      "scoring": "pron",
+      "text": "The music was good, but it was very noisy. Was it fun? Yes, it was!",
+      "focus_phonemes": [
+        "Z"
+      ]
+    },
+    {
+      "id": "a09-listen-ines",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-two-weekends"
+      ],
+      "instructions": {
+        "en": "This is a voice message from Ines to her friend Rosa. Listen, then answer the questions.",
+        "id": "Ini pesan suara dari Ines untuk temannya, Rosa. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Rosa, it's Ines. How was your weekend? On Saturday I was at the stadium with my son. It was a great match, but there was rain from the first minute to the last, and our seats were outside. My husband was with his parents at a temple in the mountains. It was sunny there! And Sunday? My son and I were both in bed with a cold. My husband was our cook. His soup was awful, but please don't tell him!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Who was at the stadium on Saturday?",
+          "options": [
+            "Ines and her husband",
+            "Ines, her husband and her son",
+            "Ines and her son"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Ines was there with her son. Her husband was with his parents.",
+            "id": "Ines ada di stadion bersama anak laki-lakinya. Suaminya bersama orang tuanya di gunung."
+          }
+        },
+        {
+          "stem": "How was Saturday for Ines?",
+          "options": [
+            "The match was good, but she was wet.",
+            "The weather was good, but the match was boring.",
+            "The match was good, and her seat was dry."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "It was a great match, but there was rain, and their seats were outside.",
+            "id": "Pertandingannya seru, tetapi hujan turun terus dan kursi mereka di luar. Jadi, Ines kehujanan."
+          }
+        },
+        {
+          "stem": "Who was lucky with the weather?",
+          "options": [
+            "Ines",
+            "Her husband",
+            "Rosa"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "It was sunny in the mountains, and her husband was there.",
+            "id": "Di gunung cuacanya cerah, dan di sanalah suami Ines berada. Tentang Rosa, kita tidak tahu."
+          }
+        },
+        {
+          "stem": "Why was her husband the cook on Sunday?",
+          "options": [
+            "He's a very good cook.",
+            "His parents were at the house.",
+            "Ines and her son were ill."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Ines and her son were in bed with a cold. And his soup was awful!",
+            "id": "Ines dan anaknya sakit pilek dan ada di tempat tidur. Suaminya bukan juru masak yang hebat, karena supnya tidak enak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a10-gap-not",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-react"
+      ],
+      "instructions": {
+        "en": "A mother talks to her son. Type 'was', 'were', 'wasn't' or 'weren't'. Use each word one time.",
+        "id": "Seorang ibu berbicara dengan anaknya. Ketik 'was', 'were', 'wasn't', atau 'weren't'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Mum: \"___ you at Edo's house last night?\"\nGilang: \"No, I ___. I was at the library with Sam.\"\nMum: \"Really? Your bike ___ in front of Edo's house all evening!\"\nGilang: \"OK, OK. We were there. But we ___ noisy. We were very quiet. Ask the neighbours!\"",
+      "answers": [
+        [
+          "were"
+        ],
+        [
+          "wasn't",
+          "was not"
+        ],
+        [
+          "was"
+        ],
+        [
+          "weren't",
+          "were not"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'were' with 'you' and 'we'. Use 'was' with 'I' and 'your bike'. Gilang says 'No' first. At the end he says 'We were very quiet', so the last gap is 'not'.",
+        "id": "'You' dan 'we' memakai 'were'. 'I' dan 'your bike' memakai 'was'. Jawaban 'No' memerlukan 'wasn't'. Di akhir, Gilang berkata 'We were very quiet', jadi mereka tidak berisik: 'weren't'."
+      }
+    },
+    {
+      "id": "a11-read-yosef",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-posts"
+      ],
+      "instructions": {
+        "en": "Read a message from Yosef to Maria. Then choose the answer.",
+        "id": "Baca pesan dari Yosef untuk Maria. Lalu pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Maria! Sorry, I wasn't at church with the group on Sunday. I was at the hospital with my father. Don't worry, it was only his arm, and he's at home again now. How was the singing? Were the new songs difficult? I'm free for practice this week. Are we still at seven on Thursday?\nYosef",
+      "stem": "What does Yosef want to know?",
+      "options": [
+        "The time of the next practice",
+        "The way to the hospital",
+        "The names of the new songs"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "He asks 'Are we still at seven on Thursday?', and Thursday is the next practice.",
+        "id": "Yosef bertanya apakah latihan hari Kamis tetap jam tujuh. Dia menyebut rumah sakit untuk menjelaskan mengapa dia tidak datang ke gereja."
+      }
+    },
+    {
+      "id": "a12-roleplay-fiona",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-react"
+      ],
+      "instructions": {
+        "en": "Talk with Fiona about the weekend.",
+        "id": "Berbicaralah dengan Fiona tentang akhir pekan."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It's Monday morning. You're at the coffee machine with Fiona, a colleague from Scotland. Ask about her weekend, react to her answers, and tell her about your weekend.",
+        "id": "Senin pagi. Kamu berdiri di dekat mesin kopi bersama Fiona, rekan kerja dari Skotlandia. Tanyakan akhir pekannya, tanggapi jawabannya, lalu ceritakan akhir pekanmu."
+      },
+      "tutor_role": "Fiona, a cheerful colleague from Scotland, forty years old. She speaks slowly, in short sentences. For the past she uses only 'was', 'were', 'there was' and 'there were'. On Saturday she was at a wedding in Bandung. It was crowded, and the food was wonderful. The small surprise: there were two weddings in the same hotel, and for one hour she was at the wrong wedding! She says this only after the learner asks about the wedding. On Sunday she was at home, and it was relaxing. She asks one question at a time: 'And you? Where were you on Saturday?', 'Who was there?', 'How was it?' She reacts to the learner's news with 'Lucky you!' or 'What a pity!' If the learner says 'I go to the market' or 'I at the market' about the past, she repeats it naturally: 'Oh, you were at the market!' If the learner uses another past verb, she is happy with it and goes on.",
+      "learner_role": {
+        "en": "Yourself, a colleague with your own weekend",
+        "id": "Dirimu sendiri, rekan kerja dengan ceritamu sendiri"
+      },
+      "goals": [
+        {
+          "en": "Ask about her weekend: 'How was your weekend?'",
+          "id": "Tanyakan akhir pekannya: 'How was your weekend?'"
+        },
+        {
+          "en": "Ask two more questions: 'Where was it?', 'Was it crowded?'",
+          "id": "Ajukan dua pertanyaan lagi: 'Where was it?', 'Was it crowded?'"
+        },
+        {
+          "en": "React to her answer: 'That sounds nice!' or 'Oh no!'",
+          "id": "Tanggapi jawabannya: 'That sounds nice!' atau 'Oh no!'"
+        },
+        {
+          "en": "Say where you were: 'On Sunday I was at the market.'",
+          "id": "Sebutkan di mana kamu berada: 'On Sunday I was at the market.'"
+        },
+        {
+          "en": "Say how it was: 'It was fun, but it was tiring.'",
+          "id": "Ceritakan suasananya: 'It was fun, but it was tiring.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-past-simple-be",
+        "g-there-is-are",
+        "g-prepositions-place"
+      ],
+      "target_vocab_ids": [
+        "v-wedding",
+        "v-crowded",
+        "v-tiring",
+        "v-sounds-nice",
+        "v-what-a-pity"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a13-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-react"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "problems",
+        "there",
+        "the",
+        "any",
+        "tickets",
+        "Were",
+        "with"
+      ],
+      "answer": "Were there any problems with the tickets",
+      "explanation": {
+        "en": "In a question, 'were' comes before 'there'. Then say what: 'any problems'.",
+        "id": "Dalam kalimat tanya, 'were' pindah ke depan 'there'. Setelah itu, sebutkan bendanya: 'any problems'."
+      }
+    },
+    {
+      "id": "a14-read-festival",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-posts"
+      ],
+      "instructions": {
+        "en": "Read four posts about the same festival. Then answer the questions.",
+        "id": "Baca empat unggahan tentang festival yang sama. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THE RIVER FESTIVAL: HOW WAS YOUR SATURDAY?\n\nAyu: Wonderful! There were singers from five islands, and my children weren't bored for one minute. We're there every August, and it's always fun.\n\nBroto: I was there from six to eight. The noodles were good, but they were twenty-five thousand rupiah. At the market they're fifteen! And there were only four chairs near the food. I'm seventy years old, and my legs were very tired.\n\nKenji: I'm from Osaka, and this was my first festival in Indonesia. I was next to the band, and it was very noisy, but I was happy! Everyone was kind to me.\n\nTiara: The poster was wrong! The boats were on the river on Friday, not on Saturday. My daughter loves boats, and there was nothing on the water. The park was crowded, and we were at home again at seven. Not for us, sorry.",
+      "questions": [
+        {
+          "stem": "Who was happy with the festival?",
+          "options": [
+            "Ayu and Kenji",
+            "Kenji and Tiara",
+            "Ayu and Broto"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Ayu says 'Wonderful!', and Kenji says 'I was happy!' Broto and Tiara both write about problems.",
+            "id": "Ayu menulis 'Wonderful!' dan Kenji menulis 'I was happy!'. Broto dan Tiara menulis tentang masalah, walaupun mi yang dimakan Broto enak."
+          }
+        },
+        {
+          "stem": "What was the problem with Broto's noodles?",
+          "options": [
+            "They were cold.",
+            "They were expensive.",
+            "They weren't good."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "They were twenty-five thousand rupiah at the festival, but they are fifteen thousand at the market.",
+            "id": "Mi itu enak, tetapi harganya dua puluh lima ribu rupiah. Di pasar harganya hanya lima belas ribu."
+          }
+        },
+        {
+          "stem": "Why was Saturday a bad day for Tiara's daughter?",
+          "options": [
+            "The music was noisy.",
+            "The river was far from the park.",
+            "The boats weren't there."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She loves boats, but the boats were there on Friday. On Saturday there was nothing on the water.",
+            "id": "Dia suka perahu, tetapi perahunya hanya ada pada hari Jumat. Hari Sabtu tidak ada apa-apa di sungai."
+          }
+        },
+        {
+          "stem": "Who knows this festival from other years?",
+          "options": [
+            "Kenji",
+            "Ayu",
+            "Tiara"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Ayu is there every August. For Kenji it was the first time.",
+            "id": "Ayu datang setiap bulan Agustus. Bagi Kenji, ini festival pertamanya di Indonesia."
+          }
+        },
+        {
+          "stem": "Your grandmother can't stand for a long time. Who has useful information for her?",
+          "options": [
+            "Broto",
+            "Kenji",
+            "Ayu"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Broto says there were only four chairs. That is important for your grandmother.",
+            "id": "Broto menulis bahwa hanya ada empat kursi di dekat makanan. Informasi itu penting bagi orang yang tidak bisa berdiri lama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-mcq-tall-man",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-my-weekend"
+      ],
+      "instructions": {
+        "en": "Where was the tall man? Choose the best words.",
+        "id": "Di mana pria tinggi itu? Pilih kata yang paling tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "\"The concert was great, but there was a very tall man ___ me. I know the back of his head very well now!\"",
+      "options": [
+        "behind",
+        "far from",
+        "next to",
+        "in front of"
+      ],
+      "answer_index": 3,
+      "explanation": {
+        "en": "The speaker only knows the back of his head. The man was in front.",
+        "id": "Pembicara hanya melihat bagian belakang kepala pria itu. Artinya, pria itu ada di depannya."
+      }
+    },
+    {
+      "id": "a16-write-message",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-message"
+      ],
+      "instructions": {
+        "en": "Write a message to a friend.",
+        "id": "Tulislah pesan untuk seorang teman."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Lucia is in another city, and she asks, 'How was your weekend?' Write a message to her about one place where you were. Say where it was and when. Say who was with you. Describe the place: what was there, and how was it? Then ask Lucia about her weekend.",
+        "id": "Temanmu, Lucia, tinggal di kota lain dan bertanya, 'How was your weekend?'. Tulis pesan untuknya tentang satu tempat yang kamu datangi. Tulis di mana tempat itu dan kapan kamu ada di sana. Tulis siapa yang bersamamu. Gambarkan tempatnya: ada apa di sana, dan bagaimana suasananya? Lalu tanyakan akhir pekan Lucia."
+      },
+      "content_points": [
+        "the place and the day",
+        "who was with the writer",
+        "what was there and how it was",
+        "a question about Lucia's weekend"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hi lucia. Last weekend I in the beach with friend. Beach is very beautiful and many people. Happy. You?"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Lucia! My weekend was fun. On Sunday morning I was at the new swimming pool near the stadium. My sister was with me. The water was clean and warm, but the pool was very crowded. There weren't any free chairs, and the children next to us were noisy. We were tired and hungry at lunchtime! How was your weekend? Were you at home? Dian"
+        },
+        {
+          "band": "above",
+          "text": "Hi, Lucia! Thanks for your message. My weekend wasn't relaxing, but it was wonderful. On Saturday I was at a food festival in the old part of town with my husband and his mother. There were cooks from ten different islands, and there was a long line of people in front of every table. My favourite was a fish soup from Maluku. It was very hot, and my eyes were red for an hour! His mother is seventy-five, and she was never tired. We were at the last table at eleven o'clock at night, and she was still hungry. How about you? Was the weather good in Malang? Who was with you? Love, Putri"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 130
+    },
+    {
+      "id": "a17-fix-parents",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-message"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Yesterday my parents at the stadium in Bekasi.",
+      "accepted_answers": [
+        "Yesterday my parents were at the stadium in Bekasi.",
+        "Yesterday, my parents were at the stadium in Bekasi.",
+        "My parents were at the stadium in Bekasi yesterday."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "A place needs a verb in English. 'My parents' is two people, so use 'were'.",
+        "id": "'Kemarin orang tua saya di stadion' sudah benar dalam bahasa Indonesia. Dalam bahasa Inggris, perlu 'were' karena 'my parents' ada dua orang."
+      }
+    },
+    {
+      "id": "a18-speak-weekend",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-my-weekend"
+      ],
+      "instructions": {
+        "en": "Speak for about forty seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "It's the first five minutes of your English class. Your teacher asks, 'Where were you at the weekend?' Say where you were on Saturday or Sunday. Say who was there. Say how it was, with two describing words, and say one thing that was good or bad.",
+        "id": "Lima menit pertama di kelas bahasa Inggrismu. Gurumu bertanya, 'Where were you at the weekend?'. Sebutkan di mana kamu berada pada hari Sabtu atau Minggu. Sebutkan siapa saja yang ada di sana. Ceritakan suasananya dengan dua kata sifat, dan sebutkan satu hal yang baik atau kurang baik."
+      },
+      "content_points": [
+        "where the speaker was, with the day",
+        "who was there",
+        "two describing words for the place or the day",
+        "one thing that was good or bad"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Weekend I at home. My brother home. Very tired. Good."
+        },
+        {
+          "band": "at",
+          "text": "On Saturday I was at my cousin's wedding in Bogor. My parents and my two brothers were there too, and there were about three hundred guests. The food was delicious, but the room was hot and crowded. I was next to the band. The music was not bad, but it was very noisy! It was a tiring day, but I was happy for my cousin."
+        },
+        {
+          "band": "above",
+          "text": "My weekend was a bit strange, but it was fun. On Saturday I was at a temple near Malang with two friends from work. It was early in the morning, and there weren't any other people there, only birds. It was very quiet and relaxing. On Sunday I was at the shopping centre with my niece, and that was the opposite! There was a singing competition for children, and everyone was there. We were behind a very big family, and my niece was sad because the stage was far from us. But then there was free ice cream, and she was happy again. I was very tired in the evening."
+        }
+      ],
+      "min_words": 25,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-was-were",
+      "a10-gap-not",
+      "a09-listen-ines",
+      "a14-read-festival",
+      "a18-speak-weekend",
+      "a16-write-message",
+      "a17-fix-parents"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-past-simple-be",
+      "g-there-is-are",
+      "g-prepositions-place",
+      "g-frequency-adverbs"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-yesterday"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-last-weekend"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-wedding"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-crowded"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-noisy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fun"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-tiring"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-relaxing"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-awful"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-what-a-pity"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-be"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-there-is-are"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-z-was"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The past is used only with 'was' and 'were', because other past verbs come from a2-u03."
+  }
+}
