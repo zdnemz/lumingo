@@ -1,0 +1,1337 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u15",
+  "level": "A2",
+  "sequence": 15,
+  "title": {
+    "en": "Could you look after my cat?",
+    "id": "Titip kucing saya, ya?"
+  },
+  "theme": "looking_after_a_pet",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u14"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-neighbour",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a neighbour to look after my pet or my home, and answer their questions.",
+        "id": "Saya bisa meminta tetangga menjaga hewan peliharaan atau rumah saya dan menjawab pertanyaan mereka."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-animal-needs",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can explain what an animal needs every day and what it likes doing.",
+        "id": "Saya bisa menjelaskan apa yang diperlukan seekor hewan setiap hari dan apa yang suka dilakukannya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-owner-message",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand a voice message from an owner and note what I need to do.",
+        "id": "Saya bisa memahami pesan suara dari pemilik hewan dan mencatat apa yang perlu saya lakukan."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-ae-eh-z",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the vowels in 'cat' and 'vet', and say the 'z' sound at the end of 'keys' and 'toys'.",
+        "id": "Saya bisa membedakan dan mengucapkan bunyi vokal dalam 'cat' dan 'vet', serta mengucapkan bunyi 'z' di akhir 'keys' dan 'toys'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-pet-note",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a note with instructions for a pet and find out what to do on each day.",
+        "id": "Saya bisa membaca catatan berisi petunjuk merawat hewan dan mengetahui apa yang perlu dilakukan setiap hari."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-note",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a clear and friendly note for a person who is going to look after something for me.",
+        "id": "Saya bisa menulis catatan yang jelas dan ramah untuk orang yang akan menjaga sesuatu untuk saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-pet",
+        "lemma": "pet",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "hewan peliharaan"
+        },
+        "example": "Do you have any pets at home?"
+      },
+      {
+        "id": "v-owner",
+        "lemma": "owner",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pemilik"
+        },
+        "example": "The owner of this dog lives in Jalan Melati."
+      },
+      {
+        "id": "v-look-after",
+        "lemma": "look after",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menjaga, merawat"
+        },
+        "example": "My mother looks after my son on Fridays."
+      },
+      {
+        "id": "v-be-away",
+        "lemma": "be away",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sedang pergi, tidak ada di rumah"
+        },
+        "example": "I'm going to be away for three days."
+      },
+      {
+        "id": "v-do-me-a-favour",
+        "lemma": "do me a favour",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menolong saya"
+        },
+        "example": "Could you do me a favour?"
+      },
+      {
+        "id": "v-next-door",
+        "lemma": "next door",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "di sebelah rumah"
+        },
+        "example": "A young family lives next door."
+      },
+      {
+        "id": "v-feed",
+        "lemma": "feed",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memberi makan"
+        },
+        "example": "I feed the chickens before breakfast."
+      },
+      {
+        "id": "v-cat-food",
+        "lemma": "cat food",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "makanan kucing"
+        },
+        "example": "We need a new bag of cat food."
+      },
+      {
+        "id": "v-vet",
+        "lemma": "vet",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dokter hewan"
+        },
+        "example": "The vet looked at the dog's ear."
+      },
+      {
+        "id": "v-cage",
+        "lemma": "cage",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kandang, sangkar"
+        },
+        "example": "The rabbit's cage is in the garden."
+      },
+      {
+        "id": "v-scratch",
+        "lemma": "scratch",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mencakar, menggaruk"
+        },
+        "example": "Be careful! The cat sometimes scratches."
+      },
+      {
+        "id": "v-stroke",
+        "lemma": "stroke",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mengelus"
+        },
+        "example": "You can stroke him gently on the head."
+      },
+      {
+        "id": "v-hide",
+        "lemma": "hide",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bersembunyi"
+        },
+        "example": "The kitten is hiding under the bed."
+      },
+      {
+        "id": "v-toy",
+        "lemma": "toy",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mainan"
+        },
+        "example": "Her favourite toy is an old sock."
+      },
+      {
+        "id": "v-spare-key",
+        "lemma": "spare key",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kunci cadangan"
+        },
+        "example": "My sister has a spare key to my flat."
+      },
+      {
+        "id": "v-gate",
+        "lemma": "gate",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pintu pagar"
+        },
+        "example": "The gate is open. Where's the dog?"
+      },
+      {
+        "id": "v-lock",
+        "lemma": "lock",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengunci"
+        },
+        "example": "Lock the door at night, please."
+      },
+      {
+        "id": "v-run-away",
+        "lemma": "run away",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kabur, lari"
+        },
+        "example": "The rabbit often runs away, so we're always looking for him."
+      },
+      {
+        "id": "v-take-him-for-a-walk",
+        "lemma": "take him for a walk",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengajaknya jalan-jalan"
+        },
+        "example": "It's cooler now. Let's take him for a walk."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-going-to",
+        "name": "I'm going to be away.",
+        "pattern": "am / is / are + going to + verb: I'm going to visit my parents. She's going to feed the fish. We aren't going to take the cat. Are you going to be at home?",
+        "note": {
+          "en": "Use it to explain your plan. First say the plan, and then ask for help.",
+          "id": "Pakai pola ini untuk menjelaskan rencanamu sebelum meminta tolong. Jangan lupa 'am', 'is', atau 'are': 'I'm going to be away'."
+        }
+      },
+      {
+        "id": "g-would-like",
+        "name": "Would you like to meet him?",
+        "pattern": "Would you like to + verb? I'd like to + verb. Would you like + noun? He'd like to go out.",
+        "note": {
+          "en": "Use it for a polite invitation or a polite wish.",
+          "id": "Pakai pola ini untuk menawari atau mengungkapkan keinginan dengan sopan."
+        }
+      },
+      {
+        "id": "g-could-requests",
+        "name": "Could you feed him?",
+        "pattern": "Could you + verb + please? Could I + verb? Of course. / Sure. / Sorry, I can't, because ...",
+        "note": {
+          "en": "Use the verb without 'to': 'Could you lock the gate?'",
+          "id": "Setelah 'Could you' langsung kata kerja, tanpa 'to': 'Could you lock the gate?'"
+        }
+      },
+      {
+        "id": "g-much-many-a-lot-of",
+        "name": "How much food? How many toys?",
+        "pattern": "How much + food / water / time? How many + toys / spoons / times? a lot of + both. Short answers: Not much. Not many.",
+        "note": {
+          "en": "'Food' and 'water' go with 'much'. Things you can count go with 'many'.",
+          "id": "'Food' dan 'water' tidak dihitung satu per satu, jadi pakai 'much'. Untuk benda yang bisa dihitung, pakai 'many'."
+        }
+      },
+      {
+        "id": "g-verb-to-or-ing",
+        "name": "He needs to eat. He loves hiding.",
+        "pattern": "need / want / would like + to + verb: He needs to go out. love / like / hate / enjoy + verb + -ing: She loves sleeping in boxes. She hates being alone.",
+        "note": {
+          "en": "What must happen? 'Needs to'. What makes the animal happy? 'Loves' and -ing.",
+          "id": "Untuk keperluan hewan, pakai 'needs to' dan kata kerja. Untuk kesukaannya, pakai 'loves' atau 'enjoys' dan -ing."
+        }
+      }
+    ],
+    "functions": [
+      "asking_a_favour",
+      "explaining_what_someone_needs"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ae-eh",
+        "focus": "The open vowel in 'cat' and the smaller one in 'vet'",
+        "phonemes": [
+          "AE",
+          "EH"
+        ],
+        "examples": [
+          "cat",
+          "vet",
+          "scratch",
+          "fed"
+        ]
+      },
+      {
+        "id": "p-z-keys",
+        "focus": "The 'z' sound at the end of 'keys' and 'toys', not 's'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "keys",
+          "toys",
+          "dogs",
+          "doors"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-favour",
+      "kind": "explanation",
+      "text": {
+        "en": "Three steps for a favour: ask 'Could you do me a favour?', explain your plan, and then ask 'Could you ...?'",
+        "id": "Langsung berkata 'I want you to ...' terdengar seperti perintah. Mulailah dengan 'Could you do me a favour?', jelaskan rencanamu, baru minta tolong dengan 'Could you ...?'"
+      },
+      "examples": [
+        {
+          "en": "Could you do me a favour? I'm going to be away on Sunday.",
+          "id": "Boleh minta tolong? Saya akan pergi hari Minggu."
+        },
+        {
+          "en": "Could you feed my fish, please?",
+          "id": "Bisa tolong beri makan ikan saya?"
+        }
+      ]
+    },
+    {
+      "id": "pr-answers",
+      "kind": "explanation",
+      "text": {
+        "en": "You can say 'Of course' or 'I'd love to'. Is it difficult for you? Say 'I'm sorry, I can't, because ...'",
+        "id": "Untuk menolak dengan sopan, awali dengan 'I'm sorry' dan berikan alasannya. Jawaban 'No' saja terdengar kasar."
+      },
+      "examples": [
+        {
+          "en": "Of course! When are you going to be back?",
+          "id": "Tentu! Kapan kamu kembali?"
+        },
+        {
+          "en": "I'm sorry, I can't, because I work on Sunday.",
+          "id": "Maaf, saya tidak bisa karena hari Minggu saya bekerja."
+        }
+      ]
+    },
+    {
+      "id": "pr-look",
+      "kind": "explanation",
+      "text": {
+        "en": "Three verbs with 'look': 'look after' is to help and feed, 'look for' is to try to find, and 'look at' is to use your eyes.",
+        "id": "'Look after' berarti menjaga atau merawat. Bandingkan dengan 'look for' (mencari) dan 'look at' (melihat). Kata kecil di belakangnya mengubah arti."
+      },
+      "examples": [
+        {
+          "en": "Rosa looks after the cat.",
+          "id": "Rosa menjaga kucing itu."
+        },
+        {
+          "en": "Rosa is looking for the cat!",
+          "id": "Rosa sedang mencari kucing itu!"
+        }
+      ]
+    },
+    {
+      "id": "pr-much-many",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask 'How much food?' but 'How many spoons?'. A short answer is 'Not much' or 'Not many'. In a positive sentence, say 'a lot of'.",
+        "id": "Kata 'berapa banyak' punya dua bentuk. 'How much' untuk makanan, air, dan waktu, 'how many' untuk sendok, mainan, dan kali. Dalam kalimat positif, pakai 'a lot of'."
+      },
+      "examples": [
+        {
+          "en": "How much water does it need? Not much.",
+          "id": "Perlu berapa banyak air? Tidak banyak."
+        },
+        {
+          "en": "She has a lot of toys.",
+          "id": "Mainannya banyak."
+        }
+      ]
+    },
+    {
+      "id": "pr-needs-loves",
+      "kind": "explanation",
+      "text": {
+        "en": "'He needs to eat at seven' is important. 'He loves sleeping on my bed' is about what makes him happy.",
+        "id": "Bedakan keperluan dan kesukaan. Setelah 'needs' pakai 'to', setelah 'loves', 'enjoys', dan 'hates' pakai -ing. Jangan lupa -s, karena hewannya satu."
+      },
+      "examples": [
+        {
+          "en": "She needs to see the vet on Monday.",
+          "id": "Dia perlu ke dokter hewan hari Senin."
+        },
+        {
+          "en": "She hates being alone.",
+          "id": "Dia tidak suka sendirian."
+        }
+      ]
+    },
+    {
+      "id": "pr-he-she",
+      "kind": "culture_note",
+      "text": {
+        "en": "In English, owners usually say 'he' or 'she' about a pet, not 'it'. Not sure? Ask 'Is it a boy or a girl?'",
+        "id": "Dalam bahasa Inggris, pemilik biasanya menyebut hewan peliharaannya 'he' atau 'she', seperti anggota keluarga. 'It' boleh dipakai kalau kamu belum tahu jantan atau betina."
+      },
+      "examples": [
+        {
+          "en": "This is Momo. He's four years old.",
+          "id": "Ini Momo. Umurnya empat tahun."
+        }
+      ]
+    },
+    {
+      "id": "pr-cat-vet",
+      "kind": "tip",
+      "text": {
+        "en": "Open your mouth wide for 'cat' and less for 'vet'. At the end of 'keys' and 'toys', use your voice: 'z'.",
+        "id": "Buka mulut lebar-lebar untuk 'cat', dan lebih kecil untuk 'vet'. Akhiran -s dalam 'keys' dan 'toys' dibaca 'z', dan tenggorokanmu bergetar."
+      },
+      "examples": [
+        {
+          "en": "The cat is at the vet.",
+          "id": "Kucing itu ada di dokter hewan."
+        },
+        {
+          "en": "The keys are next to his toys.",
+          "id": "Kuncinya ada di sebelah mainannya."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-momo-weekend",
+      "title": "Where's Momo?",
+      "context": {
+        "en": "Rosa is back from the market with a big bag of food. Her neighbour Irwan is standing at his door.",
+        "id": "Rosa baru pulang dari pasar membawa tas besar berisi belanjaan. Tetangganya, Irwan, sedang berdiri di depan pintu rumahnya."
+      },
+      "turns": [
+        {
+          "speaker": "Irwan",
+          "text": "Hi, Rosa! Could you do me a favour?"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Sure. What is it?"
+        },
+        {
+          "speaker": "Irwan",
+          "text": "I'm going to visit my parents in Solo this weekend. Could you look after my cat?"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Momo? Of course! When are you going to be back?"
+        },
+        {
+          "speaker": "Irwan",
+          "text": "On Sunday night. He needs to eat twice a day."
+        },
+        {
+          "speaker": "Rosa",
+          "text": "How much food does he need?"
+        },
+        {
+          "speaker": "Irwan",
+          "text": "Not much. Two spoons of cat food in the morning, and two in the evening."
+        },
+        {
+          "speaker": "Rosa",
+          "text": "That's easy. And does he like playing?"
+        },
+        {
+          "speaker": "Irwan",
+          "text": "He loves hiding in boxes and bags. But he doesn't like new people. He sometimes scratches."
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Oh! Then I'd like to meet him first."
+        },
+        {
+          "speaker": "Irwan",
+          "text": "Good idea. Come in and put your bag down. Here's the spare key. Momo! Momo? Where is he?"
+        },
+        {
+          "speaker": "Rosa",
+          "text": "Irwan, my bag is moving."
+        },
+        {
+          "speaker": "Irwan",
+          "text": "Momo, no! That's Rosa's fish!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-read-three-helpers",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-pet-note"
+      ],
+      "instructions": {
+        "en": "Read these notes on a wall near the lift. Then answer the question.",
+        "id": "Baca tiga catatan di dinding dekat lift ini. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "WHO CAN LOOK AFTER YOUR PET?\n\nVera, flat 3: I love cats and small dogs! They can stay at my flat with me. I'm free every day.\n\nAnton, flat 8: I can visit your home twice a day and feed your cat, your birds or your fish. I'm not here at weekends.\n\nLili, flat 12: I'm a student, and I enjoy playing with cats. I can come to your flat after school and all day on Saturday and Sunday.",
+      "stem": "Pak Surya in flat 5 is going to be away on Saturday and Sunday. His cat hates new places and needs to stay at home. Who can help him?",
+      "options": [
+        "Vera",
+        "Anton",
+        "Lili"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Vera's visitors stay at her flat, and Anton isn't there at weekends. Lili can come to flat 5 on both days.",
+        "id": "Di tempat Vera, hewannya harus menginap di flat Vera. Anton tidak ada pada akhir pekan. Lili bisa datang ke flat Pak Surya pada hari Sabtu dan Minggu."
+      }
+    },
+    {
+      "id": "a02-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-animal-needs",
+        "o5-read-pet-note"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "look after",
+          "right": "menjaga, merawat"
+        },
+        {
+          "left": "feed",
+          "right": "memberi makan"
+        },
+        {
+          "left": "scratch",
+          "right": "mencakar"
+        },
+        {
+          "left": "stroke",
+          "right": "mengelus"
+        },
+        {
+          "left": "hide",
+          "right": "bersembunyi"
+        },
+        {
+          "left": "lock",
+          "right": "mengunci"
+        },
+        {
+          "left": "cage",
+          "right": "kandang"
+        },
+        {
+          "left": "vet",
+          "right": "dokter hewan"
+        }
+      ]
+    },
+    {
+      "id": "a03-shadow-momo",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ae-eh-z",
+        "o1-ask-neighbour"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Be Irwan first, and then Rosa.",
+        "id": "Dengarkan setiap baris lalu tirukan. Jadilah Irwan dulu, lalu Rosa."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-momo-weekend"
+    },
+    {
+      "id": "a04-reorder-who",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-neighbour"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question for your family.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan untuk keluargamu."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "birds",
+        "is",
+        "feed",
+        "weekend",
+        "Who",
+        "to",
+        "this",
+        "the",
+        "going"
+      ],
+      "answer": "Who is going to feed the birds this weekend",
+      "explanation": {
+        "en": "'Who' is the person here, so 'is going to' comes next. The time is at the end.",
+        "id": "'Who' menggantikan orangnya, jadi langsung diikuti 'is going to' dan kata kerja. Keterangan waktu ada di akhir."
+      }
+    },
+    {
+      "id": "a05-gap-house-words",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o6-write-note",
+        "o5-read-pet-note"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'cage', 'gate', 'key', 'scratches', 'stroke' or 'vet'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'cage', 'gate', 'key', 'scratches', 'stroke', atau 'vet'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "1. The dog sometimes runs away, so please close the garden ___.\n2. The spare ___ is at my aunt's house. You can't open the front door without it.\n3. The bird is flying round the kitchen again! Put him back in his ___.\n4. Be careful with the black cat. She gets angry and ___ people.\n5. The white cat is different. She loves people, so you can ___ her.\n6. Is one of the animals ill? Call the ___. The number is on the fridge.",
+      "answers": [
+        [
+          "gate"
+        ],
+        [
+          "key"
+        ],
+        [
+          "cage"
+        ],
+        [
+          "scratches"
+        ],
+        [
+          "stroke"
+        ],
+        [
+          "vet"
+        ]
+      ],
+      "explanation": {
+        "en": "A gate is outside, and a cage is for an animal. A happy cat likes a gentle hand: stroke her.",
+        "id": "'Gate' ada di pagar, sedangkan 'cage' adalah kandang atau sangkar. 'Stroke' (mengelus) itu lembut, 'scratch' (mencakar) itu menyakitkan."
+      }
+    },
+    {
+      "id": "a06-match-replies",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-neighbour"
+      ],
+      "instructions": {
+        "en": "Match each question with a good answer.",
+        "id": "Pasangkan setiap pertanyaan dengan jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Could you feed my fish on Monday?",
+          "right": "Of course. How much food do they need?"
+        },
+        {
+          "left": "Could I have the spare key?",
+          "right": "Sure. Here it is."
+        },
+        {
+          "left": "Would you like to meet my rabbit?",
+          "right": "I'd love to! What's his name?"
+        },
+        {
+          "left": "Are you going to take the dog with you?",
+          "right": "No, I'm not. He's going to stay here."
+        },
+        {
+          "left": "Does your cat like playing?",
+          "right": "Yes, she does. She loves running after a ball."
+        },
+        {
+          "left": "How many times a day does he eat?",
+          "right": "Just once, in the evening."
+        }
+      ]
+    },
+    {
+      "id": "a07-listen-breakfast",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-owner-message",
+        "o1-ask-neighbour"
+      ],
+      "instructions": {
+        "en": "Rosa phones Irwan. Listen and choose Irwan's answer.",
+        "id": "Rosa menelepon Irwan. Dengarkan, lalu pilih jawaban Irwan."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning, Irwan, it's Rosa. I'm in your kitchen, and Momo is sitting on my foot. He's very hungry! The bag says one cup, but that looks like a lot for a small cat. Sorry, I forgot. How much do you usually give him for breakfast?",
+      "stem": "Irwan: \"___\"",
+      "options": [
+        "Two spoons. He doesn't need a full cup.",
+        "Twice a day, at seven and at six.",
+        "It's in the box next to the fridge."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Rosa asks 'How much ...?', so she needs a quantity. 'Twice a day' answers 'How often ...?'",
+        "id": "Rosa bertanya 'How much ...?', jadi jawabannya adalah jumlah makanan. 'Twice a day' menjawab 'How often ...?', dan pilihan ketiga menjawab 'Where ...?'"
+      }
+    },
+    {
+      "id": "a08-gap-much-many",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-neighbour",
+        "o2-animal-needs"
+      ],
+      "instructions": {
+        "en": "Rosa is asking about Irwan's balcony too. Type 'much', 'many' or 'a lot of'.",
+        "id": "Rosa juga bertanya tentang balkon Irwan. Ketik 'much', 'many', atau 'a lot of'."
+      },
+      "scoring": "deterministic",
+      "text": "Rosa: \"How ___ fish do you have out here?\"\nIrwan: \"Six. They're very small.\"\nRosa: \"So how ___ food do they eat?\"\nIrwan: \"Not ___. One little spoon is fine.\"\nRosa: \"And the tomato plants?\"\nIrwan: \"They need ___ water, because it's very hot here.\"\nRosa: \"How ___ bottles is that?\"\nIrwan: \"Four big ones. Sorry!\"",
+      "answers": [
+        [
+          "many"
+        ],
+        [
+          "much"
+        ],
+        [
+          "much"
+        ],
+        [
+          "a lot of",
+          "lots of"
+        ],
+        [
+          "many"
+        ]
+      ],
+      "explanation": {
+        "en": "You can count fish and bottles: many. Food goes with 'much'. In a positive sentence, use 'a lot of'.",
+        "id": "Ikan dan botol bisa dihitung: 'many'. 'Food' memakai 'much', juga dalam jawaban pendek 'Not much'. Dalam kalimat positif tentang air, pakai 'a lot of'."
+      }
+    },
+    {
+      "id": "a09-read-aloud-vet",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ae-eh-z"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Open your mouth for 'cat', 'bag' and 'black'. Say 'z' at the end of 'keys', 'toys' and 'doors'.",
+        "id": "Baca kalimat berikut dengan suara keras. Buka mulutmu untuk 'cat', 'bag', dan 'black'. Ucapkan bunyi z di akhir 'keys', 'toys', dan 'doors'."
+      },
+      "scoring": "pron",
+      "text": "The black cat is at the vet with Ben. My keys are in the red bag, and his toys are under the bed. Please lock the doors.",
+      "focus_phonemes": [
+        "AE",
+        "EH",
+        "Z"
+      ]
+    },
+    {
+      "id": "a10-fix-much-food",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-note",
+        "o2-animal-needs"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Our old rabbit doesn't eat many food.",
+      "accepted_answers": [
+        "Our old rabbit doesn't eat much food.",
+        "Our old rabbit doesn't eat a lot of food.",
+        "Our old rabbit doesn't eat lots of food.",
+        "Our old rabbit does not eat much food.",
+        "Our old rabbit does not eat a lot of food.",
+        "Our old rabbit does not eat lots of food."
+      ],
+      "error_category": "quantifier_countability",
+      "explanation": {
+        "en": "We don't count food, so say 'much food'. 'A lot of food' is right too.",
+        "id": "'Food' tidak dihitung satu per satu, jadi pakai 'much food'. 'A lot of food' juga benar."
+      }
+    },
+    {
+      "id": "a11-read-set-rabbit",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-pet-note"
+      ],
+      "instructions": {
+        "en": "Hana and Rudi are going to be away. This is their note for their neighbour, Endang. Read it. Then answer the questions.",
+        "id": "Hana dan Rudi akan pergi. Ini catatan mereka untuk tetangga mereka, Endang. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Dear Endang,\nThank you for looking after our animals! We're going to leave on Thursday at noon and be back on Sunday night.\n\nEVERY MORNING\nKiko (the rabbit) needs clean water and a lot of dry grass. The two birds need one spoon of seeds and some water. Please close their cage quickly, because Tutu loves flying round the living room!\n\nEVERY EVENING\nKiko eats a carrot and a few green leaves. He doesn't need much. The birds are asleep then, so they don't eat.\n\nTHURSDAY: We're going to feed everybody in the morning.\nFRIDAY: Could you clean Kiko's cage, please?\nSATURDAY: It gets very hot at noon. Could you open the kitchen window for an hour or two?\nSUNDAY: No carrot, please! We're going to bring Kiko some vegetables from my mother's garden.\n\nThe birds don't like hands, but you can stroke Kiko. The vet's number is 555 0142.\nHana and Rudi",
+      "questions": [
+        {
+          "stem": "What does Endang need to do on Thursday?",
+          "options": [
+            "give Kiko a carrot and some leaves",
+            "give the birds their seeds",
+            "give all the animals their food twice"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The owners feed everybody on Thursday morning, so Endang starts in the evening. In the evening only Kiko eats.",
+            "id": "Kamis pagi pemiliknya masih memberi makan semua hewan, jadi Endang mulai pada malam hari. Pada malam hari hanya Kiko yang makan."
+          }
+        },
+        {
+          "stem": "Why does Endang need to close the birds' cage quickly?",
+          "options": [
+            "The birds hate cold air.",
+            "The rabbit eats the birds' seeds.",
+            "One of the birds gets out."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Tutu loves flying round the living room, so Tutu is a bird and leaves the cage.",
+            "id": "Tutu suka terbang keliling ruang tamu. Jadi, Tutu adalah burung yang suka keluar dari sangkarnya."
+          }
+        },
+        {
+          "stem": "On which day is there a job for Endang in the middle of the day?",
+          "options": [
+            "Thursday",
+            "Saturday",
+            "Sunday"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Noon is twelve o'clock. On Saturday she opens the window then. On Thursday Hana and Rudi leave at noon, but that isn't a job for Endang.",
+            "id": "'Noon' berarti jam dua belas siang. Hari Sabtu Endang membuka jendela dapur pada jam itu. Hari Kamis jam dua belas Hana dan Rudi berangkat, tetapi itu bukan tugas Endang."
+          }
+        },
+        {
+          "stem": "It's Sunday evening, and Endang is at the house with a carrot. What's wrong?",
+          "options": [
+            "Kiko is only going to eat dry grass from now on.",
+            "Kiko is going to get vegetables from his owners.",
+            "Kiko is at the vet with Hana and Rudi."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Hana and Rudi are going to bring vegetables from the garden on Sunday, so Kiko doesn't need a carrot.",
+            "id": "Pada hari Minggu Hana dan Rudi akan membawa sayuran dari kebun, jadi Kiko tidak perlu diberi wortel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a12-pairs-ae-eh-z",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ae-eh-z"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? The first four pairs have different vowels. The last three have different last sounds. You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Pada empat pasangan pertama, perhatikan vokalnya. Pada tiga pasangan terakhir, perhatikan bunyi akhirnya. Kamu tidak perlu tahu arti semua kata ini."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "pan",
+          "b": "pen",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sad",
+          "b": "said",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "man",
+          "b": "men",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sand",
+          "b": "send",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "knees",
+          "b": "niece",
+          "focus": "Z and S"
+        },
+        {
+          "a": "eyes",
+          "b": "ice",
+          "focus": "Z and S"
+        },
+        {
+          "a": "plays",
+          "b": "place",
+          "focus": "Z and S"
+        }
+      ]
+    },
+    {
+      "id": "a13-choose-message",
+      "type": "mcq",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-neighbour",
+        "o6-write-note"
+      ],
+      "instructions": {
+        "en": "Dewa has a new neighbour, and they don't know each other well. Choose a good message.",
+        "id": "Dewa punya tetangga baru, dan mereka belum saling kenal dengan baik. Pilih pesan yang tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Dewa needs help with his bird on Sunday. What does he write?",
+      "options": [
+        "Hello, I'm Dewa from number 5. I'm not at home on Sunday. You feed my bird, OK? The food is in the kitchen, and the key is under the big flowerpot.",
+        "Hello, I'm Dewa from number 5. Could you do me a favour? I'm going to be away on Sunday, and my bird needs some food.",
+        "Hello, I'm Dewa from number 5. Would you like my bird? He's green and very friendly, and I don't need him on Sunday."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The second message asks politely and gives a reason. In the third one, Dewa gives his bird to the neighbour!",
+        "id": "Pesan kedua meminta tolong dengan sopan dan memberi alasan. Pesan pertama terdengar seperti perintah. Pesan ketiga malah menawarkan burungnya: 'Would you like my bird?' berarti 'Kamu mau burung saya?'"
+      }
+    },
+    {
+      "id": "a14-gap-hamster",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-animal-needs",
+        "o6-write-note"
+      ],
+      "instructions": {
+        "en": "Type the verb in brackets with 'to' or with -ing.",
+        "id": "Ketik kata kerja dalam kurung dengan 'to' atau dengan -ing."
+      },
+      "scoring": "deterministic",
+      "text": "Hi, Sinta! We're going ___ (visit) my sister in Medan next week, and we'd like ___ (leave) Bola with you. He's a very easy hamster. He enjoys ___ (sleep) in his little house all day, but at night he wants ___ (play). Please give him his food at six. He usually finishes ___ (eat) in two minutes! Do you need ___ (ask) me anything?",
+      "answers": [
+        [
+          "to visit"
+        ],
+        [
+          "to leave"
+        ],
+        [
+          "sleeping"
+        ],
+        [
+          "to play"
+        ],
+        [
+          "eating"
+        ],
+        [
+          "to ask"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'to' after 'going' for a plan, and after 'would like', 'want' and 'need'. Use -ing after 'enjoy' and 'finish'.",
+        "id": "Untuk rencana, 'going' diikuti 'to'. 'Would like', 'want', dan 'need' juga diikuti 'to'. Setelah 'enjoy' dan 'finish' pakai -ing."
+      }
+    },
+    {
+      "id": "a15-speak-animal",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-animal-needs"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A friend is going to look after an animal for the first time. Choose an animal: your pet, a neighbour's pet, or a pet you'd like to have. Say what it is and what it's like. Explain what it needs every day and how much food it eats. Say what it likes doing and one thing it doesn't like.",
+        "id": "Temanmu akan menjaga seekor hewan untuk pertama kalinya. Pilih seekor hewan: peliharaanmu, peliharaan tetangga, atau hewan yang ingin kamu pelihara. Sebutkan hewan apa itu dan seperti apa sifatnya. Jelaskan apa yang diperlukannya setiap hari dan berapa banyak makanannya. Sebutkan apa yang suka dilakukannya dan satu hal yang tidak disukainya."
+      },
+      "content_points": [
+        "what animal it is and what it is like",
+        "what it needs every day, and how much food",
+        "what it likes doing",
+        "one thing it doesn't like"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My cat name Putih. Eat fish. Two time. He like sleep. No like dog."
+        },
+        {
+          "band": "at",
+          "text": "This is my cat, Putih. She's white and very friendly. She needs to eat twice a day, in the morning and in the evening. She doesn't need much food, just two spoons. She also needs clean water every day. She loves sleeping on my bed, and she enjoys playing with an old sock. But she doesn't like dogs."
+        },
+        {
+          "band": "above",
+          "text": "I don't have a pet, but I often look after my neighbour's dog, Bruno. He's big and noisy, but he's friendlier than he looks. He needs a lot of water, because he runs all day, and he eats one bowl of rice and meat in the morning and another one in the evening. You need to take him for a walk before dinner, and you need to lock the gate after that, because he loves running after motorbikes. He enjoys swimming in the river, so always bring a towel! One more thing: he hates being alone, so sit with him for a few minutes and stroke him."
+        }
+      ],
+      "min_words": 35,
+      "max_words": 140
+    },
+    {
+      "id": "a16-listen-set-bruno",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-owner-message"
+      ],
+      "instructions": {
+        "en": "Naomi is going to be away. She leaves a voice message for Daniel. Listen, then answer the questions.",
+        "id": "Naomi akan pergi. Dia mengirim pesan suara untuk Daniel. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Daniel, it's Naomi. Thank you for your help with Coco! The spare key isn't under the flowerpot this time. My aunt has it, at number nine. Coco eats twice a day, at seven and at five. After her second meal she loves walking round the lake. She can open our gate with her nose, so please lock it every time. On Saturday morning my brother is going to take her to the vet, so you can stay in bed. Would you like some cakes from Manado? I'm going to bring you a big box!",
+      "replays_allowed": 3,
+      "questions": [
+        {
+          "stem": "Daniel wants to open Naomi's front door. What does he need to do first?",
+          "options": [
+            "look under the flowerpot",
+            "go to number nine",
+            "phone Naomi's brother"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Naomi's aunt has the spare key, and she lives at number nine.",
+            "id": "Kunci cadangan ada pada bibi Naomi, yang tinggal di nomor sembilan. Kali ini kuncinya tidak ada di bawah pot bunga."
+          }
+        },
+        {
+          "stem": "What does Coco enjoy doing in the evening?",
+          "options": [
+            "eating cakes from a big box",
+            "sleeping on Naomi's bed",
+            "going for a walk near the water"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Her second meal is at five, and after that she loves walking round the lake.",
+            "id": "Jadwal makannya yang kedua jam lima. Setelah itu dia suka berjalan-jalan mengelilingi danau."
+          }
+        },
+        {
+          "stem": "Why does Daniel need to lock the gate?",
+          "options": [
+            "Coco knows how to open it.",
+            "The street is dangerous at night.",
+            "Naomi's aunt always forgets it."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Coco can open the gate with her nose. A closed gate doesn't stop her.",
+            "id": "Coco bisa membuka pintu pagar dengan hidungnya, jadi ditutup saja tidak cukup."
+          }
+        },
+        {
+          "stem": "What's different on Saturday morning?",
+          "options": [
+            "Daniel is going to drive Coco to the vet.",
+            "Naomi is going to come home early.",
+            "Another person is going to be with Coco."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Naomi's brother is going to take Coco to the vet, so Daniel is free.",
+            "id": "Saudara laki-laki Naomi akan membawa Coco ke dokter hewan, jadi Daniel tidak perlu datang pagi itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-house-note",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-note"
+      ],
+      "instructions": {
+        "en": "Write a note of 35 to 80 words.",
+        "id": "Tulislah catatan sepanjang 35 sampai 80 kata."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're going to be away for three days. A friend is going to look after something for you: a pet, your plants or your home. Write a note and leave it on the kitchen table. Say thank you. Say what your friend needs to do and when. Say how much or how many. Ask for one more thing with 'Could you ...?' Say when you're going to be back.",
+        "id": "Kamu akan pergi selama tiga hari. Seorang teman akan menjaga sesuatu untukmu: hewan peliharaan, tanaman, atau rumahmu. Tulis catatan untuk ditinggalkan di meja dapur. Ucapkan terima kasih. Jelaskan apa yang perlu dilakukan temanmu dan kapan. Sebutkan jumlahnya. Minta satu hal lagi dengan 'Could you ...?' Beri tahu kapan kamu akan kembali."
+      },
+      "content_points": [
+        "a greeting and a thank you",
+        "what the friend needs to do, and when",
+        "how much or how many",
+        "one request with 'Could you ...?'",
+        "when the writer is going to be back"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hi. I go 3 day. Give cat food. Water plant. Close door. Thanks."
+        },
+        {
+          "band": "at",
+          "text": "Hi, Yoga!\nThank you for your help. Please feed the cat twice a day, at seven and at six. He doesn't eat much, so two spoons are fine. The plants need a lot of water in the morning. Could you lock the gate at night, please? I'm going to be back on Monday afternoon.\nIntan"
+        },
+        {
+          "band": "above",
+          "text": "Dear Mei,\nThank you so much! The fish are easy: they need one small spoon of food in the morning, and nothing in the evening. My plants are harder work. The big ones need two bottles of water a day, but the small one by the window hates getting wet. Could you also open the windows for an hour? There's mango cake in the fridge. Enjoy it! I'm going to be back on Friday at about nine.\nLove,\nRatih"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 95
+    },
+    {
+      "id": "a18-roleplay-neighbour",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-neighbour"
+      ],
+      "instructions": {
+        "en": "Ask your neighbour Selma for a favour.",
+        "id": "Minta tolong kepada tetanggamu, Selma."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're going to be away from Friday to Sunday. Selma lives next door. Ask her to look after your pet, your plants or your home. Answer her questions. There's a small problem on one day, so find an answer together.",
+        "id": "Kamu akan pergi dari hari Jumat sampai Minggu. Selma tinggal di sebelah rumahmu. Minta dia menjaga hewan peliharaan, tanaman, atau rumahmu. Jawab pertanyaannya. Ada masalah kecil pada salah satu hari, jadi carilah jalan keluarnya bersama."
+      },
+      "tutor_role": "Selma, a kind neighbour of about sixty who lives next door. She speaks clearly, in short sentences, and asks one question at a time. She says yes quickly, and then she wants to know everything: 'When are you going to be back?', 'How much food does he need?' or 'How much water do they need?', 'What does he like doing?', 'Where's the key?' She asks about the pet, the plants or the home, whichever the learner chooses. Small surprise: after a few questions she remembers that she's going to be at a wedding all day on Saturday. She says 'Oh no! I can't come on Saturday. What can we do?' and accepts any sensible idea, for example another neighbour, an early visit or a lot of food on Friday evening. At the end she repeats the plan in her own words and says 'Have a good trip!'",
+      "learner_role": {
+        "en": "Yourself, Selma's neighbour",
+        "id": "Dirimu sendiri, tetangga Selma"
+      },
+      "goals": [
+        {
+          "en": "Ask politely: 'Could you do me a favour?'",
+          "id": "Minta tolong dengan sopan: 'Could you do me a favour?'"
+        },
+        {
+          "en": "Explain your plan: 'I'm going to be away from Friday to Sunday.'",
+          "id": "Jelaskan rencanamu: 'I'm going to be away from Friday to Sunday.'"
+        },
+        {
+          "en": "Say what your pet, your plants or your home needs, and how much",
+          "id": "Jelaskan apa yang diperlukan hewan, tanaman, atau rumahmu, dan berapa banyak"
+        },
+        {
+          "en": "Find an answer for Saturday: 'Could you come early in the morning?'",
+          "id": "Cari jalan keluar untuk hari Sabtu: 'Could you come early in the morning?'"
+        },
+        {
+          "en": "Give Selma the spare key and say thank you",
+          "id": "Berikan kunci cadangan kepada Selma dan ucapkan terima kasih"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-could-requests",
+        "g-going-to",
+        "g-much-many-a-lot-of",
+        "g-verb-to-or-ing"
+      ],
+      "target_vocab_ids": [
+        "v-do-me-a-favour",
+        "v-look-after",
+        "v-be-away",
+        "v-spare-key",
+        "v-feed"
+      ],
+      "max_turns": 18,
+      "mode": "fluency"
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a08-gap-much-many",
+      "a14-gap-hamster",
+      "a10-fix-much-food",
+      "a16-listen-set-bruno",
+      "a11-read-set-rabbit",
+      "a15-speak-animal",
+      "a17-write-house-note"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-going-to",
+      "g-would-like",
+      "g-could-requests",
+      "g-much-many-a-lot-of",
+      "g-verb-to-or-ing"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-look-after"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-be-away"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-do-me-a-favour"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-feed"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-vet"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cage"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-scratch"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stroke"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-spare-key"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lock"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-going-to"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-could-requests"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-much-many-a-lot-of"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-verb-to-or-ing"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ae-eh"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-z-keys"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The unit has no new grammar point; it puts five known ones to work in one situation. 'Thank you for looking after ...' is used as a whole phrase. What the animals eat belongs to the stories and is not advice."
+  }
+}
