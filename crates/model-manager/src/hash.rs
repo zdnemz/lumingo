@@ -38,9 +38,62 @@ pub(crate) fn sha256_file(path: &Path, cancel: &CancelFlag) -> Result<String, Mo
     Ok(to_hex(&hasher.finalize()))
 }
 
+/// The `size_bytes` and `files` lines of a manifest entry, measured from the
+/// files in `folder`.
+pub fn files_of_folder(folder: &Path) -> Result<String, ModelError> {
+    let mut paths = Vec::new();
+    let mut folders = vec![folder.to_path_buf()];
+    while let Some(current) = folders.pop() {
+        let failed = |e| ModelError::io(format!("reading {}", current.display()), e);
+        for entry in std::fs::read_dir(&current).map_err(failed)? {
+            let path = entry.map_err(failed)?.path();
+            if path.is_dir() {
+                folders.push(path);
+            } else {
+                paths.push(path);
+            }
+        }
+    }
+    paths.sort();
+    let mut total = 0;
+    let mut lines = String::new();
+    for path in paths {
+        let size = path
+            .metadata()
+            .map_err(|e| ModelError::io(format!("reading {}", path.display()), e))?
+            .len();
+        total += size;
+        let sum = sha256_file(&path, &CancelFlag::new())?;
+        // The manifest writes a path with / on every system.
+        let inside = path.strip_prefix(folder).unwrap_or(&path);
+        let parts: Vec<_> = inside.iter().map(|p| p.to_string_lossy()).collect();
+        let name = parts.join("/");
+        lines += &format!("  {{ path = {name:?}, sha256 = \"{sum}\", size_bytes = {size} }},\n");
+    }
+    Ok(format!("size_bytes = {total}\nfiles = [\n{lines}]\n"))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_folder_becomes_the_files_of_an_entry() {
+        let dir = tempfile::tempdir().unwrap();
+        std::fs::create_dir(dir.path().join("data")).unwrap();
+        std::fs::write(dir.path().join("data/b.txt"), "abc").unwrap();
+        std::fs::write(dir.path().join("a.onnx"), "").unwrap();
+        let text = files_of_folder(dir.path()).unwrap();
+        let read: toml::Table = text.parse().unwrap();
+        assert_eq!(read["size_bytes"].as_integer(), Some(3));
+        let files = read["files"].as_array().unwrap();
+        assert_eq!(files[0]["path"].as_str(), Some("a.onnx"));
+        assert_eq!(files[1]["path"].as_str(), Some("data/b.txt"));
+        assert_eq!(
+            files[1]["sha256"].as_str(),
+            Some("ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")
+        );
+    }
 
     #[test]
     fn matches_the_published_sha256_of_abc() {

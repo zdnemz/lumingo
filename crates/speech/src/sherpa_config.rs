@@ -21,12 +21,8 @@ pub const SHERPA_VAD_FRAME_SAMPLES: usize = 512;
 
 #[derive(Debug, Clone, PartialEq, Eq, Error)]
 pub enum SherpaConfigError {
-    #[error("the {role} path {path} is not a {expected}")]
-    Missing {
-        role: &'static str,
-        path: PathBuf,
-        expected: &'static str,
-    },
+    #[error("the {role} path {path} is not a file")]
+    Missing { role: &'static str, path: PathBuf },
     #[error(
         "the {role} path cannot be passed to the native library: it is not UTF-8 or holds a NUL"
     )]
@@ -37,55 +33,26 @@ pub enum SherpaConfigError {
     Value(&'static str),
 }
 
-#[derive(Debug, Clone, Copy)]
-enum Kind {
-    File,
-    Dir,
-}
-
-struct Entry<'a> {
-    role: &'static str,
-    path: &'a Path,
-    kind: Kind,
-}
+/// What a file is for, and where it is.
+type Entry<'a> = (&'static str, &'a Path);
 
 fn file<'a>(role: &'static str, path: &'a Path) -> Entry<'a> {
-    Entry {
-        role,
-        path,
-        kind: Kind::File,
-    }
-}
-
-fn dir<'a>(role: &'static str, path: &'a Path) -> Entry<'a> {
-    Entry {
-        role,
-        path,
-        kind: Kind::Dir,
-    }
+    (role, path)
 }
 
 /// The native wrapper turns every path into a C string and panics on a NUL, so
 /// the check has to happen first. A missing file is reported here with its role
 /// instead of as a null pointer from the library.
 fn check(entries: &[Entry<'_>]) -> Result<(), SherpaConfigError> {
-    for entry in entries {
-        match entry.path.to_str() {
+    for &(role, path) in entries {
+        match path.to_str() {
             Some(text) if !text.contains('\0') && !text.is_empty() => {}
-            _ => return Err(SherpaConfigError::BadPath { role: entry.role }),
+            _ => return Err(SherpaConfigError::BadPath { role }),
         }
-        let present = match entry.kind {
-            Kind::File => entry.path.is_file(),
-            Kind::Dir => entry.path.is_dir(),
-        };
-        if !present {
+        if !path.is_file() {
             return Err(SherpaConfigError::Missing {
-                role: entry.role,
-                path: entry.path.to_path_buf(),
-                expected: match entry.kind {
-                    Kind::File => "file",
-                    Kind::Dir => "folder",
-                },
+                role,
+                path: path.to_path_buf(),
             });
         }
     }
@@ -252,7 +219,9 @@ impl SherpaSttConfig {
     }
 }
 
-/// The synthesiser families the project may use.
+/// The synthesiser families the project may use. Kokoro, Kitten, Piper and
+/// Matcha are left out: sherpa-onnx reads their text with espeak-ng (GPL-3.0),
+/// which `scripts/sherpa-lib.mjs` keeps out of the library.
 #[derive(Debug, Clone)]
 pub enum SherpaTtsModel {
     Supertonic {
@@ -264,28 +233,12 @@ pub enum SherpaTtsModel {
         unicode_indexer: PathBuf,
         voice_style: PathBuf,
     },
-    Kitten {
-        model: PathBuf,
-        voices: PathBuf,
-        tokens: PathBuf,
-        data_dir: PathBuf,
-    },
-    Kokoro {
-        model: PathBuf,
-        voices: PathBuf,
-        tokens: PathBuf,
-        data_dir: PathBuf,
-        lexicon: Option<PathBuf>,
-        lang: Option<String>,
-    },
 }
 
 impl SherpaTtsModel {
     pub fn family(&self) -> &'static str {
         match self {
             Self::Supertonic { .. } => "supertonic",
-            Self::Kitten { .. } => "kitten",
-            Self::Kokoro { .. } => "kokoro",
         }
     }
 }
@@ -339,39 +292,6 @@ impl SherpaTtsConfig {
                 file("Supertonic unicode indexer", unicode_indexer),
                 file("Supertonic voice style", voice_style),
             ]),
-            SherpaTtsModel::Kitten {
-                model,
-                voices,
-                tokens,
-                data_dir,
-            } => check(&[
-                file("Kitten model", model),
-                file("Kitten voices", voices),
-                file("tokens", tokens),
-                dir("data folder", data_dir),
-            ]),
-            SherpaTtsModel::Kokoro {
-                model,
-                voices,
-                tokens,
-                data_dir,
-                lexicon,
-                lang,
-            } => {
-                if lang.as_deref().is_some_and(|l| l.contains('\0')) {
-                    return Err(SherpaConfigError::Value("the language holds a NUL"));
-                }
-                let mut entries = vec![
-                    file("Kokoro model", model),
-                    file("Kokoro voices", voices),
-                    file("tokens", tokens),
-                    dir("data folder", data_dir),
-                ];
-                if let Some(lexicon) = lexicon {
-                    entries.push(file("lexicon", lexicon));
-                }
-                check(&entries)
-            }
         }
     }
 
@@ -526,36 +446,36 @@ mod tests {
     }
 
     #[test]
-    fn tts_configs_check_files_folders_and_numbers() {
+    fn tts_configs_check_files_and_numbers() {
         let dir = temp();
         let m = touch(&dir, "model.onnx");
-        let v = touch(&dir, "voices.bin");
-        let t = touch(&dir, "tokens.txt");
-        let data = dir.join("data");
-        fs::create_dir_all(&data).expect("mkdir");
-
-        let kitten = |data_dir: &Path| {
+        let with_style = |voice_style: PathBuf| {
             SherpaTtsConfig::new(
-                SherpaTtsModel::Kitten {
-                    model: m.clone(),
-                    voices: v.clone(),
-                    tokens: t.clone(),
-                    data_dir: data_dir.to_path_buf(),
+                SherpaTtsModel::Supertonic {
+                    duration_predictor: m.clone(),
+                    text_encoder: m.clone(),
+                    vector_estimator: m.clone(),
+                    vocoder: m.clone(),
+                    tts_json: m.clone(),
+                    unicode_indexer: m.clone(),
+                    voice_style,
                 },
                 2,
             )
         };
-        assert_eq!(kitten(&data).validate(), Ok(()));
-        // A file where a folder is expected is refused.
-        assert!(matches!(
-            kitten(&m).validate(),
-            Err(SherpaConfigError::Missing {
-                expected: "folder",
-                ..
-            })
-        ));
+        assert_eq!(with_style(m.clone()).validate(), Ok(()));
+        // A folder where a file is expected is refused, like a missing file.
+        for wrong in [dir.clone(), dir.join("missing.bin")] {
+            assert!(matches!(
+                with_style(wrong).validate(),
+                Err(SherpaConfigError::Missing {
+                    role: "Supertonic voice style",
+                    ..
+                })
+            ));
+        }
 
-        let mut config = kitten(&data);
+        let mut config = with_style(m.clone());
         config.speed = 0.0;
         assert!(matches!(
             config.validate(),
@@ -566,45 +486,6 @@ mod tests {
         config.speed = 1.0;
         config.speaker_id = -1;
         assert!(config.validate().is_err());
-
-        let kokoro = SherpaTtsConfig::new(
-            SherpaTtsModel::Kokoro {
-                model: m.clone(),
-                voices: v.clone(),
-                tokens: t.clone(),
-                data_dir: data.clone(),
-                lexicon: Some(dir.join("lexicon-missing.txt")),
-                lang: Some("en-us".into()),
-            },
-            2,
-        );
-        assert!(matches!(
-            kokoro.validate(),
-            Err(SherpaConfigError::Missing {
-                role: "lexicon",
-                ..
-            })
-        ));
-
-        let supertonic = SherpaTtsConfig::new(
-            SherpaTtsModel::Supertonic {
-                duration_predictor: m.clone(),
-                text_encoder: m.clone(),
-                vector_estimator: m.clone(),
-                vocoder: m.clone(),
-                tts_json: m.clone(),
-                unicode_indexer: m.clone(),
-                voice_style: dir.join("missing.json"),
-            },
-            2,
-        );
-        assert!(matches!(
-            supertonic.validate(),
-            Err(SherpaConfigError::Missing {
-                role: "Supertonic voice style",
-                ..
-            })
-        ));
         fs::remove_dir_all(dir).expect("cleanup");
     }
 

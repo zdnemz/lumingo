@@ -1,28 +1,20 @@
 # Lumingo model manifest. This is the only source of model download locations.
 # The schema is models/manifest.schema.json and is described in models/README.md.
 #
-# Every entry below is a CANDIDATE. None of them can be downloaded yet:
+# Three entries can be downloaded: vad-silero, stt-whisper-base-en and
+# tts-supertonic-3, one for each part of the voice. Their files were downloaded
+# from `source` and measured on 2026-12-29, and their licences were read at the
+# source that day.
 #
-#   * `files` is empty, and a file entry needs a `sha256`. An empty checksum, or no
-#     file at all, makes `model-manager verify` and `ModelManager::install` refuse
-#     the entry before any network request.
-#   * `source` is the upstream project or model page, not yet a directory the
-#     files can be fetched from. Replace it, or give each file its own `url`,
-#     once the real file locations are known.
-#   * `version` and `size_bytes` stay unset until a real download is measured.
+# Every other entry is a candidate. Its `files` is empty, which makes
+# `model-manager verify` and `ModelManager::install` refuse it before any network
+# request, and its licence fields are what docs/LICENSE_REGISTER.md section 6
+# expected, not what anyone has read at the source.
 #
-# The owner fills `files` (path, sha256, size_bytes) after downloading each file
-# from the upstream host and checking the checksum and the licence by hand. Do
-# not copy a checksum from anywhere but a file you downloaded yourself. Shape of
-# a finished file entry:
-#
-#   files = [
-#     { path = "encoder.onnx", sha256 = "<64 hex characters>", size_bytes = 123 },
-#   ]
-#
-# License fields come from docs/LICENSE_REGISTER.md section 6, status `verify`
-# unless the notes say otherwise. They are what the register expected, not what
-# anyone has read at the source yet.
+# Where there is a [model.setup], `source` is the folder the files are fetched
+# from. The first entry of a role that can be downloaded is the one a learner is
+# offered. docs/MODELS.md has the steps to fill in another one. Do not copy a
+# checksum from anywhere but a file you downloaded yourself.
 
 schema_version = 1
 
@@ -30,25 +22,40 @@ schema_version = 1
 id = "vad-silero"
 role = "vad"
 engine = "sherpa-onnx"
-version = "candidate"
+version = "2025-07-11"
 license = "MIT"
 license_url = "https://github.com/snakers4/silero-vad/blob/master/LICENSE"
-source = "https://github.com/snakers4/silero-vad"
-size_bytes = 0
-files = []
-notes = "Silero VAD. Confirm which ONNX file sherpa-onnx loads and where it is published."
+source = "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models"
+size_bytes = 643854
+files = [
+  { path = "silero_vad.onnx", sha256 = "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6", size_bytes = 643854 },
+]
+notes = "Silero VAD in the version sherpa-onnx publishes for its own use, as it stood there on the date in version. The file can be replaced there without a new name; the checksum then refuses it."
+
+[model.setup]
+model = "vad-silero/silero_vad.onnx"
 
 [[model]]
 id = "stt-whisper-base-en"
 role = "stt"
 engine = "sherpa-onnx"
-version = "candidate"
+version = "base.en-int8-59eea950"
 license = "MIT"
 license_url = "https://github.com/openai/whisper/blob/main/LICENSE"
-source = "https://huggingface.co/openai/whisper-base.en"
-size_bytes = 0
-files = []
-notes = "Whisper base.en. The source is the upstream model card. sherpa-onnx loads an ONNX export of it, so the export host and file names are still to be confirmed."
+source = "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base.en/resolve/59eea950fc76df2453efb57e6c0fd334548e8ffe"
+size_bytes = 160626066
+files = [
+  { path = "base.en-encoder.int8.onnx", sha256 = "ef6b936f4c9b1d90a3b68634b60c4ed8576b26172b33c2535ec0e933c9edb823", size_bytes = 29120534 },
+  { path = "base.en-decoder.int8.onnx", sha256 = "f7162ad6db2dbef16cfaeaa7f945b9d7dd9c1b8d472f6aca82f2273d185e4d41", size_bytes = 130669978 },
+  { path = "base.en-tokens.txt", sha256 = "306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930", size_bytes = 835554 },
+]
+notes = "Whisper base.en. The int8 ONNX export by the maintainer of sherpa-onnx, at a fixed revision. First in the list, so it is the one learners are offered. OpenAI's repository puts the weights under MIT; its Hugging Face card says Apache-2.0."
+
+[model.setup]
+family = "whisper"
+encoder = "stt-whisper-base-en/base.en-encoder.int8.onnx"
+decoder = "stt-whisper-base-en/base.en-decoder.int8.onnx"
+tokens = "stt-whisper-base-en/base.en-tokens.txt"
 
 [[model]]
 id = "stt-whisper-small-en"
@@ -57,10 +64,16 @@ engine = "sherpa-onnx"
 version = "candidate"
 license = "MIT"
 license_url = "https://github.com/openai/whisper/blob/main/LICENSE"
-source = "https://huggingface.co/openai/whisper-small.en"
+source = "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-small.en/resolve/d9533f69affd85061aee349af7fea5cb2996dbbe"
 size_bytes = 0
 files = []
-notes = "Whisper small.en. Same open point as base.en about the ONNX export."
+notes = "Whisper small.en. The int8 ONNX export by the maintainer of sherpa-onnx, at a fixed revision. About 375 MB."
+
+[model.setup]
+family = "whisper"
+encoder = "stt-whisper-small-en/small.en-encoder.int8.onnx"
+decoder = "stt-whisper-small-en/small.en-decoder.int8.onnx"
+tokens = "stt-whisper-small-en/small.en-tokens.txt"
 
 [[model]]
 id = "stt-moonshine-english"
@@ -69,10 +82,16 @@ engine = "sherpa-onnx"
 version = "candidate"
 license = "MIT"
 license_url = "https://github.com/moonshine-ai/moonshine"
-source = "https://github.com/moonshine-ai/moonshine"
+source = "https://huggingface.co/csukuangfj2/sherpa-onnx-moonshine-base-en-quantized-2026-02-27/resolve/8f4d6c58c03d40bcea40043bb7120a878f2bbef6"
 size_bytes = 0
 files = []
-notes = "Moonshine, English models only (the other languages are non-commercial and excluded in the register). Which size and whether sherpa-onnx can run it are decided in stage 1. license_url is the repository page: replace it with the licence file of the exact model."
+notes = "Moonshine base, English only (the other languages are non-commercial and excluded in the register). The int8 ONNX export by the maintainer of sherpa-onnx, at a fixed revision. About 141 MB. license_url is the repository page: replace it with the licence file of the exact model."
+
+[model.setup]
+family = "moonshine-v2"
+encoder = "stt-moonshine-english/encoder_model.ort"
+merged_decoder = "stt-moonshine-english/decoder_model_merged.ort"
+tokens = "stt-moonshine-english/tokens.txt"
 
 [[model]]
 id = "stt-parakeet-tdt"
@@ -81,47 +100,68 @@ engine = "sherpa-onnx"
 version = "candidate"
 license = "CC-BY-4.0"
 license_url = "https://creativecommons.org/licenses/by/4.0/"
-source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+source = "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/resolve/c71fb9dd741f3f98f5149db796c59affd29341f3"
 size_bytes = 0
 files = []
-notes = "Parakeet TDT 0.6B, int8. About 640 MB, may not fit the FLOOR profile. Attribution is required, add the NOTICE line when it is chosen. Confirm the exact model card and licence."
+notes = "Parakeet TDT 0.6B v2. The int8 ONNX export by the maintainer of sherpa-onnx, at a fixed revision. About 661 MB, may not fit the FLOOR profile. Attribution is required, add the NOTICE line when it is chosen. Confirm the exact model card and licence."
+
+[model.setup]
+family = "nemo-transducer"
+encoder = "stt-parakeet-tdt/encoder.int8.onnx"
+decoder = "stt-parakeet-tdt/decoder.int8.onnx"
+joiner = "stt-parakeet-tdt/joiner.int8.onnx"
+tokens = "stt-parakeet-tdt/tokens.txt"
 
 [[model]]
 id = "tts-supertonic-3"
 role = "tts"
 engine = "sherpa-onnx"
-version = "candidate"
+version = "3-int8-2026-05-11"
 license = "OpenRAIL-M"
-license_url = ""
+license_url = "https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/LICENSE"
 license_review = true
-source = ""
-size_bytes = 0
-files = []
-notes = "Model licence is OpenRAIL-M, code is MIT. The use restrictions must be read in full and put in license_text before this entry is downloadable. license_url and source are not filled in because nothing has been checked at the source."
+license_text = """
+BigScience Open RAIL-M License, dated August 18, 2022
+5. Use-based restrictions. The restrictions set forth in Attachment A are considered Use-based restrictions. Therefore You cannot use the Model and the Derivatives of the Model for the specified restricted uses. You may use the Model subject to this License, including only for lawful purposes and in accordance with the License. Use may include creating any content with, finetuning, updating, running, training, evaluating and/or reparametrizing the Model. You shall require all of Your users who use the Model or a Derivative of the Model to comply with the terms of this paragraph (paragraph 5).
+6. The Output You Generate. Except as set forth herein, Licensor claims no rights in the Output You generate using the Model. You are accountable for the Output you generate and its subsequent uses. No use of the output can contravene any provision as stated in the License.
+Attachment A: Use Restrictions
+You agree not to use the Model or Derivatives of the Model:
+(a) In any way that violates any applicable national, federal, state, local or international law or regulation;
+(b) For the purpose of exploiting, harming or attempting to exploit or harm minors in any way;
+(c) To generate or disseminate verifiably false information and/or content with the purpose of harming others;
+(d) To generate or disseminate personal identifiable information that can be used to harm an individual;
+(e) To generate or disseminate information and/or content (e.g. images, code, posts, articles), and place the information and/or content in any context (e.g. bot generating tweets) without expressly and intelligibly disclaiming that the information and/or content is machine generated;
+(f) To defame, disparage or otherwise harass others;
+(g) To impersonate or attempt to impersonate (e.g. deepfakes) others without their consent;
+(h) For fully automated decision making that adversely impacts an individual’s legal rights or otherwise creates or modifies a binding, enforceable obligation;
+(i) For any use intended to or which has the effect of discriminating against or harming individuals or groups based on online or offline social behavior or known or predicted personal or personality characteristics;
+(j) To exploit any of the vulnerabilities of a specific group of persons based on their age, social, physical or mental characteristics, in order to materially distort the behavior of a person pertaining to that group in a manner that causes or is likely to cause that person or another person physical or psychological harm;
+(k) For any use intended to or which has the effect of discriminating against individuals or groups based on legally protected characteristics or categories;
+(l) To provide medical advice and medical results interpretation;
+(m) To generate or disseminate information for the purpose to be used for administration of justice, law enforcement, immigration or asylum processes, such as predicting an individual will commit fraud/crime commitment (e.g. by text profiling, drawing causal relationships between assertions made in documents, indiscriminate and arbitrarily-targeted use).
+"""
+source = "https://huggingface.co/csukuangfj2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/resolve/cca5a0e6c96e1d2c720986bf7e75fcc81dee3ae4"
+size_bytes = 145295768
+files = [
+  { path = "duration_predictor.int8.onnx", sha256 = "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db", size_bytes = 3700147 },
+  { path = "text_encoder.int8.onnx", sha256 = "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff", size_bytes = 36416150 },
+  { path = "vector_estimator.int8.onnx", sha256 = "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd", size_bytes = 78400833 },
+  { path = "vocoder.int8.onnx", sha256 = "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152", size_bytes = 25991073 },
+  { path = "tts.json", sha256 = "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09", size_bytes = 8253 },
+  { path = "unicode_indexer.bin", sha256 = "8402ca48e5189a8950138580b0fff64db6f072f24ac07cd54ba8b2fbb9883b30", size_bytes = 262144 },
+  { path = "voice.bin", sha256 = "67d5209b0ee8ce6c74105ffbe12fe6a7628aea3b4ba2fcb308a4a67938a93ce8", size_bytes = 517168 },
+]
+notes = "Supertonic 3. The int8 ONNX export by the maintainer of sherpa-onnx, at a fixed revision. The model is under OpenRAIL-M, which its README there says too; the LICENSE file beside the export is the MIT licence of the sample code. license_text holds paragraphs 5 and 6 and Attachment A word for word."
 
-[[model]]
-id = "tts-kokoro"
-role = "tts"
-engine = "sherpa-onnx"
-version = "candidate"
-license = "Apache-2.0"
-license_url = "https://www.apache.org/licenses/LICENSE-2.0"
-source = "https://huggingface.co/hexgrad/Kokoro-82M"
-size_bytes = 0
-files = []
-notes = "Kokoro. The usual text front end needs espeak-ng, which is GPL and excluded. Do not fill this entry until it is confirmed how sherpa-onnx packages the front end."
-
-[[model]]
-id = "tts-kitten"
-role = "tts"
-engine = "sherpa-onnx"
-version = "candidate"
-license = "Apache-2.0"
-license_url = "https://www.apache.org/licenses/LICENSE-2.0"
-source = "https://github.com/KittenML/KittenTTS"
-size_bytes = 0
-files = []
-notes = "Kitten TTS. Quality is to be judged by the owner. Confirm the upstream location of the ONNX files and that the model licence is Apache-2.0."
+[model.setup]
+family = "supertonic"
+duration_predictor = "tts-supertonic-3/duration_predictor.int8.onnx"
+text_encoder = "tts-supertonic-3/text_encoder.int8.onnx"
+vector_estimator = "tts-supertonic-3/vector_estimator.int8.onnx"
+vocoder = "tts-supertonic-3/vocoder.int8.onnx"
+tts_json = "tts-supertonic-3/tts.json"
+unicode_indexer = "tts-supertonic-3/unicode_indexer.bin"
+voice_style = "tts-supertonic-3/voice.bin"
 
 [[model]]
 id = "pron-wav2vec2-lv-60-espeak"

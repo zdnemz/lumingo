@@ -41,7 +41,8 @@
         },
         "license_text": { "type": "string", "description": "Licence text or use restrictions shown before download." },
         "license_review": { "type": "boolean", "description": "The licence has use restrictions that must be read in full." },
-        "notes": { "type": "string", "description": "What is still unverified about this entry." }
+        "notes": { "type": "string", "description": "What is still unverified about this entry." },
+        "setup": { "type": "object", "description": "How the speech engine loads the files: this model's section of engines.toml. Paths start with the model's id." }
       }
     },
     "file": {

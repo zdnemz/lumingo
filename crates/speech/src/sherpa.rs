@@ -1,10 +1,8 @@
 //! sherpa-onnx adapters for the VAD, STT and TTS traits.
 //!
-//! UNVERIFIED. This module is compiled only with the `sherpa` feature, and the
-//! build container cannot download the native library, so it has been
-//! compile-checked against the real `sherpa-onnx` 1.13.8 API but never linked
-//! or run. Nothing here has loaded a model. The owner runs it on Windows with
-//! the real model files.
+//! Compiled only with the `sherpa` feature. `tests/real_models.rs` runs the
+//! Silero, Whisper and Supertonic parts with real models; the Moonshine and
+//! transducer parts have never loaded one.
 //!
 //! The wrapper crate calls `unwrap` on every path it converts to a C string and
 //! on the text of a synthesis call, so a NUL byte would panic inside it. The
@@ -14,9 +12,8 @@
 use sherpa_onnx::{
     GenerationConfig, OfflineModelConfig, OfflineMoonshineModelConfig, OfflineRecognizer,
     OfflineRecognizerConfig, OfflineTransducerModelConfig, OfflineTts, OfflineTtsConfig,
-    OfflineTtsKittenModelConfig, OfflineTtsKokoroModelConfig, OfflineTtsModelConfig,
-    OfflineTtsSupertonicModelConfig, OfflineWhisperModelConfig, SileroVadModelConfig,
-    VadModelConfig, VoiceActivityDetector,
+    OfflineTtsModelConfig, OfflineTtsSupertonicModelConfig, OfflineWhisperModelConfig,
+    SileroVadModelConfig, VadModelConfig, VoiceActivityDetector,
 };
 
 use crate::sherpa_config::{
@@ -273,38 +270,6 @@ impl SherpaTts {
                     tts_json: path_string(tts_json),
                     unicode_indexer: path_string(unicode_indexer),
                     voice_style: path_string(voice_style),
-                };
-            }
-            SherpaTtsModel::Kitten {
-                model: model_file,
-                voices,
-                tokens,
-                data_dir,
-            } => {
-                model.kitten = OfflineTtsKittenModelConfig {
-                    model: path_string(model_file),
-                    voices: path_string(voices),
-                    tokens: path_string(tokens),
-                    data_dir: path_string(data_dir),
-                    ..OfflineTtsKittenModelConfig::default()
-                };
-            }
-            SherpaTtsModel::Kokoro {
-                model: model_file,
-                voices,
-                tokens,
-                data_dir,
-                lexicon,
-                lang,
-            } => {
-                model.kokoro = OfflineTtsKokoroModelConfig {
-                    model: path_string(model_file),
-                    voices: path_string(voices),
-                    tokens: path_string(tokens),
-                    data_dir: path_string(data_dir),
-                    lexicon: lexicon.as_deref().and_then(path_string),
-                    lang: lang.clone(),
-                    ..OfflineTtsKokoroModelConfig::default()
                 };
             }
         }

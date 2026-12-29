@@ -26,6 +26,7 @@ mod manifest;
 mod store;
 
 pub use error::ModelError;
+pub use hash::files_of_folder;
 pub use manager::{DownloadProgress, ModelManager};
 pub use manifest::{
     LicenceAcceptance, LicenceNotice, Manifest, ManifestError, ManifestFile, ModelEntry, ModelRole,

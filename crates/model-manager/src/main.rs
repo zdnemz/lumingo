@@ -5,16 +5,18 @@
 //! model-manager licence <id> [--manifest PATH]
 //! model-manager install <id> --models-dir DIR --accept-licence [--manifest PATH]
 //! model-manager check   <id> --models-dir DIR [--manifest PATH]
+//! model-manager files   <folder>
 //! ```
 //!
 //! `verify` reads the manifest and exits with status 1 when any entry cannot be
 //! downloaded, for example because a checksum is empty. It never touches the
-//! network.
+//! network. `files` prints the `size_bytes` and `files` of a manifest entry from
+//! a folder that holds the downloaded files, laid out as the engine needs them.
 
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-use model_manager::{DownloadProgress, ModelError, ModelManager};
+use model_manager::{DownloadProgress, ModelError, ModelManager, files_of_folder};
 use speech::CancelFlag;
 
 const DEFAULT_MANIFEST: &str = "models/manifest.toml";
@@ -65,10 +67,15 @@ fn parse_args() -> Result<Args, String> {
 }
 
 fn usage() -> String {
-    "usage: model-manager verify | licence <id> | install <id> --models-dir DIR --accept-licence | check <id> --models-dir DIR  [--manifest PATH]".to_owned()
+    "usage: model-manager verify | licence <id> | install <id> --models-dir DIR --accept-licence | check <id> --models-dir DIR  [--manifest PATH] | files <folder>".to_owned()
 }
 
 fn run(args: &Args) -> Result<ExitCode, ModelError> {
+    if args.command == "files" {
+        let folder = PathBuf::from(need_id(args)?);
+        print!("{}", files_of_folder(&folder)?);
+        return Ok(ExitCode::SUCCESS);
+    }
     // The manager needs a folder for its record. `verify` and `licence` do not
     // read or write it, so a missing --models-dir falls back to a path that is
     // never created.

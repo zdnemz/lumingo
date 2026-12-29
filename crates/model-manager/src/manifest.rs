@@ -81,7 +81,7 @@ pub struct ManifestFile {
     pub size_bytes: Option<u64>,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct ModelEntry {
     pub id: String,
@@ -109,9 +109,14 @@ pub struct ModelEntry {
     /// Free text for the owner: what is still unverified about this entry.
     #[serde(default)]
     pub notes: Option<String>,
+    /// How the speech engine loads the files: this model's section of
+    /// `engines.toml`, written there once the model is installed. Paths are
+    /// relative to the models folder, so they start with the model's id.
+    #[serde(default)]
+    pub setup: Option<toml::Table>,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Manifest {
     #[serde(default = "default_schema_version")]

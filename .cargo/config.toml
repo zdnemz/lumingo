@@ -1,5 +1,12 @@
 [env]
-# ts-rs writes the generated TypeScript types here when the tests run.
-TS_RS_EXPORT_DIR = { value = "apps/web/src/generated", relative = true }
-# Every integer that crosses the API fits in a JavaScript number.
-TS_RS_LARGE_INT = "number"
+# Where the builds with real voices find the sherpa-onnx library. It is made by
+# `node scripts/sherpa-lib.mjs`, which leaves the GPL parts of the upstream
+# archive out. Without this line the build would fetch the archive as it is,
+# espeak-ng included, and link that. Every other build ignores it.
+SHERPA_ONNX_LIB_DIR = { value = "target/sherpa-onnx", relative = true }
+
+# The Windows archive of sherpa-onnx is built with the static C runtime, and one
+# program cannot mix two. It also means nobody has to install the Visual C++
+# runtime first.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

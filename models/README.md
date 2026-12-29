@@ -25,6 +25,7 @@ stay inside the model folder, and whether an entry can be downloaded at all.
 | `size_bytes` | Total size, `0` until measured from a real download. |
 | `files` | `{ path, sha256, url?, size_bytes? }`. `path` is relative to the model folder and uses `/`. |
 | `notes` | What is still unverified. |
+| `setup` | How the speech engine loads the files: this model's section of `engines.toml`, which the program writes once the model is installed. Paths start with the model's id. Not used for `pron`. |
 
 ## Download rules
 
@@ -40,9 +41,11 @@ stay inside the model folder, and whether an entry can be downloaded at all.
 
 ## Filling in a candidate
 
-Every entry in `manifest.toml` is a candidate and none can be downloaded yet.
-To make one downloadable, the owner downloads each file from the upstream host,
+An entry of `manifest.toml` with an empty `files` is a candidate and cannot be
+downloaded. To make it downloadable, the owner downloads each file from the upstream host,
 checks the licence at the source, computes the SHA-256 of the file they
 downloaded, and fills in `files`, `size_bytes`, `version`, `license_url` and
-`license_text`. A checksum copied from anywhere else does not count.
+`license_text`. A checksum copied from anywhere else does not count. The steps
+are in `docs/MODELS.md`; `model-manager files <folder>` prints `size_bytes` and
+`files` for a folder of downloaded files.
 `docs/LICENSE_REGISTER.md` is updated in the same change.

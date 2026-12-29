@@ -38,8 +38,7 @@ fn the_shipped_manifest_parses_and_covers_every_role() {
 
 #[test]
 fn an_entry_is_downloadable_only_when_every_checksum_is_filled() {
-    // True now (all candidates) and after the owner fills the checksums: an
-    // entry with a filled checksum for every file must not fail for another
+    // An entry with a filled checksum for every file must not fail for another
     // reason, and an entry with an empty one must be refused.
     let manifest = Manifest::parse(&manifest_text()).expect("parses");
     for entry in &manifest.models {
