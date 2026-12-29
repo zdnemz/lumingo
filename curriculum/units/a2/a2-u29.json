@@ -1,0 +1,1339 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u29",
+  "level": "A2",
+  "sequence": 29,
+  "title": {
+    "en": "Have you chosen a name yet?",
+    "id": "Sudah ada namanya?"
+  },
+  "theme": "a_new_baby",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u28"
+  ],
+  "objectives": [
+    {
+      "id": "o1-visit-new-parents",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can congratulate new parents, ask for news and say the right things on a visit.",
+        "id": "Saya bisa memberi selamat kepada orang tua baru, menanyakan kabar, dan mengucapkan hal yang pantas saat berkunjung."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-tell-baby-news",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can tell friends the news about a baby and give tips for a good visit.",
+        "id": "Saya bisa menyampaikan kabar kelahiran kepada teman dan memberi tips agar kunjungan menyenangkan."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-happy-voice-message",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand a happy voice message with news about a baby.",
+        "id": "Saya bisa memahami pesan suara yang gembira tentang kabar kelahiran bayi."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-z-ld-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'z' sound in 'chosen' and 'visit', and the last two sounds in 'hold' and 'child'.",
+        "id": "Saya bisa mengucapkan bunyi 'z' dalam 'chosen' dan 'visit', serta dua bunyi terakhir dalam 'hold' dan 'child'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-family-chat",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a family group chat and find out when visitors should come and what they mustn't do.",
+        "id": "Saya bisa membaca obrolan grup keluarga dan mengetahui kapan tamu sebaiknya datang dan apa yang tidak boleh dilakukan."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-baby-card",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a card to new parents with good wishes for the child.",
+        "id": "Saya bisa menulis kartu ucapan untuk orang tua baru berisi doa dan harapan baik bagi anaknya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-congratulations",
+        "lemma": "congratulations",
+        "pos": "interjection",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "selamat (atas kabar baik)"
+        },
+        "example": "Congratulations on your baby girl!"
+      },
+      {
+        "id": "v-happy-for-you",
+        "lemma": "I'm really happy for you",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Saya ikut senang"
+        },
+        "example": "What lovely news! I'm really happy for you."
+      },
+      {
+        "id": "v-be-born",
+        "lemma": "be born",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lahir"
+        },
+        "example": "My daughter was born in a small clinic."
+      },
+      {
+        "id": "v-have-a-baby",
+        "lemma": "have a baby",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "melahirkan, punya bayi"
+        },
+        "example": "My cousin had a baby last month."
+      },
+      {
+        "id": "v-newborn",
+        "lemma": "newborn",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "baru lahir"
+        },
+        "example": "A newborn baby sleeps most of the day."
+      },
+      {
+        "id": "v-weigh",
+        "lemma": "weigh",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "beratnya, berbobot"
+        },
+        "example": "The baby weighs three kilos."
+      },
+      {
+        "id": "v-hold",
+        "lemma": "hold",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menggendong, memegang"
+        },
+        "example": "Can I hold him for a minute?"
+      },
+      {
+        "id": "v-blanket",
+        "lemma": "blanket",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "selimut"
+        },
+        "example": "Grandma made a yellow blanket for the baby."
+      },
+      {
+        "id": "v-nappy",
+        "lemma": "nappy",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "popok"
+        },
+        "example": "He needs a clean nappy."
+      },
+      {
+        "id": "v-cute",
+        "lemma": "cute",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lucu, imut"
+        },
+        "example": "Look at her little hat! How cute!"
+      },
+      {
+        "id": "v-tiny",
+        "lemma": "tiny",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mungil, sangat kecil"
+        },
+        "example": "His feet are tiny."
+      },
+      {
+        "id": "v-cry",
+        "lemma": "cry",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menangis"
+        },
+        "example": "She only cries when she's hungry."
+      },
+      {
+        "id": "v-lullaby",
+        "lemma": "lullaby",
+        "pos": "noun",
+        "level_tag": "B2",
+        "gloss": {
+          "id": "lagu nina bobo"
+        },
+        "example": "My father sings the same lullaby every night."
+      },
+      {
+        "id": "v-healthy",
+        "lemma": "healthy",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sehat"
+        },
+        "example": "My grandmother is 85, and she's still healthy."
+      },
+      {
+        "id": "v-choose-a-name",
+        "lemma": "choose a name",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memilih nama"
+        },
+        "example": "Did your parents choose a name before you were born?"
+      },
+      {
+        "id": "v-look-like",
+        "lemma": "look like",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mirip (wajahnya)"
+        },
+        "example": "You look like your grandfather in this photo."
+      },
+      {
+        "id": "v-grow-up",
+        "lemma": "grow up",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tumbuh besar"
+        },
+        "example": "I grew up in a house with five children."
+      },
+      {
+        "id": "v-get-some-rest",
+        "lemma": "get some rest",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "beristirahat"
+        },
+        "example": "You look tired. Go and get some rest."
+      },
+      {
+        "id": "v-visitor",
+        "lemma": "visitor",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tamu, pengunjung"
+        },
+        "example": "We had ten visitors yesterday."
+      },
+      {
+        "id": "v-best-wishes",
+        "lemma": "best wishes",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "salam hangat (penutup surat atau kartu)"
+        },
+        "example": "Best wishes from all of us at the office."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-should",
+        "name": "should and shouldn't for tips",
+        "pattern": "should / shouldn't + verb: You should call first. You shouldn't stay too long. Should I bring some food?",
+        "note": {
+          "en": "'Should' is a tip or a good idea, not a rule.",
+          "id": "'Should' adalah saran: 'sebaiknya'. Kata kerja setelahnya bentuk dasar, tanpa 'to'."
+        }
+      },
+      {
+        "id": "g-must-mustnt",
+        "name": "must and mustn't for rules",
+        "pattern": "must + verb: You must wash your hands. mustn't + verb: You mustn't wake the baby.",
+        "note": {
+          "en": "'Must' is a strong rule. 'Mustn't' is a strong 'no'. For 'it isn't necessary', say 'don't have to'.",
+          "id": "'Must' berarti wajib. 'Mustn't' berarti tidak boleh, bukan 'tidak harus'. 'Tidak harus' adalah 'don't have to'."
+        }
+      },
+      {
+        "id": "g-present-perfect-just-already-yet",
+        "name": "just, already and yet for news",
+        "pattern": "have / has + just / already + past participle: She has just had a baby. They've already chosen a name. haven't / hasn't + past participle + yet: They haven't chosen a name yet. Have / Has + subject + past participle + yet?: Have you told your parents yet? Short answer: Not yet.",
+        "note": {
+          "en": "'Just' is a very short time ago. 'Already' is for finished things. 'Yet' is for questions and for 'not'.",
+          "id": "'Just' berarti 'baru saja', 'already' berarti 'sudah', dan 'not ... yet' berarti 'belum'. Dalam pertanyaan 'Sudah ...?', pakai 'yet' di akhir."
+        }
+      },
+      {
+        "id": "g-present-perfect-ever-never",
+        "name": "ever and never",
+        "pattern": "Have you ever + past participle?: Have you ever held a baby? I've never + past participle: I've never changed a nappy.",
+        "note": {
+          "en": "'Ever' is for questions about your whole life. 'Never' is 'not one time'.",
+          "id": "'Have you ever ...?' berarti 'Pernahkah kamu ...?'. 'Never' sudah berarti tidak pernah, jadi jangan tambahkan 'not'."
+        }
+      },
+      {
+        "id": "g-will-predictions",
+        "name": "will for good wishes",
+        "pattern": "I hope / I'm sure / I think + he, she + will + verb: I hope she'll be healthy. I'm sure he'll grow up in a happy home.",
+        "note": {
+          "en": "For a wish about the child's future, say 'I hope' and 'will'. Use 'be' before 'happy'.",
+          "id": "Untuk harapan tentang masa depan anak, pakai 'I hope' dan 'will'. Sebelum kata sifat, tambahkan 'be': 'I hope she'll be happy.'"
+        }
+      }
+    ],
+    "functions": [
+      "congratulating_someone",
+      "giving_and_asking_for_news"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-z-chosen",
+        "focus": "The 'z' sound in 'chosen' and 'visit', not 's'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "chosen",
+          "visit",
+          "cousin"
+        ]
+      },
+      {
+        "id": "p-ld-hold",
+        "focus": "The last two sounds in 'hold' and 'child'",
+        "phonemes": [
+          "L",
+          "D"
+        ],
+        "examples": [
+          "hold",
+          "child",
+          "old"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-congratulate",
+      "kind": "explanation",
+      "text": {
+        "en": "For good news, say 'Congratulations!' It always has an 's'. Then add 'I'm really happy for you' or a question.",
+        "id": "Untuk kabar baik, ucapkan 'Congratulations!' dan jangan lupa huruf s di akhir. Kata 'on' dipakai sebelum kabarnya: 'Congratulations on your new baby!' Setelah itu, tambahkan satu kalimat hangat atau satu pertanyaan."
+      },
+      "examples": [
+        {
+          "en": "Congratulations on the birth of your son!",
+          "id": "Selamat atas kelahiran putramu!"
+        },
+        {
+          "en": "I'm really happy for you both.",
+          "id": "Saya ikut senang untuk kalian berdua."
+        }
+      ]
+    },
+    {
+      "id": "pr-born-weigh",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'She was born on Friday', not 'She born'. For kilos, use the verb 'weigh': 'He weighs three kilos.'",
+        "id": "'Lahir' menjadi 'was born' atau 'were born', jadi 'was' tidak boleh hilang. Untuk berat badan, bahasa Inggris memakai kata kerja 'weigh': 'He weighs three kilos', bukan 'His heavy is three kilos'."
+      },
+      "examples": [
+        {
+          "en": "When was he born?",
+          "id": "Kapan dia lahir?"
+        },
+        {
+          "en": "How much does she weigh?",
+          "id": "Berapa beratnya?"
+        }
+      ]
+    },
+    {
+      "id": "pr-just-already-yet",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'just' for very new news. Use 'already' for things that are done. Use 'yet' in questions and with 'not'.",
+        "id": "Hati-hati dengan kata 'baru'. 'Baru saja melahirkan' memakai 'just', bukan 'new'. Untuk 'Sudah ...?', pakai 'Have you ... yet?'. Kalau jawabannya 'Belum', katakan 'Not yet'."
+      },
+      "examples": [
+        {
+          "en": "Our neighbours have just had a baby.",
+          "id": "Tetangga kami baru saja punya bayi."
+        },
+        {
+          "en": "Has she opened your present yet? Not yet.",
+          "id": "Dia sudah membuka hadiahmu? Belum."
+        }
+      ]
+    },
+    {
+      "id": "pr-ever-never",
+      "kind": "explanation",
+      "text": {
+        "en": "'Have you ever held a newborn baby?' is a question about your whole life. Answer 'Yes, I have' or 'No, never'.",
+        "id": "'Have you ever ...?' menanyakan pengalaman sepanjang hidupmu. Jawaban singkatnya 'Yes, I have' atau 'No, never'. 'Hold' berubah menjadi 'held'."
+      },
+      "examples": [
+        {
+          "en": "I've never held a baby. Can you help me?",
+          "id": "Saya belum pernah menggendong bayi. Bisa bantu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-tips-and-rules",
+      "kind": "explanation",
+      "text": {
+        "en": "'You should' is a friendly tip. 'You must' and 'you mustn't' are strong rules. 'You don't have to' is different: you can choose.",
+        "id": "'Should' adalah saran, sedangkan 'must' dan 'mustn't' adalah aturan yang tegas. Bandingkan: 'You mustn't bring food' berarti dilarang membawa makanan, tetapi 'You don't have to bring food' berarti tidak perlu, kalau mau boleh saja."
+      },
+      "examples": [
+        {
+          "en": "You should send a message before you come.",
+          "id": "Sebaiknya kirim pesan sebelum datang."
+        },
+        {
+          "en": "You mustn't smoke near the baby.",
+          "id": "Jangan merokok di dekat bayi."
+        }
+      ]
+    },
+    {
+      "id": "pr-good-wishes",
+      "kind": "explanation",
+      "text": {
+        "en": "In a card, write a wish for the child: 'I hope she'll have a happy life.' Close with 'Best wishes' and your name.",
+        "id": "Doa seperti 'Semoga sehat selalu' menjadi kalimat lengkap dengan 'I hope' dan 'will'. Tutup kartumu dengan 'Best wishes' dan namamu."
+      },
+      "examples": [
+        {
+          "en": "I hope he'll sleep well and laugh a lot.",
+          "id": "Semoga dia tidur nyenyak dan banyak tertawa."
+        },
+        {
+          "en": "I'm sure she'll be a kind big sister.",
+          "id": "Saya yakin dia akan menjadi kakak yang baik."
+        }
+      ]
+    },
+    {
+      "id": "pr-look-like",
+      "kind": "tip",
+      "text": {
+        "en": "'She looks like her mother' is about the face. Use 'like' after 'look', and add an -s for 'he' or 'she'.",
+        "id": "'Mirip ibunya' menjadi 'She looks like her mother'. Jangan katakan 'She is look like' atau 'She is same with'. Orang tua baru biasanya senang mendengar kalimat ini."
+      },
+      "examples": [
+        {
+          "en": "He looks like you, but he has his dad's nose.",
+          "id": "Dia mirip kamu, tetapi hidungnya seperti ayahnya."
+        }
+      ]
+    },
+    {
+      "id": "pr-first-visit",
+      "kind": "culture_note",
+      "text": {
+        "en": "Some families want visitors in the first days. Other families want to wait. So ask first: 'Is this a good time for a visit?'",
+        "id": "Ada keluarga yang senang rumahnya ramai sejak hari pertama, ada juga yang ingin menunggu dulu, di negara mana pun. Karena itu, tanyakan dulu sebelum datang, dan tanyakan juga sebelum menggendong atau memotret bayinya."
+      },
+      "examples": [
+        {
+          "en": "Can I take a photo, or is that a problem?",
+          "id": "Boleh saya foto, atau sebaiknya jangan?"
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds-chosen-hold",
+      "kind": "tip",
+      "text": {
+        "en": "In 'chosen' and 'visit', the 's' is a 'z' sound: use your voice. In 'hold' and 'child', say the 'l' and then the 'd'.",
+        "id": "Huruf s dalam 'chosen' dan 'visit' dibaca z, jadi pita suaramu harus bergetar. Dalam 'hold' dan 'child' ada dua bunyi di akhir. Ucapkan l dulu, lalu d. Tanpa d, 'hold' terdengar seperti 'hole' (lubang)."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-quiet-visit",
+      "title": "Come in, but quietly",
+      "context": {
+        "en": "Laras is visiting Bayu, a colleague. Bayu and his wife Mega have a new baby.",
+        "id": "Laras berkunjung ke rumah Bayu, rekan kerjanya. Bayu dan istrinya, Mega, baru punya bayi."
+      },
+      "turns": [
+        {
+          "speaker": "Laras",
+          "text": "Congratulations, Bayu! I'm really happy for you both!"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "Thank you, Laras! Come in. She's just fallen asleep, so we should talk quietly."
+        },
+        {
+          "speaker": "Laras",
+          "text": "Of course. Here, I've brought a little blanket. How's Mega?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "That's very kind. She's fine, but she needs to get some rest."
+        },
+        {
+          "speaker": "Laras",
+          "text": "I'm sure. When was the baby born?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "On Tuesday, at four in the morning. She weighs three kilos."
+        },
+        {
+          "speaker": "Laras",
+          "text": "Oh, look at her! She's tiny! Have you chosen a name yet?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "Not yet. My mother has already given us a list. It has forty names on it!"
+        },
+        {
+          "speaker": "Laras",
+          "text": "Forty! Well, she looks like Mega. But she has your ears."
+        },
+        {
+          "speaker": "Bayu",
+          "text": "Poor girl! Have you ever held a newborn baby?"
+        },
+        {
+          "speaker": "Laras",
+          "text": "No, never. I'm a little nervous. Should I sit down?"
+        },
+        {
+          "speaker": "Bayu",
+          "text": "Yes, but you must wash your hands first. That's our only rule."
+        },
+        {
+          "speaker": "Laras",
+          "text": "OK, I'm ready. Hello, little one! Oh no, she's crying."
+        },
+        {
+          "speaker": "Bayu",
+          "text": "Don't worry. I'll sing my lullaby. It always works. Well, nearly always!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-femi",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-happy-voice-message",
+        "o1-visit-new-parents"
+      ],
+      "instructions": {
+        "en": "Your friend Femi has news. Listen to the voice message and choose the best answer to Femi.",
+        "id": "Temanmu, Femi, punya kabar. Dengarkan pesan suaranya, lalu pilih balasan yang paling cocok."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Femi! Are you sitting down? My sister has just had twins, a boy and a girl! They're small, but they're healthy, and my sister is fine too. I'm an uncle now! I haven't slept, but I don't feel tired at all.",
+      "stem": "You: \"___\"",
+      "options": [
+        "Congratulations! Is it a boy or a girl?",
+        "Oh no! I hope they'll be better soon.",
+        "How wonderful! Have they chosen names yet?"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "There are two babies, a boy and a girl, and they are healthy. Femi doesn't talk about names.",
+        "id": "Bayinya kembar, satu laki-laki dan satu perempuan, dan keduanya sehat. Jadi, tidak perlu lagi bertanya laki-laki atau perempuan. Yang belum disebut Femi adalah nama mereka."
+      }
+    },
+    {
+      "id": "a02-match-baby-clues",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-visit-new-parents",
+        "o2-tell-baby-news"
+      ],
+      "instructions": {
+        "en": "Think of a home with a baby. Match each sentence with a word.",
+        "id": "Bayangkan rumah yang ada bayinya. Pasangkan setiap kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It's soft, and it keeps the baby warm.",
+          "right": "blanket"
+        },
+        {
+          "left": "You sing it quietly at bedtime.",
+          "right": "lullaby"
+        },
+        {
+          "left": "Parents change it many times a day.",
+          "right": "nappy"
+        },
+        {
+          "left": "They come to the house and stay for an hour.",
+          "right": "visitors"
+        },
+        {
+          "left": "Babies do this because they can't talk.",
+          "right": "cry"
+        },
+        {
+          "left": "Tired parents need to do this.",
+          "right": "get some rest"
+        },
+        {
+          "left": "You write this at the end of a card.",
+          "right": "best wishes"
+        }
+      ]
+    },
+    {
+      "id": "a03-shadow-quiet-visit",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-visit-new-parents",
+        "o4-z-ld-sounds"
+      ],
+      "instructions": {
+        "en": "Laras is at Bayu's door. Listen to each line and say it in the same way.",
+        "id": "Laras ada di depan pintu rumah Bayu. Dengarkan setiap baris, lalu ucapkan dengan nada yang sama."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-quiet-visit"
+    },
+    {
+      "id": "a04-gap-proud-father",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-tell-baby-news"
+      ],
+      "instructions": {
+        "en": "A proud father writes to his friends. Type one word in each gap: 'born', 'cries', 'hold', 'like', 'tiny' or 'weighs'. Use each word one time.",
+        "id": "Seorang ayah yang bangga menulis kepada teman-temannya. Isi pesannya dengan kata-kata ini: 'born', 'cries', 'hold', 'like', 'tiny', dan 'weighs'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Our son is here! He was ___ on Sunday night at ten o'clock. He ___ 2.9 kilos, and his hands are ___. Everyone says he looks ___ my father, because they both have no hair! He ___ a lot at night. But when I ___ him and walk around the room, he goes back to sleep.",
+      "answers": [
+        [
+          "born"
+        ],
+        [
+          "weighs"
+        ],
+        [
+          "tiny"
+        ],
+        [
+          "like"
+        ],
+        [
+          "cries"
+        ],
+        [
+          "hold"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'was born' and 'looks like'. With 'he', the verb has an -s: weighs, cries. With 'I', it doesn't: hold.",
+        "id": "'Lahir' adalah 'was born', dan 'mirip' adalah 'looks like'. Untuk 'he', kata kerjanya memakai -s: 'weighs', 'cries'. Untuk 'I', tidak: 'hold'."
+      }
+    },
+    {
+      "id": "a05-gap-priyas-baby",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-visit-new-parents"
+      ],
+      "instructions": {
+        "en": "Daniel is visiting his friend Priya. Type one word in each gap: 'already', 'ever', 'just', 'never' or 'yet'. Use each word one time.",
+        "id": "Daniel mengunjungi temannya, Priya. Lengkapi percakapan mereka dengan kata-kata ini: 'already', 'ever', 'just', 'never', dan 'yet'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Priya: \"Come in, Daniel, but quietly. The baby has ___ fallen asleep. One minute ago she was still awake, and her nappy was dirty!\"\nDaniel: \"And you've changed it ___? That was quick!\"\nPriya: \"Thanks! Have you ___ held a newborn baby?\"\nDaniel: \"No, I've ___ held one, and I'm a little nervous. What's her name?\"\nPriya: \"We haven't chosen one ___. I like Leela, but my husband doesn't.\"",
+      "answers": [
+        [
+          "just"
+        ],
+        [
+          "already"
+        ],
+        [
+          "ever"
+        ],
+        [
+          "never"
+        ],
+        [
+          "yet"
+        ]
+      ],
+      "explanation": {
+        "en": "One minute ago: just. A quick surprise: already. A question about your life: ever. Not one time: never. With 'haven't': yet.",
+        "id": "Baru semenit yang lalu: 'just'. Ternyata sudah selesai: 'already', yang boleh ada di akhir kalimat. Pertanyaan 'pernahkah': 'ever'. Tidak pernah: 'never'. Belum: 'haven't ... yet'."
+      }
+    },
+    {
+      "id": "a06-reorder-nappy",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-visit-new-parents"
+      ],
+      "instructions": {
+        "en": "A tired mother wants to ask her brother this question. Put the words in order.",
+        "id": "Seorang ibu yang kelelahan ingin menanyakan ini kepada adiknya. Susun kata-katanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "changed",
+        "night",
+        "you",
+        "a",
+        "at",
+        "ever",
+        "Have",
+        "nappy"
+      ],
+      "answer": "Have you ever changed a nappy at night",
+      "explanation": {
+        "en": "Start with 'Have you ever', then the past participle 'changed'.",
+        "id": "Mulai dengan 'Have you ever' (pernahkah kamu), lalu 'changed'. Bendanya setelah kata kerja, dan waktunya di akhir."
+      }
+    },
+    {
+      "id": "a07-dictation-birth-news",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-happy-voice-message"
+      ],
+      "instructions": {
+        "en": "A grandmother is on the phone with news. Write her sentence.",
+        "id": "Seorang nenek menyampaikan kabar lewat telepon. Tulis kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "She was born on Sunday morning, and she weighs three kilos.",
+      "accepted_answers": [
+        "She was born on Sunday morning, and she weighs three kilos.",
+        "She was born on Sunday morning and she weighs three kilos.",
+        "She was born on Sunday morning, and she weighs 3 kilos.",
+        "She was born on Sunday morning and she weighs 3 kilos."
+      ]
+    },
+    {
+      "id": "a08-read-set-family-chat",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-family-chat"
+      ],
+      "instructions": {
+        "en": "This is a family's group chat. It is Thursday today. When can people visit baby Raka, and what are the rules? Read the chat and answer the questions.",
+        "id": "Ini obrolan grup sebuah keluarga. Hari ini hari Kamis. Kapan orang bisa menjenguk bayi Raka, dan apa saja aturannya? Baca obrolannya, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Ayu: Good morning! We're home from the hospital. Raka is asleep, and I've just had my first hot breakfast this week!\nAunt Rini: Welcome home! Can Uncle Joko and I come this afternoon?\nAyu: Not today, sorry. A nurse is coming at three, and then I need some rest. Saturday or Sunday will be better. Come in the morning, because Raka usually sleeps after lunch.\nUncle Joko: I have to work on Saturday, Rini. Let's go on the other day.\nDimas: Great! Two small rules from Raka's dad: everyone must wash their hands, and you mustn't put photos of him on the internet. Photos for the family album are fine.\nNisa: I've still got a cold. Should I come?\nDimas: Get better first, Nisa! We'll video call you on Saturday evening.\nAunt Rini: And should we bring soup?\nAyu: You're very kind, but my mother has already made soup for twenty people!",
+      "questions": [
+        {
+          "stem": "When will Aunt Rini and Uncle Joko visit Raka?",
+          "options": [
+            "on Thursday afternoon",
+            "on Saturday morning",
+            "on Sunday morning"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Ayu says Saturday or Sunday, in the morning. Joko works on Saturday, so they'll come on Sunday.",
+            "id": "Ayu menawarkan Sabtu atau Minggu pagi. Hari Sabtu Joko bekerja, jadi mereka memilih hari Minggu."
+          }
+        },
+        {
+          "stem": "Why is today not a good day for a visit?",
+          "options": [
+            "Ayu has another visitor, and she's tired.",
+            "Raka is still in hospital with his mother.",
+            "Dimas has to work this afternoon."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "A nurse is coming at three, and Ayu needs some rest. Raka is already at home.",
+            "id": "Perawat akan datang jam tiga, lalu Ayu perlu istirahat. Raka sendiri sudah pulang dari rumah sakit."
+          }
+        },
+        {
+          "stem": "Rini takes a photo of Raka. What mustn't she do?",
+          "options": [
+            "print it for the family album",
+            "put it on her public page",
+            "show it to Joko at home"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Photos for the family are fine, but not on the internet.",
+            "id": "Foto untuk keluarga boleh. Yang dilarang adalah mengunggahnya ke internet, dan halaman publik ada di internet."
+          }
+        },
+        {
+          "stem": "How will Nisa see Raka this weekend?",
+          "options": [
+            "She'll see him on her phone.",
+            "She'll come with Aunt Rini and Uncle Joko.",
+            "She'll visit after lunch."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She has a cold, so Dimas will video call her on Saturday evening.",
+            "id": "Nisa masih pilek, jadi Dimas akan melakukan panggilan video dengannya pada Sabtu malam."
+          }
+        },
+        {
+          "stem": "What does Ayu tell Aunt Rini about the soup?",
+          "options": [
+            "She should bring a lot of it.",
+            "Raka mustn't eat it.",
+            "She doesn't have to bring any."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "There is already soup for twenty people, so Rini doesn't have to bring more.",
+            "id": "Sup untuk dua puluh orang sudah ada, jadi Rini tidak perlu membawa lagi: 'doesn't have to', bukan 'mustn't'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a09-choose-dont-have-to",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-visit-new-parents",
+        "o2-tell-baby-news"
+      ],
+      "instructions": {
+        "en": "Read Bayu's message to a friend and choose the right words.",
+        "id": "Baca pesan Bayu kepada seorang teman, lalu pilih kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Bayu: \"You ___ bring a present. It's kind of you to ask, but it isn't necessary. Just come and drink tea with us!\"",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "should"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'It isn't necessary' is 'you don't have to'. 'Mustn't' is a strong 'no', and Bayu isn't angry about presents.",
+        "id": "'It isn't necessary' berarti tidak perlu: 'don't have to'. 'Mustn't' berarti dilarang, dan 'should' justru menyarankan membawa hadiah."
+      }
+    },
+    {
+      "id": "a10-match-visit-tips",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-tell-baby-news"
+      ],
+      "instructions": {
+        "en": "Bayu's sister gives five tips and rules to a friend who wants to visit. Match the two halves.",
+        "id": "Kakak Bayu memberi lima saran dan aturan kepada teman yang ingin menjenguk bayi Bayu. Pasangkan kedua bagiannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You should call the family and ask:",
+          "right": "\"Can I come on Sunday?\""
+        },
+        {
+          "left": "You must wash your hands",
+          "right": "before you hold the baby."
+        },
+        {
+          "left": "You mustn't talk loudly in the house,",
+          "right": "because a small noise wakes the baby."
+        },
+        {
+          "left": "You should bring the parents some hot food,",
+          "right": "because they're too tired to cook."
+        },
+        {
+          "left": "You don't have to stay long.",
+          "right": "Twenty minutes is enough."
+        }
+      ]
+    },
+    {
+      "id": "a11-pairs-hold-hole",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-ld-sounds"
+      ],
+      "instructions": {
+        "en": "Say both words. Can people hear the difference? You don't have to know every word.",
+        "id": "Ucapkan kedua kata. Apakah bedanya terdengar? Kamu tidak harus tahu arti semua katanya."
+      },
+      "scoring": "pron",
+      "mode": "say_both",
+      "pairs": [
+        {
+          "a": "hold",
+          "b": "hole",
+          "focus": "final LD and L"
+        },
+        {
+          "a": "field",
+          "b": "feel",
+          "focus": "final LD and L"
+        },
+        {
+          "a": "build",
+          "b": "bill",
+          "focus": "final LD and L"
+        },
+        {
+          "a": "eyes",
+          "b": "ice",
+          "focus": "Z and S"
+        },
+        {
+          "a": "peas",
+          "b": "peace",
+          "focus": "Z and S"
+        }
+      ]
+    },
+    {
+      "id": "a12-read-aloud-cousins",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-ld-sounds"
+      ],
+      "instructions": {
+        "en": "Read these two sentences aloud. Use your voice for the 'z' in 'cousins', 'chosen' and 'visit', and finish 'child' and 'hold'.",
+        "id": "Baca dua kalimat ini dengan suara keras. Getarkan suaramu untuk bunyi z dalam 'cousins', 'chosen', dan 'visit', lalu ucapkan akhir 'child' dan 'hold' sampai selesai."
+      },
+      "scoring": "pron",
+      "text": "My cousins have chosen a name for their child. Let's visit them and hold the baby!",
+      "focus_phonemes": [
+        "Z",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "id": "a13-listen-set-marco",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-happy-voice-message"
+      ],
+      "instructions": {
+        "en": "Marco leaves a voice message for his friend Mira. Listen to his news and answer the questions.",
+        "id": "Marco meninggalkan pesan suara untuk temannya, Mira. Dengarkan kabarnya, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Mira, it's Marco! I have wonderful news. Hana had the baby last night! It's a boy. It was a long day, but they're both fine. He weighs three and a half kilos, and he already has more hair than me! And yes, we've chosen a name. He's Elio, like Hana's grandfather. They're coming home on Thursday, so please don't go to the hospital. Come to our house at the weekend! Oh, and we don't need any more blankets or baby clothes. But I haven't cooked this week, and I'm very hungry! Bye!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Where does the name Elio come from?",
+          "options": [
+            "from Marco's father",
+            "from someone in Hana's family",
+            "from one of Mira's friends"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Hana's grandfather has the same name.",
+            "id": "Nama itu sama dengan nama kakek Hana, jadi berasal dari keluarga Hana."
+          }
+        },
+        {
+          "stem": "What do we learn about Marco?",
+          "options": [
+            "He hasn't got much hair.",
+            "He has a lot of dark hair.",
+            "He wants to cut his hair."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He makes a joke: the new baby has more hair than he has.",
+            "id": "Marco bercanda: rambut bayinya lebih banyak daripada rambutnya sendiri. Berarti rambut Marco sedikit."
+          }
+        },
+        {
+          "stem": "When and where should Mira visit?",
+          "options": [
+            "on Thursday, at the hospital",
+            "on Thursday, at Marco's house",
+            "on Saturday or Sunday, at Marco's house"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Hana and the baby come home on Thursday, but the visit is at the weekend.",
+            "id": "Hari Kamis Hana dan bayinya baru pulang. Marco meminta Mira datang ke rumah pada akhir pekan."
+          }
+        },
+        {
+          "stem": "What is the best present for this family now?",
+          "options": [
+            "a big pot of curry",
+            "a warm blanket",
+            "a baby's hat"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They have enough blankets and clothes. Marco hasn't cooked, and he's hungry.",
+            "id": "Selimut dan baju bayi sudah cukup. Marco belum memasak minggu ini dan sedang lapar, jadi makanan paling cocok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a14-speak-news-and-tips",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-tell-baby-news"
+      ],
+      "instructions": {
+        "en": "You can make short notes first. Then speak for about one minute.",
+        "id": "Kamu boleh membuat catatan singkat dulu. Lalu berbicaralah kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Someone you know has just had a baby. (You can invent the family.) Leave a voice message for a group of friends. Tell them the news: who, when, boy or girl, and the name, or say they haven't chosen one yet. Then give two tips or rules for a good visit.",
+        "id": "Seseorang yang kamu kenal baru saja punya bayi. (Kamu boleh mengarang keluarganya.) Tinggalkan pesan suara untuk sekelompok teman. Sampaikan kabarnya: siapa, kapan, laki-laki atau perempuan, dan namanya, atau katakan bahwa namanya belum dipilih. Lalu beri dua saran atau aturan agar kunjungan mereka menyenangkan."
+      },
+      "content_points": [
+        "who has just had a baby, and when it was born",
+        "boy or girl, and the name or 'they haven't chosen a name yet'",
+        "two tips or rules with 'should', 'must' or 'mustn't'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello friends. My cousin Tika have baby. Girl. Born Monday. Name not yet. You can visit. Must wash hand. Don't noisy."
+        },
+        {
+          "band": "at",
+          "text": "Hi, everyone! I have good news. My cousin Tika has just had a baby girl. She was born on Monday, and she weighs three kilos. They haven't chosen a name yet. You can visit them at the weekend, but you should call first. You must wash your hands, and you mustn't stay too long, because Tika is tired."
+        },
+        {
+          "band": "above",
+          "text": "Hi, everyone! Are you ready for some wonderful news? Tika and Rama have just had their first baby! He was born on Monday at six in the morning, and he weighs three and a half kilos. I've already seen him, and he's very cute. He looks like Rama, but he's much quieter! They've chosen a beautiful name too: Bintang. They'd like to see all of you, but here are a few tips. You should send Tika a message first, because the baby sleeps at different times every day. You must wash your hands before you hold him, and you mustn't come with a cold. You don't have to bring a present, but you should bring some food. They haven't had time to cook. I'm sure they'll be very happy to see you!"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 150
+    },
+    {
+      "id": "a15-read-card-from-paolo",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-family-chat",
+        "o6-write-baby-card"
+      ],
+      "instructions": {
+        "en": "Paolo wrote this card to his friends. Read it and answer the question.",
+        "id": "Paolo menulis kartu ini untuk teman-temannya. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Dear Sofia and Adi,\n\nCongratulations on your little girl! We've all seen the photos, and my mother has already made a blanket for her. It's in this box.\n\nWe'd love to see you this week, but the children both have bad colds, and that's not a good present for a baby! We'll come next month and bring a big cake.\n\nI hope all three of you will get some sleep!\n\nBest wishes,\nPaolo",
+      "stem": "Why isn't Paolo visiting his friends this week?",
+      "options": [
+        "He hasn't finished the blanket yet.",
+        "He doesn't want to make the baby ill.",
+        "He's too busy with his own two children."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "His children have bad colds, and he says a cold is not a good present for a baby. So he'll wait.",
+        "id": "Anak-anaknya sedang pilek, dan menurutnya pilek bukan hadiah yang baik untuk bayi. Jadi, dia menunggu demi kesehatan bayi itu."
+      }
+    },
+    {
+      "id": "a16-fix-was-born",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-baby-card",
+        "o2-tell-baby-news"
+      ],
+      "instructions": {
+        "en": "There is one mistake in this sentence from a message. Correct the sentence.",
+        "id": "Ada satu kesalahan dalam kalimat dari pesan ini. Perbaiki kalimatnya."
+      },
+      "scoring": "deterministic",
+      "sentence": "My niece born last week in Makassar.",
+      "accepted_answers": [
+        "My niece was born last week in Makassar.",
+        "My niece was born in Makassar last week."
+      ],
+      "error_category": "missing_word",
+      "explanation": {
+        "en": "'Lahir' is 'was born' in English. 'Born' can't stand alone.",
+        "id": "Dalam bahasa Indonesia cukup 'lahir', tetapi dalam bahasa Inggris harus ada 'was' sebelum 'born'."
+      }
+    },
+    {
+      "id": "a17-roleplay-visit-kofi",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-visit-new-parents"
+      ],
+      "instructions": {
+        "en": "You're at Kofi's door. Visit him and his new baby.",
+        "id": "Kamu ada di depan pintu rumah Kofi. Jenguklah dia dan bayinya."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Kofi is a colleague from Ghana. He and his wife Abena have a baby boy, five days old. Abena is asleep in the next room. You have a small present with you. Congratulate Kofi, ask for news and be a good visitor.",
+        "id": "Kofi adalah rekan kerjamu dari Ghana. Dia dan istrinya, Abena, punya bayi laki-laki berumur lima hari. Abena sedang tidur di kamar sebelah. Kamu membawa hadiah kecil. Beri selamat kepada Kofi, tanyakan kabarnya, dan jadilah tamu yang baik."
+      },
+      "tutor_role": "Kofi, a tired but very happy new father. He speaks quietly, in short and simple sentences, and asks one question at a time. The baby was born on Saturday night and weighs 3.4 kilos. He gives these facts only when the learner asks. Kofi and Abena haven't chosen a name yet: Kofi likes Samuel, Abena likes Daniel. He asks the learner which name is better. He offers tea. He asks 'Have you ever held a newborn baby?' and tells the learner to wash their hands first. Small surprise, near the end: the baby wakes up and starts to cry, and Kofi asks 'Oh no! What should I do?' He tries the learner's idea, and it works. Then he thanks the learner for the visit.",
+      "learner_role": {
+        "en": "Yourself, a colleague of Kofi's",
+        "id": "Dirimu sendiri, rekan kerja Kofi"
+      },
+      "goals": [
+        {
+          "en": "Congratulate Kofi and give him the present",
+          "id": "Beri selamat kepada Kofi dan berikan hadiahnya"
+        },
+        {
+          "en": "Ask two questions about the baby: 'When was he born?'",
+          "id": "Ajukan dua pertanyaan tentang bayinya: 'When was he born?'"
+        },
+        {
+          "en": "Ask about the name: 'Have you chosen a name yet?'",
+          "id": "Tanyakan namanya: 'Have you chosen a name yet?'"
+        },
+        {
+          "en": "Say something nice about the baby: 'He looks like you.'",
+          "id": "Ucapkan sesuatu yang menyenangkan tentang bayinya: 'He looks like you.'"
+        },
+        {
+          "en": "Say if you have ever held a newborn baby",
+          "id": "Katakan apakah kamu pernah menggendong bayi yang baru lahir"
+        },
+        {
+          "en": "Help Kofi with a tip: 'You should ...'",
+          "id": "Bantu Kofi dengan satu saran: 'You should ...'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-present-perfect-just-already-yet",
+        "g-present-perfect-ever-never",
+        "g-should"
+      ],
+      "target_vocab_ids": [
+        "v-congratulations",
+        "v-be-born",
+        "v-weigh",
+        "v-choose-a-name",
+        "v-look-like",
+        "v-hold"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a18-write-card",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-baby-card"
+      ],
+      "instructions": {
+        "en": "Write a card to the new parents.",
+        "id": "Tulis kartu ucapan untuk orang tua baru."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your colleague Rosa and her husband Hendra have a baby boy. You've seen a photo of him, but you can't visit them this week. Write a card. Congratulate them, say something nice about the baby, write two good wishes for his future, and say when you'll visit. Close the card with your name.",
+        "id": "Rekan kerjamu, Rosa, dan suaminya, Hendra, punya bayi laki-laki. Kamu sudah melihat fotonya, tetapi belum bisa berkunjung minggu ini. Tulis kartu ucapan. Beri mereka selamat, tulis sesuatu yang menyenangkan tentang bayinya, tulis dua harapan baik untuk masa depannya, dan sebutkan kapan kamu akan berkunjung. Tutup kartumu dengan namamu."
+      },
+      "content_points": [
+        "congratulations to both parents",
+        "something nice about the baby",
+        "two good wishes for the child, with 'I hope' or 'I'm sure' and 'will'",
+        "when the writer will visit",
+        "a closing and a name"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello Rosa and Hendra. Congratulation for baby. He very cute. I hope he healthy and smart. Next month I visit. Anton"
+        },
+        {
+          "band": "at",
+          "text": "Dear Rosa and Hendra,\nCongratulations on your baby boy! I'm really happy for you. I've seen the photo, and he's very cute. I think he looks like Rosa. I hope he'll be healthy, and I'm sure he'll grow up in a happy home. I'll visit you next month.\nBest wishes,\nAnton"
+        },
+        {
+          "band": "above",
+          "text": "Dear Rosa and Hendra,\nCongratulations on your beautiful boy! Everyone at the office has already seen the photo, and we all agree: he has Rosa's eyes and Hendra's big smile. Have you had any sleep yet? I hope he'll be as patient as his mother, and I hope he'll never sing like his father! I'm sure he'll grow up with a lot of love, good food and funny stories. I'm sorry I can't visit you this week, but I'm travelling for work. I'll come on the first Sunday of next month, and I'll bring dinner, so you won't have to cook. Until then, try to get some rest.\nWith my best wishes to all three of you,\nAnton"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 140
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-priyas-baby",
+      "a10-match-visit-tips",
+      "a13-listen-set-marco",
+      "a08-read-set-family-chat",
+      "a14-speak-news-and-tips",
+      "a18-write-card",
+      "a16-fix-was-born"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-should",
+      "g-must-mustnt",
+      "g-present-perfect-just-already-yet",
+      "g-present-perfect-ever-never",
+      "g-will-predictions"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-congratulations"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-happy-for-you"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-be-born"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-weigh"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hold"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-nappy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cry"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-look-like"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-grow-up"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-get-some-rest"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-best-wishes"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-perfect-just-already-yet"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-must-mustnt"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-will-predictions"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-z-chosen"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ld-hold"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. No grammar point is new here: the unit brings five earlier points together. Indonesian leads the learner wrong with 'born' without 'was', 'new' for 'baru saja', 'mustn't' for 'tidak harus', and 'heavy' for 'beratnya'. The rules about visits are the wishes of families in the stories, not health advice."
+  }
+}
