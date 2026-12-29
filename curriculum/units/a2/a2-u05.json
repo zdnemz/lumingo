@@ -1,0 +1,1321 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u05",
+  "level": "A2",
+  "sequence": 5,
+  "title": {
+    "en": "Did you have a good trip home?",
+    "id": "Pulang kampungnya lancar?"
+  },
+  "theme": "going_home_for_the_holidays",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u04"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-about-trip",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a friend four or five questions about a trip home and answer questions about mine.",
+        "id": "Saya bisa mengajukan empat atau lima pertanyaan tentang perjalanan pulang kampung teman dan menjawab pertanyaan tentang perjalanan saya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-talk-about-visit",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can talk about a visit to my family: the road, the people and the food.",
+        "id": "Saya bisa bercerita tentang kunjungan ke keluarga saya: perjalanannya, orang-orangnya, dan makanannya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-two-trips",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand how two people travelled home and what they did there.",
+        "id": "Saya bisa memahami bagaimana dua orang pulang kampung dan apa yang mereka lakukan di sana."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-v-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'v' sound at the start of 'visited' and 'village'.",
+        "id": "Saya bisa mengucapkan bunyi 'v' di awal kata 'visited' dan 'village'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-travel-story",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short travel story and answer questions about when, how and with whom.",
+        "id": "Saya bisa membaca cerita perjalanan singkat dan menjawab pertanyaan tentang kapan, naik apa, dan dengan siapa."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-email",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write an email to a friend about my last visit home and ask about theirs.",
+        "id": "Saya bisa menulis email kepada teman tentang kunjungan terakhir saya ke kampung halaman dan menanyakan pengalamannya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-home-town",
+        "lemma": "home town",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kota asal, kampung halaman"
+        },
+        "example": "My home town is near the sea."
+      },
+      {
+        "id": "v-village",
+        "lemma": "village",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "desa"
+        },
+        "example": "There's only one shop in our village."
+      },
+      {
+        "id": "v-relative",
+        "lemma": "relative",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "kerabat, sanak saudara"
+        },
+        "example": "We have many relatives in Medan."
+      },
+      {
+        "id": "v-cousin",
+        "lemma": "cousin",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sepupu"
+        },
+        "example": "My cousin works on a ship."
+      },
+      {
+        "id": "v-aunt",
+        "lemma": "aunt",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bibi, tante"
+        },
+        "example": "My aunt sells flowers at the market."
+      },
+      {
+        "id": "v-uncle",
+        "lemma": "uncle",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "paman, om"
+        },
+        "example": "Her uncle has three goats."
+      },
+      {
+        "id": "v-whole-family",
+        "lemma": "the whole family",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "seluruh keluarga"
+        },
+        "example": "The whole family was at the party."
+      },
+      {
+        "id": "v-ferry",
+        "lemma": "ferry",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kapal feri"
+        },
+        "example": "There are two ferries to the island every day."
+      },
+      {
+        "id": "v-harbour",
+        "lemma": "harbour",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "pelabuhan"
+        },
+        "example": "We waited at the harbour for two hours."
+      },
+      {
+        "id": "v-traffic-jam",
+        "lemma": "traffic jam",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kemacetan lalu lintas"
+        },
+        "example": "I'm late! There was a traffic jam near the bridge."
+      },
+      {
+        "id": "v-pack",
+        "lemma": "pack",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berkemas, mengemas"
+        },
+        "example": "I packed my bag at midnight."
+      },
+      {
+        "id": "v-travel",
+        "lemma": "travel",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bepergian, melakukan perjalanan"
+        },
+        "example": "My parents always travel by train."
+      },
+      {
+        "id": "v-gift",
+        "lemma": "gift",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "hadiah, oleh-oleh"
+        },
+        "example": "These biscuits are a gift from my grandmother."
+      },
+      {
+        "id": "v-bring-back",
+        "lemma": "bring back",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "membawa pulang (oleh-oleh)"
+        },
+        "example": "He brought back some honey from Sumbawa."
+      },
+      {
+        "id": "v-stay-with",
+        "lemma": "stay with",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menginap di rumah (seseorang)"
+        },
+        "example": "We stayed with my aunt for a week."
+      },
+      {
+        "id": "v-spend",
+        "lemma": "spend",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menghabiskan (waktu)"
+        },
+        "example": "I spent three days with my parents."
+      },
+      {
+        "id": "v-miss",
+        "lemma": "miss",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "rindu, kangen"
+        },
+        "example": "I miss my little brother."
+      },
+      {
+        "id": "v-on-the-way",
+        "lemma": "on the way",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "di jalan, dalam perjalanan"
+        },
+        "example": "We bought some fruit on the way."
+      },
+      {
+        "id": "v-get-back",
+        "lemma": "get back",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kembali, pulang (dari perjalanan)"
+        },
+        "example": "When did you get back from Bali?"
+      },
+      {
+        "id": "v-it-took",
+        "lemma": "It took ... hours.",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Perjalanannya makan waktu ... jam."
+        },
+        "example": "It took nine hours by bus."
+      },
+      {
+        "id": "v-welcome-back",
+        "lemma": "Welcome back!",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Selamat datang kembali!"
+        },
+        "example": "Welcome back! How was the holiday?"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-past-simple-questions",
+        "name": "Did you go? Where did you go?",
+        "pattern": "Did + I / you / he / she / we / they + verb? Yes, I did. / No, I didn't. When / Where / How / What / Who / How long + did + you + verb? How long did it take? With 'be': Was it nice? How was the food?",
+        "note": {
+          "en": "Use 'did' and the short verb: Did you go? Not 'Did you went?' Put the question word before 'did'.",
+          "id": "'Did' sudah menunjukkan masa lalu, jadi kata kerjanya kembali ke bentuk dasar: 'Did you go?', bukan 'Did you went?'. Kalau ada kata tanya, letakkan di depan 'did'."
+        }
+      },
+      {
+        "id": "g-past-simple-irregular",
+        "name": "we drove, we ate, she met us",
+        "pattern": "drive > drove, eat > ate, meet > met, bring > brought, buy > bought, spend > spent, sleep > slept, give > gave, come > came, make > made, tell > told, say > said, get > got.",
+        "note": {
+          "en": "Use the past form in the answer, but not after 'did': Did you drive? Yes, I drove all night.",
+          "id": "Pakai bentuk lampau dalam jawaban, tetapi bentuk dasar setelah 'did': 'Did you drive?', lalu 'Yes, I drove all night.'"
+        }
+      },
+      {
+        "id": "g-past-simple-regular",
+        "name": "we visited, we stayed, we travelled",
+        "pattern": "verb + -ed: visit > visited, stay > stayed, cook > cooked. Verb with -e: + -d: arrive > arrived. Look at the spelling: travel > travelled, carry > carried.",
+        "note": {
+          "en": "Add -ed for the past. It's the same for every person. Write 'travelled' with two l's.",
+          "id": "Tambahkan -ed untuk masa lalu. Bentuknya sama untuk semua orang. Perhatikan ejaan 'travelled' dengan dua l."
+        }
+      },
+      {
+        "id": "g-prepositions-travel",
+        "name": "by ferry, on the ferry, on foot",
+        "pattern": "by + car / bus / train / plane / ferry. on foot. on + the bus / the ferry. in + my uncle's car. go to + place. arrive in + city or country, arrive at + station, harbour or house. Without 'to': go home, get home.",
+        "note": {
+          "en": "Say 'by car', but 'in my uncle's car'. Say 'go home', not 'go to home'.",
+          "id": "'By car' berarti naik mobil. Kalau mobilnya milik seseorang, pakai 'in': 'in my uncle's car'. 'Pulang' adalah 'go home', tanpa 'to'."
+        }
+      }
+    ],
+    "functions": [
+      "asking_about_a_trip",
+      "talking_about_the_past"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-v-village",
+        "focus": "The 'v' sound in 'visited' and 'village', not 'f' or 'p'",
+        "phonemes": [
+          "V",
+          "F",
+          "P"
+        ],
+        "examples": [
+          "visited",
+          "village",
+          "very",
+          "van"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-did-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "For a yes or no question about the past, start with 'Did': Did you drive? Did they have a good time? Answer 'Yes, I did' or 'No, I didn't'.",
+        "id": "Untuk pertanyaan 'apakah' tentang masa lalu, mulailah dengan 'Did', lalu orangnya, lalu kata kerja dasar. Jawaban pendeknya memakai 'did' juga, bukan mengulang kata kerjanya."
+      },
+      "examples": [
+        {
+          "en": "Did you see your cousins? Yes, I did.",
+          "id": "Kamu bertemu sepupu-sepupumu? Ya."
+        },
+        {
+          "en": "Did it rain? No, it didn't.",
+          "id": "Apakah hujan? Tidak."
+        }
+      ]
+    },
+    {
+      "id": "pr-wh-did",
+      "kind": "explanation",
+      "text": {
+        "en": "Put the question word first: When did you leave? Who did you go with? How long did it take? The word 'with' stays at the end.",
+        "id": "Dalam bahasa Indonesia kata tanya boleh di belakang: 'Kamu berangkat kapan?'. Dalam bahasa Inggris kata tanya ada di depan, lalu 'did'. Perhatikan 'with' yang tetap di akhir dalam 'Who did you go with?'."
+      },
+      "examples": [
+        {
+          "en": "Where did you stay?",
+          "id": "Kamu menginap di mana?"
+        },
+        {
+          "en": "How long did the trip take?",
+          "id": "Perjalanannya berapa lama?"
+        }
+      ]
+    },
+    {
+      "id": "pr-was-or-did",
+      "kind": "explanation",
+      "text": {
+        "en": "With 'good', 'long' or 'tired', ask with 'was' or 'were': Was the road good? With a verb, ask with 'did': Did you sleep?",
+        "id": "Kalau yang ditanyakan sifat atau keadaan, pakai 'was' atau 'were'. Kalau yang ditanyakan perbuatan, pakai 'did'. Jangan pakai keduanya sekaligus."
+      },
+      "examples": [
+        {
+          "en": "Were you tired? Did you sleep on the bus?",
+          "id": "Kamu capek? Kamu tidur di bus?"
+        }
+      ]
+    },
+    {
+      "id": "pr-go-home",
+      "kind": "explanation",
+      "text": {
+        "en": "'Pulang kampung' is 'go home' or 'go back to my home town'. Say 'I went home', not 'I went to home'.",
+        "id": "Tidak ada satu kata yang persis sama dengan 'pulang kampung' atau 'mudik'. Pakai 'go home for the holidays' atau 'go back to my home town'. Ingat, 'go home' tidak memakai 'to'."
+      },
+      "examples": [
+        {
+          "en": "We went home for Lebaran.",
+          "id": "Kami pulang kampung untuk Lebaran."
+        },
+        {
+          "en": "Did you go home for the holidays?",
+          "id": "Kamu pulang kampung waktu liburan?"
+        }
+      ]
+    },
+    {
+      "id": "pr-by-in-on",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'by car', 'by bus', 'by ferry' with no 'the'. Say 'on the ferry' and 'in my uncle's car'. Say 'on foot'.",
+        "id": "Setelah 'by' tidak ada 'the' atau 'my'. Kalau ada 'the' atau pemiliknya, pakai 'on' untuk bus dan feri, dan 'in' untuk mobil."
+      },
+      "examples": [
+        {
+          "en": "We travelled by train, and then in my cousin's car.",
+          "id": "Kami naik kereta, lalu naik mobil sepupu saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-time",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'take' for the time of a trip: It took ten hours. Use 'spend' for your time in a place: We spent five days there.",
+        "id": "'Take' dipakai untuk lamanya perjalanan, dan subjeknya 'it' atau 'the trip'. 'Spend' dipakai untuk waktu yang dihabiskan orang, jadi subjeknya orang."
+      },
+      "examples": [
+        {
+          "en": "The ferry took two hours.",
+          "id": "Naik feri makan waktu dua jam."
+        },
+        {
+          "en": "I spent the evening with my uncle.",
+          "id": "Saya menghabiskan malam itu bersama paman."
+        }
+      ]
+    },
+    {
+      "id": "pr-gifts",
+      "kind": "culture_note",
+      "text": {
+        "en": "English has no word for 'oleh-oleh'. Say 'I brought back some biscuits for you' or 'This is a small gift from my village'.",
+        "id": "Bahasa Inggris tidak punya satu kata yang sama persis dengan 'oleh-oleh'. 'Souvenir' biasanya berupa benda kenangan, bukan makanan. Untuk makanan, katakan saja kamu membawanya pulang untuk seseorang."
+      }
+    },
+    {
+      "id": "pr-v-sound",
+      "kind": "tip",
+      "text": {
+        "en": "For 'v', put your top teeth on your lower lip and use your voice: vvv, village. For 'f' there is no voice. For 'p' your lips close.",
+        "id": "Untuk bunyi v, sentuhkan gigi atas ke bibir bawah, lalu bersuaralah sampai bibirmu bergetar. Banyak orang Indonesia mengucapkannya seperti f atau p, sehingga 'very' terdengar seperti 'ferry'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-sixteen-hours",
+      "title": "Sixteen hours on the road",
+      "context": {
+        "en": "It's the first day at the office after the Lebaran holiday. Siska sees Dodi near the coffee machine.",
+        "id": "Ini hari pertama masuk kantor setelah libur Lebaran. Siska bertemu Dodi di dekat mesin kopi."
+      },
+      "turns": [
+        {
+          "speaker": "Siska",
+          "text": "Welcome back, Dodi! Did you have a good trip home?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "Yes, I did, but I'm very tired. The trip back took sixteen hours!"
+        },
+        {
+          "speaker": "Siska",
+          "text": "Sixteen hours! How did you travel?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "By car, with my brother. There was a traffic jam on the way, and we didn't move for four hours."
+        },
+        {
+          "speaker": "Siska",
+          "text": "Oh no! Did you drive all night?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "No, I didn't. My brother drove, and I slept."
+        },
+        {
+          "speaker": "Siska",
+          "text": "Who did you stay with?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "With my grandparents. The whole family was there, twenty people in one small house!"
+        },
+        {
+          "speaker": "Siska",
+          "text": "Where did you all sleep?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "On the living room floor. My uncle told funny stories, and we laughed until two in the morning. What about you? Did you go home too?"
+        },
+        {
+          "speaker": "Siska",
+          "text": "No, I didn't. My parents came here by train and spent a week with me."
+        },
+        {
+          "speaker": "Dodi",
+          "text": "That's nice! Oh, this is for you. I brought back some banana chips."
+        },
+        {
+          "speaker": "Siska",
+          "text": "Thank you! Did your grandmother make them?"
+        },
+        {
+          "speaker": "Dodi",
+          "text": "Well, no, she didn't. I bought them on the way, in the traffic jam!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-meaning",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-talk-about-visit",
+        "o5-read-travel-story"
+      ],
+      "instructions": {
+        "en": "Match each word with the right explanation.",
+        "id": "Pasangkan setiap kata dengan penjelasan yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "home town",
+          "right": "the place you come from"
+        },
+        {
+          "left": "cousin",
+          "right": "your aunt's son or daughter"
+        },
+        {
+          "left": "uncle",
+          "right": "your mother's brother"
+        },
+        {
+          "left": "harbour",
+          "right": "a place for boats and ferries"
+        },
+        {
+          "left": "traffic jam",
+          "right": "many cars on a road, and they can't move"
+        },
+        {
+          "left": "gift",
+          "right": "a present"
+        },
+        {
+          "left": "pack",
+          "right": "put your things in a bag before a trip"
+        }
+      ]
+    },
+    {
+      "id": "a02-gap-did",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-about-trip"
+      ],
+      "instructions": {
+        "en": "Rosa asks Kevin about his holiday. Type one word in each gap. Look at the word in brackets, or use 'did' or 'didn't'.",
+        "id": "Rosa bertanya kepada Kevin tentang liburannya. Ketik satu kata di setiap bagian kosong. Lihat kata dalam kurung, atau pakai 'did' atau 'didn't'."
+      },
+      "scoring": "deterministic",
+      "text": "Rosa: \"When ___ you ___ (get) back?\"\nKevin: \"I ___ (get) back last night.\"\nRosa: \"___ your wife ___ (go) with you?\"\nKevin: \"No, she ___. She was at work.\"",
+      "answers": [
+        [
+          "did"
+        ],
+        [
+          "get"
+        ],
+        [
+          "got"
+        ],
+        [
+          "Did"
+        ],
+        [
+          "go"
+        ],
+        [
+          "didn't"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'did', use the short verb: did you get, did she go. In the answer, use the past form: I got back.",
+        "id": "Setelah 'did', pakai bentuk dasar: 'did you get', 'did your wife go'. Dalam jawaban Kevin tidak ada 'did', jadi pakai bentuk lampau 'got'."
+      }
+    },
+    {
+      "id": "a03-dictation-relatives",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-ask-about-trip",
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen to the question and write it.",
+        "id": "Dengarkan pertanyaannya, lalu tuliskan."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Did you visit your relatives in the village?",
+      "accepted_answers": [
+        "Did you visit your relatives in the village?"
+      ]
+    },
+    {
+      "id": "a04-match-answers",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-about-trip"
+      ],
+      "instructions": {
+        "en": "A friend asks you about a trip. Match each question with its answer.",
+        "id": "Seorang teman bertanya tentang perjalananmu. Pasangkan setiap pertanyaan dengan jawabannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "When did you leave?",
+          "right": "On Friday evening, after work."
+        },
+        {
+          "left": "How did you get there?",
+          "right": "By bus, and then on foot."
+        },
+        {
+          "left": "Who did you go with?",
+          "right": "My two cousins."
+        },
+        {
+          "left": "How long did it take?",
+          "right": "About nine hours."
+        },
+        {
+          "left": "What did you bring back?",
+          "right": "Some coffee and a box of biscuits."
+        },
+        {
+          "left": "Where did you stay?",
+          "right": "At my aunt's house."
+        },
+        {
+          "left": "Did you have a good time?",
+          "right": "Yes, I did. I was very happy there."
+        }
+      ]
+    },
+    {
+      "id": "a05-pairs-v",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Which word do you hear, the first or the second? Don't think about the meanings.",
+        "id": "Kata mana yang kamu dengar, yang pertama atau yang kedua? Artinya tidak perlu dipikirkan."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "very",
+          "b": "ferry",
+          "focus": "V and F"
+        },
+        {
+          "a": "van",
+          "b": "fan",
+          "focus": "V and F"
+        },
+        {
+          "a": "view",
+          "b": "few",
+          "focus": "V and F"
+        },
+        {
+          "a": "vet",
+          "b": "pet",
+          "focus": "V and P"
+        },
+        {
+          "a": "vast",
+          "b": "past",
+          "focus": "V and P"
+        }
+      ]
+    },
+    {
+      "id": "a06-read-ferry-times",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-travel-story"
+      ],
+      "instructions": {
+        "en": "Read the notice at a harbour. Then complete the sentence.",
+        "id": "Bacalah pengumuman di sebuah pelabuhan. Lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "FERRIES TO THE ISLAND\nHoliday week\n\nEvery day: 8.00, 12.00 and 5.00\nExtra ferry at 2.30: Monday, Tuesday and Wednesday only\n\nThe trip takes two hours. Please be at the harbour 30 minutes before your ferry leaves.",
+      "stem": "Yusuf arrived at the harbour on Thursday at quarter past twelve. He took the next ferry and arrived on the island at ___.",
+      "options": [
+        "4.30",
+        "5.00",
+        "7.00"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "The twelve o'clock ferry was gone, and there was no extra ferry on Thursday. He took the 5.00 ferry, and the trip took two hours.",
+        "id": "Feri jam dua belas sudah berangkat, dan feri tambahan jam 2.30 tidak ada pada hari Kamis. Jadi, dia naik feri jam 5.00 dan tiba dua jam kemudian."
+      }
+    },
+    {
+      "id": "a07-gap-harbour",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-talk-about-visit",
+        "o6-write-email"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'ferry', 'gifts', 'harbour', 'packed', 'relatives' or 'village'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'ferry', 'gifts', 'harbour', 'packed', 'relatives', atau 'village'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "On Friday evening I ___ my bag. On Saturday morning I went to the ___ and got on the ___ to Sulawesi. My grandparents live in a small ___ near the mountains, and many of my ___ live there too. I gave everybody small ___ from the city.",
+      "answers": [
+        [
+          "packed"
+        ],
+        [
+          "harbour"
+        ],
+        [
+          "ferry"
+        ],
+        [
+          "village"
+        ],
+        [
+          "relatives"
+        ],
+        [
+          "gifts"
+        ]
+      ],
+      "explanation": {
+        "en": "You wait for a ferry at a harbour. Your relatives are your aunts, uncles, cousins and other family.",
+        "id": "Feri berangkat dari 'harbour'. 'Relatives' adalah kerabat seperti bibi, paman, dan sepupu. 'Gifts' diberikan kepada orang lain."
+      }
+    },
+    {
+      "id": "a08-reorder-how-long",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-about-trip"
+      ],
+      "instructions": {
+        "en": "Your friend went home by bus. Put the words in order and ask about the time.",
+        "id": "Temanmu pulang kampung naik bus. Susun kata-kata berikut untuk menanyakan lama perjalanannya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "take",
+        "your",
+        "did",
+        "long",
+        "trip",
+        "How",
+        "home"
+      ],
+      "answer": "How long did your trip home take",
+      "explanation": {
+        "en": "The question is 'How long', then 'did', then 'your trip home'. The verb 'take' is at the end.",
+        "id": "Urutannya: 'How long', lalu 'did', lalu 'your trip home'. Kata kerja dasar 'take' ada di akhir."
+      }
+    },
+    {
+      "id": "a09-shadow",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-about-trip",
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen to Siska and Dodi and repeat. Say the questions like Siska.",
+        "id": "Dengarkan Siska dan Dodi, lalu tirukan. Ucapkan pertanyaannya seperti Siska."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-sixteen-hours"
+    },
+    {
+      "id": "a10-listen-set-two-trips",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-two-trips"
+      ],
+      "instructions": {
+        "en": "Grace leaves a voice message for her friend Wati. She talks about two trips: her trip and Paul's trip. Listen and answer.",
+        "id": "Grace mengirim pesan suara kepada temannya, Wati. Dia bercerita tentang dua perjalanan: perjalanannya sendiri dan perjalanan Paul. Dengarkan, lalu jawab."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Wati! It's Grace. You asked about our holiday. Well, Paul and I both went home last week, but not together. I took the night ferry to my island. I slept well, and at six in the morning my father met me at the harbour. We worked in his garden every day. Paul went home by plane. The flight took only one hour, but then he waited three hours for a bus to his village! He stayed with his grandmother and painted her kitchen. And you? Did you go home too? Call me!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Where did Grace sleep on the first night?",
+          "options": [
+            "At a hotel",
+            "At her father's house",
+            "On the ferry"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She took the night ferry and slept well. She met her father in the morning.",
+            "id": "Grace naik feri malam dan tidur nyenyak. Dia baru bertemu ayahnya jam enam pagi di pelabuhan."
+          }
+        },
+        {
+          "stem": "Which part of Paul's trip was slow?",
+          "options": [
+            "The flight was long.",
+            "He waited for a bus.",
+            "He went to the village on foot."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The flight took one hour, but he waited three hours for the bus.",
+            "id": "Penerbangannya hanya satu jam, tetapi dia menunggu bus selama tiga jam."
+          }
+        },
+        {
+          "stem": "How did Paul help his family?",
+          "options": [
+            "He painted a room.",
+            "He drove them to the harbour.",
+            "He worked in the garden."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He painted his grandmother's kitchen. Grace worked in the garden.",
+            "id": "Paul mengecat dapur neneknya. Yang bekerja di kebun adalah Grace dan ayahnya."
+          }
+        },
+        {
+          "stem": "What is true about Grace and Paul?",
+          "options": [
+            "They went home together.",
+            "They both visited family.",
+            "They both travelled by sea."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Grace was with her father, and Paul was with his grandmother. They didn't go together, and Paul went by plane.",
+            "id": "Grace mengunjungi ayahnya dan Paul mengunjungi neneknya. Mereka tidak pergi bersama, dan Paul naik pesawat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a11-gap-toraja",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-talk-about-visit",
+        "o6-write-email"
+      ],
+      "instructions": {
+        "en": "Ayu writes about a visit. Type the verb in brackets in the past. For 'not', use 'didn't'.",
+        "id": "Ayu menulis tentang sebuah kunjungan. Ketik kata kerja dalam kurung dalam bentuk lampau. Untuk 'not', pakai 'didn't'."
+      },
+      "scoring": "deterministic",
+      "text": "Last month my husband and I ___ (visit) his parents in Toraja. We ___ (travel) by night bus, and I ___ (not sleep) well. His mother ___ (meet) us at the bus stop with hot coffee. We ___ (spend) four days there, and my husband ___ (eat) three plates of rice at every meal!",
+      "answers": [
+        [
+          "visited"
+        ],
+        [
+          "travelled",
+          "traveled"
+        ],
+        [
+          "didn't sleep",
+          "did not sleep"
+        ],
+        [
+          "met"
+        ],
+        [
+          "spent"
+        ],
+        [
+          "ate"
+        ]
+      ],
+      "explanation": {
+        "en": "Two verbs take -ed: visited, travelled. 'Meet', 'spend' and 'eat' have special forms: met, spent, ate.",
+        "id": "'Visit' dan 'travel' memakai -ed: 'visited', 'travelled'. 'Meet', 'spend', dan 'eat' punya bentuk khusus: 'met', 'spent', 'ate'. Setelah 'didn't' pakai bentuk dasar 'sleep'."
+      }
+    },
+    {
+      "id": "a12-read-aloud",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Read the text aloud. Your teeth touch your lip for the 'v' in 'visited', 'village' and 'very'.",
+        "id": "Bacalah teks berikut dengan suara keras. Gigimu menyentuh bibir saat mengucapkan v dalam 'visited', 'village', dan 'very'."
+      },
+      "scoring": "pron",
+      "text": "We visited a very small village. My uncle Victor drove us there in his van. We had a very good time.",
+      "focus_phonemes": [
+        "V"
+      ]
+    },
+    {
+      "id": "a13-gap-by-in-on",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-talk-about-visit"
+      ],
+      "instructions": {
+        "en": "Type 'by', 'in', 'on' or 'to'. Use each word one time.",
+        "id": "Ketik 'by', 'in', 'on', atau 'to'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "We went ___ Flores ___ plane. My aunt met us at the airport, and we travelled ___ her car. There was no road to her house, and we went there ___ foot.",
+      "answers": [
+        [
+          "to"
+        ],
+        [
+          "by"
+        ],
+        [
+          "in"
+        ],
+        [
+          "on"
+        ]
+      ],
+      "explanation": {
+        "en": "Go to a place. By plane has no 'the'. With 'her car', say 'in'. For walking, say 'on foot'.",
+        "id": "Sebelum tempat tujuan pakai 'to', dan sebelum jenis kendaraan pakai 'by'. Karena ada 'her', kita berkata 'in her car', bukan 'by her car'. Jalan kaki adalah 'on foot'."
+      }
+    },
+    {
+      "id": "a14-read-set-three-buses",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-travel-story"
+      ],
+      "instructions": {
+        "en": "Minh lives in a big city in Vietnam. Read his travel story and answer the questions.",
+        "id": "Minh tinggal di sebuah kota besar di Vietnam. Bacalah cerita perjalanannya, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THREE BUSES AND A BOAT\n\nLast year I went home for the New Year holiday. My grandparents live in a small village near the sea. The plan was easy: one bus, six hours.\n\nMy cousin Mai and I left at five in the morning with two bags of gifts. At nine o'clock our bus stopped. 'Sorry, everyone!' said the driver. We waited for two hours and got on a second bus. That bus was fine, but it went to the wrong town! A kind woman gave us some oranges and took us to a third bus. Then we came to a river. There was no bridge, only an old man with a small boat.\n\nWe arrived at ten o'clock that night. My grandmother was at the door. 'You're late,' she said. 'The soup is cold.' Then she laughed and gave us both a big hug.",
+      "questions": [
+        {
+          "stem": "How long did the trip take?",
+          "options": [
+            "Six hours",
+            "Eleven hours",
+            "Seventeen hours"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "They left at five in the morning and arrived at ten at night. Six hours was only the plan.",
+            "id": "Mereka berangkat jam lima pagi dan tiba jam sepuluh malam, jadi tujuh belas jam. Enam jam hanyalah rencananya."
+          }
+        },
+        {
+          "stem": "Who did Minh travel with?",
+          "options": [
+            "His cousin",
+            "His grandparents",
+            "A kind woman"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He left the city with his cousin Mai. The woman only helped them on the way.",
+            "id": "Minh berangkat bersama sepupunya, Mai. Perempuan baik hati itu hanya menolong mereka di jalan."
+          }
+        },
+        {
+          "stem": "What was the problem with the second bus?",
+          "options": [
+            "It stopped on the road.",
+            "It didn't go to the right place.",
+            "It left without Mai."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The first bus stopped. The second bus went to the wrong town.",
+            "id": "Bus pertama yang berhenti di jalan. Bus kedua baik-baik saja, tetapi pergi ke kota yang salah."
+          }
+        },
+        {
+          "stem": "How did they cross the river?",
+          "options": [
+            "By boat",
+            "By bus",
+            "On foot"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "There was no bridge, but there was a man with a boat.",
+            "id": "Tidak ada jembatan di sungai itu, hanya ada seorang bapak tua dengan perahu kecil."
+          }
+        },
+        {
+          "stem": "How did the grandmother feel that night?",
+          "options": [
+            "Angry",
+            "Bored",
+            "Happy"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She said 'You're late', but then she laughed and gave them a hug. Her words were a joke.",
+            "id": "Neneknya memang berkata 'You're late', tetapi setelah itu dia tertawa dan memeluk mereka. Kata-katanya hanya bercanda."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-speak-visit",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-talk-about-visit"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a colleague about a visit to your family. Talk about the road: when you left, how you travelled and how long it took. Talk about the people: who was there and what you did together. Then talk about the food. You can talk about any visit, short or long.",
+        "id": "Ceritakan kepada rekan kerja tentang kunjungan ke keluargamu. Ceritakan perjalanannya: kapan berangkat, naik apa, dan berapa lama. Ceritakan orang-orangnya: siapa saja yang ada di sana dan apa yang kalian lakukan bersama. Lalu ceritakan makanannya. Kunjungannya boleh yang mana saja, singkat atau lama."
+      },
+      "content_points": [
+        "when and how the speaker travelled",
+        "how long the trip took",
+        "who was there and one thing they did together",
+        "what they ate"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I go to my village by motorbike. Three hour. My family there. We eat many food. Very happy."
+        },
+        {
+          "band": "at",
+          "text": "Last month I visited my parents in Garut. I left on Friday night and travelled by bus. It took five hours, and the bus was very crowded. My two sisters were there too. On Saturday we worked in the rice field and then swam in the river. My mother cooked fish with chilli, and I ate three plates!"
+        },
+        {
+          "band": "above",
+          "text": "In June I went back to my home town with my husband and our baby. We packed four bags, and three of them were for the baby! We left at four in the morning, but there was a long traffic jam on the way, and it took ten hours. The baby slept, and we didn't. The whole family waited for us at my grandmother's house, and everybody asked, 'Can I hold the baby?' My uncle played the guitar, and my aunts cooked duck, vegetables and coconut rice. We only stayed for three days, but it was wonderful. I cried a little on the way home."
+        }
+      ],
+      "min_words": 35,
+      "max_words": 130
+    },
+    {
+      "id": "a16-roleplay-andre",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-about-trip"
+      ],
+      "instructions": {
+        "en": "Ask Andre about his trip home. Then talk about your trip.",
+        "id": "Tanyakan perjalanan pulang kampung Andre. Lalu ceritakan perjalananmu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It's Monday, and the holidays are over. You see your friend Andre at lunch. He went home to Manado, and you visited your family too. Ask him four or five questions, and answer his questions.",
+        "id": "Hari ini Senin dan liburan sudah selesai. Kamu bertemu temanmu, Andre, saat makan siang. Dia pulang kampung ke Manado, dan kamu juga mengunjungi keluargamu. Ajukan empat atau lima pertanyaan, dan jawab pertanyaannya."
+      },
+      "tutor_role": "Andre, a cheerful friend who loves food. He speaks in short, clear sentences. He went home to Manado by plane last Tuesday with his little sister. The flight took three hours. They stayed for four days. The small surprise: his parents weren't there! They were on a plane to Jakarta, because they had a surprise for him too. So Andre and his sister stayed with their aunt, and his parents came back on Thursday. They ate grilled fish every day and laughed about it. Andre says only one part of the story at a time, and he waits for the learner's next question. After four or five questions he asks the learner: 'What about you? Where did you go?', 'How did you get there?', 'What did you eat?' If the learner says 'Did you went', he answers with the right form in a friendly way, such as 'Did I go by plane? Yes, I did!'",
+      "learner_role": {
+        "en": "Yourself, Andre's friend",
+        "id": "Dirimu sendiri, teman Andre"
+      },
+      "goals": [
+        {
+          "en": "Ask about the trip: 'Did you have a good trip home?'",
+          "id": "Tanyakan perjalanannya: 'Did you have a good trip home?'"
+        },
+        {
+          "en": "Ask when and how: 'How did you get there?'",
+          "id": "Tanyakan kapan dan naik apa: 'How did you get there?'"
+        },
+        {
+          "en": "Ask about the people: 'Who did you stay with?'",
+          "id": "Tanyakan orang-orangnya: 'Who did you stay with?'"
+        },
+        {
+          "en": "Listen to Andre's surprise and ask one more question about it",
+          "id": "Dengarkan kejutan Andre dan ajukan satu pertanyaan lagi tentang itu"
+        },
+        {
+          "en": "Say three things about your trip: 'I visited my aunt. It took two hours.'",
+          "id": "Sebutkan tiga hal tentang perjalananmu: 'I visited my aunt. It took two hours.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-past-simple-questions",
+        "g-past-simple-irregular",
+        "g-past-simple-regular",
+        "g-prepositions-travel"
+      ],
+      "target_vocab_ids": [
+        "v-stay-with",
+        "v-it-took",
+        "v-relative",
+        "v-on-the-way",
+        "v-bring-back"
+      ],
+      "max_turns": 18,
+      "mode": "fluency"
+    },
+    {
+      "id": "a17-fix-saw",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-email",
+        "o1-ask-about-trip"
+      ],
+      "instructions": {
+        "en": "Find the one mistake in this question and write it correctly.",
+        "id": "Temukan satu kesalahan dalam pertanyaan ini, lalu tulis dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Did you saw your cousins last week?",
+      "accepted_answers": [
+        "Did you see your cousins last week?"
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "'Did' shows the past. The verb after it is short: 'see', not 'saw'.",
+        "id": "'Did' sudah menunjukkan masa lalu. Kata kerja setelahnya kembali ke bentuk dasar: 'see', bukan 'saw'."
+      }
+    },
+    {
+      "id": "a18-write-email",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-email"
+      ],
+      "instructions": {
+        "en": "Write an email to your friend Hannah.",
+        "id": "Tulislah email untuk temanmu, Hannah."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Hannah lives in another country. In her last email she asked: 'Did you go home for the holidays?' Write an email to her. Say when you visited your family and how you travelled. Write two things you did there. Then ask her two questions about her last visit home.",
+        "id": "Temanmu, Hannah, tinggal di negara lain. Dalam email terakhirnya dia bertanya: 'Did you go home for the holidays?' Tulislah email untuknya. Sebutkan kapan kamu mengunjungi keluargamu dan naik apa. Tulis dua hal yang kamu lakukan di sana. Lalu ajukan dua pertanyaan tentang kunjungan terakhirnya ke rumah keluarganya."
+      },
+      "content_points": [
+        "a greeting to Hannah",
+        "when the writer went and how",
+        "two things the writer did there",
+        "two questions with 'did' or 'was' about Hannah's visit",
+        "a goodbye and a name"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hi Hannah. Yes I go home by train. I meet my family and eat. You go home? Bye, Putri"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Hannah!\nThanks for your email. Yes, I went home in April. I travelled by train, and it took eight hours. I stayed with my parents for five days. We visited my uncle's farm, and I made cakes with my grandmother. When did you last go home? Did you see your brothers?\nLove,\nPutri"
+        },
+        {
+          "band": "above",
+          "text": "Hi, Hannah!\nIt was great to get your email. Yes, I went home in May, and it was a funny trip! I packed my bag at midnight and left my phone on my bed. My cousin came to the harbour, but I didn't see him, and he didn't see me. We both waited there for an hour! After that, everything was fine. The whole family had dinner in the garden every night, and we sang old songs. I brought back a big bottle of honey for you. And you? When did you visit your parents? How did you get there, and who did you spend your time with? Did your mother make her famous apple cake?\nWrite soon,\nPutri"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a02-gap-did",
+      "a11-gap-toraja",
+      "a10-listen-set-two-trips",
+      "a14-read-set-three-buses",
+      "a15-speak-visit",
+      "a18-write-email",
+      "a17-fix-saw"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-past-simple-questions",
+      "g-past-simple-irregular",
+      "g-past-simple-regular",
+      "g-prepositions-travel"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-home-town"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-relative"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-harbour"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-traffic-jam"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-pack"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bring-back"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stay-with"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-spend"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-on-the-way"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-it-took"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-irregular"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-travel"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-v-village"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
