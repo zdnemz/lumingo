@@ -1,0 +1,1246 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u16",
+  "level": "A1",
+  "sequence": 16,
+  "title": {
+    "en": "Where does she work?",
+    "id": "Dia bekerja di mana?"
+  },
+  "theme": "new_neighbours",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u15"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-about-people",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask and answer questions about where people live, what they do and when they are at home.",
+        "id": "Saya bisa bertanya dan menjawab tentang tempat tinggal orang, pekerjaannya, dan kapan mereka ada di rumah."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-neighbour-facts",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can tell a friend four or five facts about a new neighbour.",
+        "id": "Saya bisa menyampaikan empat atau lima hal tentang tetangga baru kepada teman."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-questions-answers",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand questions and answers about a new person in the building or street.",
+        "id": "Saya bisa memahami tanya jawab tentang penghuni baru di gedung atau di jalan rumah saya."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-v-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'v' sound at the end of 'live' and 'have'.",
+        "id": "Saya bisa mengucapkan bunyi 'v' di akhir kata 'live' dan 'have'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-notice",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a notice that introduces a new neighbour.",
+        "id": "Saya bisa membaca pengumuman yang memperkenalkan tetangga baru."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-questions",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a list of questions for a person I want to know better.",
+        "id": "Saya bisa menulis daftar pertanyaan untuk orang yang ingin saya kenal lebih dekat."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-live",
+        "lemma": "live",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tinggal"
+        },
+        "example": "I live in Semarang."
+      },
+      {
+        "id": "v-man",
+        "lemma": "man",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "laki-laki, pria (lebih dari satu: men)"
+        },
+        "example": "Who is that man at the door?"
+      },
+      {
+        "id": "v-woman",
+        "lemma": "woman",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "perempuan, wanita (lebih dari satu: women)"
+        },
+        "example": "The woman next door is a police officer."
+      },
+      {
+        "id": "v-boy",
+        "lemma": "boy",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "anak laki-laki"
+        },
+        "example": "The boy goes to school with my son."
+      },
+      {
+        "id": "v-girl",
+        "lemma": "girl",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "anak perempuan"
+        },
+        "example": "The girl is six years old."
+      },
+      {
+        "id": "v-people",
+        "lemma": "people",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "orang-orang (lebih dari satu orang)"
+        },
+        "example": "There are four people in my family."
+      },
+      {
+        "id": "v-building",
+        "lemma": "building",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "gedung, bangunan"
+        },
+        "example": "Our building is opposite the park."
+      },
+      {
+        "id": "v-next-door",
+        "lemma": "next door",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di sebelah (rumah atau apartemen)"
+        },
+        "example": "My grandparents live next door."
+      },
+      {
+        "id": "v-alone",
+        "lemma": "alone",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sendiri, sendirian"
+        },
+        "example": "My brother lives alone."
+      },
+      {
+        "id": "v-teach",
+        "lemma": "teach",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mengajar"
+        },
+        "example": "My parents teach English."
+      },
+      {
+        "id": "v-university",
+        "lemma": "university",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "universitas"
+        },
+        "example": "My sister studies at a university."
+      },
+      {
+        "id": "v-company",
+        "lemma": "company",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "perusahaan"
+        },
+        "example": "My husband works for a big company."
+      },
+      {
+        "id": "v-play-the-piano",
+        "lemma": "play the piano",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bermain piano"
+        },
+        "example": "My daughter plays the piano every day."
+      },
+      {
+        "id": "v-question",
+        "lemma": "question",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pertanyaan"
+        },
+        "example": "That's a good question!"
+      },
+      {
+        "id": "v-answer",
+        "lemma": "answer",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jawaban"
+        },
+        "example": "Your answer is correct."
+      },
+      {
+        "id": "v-list",
+        "lemma": "list",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "daftar"
+        },
+        "example": "There are ten names on the list."
+      },
+      {
+        "id": "v-what-does-she-do",
+        "lemma": "What does she do?",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Apa pekerjaannya?"
+        },
+        "example": "What does she do? She's an engineer."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-simple-does-questions",
+        "name": "Does he, does she ...?",
+        "pattern": "Does + he / she / one person + verb? Does she work? Yes, she does. / No, she doesn't.",
+        "note": {
+          "en": "Use 'does' for one other person. The verb has no -s: Does she work?",
+          "id": "Pakai 'does' untuk satu orang lain. Kata kerjanya tanpa -s: 'Does she work?'."
+        }
+      },
+      {
+        "id": "g-present-simple-wh",
+        "name": "Where, What, What time and When with do and does",
+        "pattern": "Where / What / What time / When + do + you / they + verb? Where / What / What time / When + does + he / she + verb? Where do you live? What time does he start work? Fixed question about a job: What does she do?",
+        "note": {
+          "en": "The question word is first, then 'do' or 'does', the person and the verb.",
+          "id": "Kata tanya di depan, lalu 'do' atau 'does', orangnya, dan kata kerjanya."
+        }
+      },
+      {
+        "id": "g-present-simple-he-she",
+        "name": "He, she + verb with -s",
+        "pattern": "he / she / one person + verb + -s: lives, works, plays. Also: teaches, goes, studies, has. she + doesn't + verb.",
+        "note": {
+          "en": "In an answer, the -s is on the verb: She lives next door.",
+          "id": "Dalam jawaban, -s ada pada kata kerjanya: 'She lives next door'."
+        }
+      },
+      {
+        "id": "g-possessive-his-her",
+        "name": "his and her with facts about people",
+        "pattern": "his + noun (a man or a boy). her + noun (a woman or a girl). Nurul and her son. Oki and his wife.",
+        "note": {
+          "en": "Look at the person: Oki and his wife, Nurul and her son.",
+          "id": "Lihat orang yang dibicarakan: Oki laki-laki, jadi 'his wife'. Nurul perempuan, jadi 'her son'."
+        }
+      }
+    ],
+    "functions": [
+      "asking_about_people",
+      "exchanging_information"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-v-live",
+        "focus": "The 'v' sound at the end of 'live' and 'have', not 'f' or 'p'",
+        "phonemes": [
+          "V"
+        ],
+        "examples": [
+          "live",
+          "have",
+          "five",
+          "twelve"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-people",
+      "kind": "explanation",
+      "text": {
+        "en": "One man, two men. One woman, two women. A boy and a girl are children. Two or more: people. Do not say 'peoples'.",
+        "id": "'Man' dan 'woman' berubah menjadi 'men' dan 'women'. 'People' sudah berarti lebih dari satu orang, jadi tidak ditambah -s."
+      },
+      "examples": [
+        {
+          "en": "There are two women and a boy in the photo.",
+          "id": "Ada dua perempuan dan seorang anak laki-laki di foto itu."
+        },
+        {
+          "en": "The people in our building are very kind.",
+          "id": "Orang-orang di gedung kami sangat baik hati."
+        }
+      ]
+    },
+    {
+      "id": "pr-live",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'live in' with a city or a flat, and 'live with' a person. No 'in' with 'next door', 'upstairs' and 'downstairs'. One person at home: 'live alone'.",
+        "id": "'Live' berarti tinggal. Pakai 'in' untuk kota atau apartemen dan 'with' untuk orang. 'Next door' dan 'alone' langsung mengikuti 'live', tanpa 'in'."
+      },
+      "examples": [
+        {
+          "en": "I live with my parents in Bogor.",
+          "id": "Saya tinggal bersama orang tua saya di Bogor."
+        },
+        {
+          "en": "An old man lives next door. He lives alone.",
+          "id": "Seorang pria tua tinggal di sebelah. Dia tinggal sendirian."
+        }
+      ]
+    },
+    {
+      "id": "pr-does",
+      "kind": "explanation",
+      "text": {
+        "en": "You work. Do you work? She works. Does she work? The -s goes to 'does', and the verb has no -s. Short answers: 'Yes, she does.' 'No, she doesn't.'",
+        "id": "Untuk bertanya tentang satu orang lain, mulai dengan 'does'. Akhiran -s sudah ada di 'does'. Jadi, 'Does she work?', bukan 'Does she works?'. Jawab dengan 'does' atau 'doesn't'."
+      },
+      "examples": [
+        {
+          "en": "Does your brother live here? Yes, he does.",
+          "id": "Apakah kakakmu tinggal di sini? Ya."
+        },
+        {
+          "en": "Does she teach at a school? No, she doesn't.",
+          "id": "Apakah dia mengajar di sekolah? Tidak."
+        }
+      ]
+    },
+    {
+      "id": "pr-wh",
+      "kind": "explanation",
+      "text": {
+        "en": "Put 'where', 'what', 'what time' or 'when' first. Then say 'do' or 'does', the person and the verb: Where does he live?",
+        "id": "Kita berkata 'Dia tinggal di mana?', tetapi dalam bahasa Inggris 'where' ada di depan dan 'does' wajib ada. Jadi, bukan 'Where he live?'."
+      },
+      "examples": [
+        {
+          "en": "Where do you study?",
+          "id": "Kamu belajar di mana?"
+        },
+        {
+          "en": "What time does your wife get home?",
+          "id": "Istrimu sampai di rumah jam berapa?"
+        }
+      ]
+    },
+    {
+      "id": "pr-what-do",
+      "kind": "explanation",
+      "text": {
+        "en": "'What does he do?' is a question about his job. It is the same as 'What's his job?' For you: 'What do you do?'",
+        "id": "'What does he do?' bukan pertanyaan tentang kegiatannya sekarang, melainkan tentang pekerjaannya. Jawab dengan nama pekerjaan atau tempat kerjanya."
+      },
+      "examples": [
+        {
+          "en": "What does your father do? He's a farmer.",
+          "id": "Apa pekerjaan ayahmu? Dia petani."
+        },
+        {
+          "en": "What do you do? I work for a small company.",
+          "id": "Apa pekerjaanmu? Saya bekerja di perusahaan kecil."
+        }
+      ]
+    },
+    {
+      "id": "pr-facts",
+      "kind": "explanation",
+      "text": {
+        "en": "In the answer, the verb has -s: 'Where does she work? She works in a bank.' New: teach, teaches. A man: 'his wife'. A woman: 'her husband'.",
+        "id": "Dalam jawaban, -s kembali ke kata kerja: 'She works'. 'Teach' menjadi 'teaches'. '-Nya' bisa berarti 'his' atau 'her', jadi lihat dulu orangnya laki-laki atau perempuan."
+      },
+      "examples": [
+        {
+          "en": "He teaches at a university, and his wife is a doctor.",
+          "id": "Dia mengajar di universitas, dan istrinya dokter."
+        },
+        {
+          "en": "She lives here with her daughter.",
+          "id": "Dia tinggal di sini bersama anak perempuannya."
+        }
+      ]
+    },
+    {
+      "id": "pr-first-talk",
+      "kind": "culture_note",
+      "text": {
+        "en": "In many countries, people don't ask a new neighbour 'How old are you?' or 'Are you married?'. Good questions for a new neighbour are 'Where are you from?' and 'What do you do?'",
+        "id": "Di banyak negara, pertanyaan tentang umur dan status pernikahan terasa terlalu pribadi untuk orang yang baru dikenal. Mulailah dengan asal atau pekerjaan."
+      }
+    },
+    {
+      "id": "pr-v-sound",
+      "kind": "tip",
+      "text": {
+        "en": "In 'live' and 'have', the last sound is 'v'. Put your top teeth on your bottom lip and use your voice: 'vvv'. Do not say 'lif' or 'hap'.",
+        "id": "Bunyi terakhir 'live' dan 'have' adalah v, bukan f atau p. Letakkan gigi atas di bibir bawah, lalu keluarkan suara sampai bibirmu terasa bergetar. Huruf e di akhir tidak dibaca."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-new-neighbour",
+      "title": "A new neighbour",
+      "context": {
+        "en": "Fitri and Oki live in one building. Fitri tells Oki about the new people next door.",
+        "id": "Fitri dan Oki tinggal di gedung yang sama. Fitri bercerita kepada Oki tentang tetangga barunya."
+      },
+      "turns": [
+        {
+          "speaker": "Fitri",
+          "text": "Hi, Oki! There are new people next door."
+        },
+        {
+          "speaker": "Oki",
+          "text": "Oh, good! Who are they?"
+        },
+        {
+          "speaker": "Fitri",
+          "text": "A woman and her son. Her name is Nurul."
+        },
+        {
+          "speaker": "Oki",
+          "text": "What does she do?"
+        },
+        {
+          "speaker": "Fitri",
+          "text": "She teaches at a university."
+        },
+        {
+          "speaker": "Oki",
+          "text": "And her son? Does he go to school?"
+        },
+        {
+          "speaker": "Fitri",
+          "text": "Yes, he does. Bima is ten, and he plays the piano."
+        },
+        {
+          "speaker": "Oki",
+          "text": "My daughter plays the piano too! What time does he practise?"
+        },
+        {
+          "speaker": "Fitri",
+          "text": "In the evening, from seven to eight. It's lovely."
+        },
+        {
+          "speaker": "Oki",
+          "text": "What time does Nurul get home?"
+        },
+        {
+          "speaker": "Fitri",
+          "text": "At five. You have good questions, Oki!"
+        },
+        {
+          "speaker": "Oki",
+          "text": "And you have good answers!"
+        },
+        {
+          "speaker": "Fitri",
+          "text": "They're my guests on Saturday. Are you free at four?"
+        },
+        {
+          "speaker": "Oki",
+          "text": "Yes, I am. Thank you! See you on Saturday, Fitri!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-ask-about-people",
+        "o3-questions-answers"
+      ],
+      "instructions": {
+        "en": "A man in your building asks you a question. Listen and choose a good answer.",
+        "id": "Seorang pria di gedungmu bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello! I'm Oki. I live upstairs. Is that woman your sister? What does she do?",
+      "stem": "You: \"Yes, she is. ___\"",
+      "options": [
+        "She lives with my parents.",
+        "She's very kind.",
+        "She's an engineer."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'What does she do?' is a question about her job.",
+        "id": "'What does she do?' menanyakan pekerjaannya, bukan tempat tinggal atau sifatnya."
+      }
+    },
+    {
+      "id": "a02-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-neighbour-facts"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "live",
+          "right": "tinggal"
+        },
+        {
+          "left": "next door",
+          "right": "di sebelah"
+        },
+        {
+          "left": "alone",
+          "right": "sendirian"
+        },
+        {
+          "left": "building",
+          "right": "gedung"
+        },
+        {
+          "left": "company",
+          "right": "perusahaan"
+        },
+        {
+          "left": "teach",
+          "right": "mengajar"
+        },
+        {
+          "left": "question",
+          "right": "pertanyaan"
+        },
+        {
+          "left": "list",
+          "right": "daftar"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-people",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-neighbour-facts",
+        "o5-read-notice"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'alone', 'boy', 'building', 'people' or 'woman'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'alone', 'boy', 'building', 'people', atau 'woman'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "I live in a big ___ near the market. Sixty ___ live here. An old ___ lives next door. Her children live in Surabaya, and she lives ___. A ___ lives downstairs. He plays football with my son.",
+      "answers": [
+        [
+          "building"
+        ],
+        [
+          "people"
+        ],
+        [
+          "woman"
+        ],
+        [
+          "alone"
+        ],
+        [
+          "boy"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'sixty', use 'people'. 'Her' and 'she' tell you: a woman. 'He' tells you: a boy.",
+        "id": "Setelah 'sixty' perlu kata untuk banyak orang, yaitu 'people'. 'Her' dan 'she' menunjukkan perempuan, sedangkan 'he' menunjukkan anak laki-laki."
+      }
+    },
+    {
+      "id": "a04-gap-do-does",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-about-people"
+      ],
+      "instructions": {
+        "en": "Oki meets Bima, Nurul's son. Type 'do', 'does' or 'doesn't'.",
+        "id": "Oki bertemu Bima, anak Nurul. Ketik 'do', 'does', atau 'doesn't'."
+      },
+      "scoring": "deterministic",
+      "text": "Oki: \"Where ___ you live, Bima?\"\nBima: \"In this building, next door to Fitri.\"\nOki: \"___ your mother work?\"\nBima: \"Yes, she ___. She teaches at a university.\"\nOki: \"What time ___ she get home?\"\nBima: \"At five.\"\nOki: \"Does she teach on Saturday?\"\nBima: \"No, she ___. On Saturday we go to the park.\"",
+      "answers": [
+        [
+          "do"
+        ],
+        [
+          "Does"
+        ],
+        [
+          "does"
+        ],
+        [
+          "does"
+        ],
+        [
+          "doesn't",
+          "does not"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'do' with 'you' and 'does' with 'your mother' and 'she'. After 'No, she', say 'doesn't'.",
+        "id": "Pakai 'do' untuk 'you' dan 'does' untuk satu orang lain, seperti 'your mother' atau 'she'. Setelah 'No, she', pakai 'doesn't'."
+      }
+    },
+    {
+      "id": "a05-match-questions",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-about-people",
+        "o3-questions-answers"
+      ],
+      "instructions": {
+        "en": "Match each question with its answer.",
+        "id": "Pasangkan setiap pertanyaan dengan jawabannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "What does Fitri do?",
+          "right": "She's an office worker."
+        },
+        {
+          "left": "Where does Fitri work?",
+          "right": "In a building opposite the bank."
+        },
+        {
+          "left": "What time does Fitri get home?",
+          "right": "She gets home at quarter past six."
+        },
+        {
+          "left": "Does Fitri live alone?",
+          "right": "No, she doesn't."
+        },
+        {
+          "left": "What do you do?",
+          "right": "I'm a student."
+        },
+        {
+          "left": "Do you live near here?",
+          "right": "Yes, I do."
+        }
+      ]
+    },
+    {
+      "id": "a06-gap-questions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-about-people",
+        "o6-write-questions"
+      ],
+      "instructions": {
+        "en": "Nurul asks Oki about his brother. Make the questions with the words in brackets and 'do' or 'does'. Type three words, such as 'does she work'.",
+        "id": "Nurul bertanya kepada Oki tentang kakaknya. Lengkapi pertanyaannya dengan kata dalam kurung dan 'do' atau 'does'. Ketik tiga kata, misalnya 'does she work'."
+      },
+      "scoring": "deterministic",
+      "text": "Nurul: \"Your brother is very funny, Oki! Where ___ (he / live)?\"\nOki: \"In Padang, with his wife.\"\nNurul: \"What ___ (he / do)?\"\nOki: \"He's a farmer.\"\nNurul: \"What time ___ (he / start) work?\"\nOki: \"At five in the morning!\"\nNurul: \"And you, Oki? What time ___ (you / start) work?\"\nOki: \"I start at five too!\"",
+      "answers": [
+        [
+          "does he live"
+        ],
+        [
+          "does he do"
+        ],
+        [
+          "does he start"
+        ],
+        [
+          "do you start"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'where', 'what' or 'what time', say 'does', then 'he' and the verb with no -s. With 'you', say 'do'.",
+        "id": "Urutannya: kata tanya, 'does', 'he', lalu kata kerja tanpa -s. Jadi, bukan 'Where he live?' atau 'Where does he lives?'. Untuk 'you', pakai 'do'."
+      }
+    },
+    {
+      "id": "a07-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-about-people",
+        "o6-write-questions"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "husband",
+        "time",
+        "home",
+        "does",
+        "What",
+        "come",
+        "her"
+      ],
+      "answer": "What time does her husband come home",
+      "explanation": {
+        "en": "'What time' is first. Then say 'does', the person and the verb with no -s.",
+        "id": "'What time' ada di depan, lalu 'does', orangnya ('her husband'), dan kata kerjanya ('come home') tanpa -s."
+      }
+    },
+    {
+      "id": "a08-gap-facts",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-neighbour-facts"
+      ],
+      "instructions": {
+        "en": "Fitri tells her mother about Oki. Type the verb in brackets with -s or -es, or type 'his' or 'her'.",
+        "id": "Fitri bercerita kepada ibunya tentang Oki. Ketik kata kerja dalam kurung dengan -s atau -es, atau ketik 'his' atau 'her'."
+      },
+      "scoring": "deterministic",
+      "text": "Fitri: \"Oki ___ (live) upstairs with ___ (his / her) wife and daughter. He ___ (drive) a bus. ___ (His / Her) wife is a teacher. She ___ (teach) English, and ___ (his / her) students are six and seven years old.\"",
+      "answers": [
+        [
+          "lives"
+        ],
+        [
+          "his"
+        ],
+        [
+          "drives"
+        ],
+        [
+          "His"
+        ],
+        [
+          "teaches"
+        ],
+        [
+          "her"
+        ]
+      ],
+      "explanation": {
+        "en": "Oki is a man: 'his wife'. The students are the teacher's students, and she is a woman: 'her students'. 'Teach' takes -es.",
+        "id": "Oki laki-laki, jadi 'his wife'. Murid-murid itu murid istrinya, jadi 'her students'. 'Teach' berakhiran -ch, jadi bentuknya 'teaches'."
+      }
+    },
+    {
+      "id": "a09-pairs-v-f",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen to the last sound. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan bunyi terakhirnya. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "leave",
+          "b": "leaf",
+          "focus": "V and F"
+        },
+        {
+          "a": "save",
+          "b": "safe",
+          "focus": "V and F"
+        },
+        {
+          "a": "believe",
+          "b": "belief",
+          "focus": "V and F"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-v",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'v' at the end of 'live', 'have', 'five' and 'twelve'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi v di akhir 'live', 'have', 'five', dan 'twelve'."
+      },
+      "scoring": "pron",
+      "text": "Where do you live? I live in flat five. We have twelve neighbours, and they're very kind.",
+      "focus_phonemes": [
+        "V"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-about-people",
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-new-neighbour"
+    },
+    {
+      "id": "a12-speak-neighbour",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-neighbour-facts"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a friend four or five things about a neighbour. It's OK if he or she isn't new. Say the name, where the person lives and what the person does. Then say one or two more things: the family, the time the person gets home, or what the person does in the evening.",
+        "id": "Ceritakan empat atau lima hal tentang seorang tetangga kepada temanmu. Tetangga lama juga boleh. Sebutkan namanya, tempat tinggalnya, dan pekerjaannya. Lalu tambahkan satu atau dua hal lain: keluarganya, jam pulangnya, atau kegiatannya di malam hari."
+      },
+      "content_points": [
+        "the neighbour's name",
+        "where the neighbour lives, with -s on the verb",
+        "what the neighbour does (a job, study or work at home)",
+        "one or two more things, such as the family or the time the neighbour gets home"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My neighbour Hasan. He live next door. Engineer."
+        },
+        {
+          "band": "at",
+          "text": "My new neighbour is Hasan. He lives next door with his wife and daughter. He's an engineer, and he works for a company in the city. He gets home at half past four."
+        },
+        {
+          "band": "above",
+          "text": "I have a new neighbour, and her name is Nurul. She's from Makassar, but now she lives in my building with her son. She teaches at a university, and she goes to work very early. Her son is ten, and he plays the piano in the evening. She doesn't work on Saturday, and we have tea in my kitchen. She's kind and very funny!"
+        }
+      ],
+      "min_words": 15,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-oki",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-about-people"
+      ],
+      "instructions": {
+        "en": "Talk with Oki about you and about the people in the building.",
+        "id": "Berbicaralah dengan Oki tentang dirimu dan orang-orang di gedung itu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're new in the building. Oki is at your door with a card: 'Welcome!' Fitri lives next door, but you don't know her. Answer Oki's questions, and ask about Oki and about Fitri.",
+        "id": "Kamu baru tinggal di gedung ini. Oki datang ke rumahmu membawa kartu ucapan selamat datang. Kamu belum mengenal Fitri, tetangga sebelahmu. Jawab pertanyaan Oki, lalu tanyakan tentang dia dan Fitri."
+      },
+      "tutor_role": "Oki, a kind neighbour who speaks slowly and uses short sentences. He says hello and welcome, and asks the learner two or three questions, one at a time: 'Where are you from?', 'What do you do?', 'Do you live alone?'. Then he says 'And your questions?' and answers. Facts about Oki: he drives a bus, he starts work at five in the morning and gets home at two in the afternoon, and he lives upstairs with his wife and his daughter. Facts about Fitri: she is an office worker, she works for a company near the bank, she lives with her mother, she gets home at quarter past six and she doesn't work at the weekend. He gives one fact at a time, only as an answer. If the learner asks nothing about Fitri, he says 'Fitri lives next door' and waits. He uses only the present simple and never asks about age, money or marriage",
+      "learner_role": {
+        "en": "Yourself, a new neighbour in the building",
+        "id": "Dirimu sendiri, tetangga baru di gedung itu"
+      },
+      "goals": [
+        {
+          "en": "Say what you do: 'I work in a bakery.'",
+          "id": "Sebutkan pekerjaanmu: 'I work in a bakery.'"
+        },
+        {
+          "en": "Ask Oki about his job: 'What do you do?'",
+          "id": "Tanyakan pekerjaan Oki: 'What do you do?'"
+        },
+        {
+          "en": "Ask about Fitri's work: 'Where does Fitri work?'",
+          "id": "Tanyakan tempat kerja Fitri: 'Where does Fitri work?'"
+        },
+        {
+          "en": "Ask a yes or no question about Fitri: 'Does she live alone?'",
+          "id": "Ajukan pertanyaan ya atau tidak tentang Fitri: 'Does she live alone?'"
+        },
+        {
+          "en": "Ask when Fitri is at home: 'What time does she get home?'",
+          "id": "Tanyakan kapan Fitri ada di rumah: 'What time does she get home?'"
+        },
+        {
+          "en": "Say thank you and goodbye.",
+          "id": "Ucapkan terima kasih dan salam perpisahan."
+        }
+      ],
+      "target_grammar_ids": [
+        "g-present-simple-does-questions",
+        "g-present-simple-wh",
+        "g-possessive-his-her"
+      ],
+      "target_vocab_ids": [
+        "v-live",
+        "v-next-door",
+        "v-alone",
+        "v-what-does-she-do"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-card",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-notice"
+      ],
+      "instructions": {
+        "en": "Read Oki's card to Nurul. Then complete the sentence.",
+        "id": "Bacalah kartu dari Oki untuk Nurul. Lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Nurul and Bima!\nWelcome to our building! I'm Oki, and I live upstairs. I drive a bus. I start work at five in the morning, and I get home at two in the afternoon. In the evening, I go to bed at nine. My daughter has a piano, and Bima is welcome at our flat every day!\nOki",
+      "stem": "Nurul visits Oki at ___. It's a good time for Oki.",
+      "options": [
+        "four o'clock in the afternoon",
+        "eight o'clock in the morning",
+        "ten o'clock at night"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Oki is at work from five in the morning, and he gets home at two. At ten at night he's in bed.",
+        "id": "Oki bekerja sejak jam lima pagi dan sampai di rumah jam dua siang. Jam sepuluh malam dia sudah tidur."
+      }
+    },
+    {
+      "id": "a15-read-set-notice",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-notice"
+      ],
+      "instructions": {
+        "en": "This notice is on the wall in Fitri's building. Read it. Then answer the questions.",
+        "id": "Pengumuman ini ada di dinding gedung Fitri. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "WELCOME, HASAN!\n\nWe have a new neighbour. His name is Hasan, and he's from Palembang. He lives in flat 12, next door to Oki.\n\nHasan is an engineer. He works for a company near the hospital from Monday to Friday, and he gets home at half past four. His wife teaches at the school opposite our building. They have a daughter. She's six.\n\nHasan and his wife have a question for you: \"Are you free on Sunday at three? There's tea for our new neighbours at our flat!\"",
+      "questions": [
+        {
+          "stem": "Bima: \"What does Hasan do?\" Fitri: \"___\"",
+          "options": [
+            "He teaches at a school.",
+            "He's an engineer.",
+            "He's from Palembang."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "'What does he do?' is about his job. His wife is the teacher.",
+            "id": "'What does he do?' menanyakan pekerjaan. Yang mengajar di sekolah adalah istrinya."
+          }
+        },
+        {
+          "stem": "Bima: \"Does Hasan live alone?\" Fitri: \"___\"",
+          "options": [
+            "Yes, he does. He lives in flat 12.",
+            "No, he doesn't. He lives with Oki.",
+            "No, he doesn't. He lives with his family."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He has a wife and a daughter. Oki lives next door.",
+            "id": "Hasan tinggal bersama istri dan anaknya. Oki hanya tetangga sebelahnya."
+          }
+        },
+        {
+          "stem": "It's Tuesday, five o'clock in the afternoon. Hasan is ___.",
+          "options": [
+            "at home",
+            "at work",
+            "at the hospital"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He gets home at half past four, so at five he's at home. His company is near the hospital, but he doesn't work in the hospital.",
+            "id": "Dia sampai di rumah jam setengah lima, jadi jam lima dia sudah di rumah. Perusahaannya memang dekat rumah sakit, tetapi dia tidak bekerja di sana."
+          }
+        },
+        {
+          "stem": "The tea on Sunday is for ___.",
+          "options": [
+            "the students at the school",
+            "the people in the building",
+            "the people at Hasan's company"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The tea is for Hasan's new neighbours. They live in the building.",
+            "id": "Acara minum teh itu untuk para tetangga baru Hasan, yaitu orang-orang di gedung itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-harun",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-questions-answers"
+      ],
+      "instructions": {
+        "en": "Nurul has questions about Harun, a new man in the building. This is a voice message from Fitri to Nurul. Listen, then answer the questions.",
+        "id": "Nurul ingin tahu tentang Harun, penghuni baru di gedung mereka. Ini pesan suara dari Fitri untuk Nurul. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Nurul! It's Fitri. Here are the answers to your questions about Harun. What does he do? He's a cook in a hotel. When does he work? From two in the afternoon to eleven at night. Does he live alone? No, he doesn't. He lives with his brother. And what does his brother do? He studies at a university.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Harun is at home at ___.",
+          "options": [
+            "four in the afternoon",
+            "nine at night",
+            "ten in the morning"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He works from two in the afternoon to eleven at night. In the morning he's at home.",
+            "id": "Harun bekerja dari jam dua siang sampai jam sebelas malam. Jadi, pagi hari dia ada di rumah."
+          }
+        },
+        {
+          "stem": "There are ___ people in Harun's flat.",
+          "options": [
+            "two",
+            "three",
+            "four"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Harun lives with his brother. That is two people.",
+            "id": "Harun tinggal bersama saudaranya, jadi ada dua orang."
+          }
+        },
+        {
+          "stem": "What does Harun's brother do?",
+          "options": [
+            "He's a cook.",
+            "He's a student.",
+            "He's a teacher."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "His brother studies at a university. Harun is the cook.",
+            "id": "Saudaranya belajar di universitas ('studies'), jadi dia mahasiswa. Yang juru masak adalah Harun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-questions",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-questions"
+      ],
+      "instructions": {
+        "en": "Write a list of questions.",
+        "id": "Tulislah daftar pertanyaan."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "There's a new student in your English class. Her name is Nurul. Your teacher says: 'Write five questions for Nurul.' Write your list. Ask about her home, her work and her day. Write one or more questions with 'Where' and one with 'What time'. Ask one question about a person in her family, with 'does'.",
+        "id": "Ada siswa baru di kelas bahasa Inggrismu, namanya Nurul. Gurumu meminta setiap siswa menulis lima pertanyaan untuk Nurul. Tulis daftarmu. Tanyakan rumah, pekerjaan, dan kegiatan hariannya. Pakai 'Where' sedikitnya sekali dan 'What time' sekali. Tulis juga satu pertanyaan tentang anggota keluarganya dengan 'does'."
+      },
+      "content_points": [
+        "five questions for Nurul",
+        "a question about her home and a question about her work",
+        "a question with Where and a question with What time",
+        "a question about a person in her family, with does"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Where you live? You work? What time go home? Your son school?"
+        },
+        {
+          "band": "at",
+          "text": "1. Where do you live?\n2. What do you do?\n3. What time do you start work?\n4. Do you live with your family?\n5. Does your son go to school?"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Nurul! Welcome to our class! Here are my questions for you.\n1. Where are you from, and where do you live now?\n2. What do you do? Do you like your job?\n3. What time do you get up in the morning?\n4. When do you study English at home?\n5. Do you have a brother? Where does he live, and what does he do?\nSee you on Tuesday!"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-does-works",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-questions",
+        "o1-ask-about-people"
+      ],
+      "instructions": {
+        "en": "This question has one mistake. Write it correctly.",
+        "id": "Pertanyaan ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Where does your sister works?",
+      "accepted_answers": [
+        "Where does your sister work?"
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "The -s is in 'does', so the verb has no -s: 'work'.",
+        "id": "Akhiran -s sudah ada di 'does', jadi kata kerjanya kembali ke bentuk dasar: 'work'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-do-does",
+      "a06-gap-questions",
+      "a16-listen-set-harun",
+      "a15-read-set-notice",
+      "a12-speak-neighbour",
+      "a17-write-questions",
+      "a18-fix-does-works"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-present-simple-does-questions",
+      "g-present-simple-wh",
+      "g-present-simple-he-she",
+      "g-possessive-his-her"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-live"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-people"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-next-door"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-alone"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-teach"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-company"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-building"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-what-does-she-do"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-does-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-wh"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-possessive-his-her"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-v-live"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
