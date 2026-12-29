@@ -1,0 +1,1362 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u16",
+  "level": "A2",
+  "sequence": 16,
+  "title": {
+    "en": "I'm flying on Friday",
+    "id": "Saya terbang hari Jumat"
+  },
+  "theme": "a_work_trip",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u15"
+  ],
+  "objectives": [
+    {
+      "id": "o1-compare-calendars",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can compare calendars with a colleague and arrange a time to meet on a trip.",
+        "id": "Saya bisa mencocokkan jadwal dengan rekan kerja dan mengatur waktu bertemu dalam perjalanan dinas."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-travel-plan",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can talk through my travel plan: when I am leaving, where I am staying and who I am meeting.",
+        "id": "Saya bisa memaparkan rencana perjalanan saya: kapan berangkat, menginap di mana, dan bertemu siapa."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-new-time-gate",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can catch the new time and gate in an airport announcement.",
+        "id": "Saya bisa menangkap jam dan gerbang yang baru dalam pengumuman bandara."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-v-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'v' sound in the middle of 'leaving' and 'arriving'.",
+        "id": "Saya bisa mengucapkan bunyi 'v' di tengah kata 'leaving' dan 'arriving'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-changed-plan",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a travel plan and an email about a change, and work out the new times.",
+        "id": "Saya bisa membaca rencana perjalanan dan email tentang perubahannya, lalu menyimpulkan jam yang baru."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-email-client",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write an email to a client with my arrival time and my plans for the visit.",
+        "id": "Saya bisa menulis email kepada klien tentang jam kedatangan dan rencana kunjungan saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-work-trip",
+        "lemma": "work trip",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "perjalanan dinas"
+        },
+        "example": "My sister is on a work trip in Solo."
+      },
+      {
+        "id": "v-flight",
+        "lemma": "flight",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penerbangan"
+        },
+        "example": "Our flight is at ten to seven."
+      },
+      {
+        "id": "v-gate",
+        "lemma": "gate",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "gerbang keberangkatan (di bandara)"
+        },
+        "example": "The gate is a long walk from the cafe."
+      },
+      {
+        "id": "v-check-in",
+        "lemma": "check in",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lapor masuk (di bandara, di hotel)"
+        },
+        "example": "You can check in on your phone."
+      },
+      {
+        "id": "v-boarding-pass",
+        "lemma": "boarding pass",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kartu naik pesawat"
+        },
+        "example": "Please show me your boarding pass."
+      },
+      {
+        "id": "v-passenger",
+        "lemma": "passenger",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "penumpang"
+        },
+        "example": "One passenger is asleep near the window."
+      },
+      {
+        "id": "v-announcement",
+        "lemma": "announcement",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "pengumuman"
+        },
+        "example": "Listen! That announcement is for us."
+      },
+      {
+        "id": "v-delay",
+        "lemma": "delay",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "keterlambatan, penundaan"
+        },
+        "example": "There's a delay of thirty minutes."
+      },
+      {
+        "id": "v-delayed",
+        "lemma": "delayed",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "terlambat, tertunda"
+        },
+        "example": "All the trains are delayed this morning."
+      },
+      {
+        "id": "v-on-time",
+        "lemma": "on time",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tepat waktu"
+        },
+        "example": "The bus was on time yesterday."
+      },
+      {
+        "id": "v-land",
+        "lemma": "land",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mendarat"
+        },
+        "example": "We land in Batam at noon."
+      },
+      {
+        "id": "v-suitcase",
+        "lemma": "suitcase",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "koper"
+        },
+        "example": "This suitcase is heavier than mine."
+      },
+      {
+        "id": "v-hand-luggage",
+        "lemma": "hand luggage",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "bagasi kabin, tas yang dibawa ke dalam pesawat"
+        },
+        "example": "I only have hand luggage today."
+      },
+      {
+        "id": "v-reception",
+        "lemma": "reception",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "meja resepsionis"
+        },
+        "example": "Ask for the key at reception."
+      },
+      {
+        "id": "v-client",
+        "lemma": "client",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "klien"
+        },
+        "example": "Our client has three shops in Malang."
+      },
+      {
+        "id": "v-conference",
+        "lemma": "conference",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "konferensi"
+        },
+        "example": "About two hundred people are at the conference."
+      },
+      {
+        "id": "v-calendar",
+        "lemma": "calendar",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kalender, jadwal"
+        },
+        "example": "Wait, I need to look at my calendar."
+      },
+      {
+        "id": "v-arrange",
+        "lemma": "arrange a meeting",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mengatur jadwal pertemuan"
+        },
+        "example": "Could you arrange a meeting with the hotel manager?"
+      },
+      {
+        "id": "v-pick-up",
+        "lemma": "pick someone up",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menjemput seseorang"
+        },
+        "example": "My uncle is picking me up at the station."
+      },
+      {
+        "id": "v-stay-at",
+        "lemma": "stay at a hotel",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menginap di hotel"
+        },
+        "example": "We stayed at a hotel near the beach."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-continuous-plans",
+        "name": "I'm flying on Friday: plans with a day or a time",
+        "pattern": "am / is / are + verb + -ing + future time: I'm meeting a client on Monday. She isn't coming tomorrow. Are you staying at a hotel? What are you doing on Friday evening?",
+        "note": {
+          "en": "Use it for a plan that is ready: you have a ticket, a room or a time with another person.",
+          "id": "Pakai bentuk ini untuk rencana yang sudah pasti, misalnya sudah ada tiket, kamar, atau janji dengan orang lain. 'Besok saya terbang' menjadi 'I'm flying tomorrow'."
+        }
+      },
+      {
+        "id": "g-going-to",
+        "name": "I'm going to buy a new suitcase: what I want to do",
+        "pattern": "am / is / are + going to + verb: I'm going to try the food there. We're going to take a lot of photos.",
+        "note": {
+          "en": "Use it for an idea you have. You don't need a ticket or a time yet.",
+          "id": "Pakai 'going to' untuk niat yang belum tentu punya jadwal, tiket, atau janji: 'I'm going to try the food there.'"
+        }
+      },
+      {
+        "id": "g-could-requests",
+        "name": "Could you ...? Could we ...?",
+        "pattern": "Could you + verb ...? Could we + verb ...? Could you pick me up? Could we meet at nine? Of course. / Sorry, I can't.",
+        "note": {
+          "en": "'Could' is polite at work. 'Could we meet at nine?' asks for a time.",
+          "id": "'Could' terdengar sopan di tempat kerja. 'Could we meet at nine?' dipakai untuk mengusulkan waktu."
+        }
+      },
+      {
+        "id": "g-prepositions-time",
+        "name": "on Friday, at six, in the evening, until eleven",
+        "pattern": "on + day: on Friday, on Friday morning. at + time: at half past six. in the morning, in the evening. until + time. No word before: tomorrow, this evening, next week.",
+        "note": {
+          "en": "Say 'on Friday', but only 'next Friday' and 'tomorrow'.",
+          "id": "Pakai 'on Friday', tetapi 'next Friday' dan 'tomorrow' tidak didahului 'on'."
+        }
+      },
+      {
+        "id": "g-prepositions-travel",
+        "name": "fly to, arrive in, arrive at, by taxi",
+        "pattern": "fly / go + to + place. arrive in + city or country. arrive at + the airport / the hotel. by plane / train / taxi.",
+        "note": {
+          "en": "Say 'arrive in Bangkok' and 'arrive at the hotel', not 'arrive to'.",
+          "id": "'Tiba di' menjadi 'arrive in' untuk kota atau negara, dan 'arrive at' untuk bandara atau hotel. Jangan memakai 'arrive to'."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_arrangements",
+      "asking_about_a_schedule"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-v-leaving",
+        "focus": "The 'v' sound in the middle of 'leaving' and 'arriving', not 'f' or 'p'",
+        "phonemes": [
+          "V"
+        ],
+        "examples": [
+          "leaving",
+          "arriving",
+          "evening",
+          "seven"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-ready-plans",
+      "kind": "explanation",
+      "text": {
+        "en": "You know 'I'm working' for now. With a future day or time, it is a plan: 'I'm working on Saturday.' The plan is ready: there is a ticket, a room, or a time with another person.",
+        "id": "Kamu sudah mengenal 'I'm working' untuk kegiatan yang sedang berlangsung. Jika ada keterangan waktu yang akan datang, bentuk yang sama menyatakan rencana yang sudah pasti. Dalam bahasa Indonesia cukup 'Jumat saya terbang', tetapi dalam bahasa Inggris 'am' dan '-ing' harus ada."
+      },
+      "examples": [
+        {
+          "en": "I'm flying to Medan on Friday.",
+          "id": "Saya terbang ke Medan hari Jumat."
+        },
+        {
+          "en": "We aren't meeting the client tomorrow.",
+          "id": "Besok kami tidak bertemu dengan klien."
+        },
+        {
+          "en": "Where are you staying?",
+          "id": "Kamu menginap di mana?"
+        }
+      ]
+    },
+    {
+      "id": "pr-ing-or-going-to",
+      "kind": "explanation",
+      "text": {
+        "en": "'I'm having dinner with Rahmat on Tuesday.' Rahmat knows about it. 'I'm going to eat a lot of fish there.' It's only my idea. Both can be right, but for a time with another person '-ing' is very common.",
+        "id": "Bandingkan dua kalimat ini. Pada kalimat pertama, Rahmat sudah tahu dan waktunya sudah disepakati. Pada kalimat kedua, itu baru niat saya sendiri. Keduanya sering bisa dipakai, tetapi untuk janji dengan orang lain, bentuk '-ing' lebih lazim."
+      },
+      "examples": [
+        {
+          "en": "I'm meeting my old teacher on Sunday.",
+          "id": "Hari Minggu saya bertemu guru lama saya. (sudah janjian)"
+        },
+        {
+          "en": "I'm going to buy some coffee for my parents.",
+          "id": "Saya mau membeli kopi untuk orang tua saya. (niat)"
+        }
+      ]
+    },
+    {
+      "id": "pr-time-words",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'on' for a day, 'at' for a time and 'in' for a part of the day. But with a day, say 'on Friday morning'. Don't put 'on' before 'tomorrow', 'this evening' or 'next week'.",
+        "id": "Pakai 'on' untuk hari, 'at' untuk jam, dan 'in' untuk bagian hari. Kalau harinya disebut, 'in the morning' berubah menjadi 'on Friday morning'. Kata 'tomorrow', 'this evening', dan 'next week' berdiri sendiri tanpa 'on'."
+      },
+      "examples": [
+        {
+          "en": "The conference starts on Wednesday morning.",
+          "id": "Konferensinya mulai Rabu pagi."
+        },
+        {
+          "en": "I'm free until eleven.",
+          "id": "Saya kosong sampai jam sebelas."
+        },
+        {
+          "en": "They're coming back next week.",
+          "id": "Mereka kembali minggu depan."
+        }
+      ]
+    },
+    {
+      "id": "pr-delay",
+      "kind": "explanation",
+      "text": {
+        "en": "A 'delay' is a thing: 'There's a delay.' For the flight, say 'delayed': 'The flight is delayed.' 'Fly' is the verb, and 'flight' is the noun.",
+        "id": "Kita sering berkata 'pesawatnya delay'. Dalam bahasa Inggris, 'delay' di sini kata benda, jadi 'The flight is delay' keliru. Katakan 'The flight is delayed' atau 'There's a delay'. Ingat juga: 'fly' kata kerja, sedangkan 'flight' kata benda."
+      },
+      "examples": [
+        {
+          "en": "My flight is delayed.",
+          "id": "Pesawat saya terlambat."
+        },
+        {
+          "en": "Is there a delay? No, the plane is on time.",
+          "id": "Ada keterlambatan? Tidak, pesawatnya tepat waktu."
+        }
+      ]
+    },
+    {
+      "id": "pr-arrive",
+      "kind": "explanation",
+      "text": {
+        "en": "You arrive 'in' a city and 'at' a building. You 'leave' a place with no 'from': 'We're leaving the hotel at six.' You go there 'by' taxi.",
+        "id": "Pakai 'arrive in' untuk kota dan 'arrive at' untuk bangunan. Setelah 'leave', tempat yang kamu tinggalkan disebut langsung tanpa 'from': 'leave the hotel' (berangkat dari hotel)."
+      },
+      "examples": [
+        {
+          "en": "She's arriving in Bangkok this evening.",
+          "id": "Dia tiba di Bangkok malam ini."
+        },
+        {
+          "en": "We arrived at the airport by taxi.",
+          "id": "Kami tiba di bandara naik taksi."
+        }
+      ]
+    },
+    {
+      "id": "pr-compare-calendars",
+      "kind": "explanation",
+      "text": {
+        "en": "To find a time, ask 'What are you doing on Friday evening?' or 'Are you free at four?' Then ask politely: 'Could we meet at five?' At the end, say the day, the time and the place again.",
+        "id": "Untuk mencari waktu yang cocok, tanyakan dulu rencana temanmu, lalu usulkan jam dengan 'Could we meet ...?'. Di akhir, ulangi hari, jam, dan tempatnya supaya tidak ada yang salah paham."
+      },
+      "examples": [
+        {
+          "en": "Sorry, I can't. I'm having lunch with a client.",
+          "id": "Maaf, tidak bisa. Saya makan siang dengan klien."
+        },
+        {
+          "en": "So, that's Saturday at eight, at reception.",
+          "id": "Jadi, hari Sabtu jam delapan di meja resepsionis."
+        }
+      ]
+    },
+    {
+      "id": "pr-listen-airport",
+      "kind": "tip",
+      "text": {
+        "en": "Airport announcements are fast, but you only need three things: your city, the new time and the gate. Listen for 'delayed', 'the new time is' and 'gate'.",
+        "id": "Pengumuman di bandara biasanya cepat, tetapi kamu hanya perlu menangkap tiga hal: kota tujuanmu, jam yang baru, dan nomor gerbang. Pasang telinga untuk 'delayed', 'the new time is', dan 'gate'."
+      },
+      "examples": []
+    },
+    {
+      "id": "pr-local-time",
+      "kind": "culture_note",
+      "text": {
+        "en": "Makassar is one hour ahead of Jakarta, and Jayapura is two hours ahead. In an email about a trip, you can write 'local time': the time in the place where you land.",
+        "id": "Makassar lebih cepat satu jam daripada Jakarta, dan Jayapura lebih cepat dua jam. Dalam email tentang perjalanan, kamu bisa menulis 'local time' (waktu setempat), yaitu waktu di tempat pesawatmu mendarat."
+      },
+      "examples": [
+        {
+          "en": "I'm arriving at 3.20 pm local time.",
+          "id": "Saya tiba pukul 15.20 waktu setempat."
+        }
+      ]
+    },
+    {
+      "id": "pr-v-sound",
+      "kind": "tip",
+      "text": {
+        "en": "To say 'v', your top teeth touch your bottom lip, and you use your voice. It's the sound in the middle of 'leaving' and 'arriving'. It isn't 'leafing' or 'arriping'.",
+        "id": "Untuk bunyi 'v', letakkan gigi atas di bibir bawah dan getarkan suaramu. Di Indonesia huruf v sering dibaca f, dan ada juga yang membacanya p. Letakkan jari di leher: pada bunyi 'v' lehermu harus terasa bergetar."
+      },
+      "examples": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-two-calendars",
+      "title": "Two calendars",
+      "context": {
+        "en": "Yohana works in Jakarta, and Arif works for the same company in Medan. They're both going to a conference in Bangkok. They talk on the phone.",
+        "id": "Yohana bekerja di Jakarta, sedangkan Arif bekerja di Medan untuk perusahaan yang sama. Mereka akan menghadiri konferensi di Bangkok. Mereka berbicara lewat telepon."
+      },
+      "turns": [
+        {
+          "speaker": "Arif",
+          "text": "Hi, Yohana! Are you coming to the conference in Bangkok?"
+        },
+        {
+          "speaker": "Yohana",
+          "text": "Yes, I am! I'm flying on Thursday afternoon. And you?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "I'm leaving on Thursday morning. Where are you staying?"
+        },
+        {
+          "speaker": "Yohana",
+          "text": "At the River Garden Hotel."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Me too! Let's arrange a time to meet. What are you doing on Thursday evening?"
+        },
+        {
+          "speaker": "Yohana",
+          "text": "My flight lands at nine, so Thursday's difficult. Is lunch on Friday OK?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "Sorry, I'm having lunch with a client. Are you free at four?"
+        },
+        {
+          "speaker": "Yohana",
+          "text": "No, I'm meeting two people from the Bangkok office. How about Saturday morning?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "I'm free until eleven. My flight home is at two."
+        },
+        {
+          "speaker": "Yohana",
+          "text": "Good. Could we have breakfast at the hotel at eight?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "Perfect! I'm going to show you my ideas for the new website."
+        },
+        {
+          "speaker": "Yohana",
+          "text": "Great. Could you bring the photos too?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "Of course. So, that's Saturday at eight, at reception."
+        },
+        {
+          "speaker": "Yohana",
+          "text": "Yes. See you there, Arif. Have a good flight!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-hear-the-gate",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-new-time-gate"
+      ],
+      "instructions": {
+        "en": "You're at the airport. Your boarding pass says: Medan, 2.15, gate 9. Listen to the announcement.",
+        "id": "Kamu ada di bandara. Di kartu naik pesawatmu tertulis: Medan, 2.15, gate 9. Dengarkan pengumumannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good afternoon. This is for all passengers on the two fifteen flight to Medan. The flight is on time, but it is leaving from gate six today, not from gate nine. Thank you.",
+      "stem": "What do you do?",
+      "options": [
+        "I go to a different gate.",
+        "I stay at gate 9 and wait.",
+        "I ask about the new time."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "The time is the same, but the gate is new. The plane is at gate 6.",
+        "id": "'On time' berarti jamnya tetap. Yang berubah hanya gerbangnya: dari 9 menjadi 6."
+      }
+    },
+    {
+      "id": "a02-match-trip-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o3-new-time-gate",
+        "o5-read-changed-plan"
+      ],
+      "instructions": {
+        "en": "Packing and flying: find the right word for each sentence.",
+        "id": "Pasangkan setiap kalimat dengan kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You show this at the gate, on paper or on your phone.",
+          "right": "boarding pass"
+        },
+        {
+          "left": "This big bag doesn't stay with you on the plane.",
+          "right": "suitcase"
+        },
+        {
+          "left": "This small bag stays with you on the plane.",
+          "right": "hand luggage"
+        },
+        {
+          "left": "This person travels on a plane, a train or a bus.",
+          "right": "passenger"
+        },
+        {
+          "left": "You get your room key at this desk.",
+          "right": "reception"
+        },
+        {
+          "left": "This person pays your company for its work.",
+          "right": "client"
+        },
+        {
+          "left": "Many people come to this event and listen to talks.",
+          "right": "conference"
+        },
+        {
+          "left": "Everyone at the airport can hear this.",
+          "right": "announcement"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-ready-plans",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-travel-plan"
+      ],
+      "instructions": {
+        "en": "Yohana talks about next week. Type the verb in brackets with 'am', 'is' or 'are' and '-ing'.",
+        "id": "Yohana bercerita tentang minggu depan. Ketik kata kerja dalam kurung dengan 'am', 'is', atau 'are' dan '-ing'."
+      },
+      "scoring": "deterministic",
+      "text": "Yohana: \"Next week is busy. On Monday I ___ (visit) our shop in Bogor, and my manager ___ (come) with me. On Tuesday we ___ (have) lunch with a new client. My manager ___ (not work) on Wednesday, so I ___ (take) her phone calls.\"",
+      "answers": [
+        [
+          "am visiting",
+          "'m visiting"
+        ],
+        [
+          "is coming",
+          "'s coming"
+        ],
+        [
+          "are having",
+          "'re having"
+        ],
+        [
+          "is not working",
+          "isn't working",
+          "'s not working"
+        ],
+        [
+          "am taking",
+          "'m taking"
+        ]
+      ],
+      "explanation": {
+        "en": "The days are fixed, so use 'am', 'is' or 'are' and '-ing'. 'Have' and 'take' lose the 'e': having, taking.",
+        "id": "Harinya sudah pasti, jadi pakai 'am', 'is', atau 'are' dan '-ing'. Huruf e pada 'have' dan 'take' hilang: 'having', 'taking'. Untuk bentuk negatif, 'not' ada setelah 'is'."
+      }
+    },
+    {
+      "id": "a04-choose-plan",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-compare-calendars"
+      ],
+      "instructions": {
+        "en": "Choose the right answer.",
+        "id": "Pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "stem": "Arif: \"What are you doing tomorrow at nine?\"\nYou: \"___ It's in my calendar.\"",
+      "options": [
+        "I meeting the hotel manager.",
+        "I'm meet the hotel manager.",
+        "I'm meeting the hotel manager.",
+        "I met the hotel manager."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "It's a plan for tomorrow, so you need both parts: 'I'm' and 'meeting'.",
+        "id": "Ini rencana untuk besok, jadi kedua bagiannya harus ada: 'I'm' dan 'meeting'. 'I met' dipakai untuk masa lalu."
+      }
+    },
+    {
+      "id": "a05-match-questions",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-compare-calendars",
+        "o2-travel-plan"
+      ],
+      "instructions": {
+        "en": "Your colleague asks about your trip. Match each question with its answer.",
+        "id": "Rekan kerjamu bertanya tentang perjalananmu. Pasangkan setiap pertanyaan dengan jawabannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "When are you leaving?",
+          "right": "On Monday, after lunch."
+        },
+        {
+          "left": "How are you getting to the airport?",
+          "right": "By train."
+        },
+        {
+          "left": "Where are you staying?",
+          "right": "At a small hotel near the beach."
+        },
+        {
+          "left": "Who are you meeting there?",
+          "right": "Two clients and their driver."
+        },
+        {
+          "left": "Why are you going?",
+          "right": "Because we're opening a new office there."
+        },
+        {
+          "left": "What are you going to buy?",
+          "right": "Some fish crackers for my family."
+        }
+      ]
+    },
+    {
+      "id": "a06-gap-on-at-in-by",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-travel-plan",
+        "o6-email-client"
+      ],
+      "instructions": {
+        "en": "Type 'at', 'by', 'in' or 'on'. You can use a word more than once.",
+        "id": "Ketik 'at', 'by', 'in', atau 'on'. Satu kata boleh dipakai lebih dari sekali."
+      },
+      "scoring": "deterministic",
+      "text": "My train leaves ___ Tuesday ___ quarter past six ___ the morning. My flat isn't near the station, so I'm going there ___ taxi. I'm staying ___ Yogyakarta for two nights. ___ Wednesday I'm visiting a client, and I'm coming home ___ Thursday afternoon.",
+      "answers": [
+        [
+          "on"
+        ],
+        [
+          "at"
+        ],
+        [
+          "in"
+        ],
+        [
+          "by"
+        ],
+        [
+          "in"
+        ],
+        [
+          "On"
+        ],
+        [
+          "on"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'on' for a day, 'at' for a time and 'in' for a city. Say 'in the morning', but 'on Thursday afternoon'.",
+        "id": "Sebelum hari pakai 'on', sebelum jam pakai 'at', dan sebelum nama kota pakai 'in'. Ingat bedanya: 'in the morning', tetapi 'on Thursday afternoon' karena harinya disebut."
+      }
+    },
+    {
+      "id": "a07-read-set-new-times",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-changed-plan"
+      ],
+      "instructions": {
+        "en": "Read Bima's travel plan and the email from Dewi. Then answer the questions.",
+        "id": "Bacalah rencana perjalanan Bima dan email dari Dewi. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "TRAVEL PLAN: BIMA\n\nMonday\n7.00 am: Taxi to the airport\n9.30 am: Flight to Medan\n11.50 am: Arrive in Medan\n2.00 pm: Meeting with the client, Mrs. Siregar\n7.00 pm: Dinner with our Medan team\n\nTuesday\n10.00 am: Visit to the coffee factory\n4.15 pm: Flight home\n\nFrom: Dewi\nTo: Bima\nSubject: Changes on Monday\n\nHi Bima,\n\nThere's a change to your trip. Your flight on Monday is now two hours later, so your taxi is coming two hours later too. You're landing at 1.50, and that's very late for the meeting at two. I called Mrs. Siregar this morning. She has a family party on Monday evening, but she's free on Tuesday from 8.00 to 9.30, so you're meeting her then. The other plans are the same.\n\nCould you check in on your phone on Sunday, please? Have a good trip!\n\nDewi",
+      "questions": [
+        {
+          "stem": "What time is the taxi coming on Monday?",
+          "options": [
+            "At 7.00 am",
+            "At 9.00 am",
+            "At 11.30 am"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The old time was 7.00. The taxi is coming two hours later, so at 9.00. The flight is at 11.30.",
+            "id": "Jam yang lama 7.00, dan taksinya datang dua jam lebih lambat, jadi jam 9.00. Jam 11.30 adalah jam terbang yang baru."
+          }
+        },
+        {
+          "stem": "When is Bima meeting Mrs. Siregar?",
+          "options": [
+            "On Monday afternoon",
+            "On Monday evening",
+            "On Tuesday morning"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The meeting on Monday isn't possible now. She's free on Tuesday from 8.00 to 9.30.",
+            "id": "Pertemuan hari Senin tidak bisa lagi. Bu Siregar punya waktu hari Selasa jam 8.00 sampai 9.30, jadi mereka bertemu saat itu."
+          }
+        },
+        {
+          "stem": "What is Bima doing on Monday at seven in the evening?",
+          "options": [
+            "He's having dinner with colleagues.",
+            "He's meeting Mrs. Siregar.",
+            "He's visiting a factory."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Dewi writes that the other plans are the same, so the dinner is still at 7.00.",
+            "id": "Dewi menulis bahwa rencana lainnya tetap sama, jadi makan malam dengan tim Medan tetap jam 7.00. Malam itu Bu Siregar menghadiri pesta keluarga."
+          }
+        },
+        {
+          "stem": "How many things does Bima do on Tuesday before his flight home?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He's meeting Mrs. Siregar first, and then he's visiting the factory at 10.00.",
+            "id": "Pertama dia bertemu Bu Siregar, lalu mengunjungi pabrik kopi jam 10.00. Jadi, ada dua kegiatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a08-pairs-v",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? The meanings aren't important here.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Artinya tidak penting dalam latihan ini."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "leave",
+          "b": "leaf",
+          "focus": "V and F"
+        },
+        {
+          "a": "van",
+          "b": "fan",
+          "focus": "V and F"
+        },
+        {
+          "a": "vest",
+          "b": "pest",
+          "focus": "V and P"
+        },
+        {
+          "a": "very",
+          "b": "ferry",
+          "focus": "V and F"
+        },
+        {
+          "a": "vine",
+          "b": "pine",
+          "focus": "V and P"
+        }
+      ]
+    },
+    {
+      "id": "a09-shadow-calendars",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-compare-calendars",
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen to Yohana and Arif, line by line, and repeat. Do the plans sound sure?",
+        "id": "Dengarkan Yohana dan Arif baris demi baris, lalu tirukan. Usahakan nada suaramu terdengar yakin."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-two-calendars"
+    },
+    {
+      "id": "a10-gap-late-message",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-travel-plan",
+        "o3-new-time-gate"
+      ],
+      "instructions": {
+        "en": "Complete the message. Type 'arrange', 'delayed', 'land', 'on time' or 'pick'. Use each one time.",
+        "id": "Lengkapi pesan berikut. Ketik 'arrange', 'delayed', 'land', 'on time', atau 'pick'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Hi Sari, I'm still in Jakarta! The weather is bad, so my flight is ___. The new time is 5.30, and we ___ in Padang at quarter past seven. Could the hotel driver ___ me up at eight? And could you ___ a new time for our dinner with the client? He's always ___, and I don't want him to wait for me.",
+      "answers": [
+        [
+          "delayed"
+        ],
+        [
+          "land"
+        ],
+        [
+          "pick"
+        ],
+        [
+          "arrange"
+        ],
+        [
+          "on time"
+        ]
+      ],
+      "explanation": {
+        "en": "The flight is late: 'delayed'. The plane comes down: 'land'. 'Pick me up' is one phrase, and 'me' goes in the middle.",
+        "id": "Pesawatnya terlambat, jadi 'delayed'. 'Land' berarti mendarat. 'Pick ... up' (menjemput) adalah satu frasa, dan 'me' ada di tengahnya. Klien itu selalu tepat waktu: 'on time'."
+      }
+    },
+    {
+      "id": "a11-reorder-request",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-compare-calendars",
+        "o6-email-client"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a polite question.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan yang sopan."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "airport",
+        "pick",
+        "at",
+        "you",
+        "up",
+        "the",
+        "Could",
+        "me"
+      ],
+      "answer": "Could you pick me up at the airport",
+      "explanation": {
+        "en": "Start with 'Could you'. 'Me' goes between 'pick' and 'up'. The place is last.",
+        "id": "Mulai dengan 'Could you'. Kata 'me' berada di antara 'pick' dan 'up', dan tempatnya disebut terakhir."
+      }
+    },
+    {
+      "id": "a12-read-aloud-v",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say a clear 'v' in 'leaving', 'seven', 'arriving', 'having' and 'evening'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'v' dengan jelas dalam 'leaving', 'seven', 'arriving', 'having', dan 'evening'."
+      },
+      "scoring": "pron",
+      "text": "We're leaving at seven and arriving in Palembang at eight. I'm having dinner with the driver in the evening.",
+      "focus_phonemes": [
+        "V"
+      ]
+    },
+    {
+      "id": "a13-speak-travel-plan",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-travel-plan"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're going on a trip next week, for work, for a class or for your family. It can be a real trip or an idea. Tell a colleague your plan. Say when and how you're leaving, where you're staying, who you're meeting and when, and one thing you're going to do in your free time.",
+        "id": "Minggu depan kamu akan bepergian, untuk bekerja, mengikuti kelas, atau urusan keluarga. Perjalanan ini boleh nyata, boleh juga rekaan. Paparkan rencanamu kepada rekan kerja. Sebutkan kapan kamu berangkat dan naik apa, di mana kamu menginap, siapa yang kamu temui dan kapan, serta satu hal yang ingin kamu lakukan pada waktu luang."
+      },
+      "content_points": [
+        "when the speaker is leaving and how, with the present continuous",
+        "where the speaker is staying",
+        "who the speaker is meeting, with a day or a time",
+        "one idea for free time, with 'going to'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Next week I go to Surabaya. I fly Monday. I stay in hotel. Tuesday meet client. Then I eat, and go home."
+        },
+        {
+          "band": "at",
+          "text": "Next week I'm going to Surabaya for work. I'm flying on Monday morning, and my flight is at half past eight. I'm staying at a small hotel near our office. On Tuesday I'm meeting a new client at ten o'clock. In the evening I'm going to visit the night market. I'm coming home on Wednesday."
+        },
+        {
+          "band": "above",
+          "text": "I'm really busy next week because I'm going to a conference in Singapore. I'm leaving on Wednesday evening, so I'm working in the morning and then taking a taxi to the airport. I'm sharing a room with my colleague Nita, because the hotels there are more expensive than here. On Thursday we're listening to talks all day, and on Friday at nine we're having breakfast with two clients. They're opening a shop in Bandung, so it's an important meeting. We're flying home on Saturday night. Before that, I'm going to walk around the old part of the city and take a lot of photos."
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    },
+    {
+      "id": "a14-listen-set-delay",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-new-time-gate"
+      ],
+      "instructions": {
+        "en": "You're flying to Banjarmasin this afternoon. Listen to the announcement and answer the questions.",
+        "id": "Sore ini kamu terbang ke Banjarmasin. Dengarkan pengumumannya, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "This is an announcement for passengers on flight two one six to Banjarmasin. We are sorry, but your flight is delayed because the weather in Banjarmasin is bad. The plane is not leaving at ten past four. The new time is twenty to six. Please do not wait at gate three. Your new gate is gate twelve, and you can get on the plane from quarter past five. There are free drinks at the cafe next to the bookshop. Please show your boarding pass there. Thank you.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "What time is the plane leaving now?",
+          "options": [
+            "At 4.10",
+            "At 5.15",
+            "At 5.40"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The new time is twenty to six, and that is 5.40. The old time was 4.10.",
+            "id": "'Twenty to six' berarti jam enam kurang dua puluh, yaitu 5.40. Jam 4.10 adalah jam yang lama."
+          }
+        },
+        {
+          "stem": "Where do passengers get on the plane?",
+          "options": [
+            "At gate 12",
+            "At gate 3",
+            "At gate 2"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Gate 3 was the old gate. The new one is gate 12.",
+            "id": "Gerbang 3 adalah gerbang yang lama. Gerbang yang baru nomor 12."
+          }
+        },
+        {
+          "stem": "How long is the delay?",
+          "options": [
+            "Half an hour",
+            "An hour and a half",
+            "Two hours"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "From ten past four to twenty to six is ninety minutes.",
+            "id": "Dari jam 4.10 sampai jam 5.40 adalah sembilan puluh menit, jadi satu setengah jam."
+          }
+        },
+        {
+          "stem": "Why is the flight late?",
+          "options": [
+            "The plane has a problem.",
+            "There's a problem in the other city.",
+            "Some passengers aren't at the gate."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The weather in Banjarmasin, the city at the end of the flight, is bad.",
+            "id": "Cuaca di Banjarmasin, kota tujuannya, sedang buruk. Tidak ada masalah pada pesawat atau penumpang."
+          }
+        },
+        {
+          "stem": "What do you need for a free drink?",
+          "options": [
+            "Some money",
+            "Your passport",
+            "Your boarding pass"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "You show your boarding pass at the cafe. The drinks are free.",
+            "id": "Kamu cukup menunjukkan kartu naik pesawat di kafe itu. Minumannya gratis, jadi tidak perlu uang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-roleplay-meet-daniel",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-compare-calendars"
+      ],
+      "instructions": {
+        "en": "Call Daniel and find a time to meet in Semarang.",
+        "id": "Telepon Daniel dan cari waktu untuk bertemu di Semarang."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Daniel work for the same company, but Daniel works in Singapore. Next week you're both going to a conference in Semarang, and you want to talk about a new project for an hour. This is your calendar. Tuesday: arrive at 11.00, client from 3.00 to 5.00, free in the evening. Wednesday: conference from 9.00 to 4.00, free in the evening. Thursday: free until 10.00, flight home at 1.30.",
+        "id": "Kamu dan Daniel bekerja di perusahaan yang sama, tetapi Daniel bekerja di Singapura. Minggu depan kalian berdua menghadiri konferensi di Semarang, dan kalian ingin membahas proyek baru selama satu jam. Ini jadwalmu. Selasa: tiba jam 11.00, bertemu klien jam 3.00 sampai 5.00, malamnya kosong. Rabu: konferensi jam 9.00 sampai 4.00, malamnya kosong. Kamis: kosong sampai jam 10.00, pesawat pulang jam 1.30."
+      },
+      "tutor_role": "Daniel, a friendly colleague from Singapore who speaks clearly and uses short sentences. He is arriving in Semarang on Tuesday at 4.00 pm, and he is staying at the Simpang Hotel. On Tuesday he is having dinner with a client at 7.30 pm; he leaves the hotel for it at 7.00 pm and comes back very late. On Wednesday he is having breakfast with his manager from 7.30 am, and then he is at the conference from 9.00 am until 4.00 pm, with no time to talk at lunch. At first he says that he is free on Wednesday evening and that his flight home is on Thursday at 9.00 am. He talks about a day only when the learner asks. He asks one question at a time, such as 'What are you doing on Tuesday?' and 'Where are you staying?' The small surprise: when they agree on a time on Wednesday evening, he says 'Oh, wait. I have a new message. My flight is on Wednesday evening now, at seven! I'm leaving for the airport at half past four.' and asks for a different time. After that, only Tuesday between 5.00 and 7.00 pm works for both. If the learner says Tuesday first, he agrees, and then he says that his client is now coming at 6.30, so they need to start at 5.30 or earlier. At the end he says the day, the time and the place again. He does not use words above A2.",
+      "learner_role": {
+        "en": "Yourself, with the calendar for next week",
+        "id": "Dirimu sendiri, dengan jadwal minggu depan"
+      },
+      "goals": [
+        {
+          "en": "Ask when Daniel is arriving: 'When are you arriving?'",
+          "id": "Tanyakan kapan Daniel tiba: 'When are you arriving?'"
+        },
+        {
+          "en": "Say two of your plans: 'On Tuesday I'm meeting a client at three.'",
+          "id": "Sebutkan dua rencanamu: 'On Tuesday I'm meeting a client at three.'"
+        },
+        {
+          "en": "Ask for a time politely: 'Could we meet on ...?'",
+          "id": "Usulkan waktu dengan sopan: 'Could we meet on ...?'"
+        },
+        {
+          "en": "Listen to Daniel's news and find a new time",
+          "id": "Dengarkan kabar dari Daniel dan cari waktu yang lain"
+        },
+        {
+          "en": "Say the day, the time and the place again: 'So, that's Tuesday at ...'",
+          "id": "Ulangi hari, jam, dan tempatnya: 'So, that's Tuesday at ...'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-present-continuous-plans",
+        "g-could-requests",
+        "g-prepositions-time"
+      ],
+      "target_vocab_ids": [
+        "v-flight",
+        "v-client",
+        "v-conference",
+        "v-reception"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a16-read-gate-closes",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-changed-plan",
+        "o3-new-time-gate"
+      ],
+      "instructions": {
+        "en": "Read Rahma's boarding pass and the message on her phone. Then answer the question.",
+        "id": "Bacalah kartu naik pesawat Rahma dan pesan di ponselnya. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "BOARDING PASS\nName: Rahma Yusuf\nFlight: 108 to Pontianak\nGate: 5\nLeaves: 1.45 pm\nThe gate closes 20 minutes before the flight.\n\nMESSAGE, 12.30 pm\nHello, Rahma. Your flight to Pontianak is delayed by 40 minutes. The gate is the same.",
+      "stem": "What time does the gate close now?",
+      "options": [
+        "At 1.25 pm",
+        "At 2.05 pm",
+        "At 2.25 pm"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "The plane is now leaving at 2.25, and the gate closes twenty minutes before that.",
+        "id": "Pesawatnya sekarang berangkat jam 2.25 (1.45 ditambah 40 menit). Gerbangnya ditutup dua puluh menit sebelumnya, yaitu jam 2.05."
+      }
+    },
+    {
+      "id": "a17-fix-question",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o1-compare-calendars",
+        "o6-email-client"
+      ],
+      "instructions": {
+        "en": "This question has one mistake. Write it correctly.",
+        "id": "Pertanyaan ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "What time you are leaving the hotel tomorrow?",
+      "accepted_answers": [
+        "What time are you leaving the hotel tomorrow?"
+      ],
+      "error_category": "question_formation",
+      "explanation": {
+        "en": "In a question, 'are' goes before 'you': 'What time are you leaving?' In a sentence, it goes after 'you'.",
+        "id": "Dalam pertanyaan, 'are' pindah ke depan 'you'. Dalam bahasa Indonesia urutannya tidak berubah ('Jam berapa kamu berangkat?'), jadi hal ini mudah terlupa."
+      }
+    },
+    {
+      "id": "a18-write-to-client",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-email-client"
+      ],
+      "instructions": {
+        "en": "Write an email to Mrs. Tan. Write about 60 words.",
+        "id": "Tulislah email untuk Mrs. Tan, kira-kira 60 kata."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Next week you're visiting a client, Mrs. Tan, at her office in another city. She wants to know your plans. Write an email to her. Say when you're arriving and where you're staying. Tell her two plans for the visit, with days or times. Then ask her for one thing politely, for example the address or a driver. Start with 'Dear Mrs. Tan,' and end with 'Best wishes,' and your name.",
+        "id": "Minggu depan kamu mengunjungi klien, Mrs. Tan, di kantornya di kota lain. Dia ingin tahu rencanamu. Tulis email untuknya. Sebutkan kapan kamu tiba dan di mana kamu menginap. Ceritakan dua rencana untuk kunjungan itu, lengkap dengan hari atau jamnya. Lalu mintalah satu hal dengan sopan, misalnya alamat atau sopir. Awali dengan 'Dear Mrs. Tan,' dan tutup dengan 'Best wishes,' serta namamu."
+      },
+      "content_points": [
+        "the day and time of arrival",
+        "where the writer is staying",
+        "two plans for the visit, with days or times",
+        "one polite request with 'could'",
+        "a greeting and an ending that suit a client"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello Mrs Tan. I come on Tuesday, my flight is 10. I stay in hotel. I want see your office and I meeting your team. Please send driver. Thank you."
+        },
+        {
+          "band": "at",
+          "text": "Dear Mrs. Tan,\n\nI'm visiting your office next week. I'm arriving on Tuesday at twenty past eleven, and I'm staying at the Merdeka Hotel. On Tuesday afternoon I'm looking at two shops in the city. On Wednesday I'm meeting your team at ten o'clock. I'm also going to take some photos for our website. Could you send me the address of your office, please?\n\nBest wishes,\nGalih Pratama"
+        },
+        {
+          "band": "above",
+          "text": "Dear Mrs. Tan,\n\nThank you for your message. I'm looking forward to my visit next week. My flight lands on Tuesday at 11.20 in the morning, and my colleague Laras is coming with me. We're staying at the Merdeka Hotel, because it's nearer to your office than the other hotels.\n\nOn Wednesday we're meeting your sales team at ten, and after lunch we're visiting the new factory with your manager. On Thursday morning we're free, so we're going to look at some shops in the old town. We're flying home at half past four.\n\nCould you tell me how many people are coming to the meeting on Wednesday? I'd like to bring a small present from Lampung for everyone. And could your driver pick us up at the hotel at half past nine?\n\nBest wishes,\nGalih Pratama"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 150
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-ready-plans",
+      "a06-gap-on-at-in-by",
+      "a14-listen-set-delay",
+      "a07-read-set-new-times",
+      "a13-speak-travel-plan",
+      "a18-write-to-client",
+      "a17-fix-question"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-present-continuous-plans",
+      "g-going-to",
+      "g-could-requests",
+      "g-prepositions-time",
+      "g-prepositions-travel"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-flight"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-gate"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-check-in"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-boarding-pass"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-delayed"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-on-time"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-land"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-suitcase"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-client"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-conference"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-arrange"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-pick-up"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-continuous-plans"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-going-to"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-travel"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-v-leaving"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. Indonesian leads the learner wrong in four places: a plan needs no marker ('Jumat saya terbang'), so 'am' and '-ing' are dropped; 'pesawatnya delay' uses 'delay' as a predicate; 'tiba di' becomes 'arrive to'; and the word order of a question does not change. 'Look forward to' stands only in an 'above' answer."
+  }
+}
