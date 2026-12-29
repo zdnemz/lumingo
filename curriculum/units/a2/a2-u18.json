@@ -1,0 +1,1328 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u18",
+  "level": "A2",
+  "sequence": 18,
+  "title": {
+    "en": "The biggest lake in Indonesia",
+    "id": "Danau terbesar di Indonesia"
+  },
+  "theme": "a_quiz_night",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u17"
+  ],
+  "objectives": [
+    {
+      "id": "o1-play-in-a-team",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can play a quiz in a team: ask, guess and agree on an answer.",
+        "id": "Saya bisa bermain kuis dalam tim: bertanya, menebak, dan menyepakati jawaban."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-three-facts",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can present three interesting facts about my island or province.",
+        "id": "Saya bisa menyampaikan tiga fakta menarik tentang pulau atau provinsi saya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-quiz-questions",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand quiz questions about places and choose the right answers.",
+        "id": "Saya bisa memahami pertanyaan kuis tentang berbagai tempat dan memilih jawaban yang benar."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-st-and-th",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the ending in 'biggest' and 'longest', and the 'th' sound in 'north' and 'south'.",
+        "id": "Saya bisa mengucapkan akhiran dalam 'biggest' dan 'longest', serta bunyi 'th' dalam 'north' dan 'south'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-fact-page",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a fact page about Indonesia's lakes, rivers and mountains, and compare the numbers.",
+        "id": "Saya bisa membaca halaman fakta tentang danau, sungai, dan gunung di Indonesia, lalu membandingkan angkanya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-quiz",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write five quiz questions about my region, with the answers.",
+        "id": "Saya bisa menulis lima pertanyaan kuis tentang daerah saya beserta jawabannya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-lake",
+        "lemma": "lake",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "danau"
+        },
+        "example": "We had a picnic next to the lake."
+      },
+      {
+        "id": "v-river",
+        "lemma": "river",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sungai"
+        },
+        "example": "There's a wooden bridge over the river."
+      },
+      {
+        "id": "v-island",
+        "lemma": "island",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pulau"
+        },
+        "example": "My grandparents live on a small island."
+      },
+      {
+        "id": "v-volcano",
+        "lemma": "volcano",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "gunung berapi"
+        },
+        "example": "You can see the volcano from our garden."
+      },
+      {
+        "id": "v-coast",
+        "lemma": "coast",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pesisir, pantai (wilayah tepi laut)"
+        },
+        "example": "Their village is on the coast."
+      },
+      {
+        "id": "v-population",
+        "lemma": "population",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "jumlah penduduk, populasi"
+        },
+        "example": "The town has a population of eighty thousand."
+      },
+      {
+        "id": "v-province",
+        "lemma": "province",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "provinsi"
+        },
+        "example": "My husband comes from a different province."
+      },
+      {
+        "id": "v-capital",
+        "lemma": "capital",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ibu kota"
+        },
+        "example": "The capital of Japan is Tokyo."
+      },
+      {
+        "id": "v-north",
+        "lemma": "north",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "utara"
+        },
+        "example": "It rains more in the north."
+      },
+      {
+        "id": "v-south",
+        "lemma": "south",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "selatan"
+        },
+        "example": "The road to the south was closed."
+      },
+      {
+        "id": "v-deep",
+        "lemma": "deep",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dalam"
+        },
+        "example": "Is the water deep here?"
+      },
+      {
+        "id": "v-high",
+        "lemma": "high",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tinggi (gunung, tembok)"
+        },
+        "example": "That wall is two metres high."
+      },
+      {
+        "id": "v-wide",
+        "lemma": "wide",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lebar"
+        },
+        "example": "Our street isn't very wide."
+      },
+      {
+        "id": "v-metre",
+        "lemma": "metre",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "meter"
+        },
+        "example": "The pool is twenty-five metres long."
+      },
+      {
+        "id": "v-million",
+        "lemma": "million",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "juta"
+        },
+        "example": "Four million people visited the museum."
+      },
+      {
+        "id": "v-fact",
+        "lemma": "fact",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "fakta"
+        },
+        "example": "Tell me one fact about your city."
+      },
+      {
+        "id": "v-guess",
+        "lemma": "guess",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menebak"
+        },
+        "example": "I don't know, so I'll guess."
+      },
+      {
+        "id": "v-quiz",
+        "lemma": "quiz",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kuis"
+        },
+        "example": "Our school has a quiz every August."
+      },
+      {
+        "id": "v-in-the-middle-of",
+        "lemma": "in the middle of",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "di tengah-tengah"
+        },
+        "example": "There's a big tree in the middle of the square."
+      },
+      {
+        "id": "v-how-deep",
+        "lemma": "How deep is ...?",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Seberapa dalam ...?"
+        },
+        "example": "How deep is this swimming pool?"
+      },
+      {
+        "id": "v-not-sure",
+        "lemma": "I'm not sure.",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Saya tidak yakin."
+        },
+        "example": "Is it the red one? I'm not sure."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-superlatives",
+        "name": "the biggest, the most beautiful, the best",
+        "pattern": "the + short adjective + -est: the longest, the biggest, the busiest. the + most + long adjective: the most beautiful. good, the best. bad, the worst. After it: in the world, in Indonesia, on Java.",
+        "note": {
+          "en": "Use it for number one in a group. Don't forget 'the': say 'the biggest lake'.",
+          "id": "Pakai bentuk ini untuk yang nomor satu dalam satu kelompok ('ter-' atau 'paling'). Jangan lupa 'the': 'the biggest lake', bukan 'biggest lake'."
+        }
+      },
+      {
+        "id": "g-comparatives",
+        "name": "deeper than, more famous than",
+        "pattern": "adjective + -er + than: higher than, bigger than. more + long adjective + than: more famous than. Which is higher, A or B?",
+        "note": {
+          "en": "Use it for two things: 'Matano is deeper than Toba.' For number one of all, use '-est'.",
+          "id": "Pakai bentuk ini untuk membandingkan dua hal: 'Matano is deeper than Toba.' Untuk satu yang paling unggul di antara semuanya, pakai '-est'."
+        }
+      },
+      {
+        "id": "g-much-many-a-lot-of",
+        "name": "How many people ...? A lot of islands",
+        "pattern": "How many + plural noun: How many islands are there? How much + noun with no plural: How much rain is there? a lot of + both: a lot of people, a lot of water.",
+        "note": {
+          "en": "People, islands and metres are 'many'. Water and rain are 'much'.",
+          "id": "'People', 'islands', dan 'metres' bisa dihitung, jadi pakai 'many'. 'Water' dan 'rain' memakai 'much'."
+        }
+      },
+      {
+        "id": "g-article-the",
+        "name": "the Kapuas, but Lake Toba",
+        "pattern": "the + river or sea: the Kapuas, the Java Sea. No 'the': Lake Toba, Mount Kerinci, Java, Papua, Bandung. in the north of + place, on the coast.",
+        "note": {
+          "en": "Rivers and seas need 'the'. The names of lakes, mountains, cities and most islands don't.",
+          "id": "Nama sungai dan laut memakai 'the'. Nama danau, gunung, kota, dan kebanyakan pulau tidak memakainya."
+        }
+      }
+    ],
+    "functions": [
+      "asking_quiz_questions",
+      "comparing_places"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-final-st",
+        "focus": "Both sounds at the end of 'biggest' and 'longest': s and then t",
+        "phonemes": [
+          "S",
+          "T"
+        ],
+        "examples": [
+          "biggest",
+          "longest",
+          "coast",
+          "west"
+        ]
+      },
+      {
+        "id": "p-th-north",
+        "focus": "The 'th' sound at the end of 'north' and 'south', not 't'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "north",
+          "south"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-number-one",
+      "kind": "explanation",
+      "text": {
+        "en": "One lake is number one: it's the biggest lake. Put 'the' first and '-est' at the end: long, the longest. Some words change: big, biggest; busy, busiest.",
+        "id": "Awalan 'ter-' pada 'terbesar' menjadi 'the' ditambah '-est'. Kedua bagian itu harus ada. Perhatikan ejaannya: 'big' mendapat g tambahan menjadi 'biggest', dan y pada 'busy' berubah menjadi 'busiest'."
+      },
+      "examples": [
+        {
+          "en": "Lake Toba is the biggest lake in Indonesia.",
+          "id": "Danau Toba adalah danau terbesar di Indonesia."
+        },
+        {
+          "en": "What's the longest river on Java?",
+          "id": "Apa sungai terpanjang di Jawa?"
+        }
+      ]
+    },
+    {
+      "id": "pr-most-best-worst",
+      "kind": "explanation",
+      "text": {
+        "en": "With a long word, use 'the most': the most beautiful, the most difficult. Don't use both: not 'the most biggest'. Learn these two: good, the best; bad, the worst.",
+        "id": "Untuk kata sifat yang panjang, pakai 'the most'. 'Paling besar' tidak diterjemahkan kata demi kata menjadi 'the most big', dan '-est' tidak digabung dengan 'most'. Hafalkan dua bentuk khusus: 'the best' (terbaik) dan 'the worst' (terburuk)."
+      },
+      "examples": [
+        {
+          "en": "This is the most difficult question of the night.",
+          "id": "Ini pertanyaan tersulit malam ini."
+        },
+        {
+          "en": "You're the best team!",
+          "id": "Kalian tim terbaik!"
+        }
+      ]
+    },
+    {
+      "id": "pr-two-or-all",
+      "kind": "explanation",
+      "text": {
+        "en": "Two things? Use '-er than': 'Bali is bigger than Lombok.' One of all? Use 'the ...-est': 'It's the oldest mosque in our town.' Say 'in Indonesia' and 'in the world', but 'on Java'.",
+        "id": "Hitung dulu apa yang kamu bandingkan. Kalau hanya dua, pakai '-er than'. Kalau satu dibandingkan dengan semua yang lain, pakai 'the ...-est'. Setelah itu sebutkan kelompoknya dengan 'in', atau dengan 'on' untuk pulau."
+      },
+      "examples": [
+        {
+          "en": "Which is higher, Mount Semeru or Mount Rinjani?",
+          "id": "Mana yang lebih tinggi, Gunung Semeru atau Gunung Rinjani?"
+        },
+        {
+          "en": "Mount Semeru is the highest mountain on Java.",
+          "id": "Gunung Semeru adalah gunung tertinggi di Jawa."
+        }
+      ]
+    },
+    {
+      "id": "pr-how-deep",
+      "kind": "explanation",
+      "text": {
+        "en": "Put the number before the adjective: 'It's 500 metres deep.' The question is 'How deep is it?' Mountains are 'high', but people are 'tall'.",
+        "id": "Angkanya disebut sebelum kata sifat: 'It's 500 metres deep' (dalamnya 500 meter). Untuk bertanya, gabungkan 'how' dengan kata sifat. Kata 'tinggi' ada dua: 'high' untuk gunung dan 'tall' untuk orang."
+      },
+      "examples": [
+        {
+          "en": "How wide is the lake? It's thirty kilometres wide.",
+          "id": "Berapa lebar danau itu? Lebarnya tiga puluh kilometer."
+        },
+        {
+          "en": "My brother is 1.8 metres tall.",
+          "id": "Tinggi adik saya 1,8 meter."
+        }
+      ]
+    },
+    {
+      "id": "pr-big-numbers",
+      "kind": "tip",
+      "text": {
+        "en": "In English, 3,805 is a big number: three thousand eight hundred and five. The comma is for thousands, and the point is for small parts: 1.8.",
+        "id": "Hati-hati, tanda bacanya terbalik! '3,805 metres' dalam bahasa Inggris berarti tiga ribu delapan ratus lima meter, yang kita tulis 3.805 meter. Sebaliknya, 'satu koma delapan' ditulis 1.8."
+      },
+      "examples": []
+    },
+    {
+      "id": "pr-the-with-names",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'the' with rivers and seas: the Kapuas, the Java Sea. Don't say it with lakes, mountains and most islands: Lake Toba, Mount Kerinci, Sumatra.",
+        "id": "Bahasa Indonesia tidak memerlukan apa pun sebelum nama tempat. Dalam bahasa Inggris, nama sungai dan laut didahului 'the', sedangkan nama danau, gunung, dan kebanyakan pulau tidak."
+      },
+      "examples": [
+        {
+          "en": "The Kapuas is longer than the Mahakam.",
+          "id": "Sungai Kapuas lebih panjang daripada Sungai Mahakam."
+        },
+        {
+          "en": "Samosir is an island in Lake Toba.",
+          "id": "Samosir adalah pulau di Danau Toba."
+        }
+      ]
+    },
+    {
+      "id": "pr-north-south",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'in the north of Sulawesi' or 'on the south coast'. In the name of a province, the direction is first: 'North Sumatra'. For people, ask 'How many people live there?'",
+        "id": "Untuk arah, pakai 'in the north of ...' (di bagian utara) atau 'on the south coast' (di pesisir selatan). Pada nama provinsi, urutannya terbalik: Sumatera Utara menjadi 'North Sumatra'. Untuk jumlah penduduk, tanyakan 'How many people live there?', bukan 'How much'."
+      },
+      "examples": [
+        {
+          "en": "Manado is in the north of Sulawesi.",
+          "id": "Manado ada di bagian utara Sulawesi."
+        },
+        {
+          "en": "What's the population of your city?",
+          "id": "Berapa jumlah penduduk kotamu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-agree-on-an-answer",
+      "kind": "explanation",
+      "text": {
+        "en": "In a quiz team you can say 'I think it's Java', 'I'm not sure' or 'Are you sure?' Give a reason, and then decide together: 'OK, let's write Java.'",
+        "id": "Dalam tim kuis, jangan hanya menyebut jawaban. Tunjukkan seberapa yakin kamu, beri alasan, lalu ajak timmu memutuskan dengan 'Let's write ...' (Kita tulis ... saja)."
+      },
+      "examples": [
+        {
+          "en": "I'm not sure, but I think it's in the south.",
+          "id": "Saya tidak yakin, tetapi sepertinya di selatan."
+        },
+        {
+          "en": "OK, let's write that.",
+          "id": "Oke, kita tulis itu saja."
+        }
+      ]
+    },
+    {
+      "id": "pr-st-th-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "'Biggest' ends with two sounds: 's' and then a short 't'. For 'north' and 'south', put your tongue between your teeth and push the air out.",
+        "id": "Akhiran '-est' punya dua bunyi terakhir: 's' lalu 't' yang pendek. Jangan berhenti di 'biggess'. Untuk 'north' dan 'south', letakkan ujung lidah di antara gigi, lalu embuskan udara. Jangan menggantinya dengan 't'."
+      },
+      "examples": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-quiz-night",
+      "title": "Two points for us",
+      "context": {
+        "en": "It's quiz night at a cafe. Rian is there with his aunt Erna and their friend Lucia from Spain. The host reads the questions.",
+        "id": "Malam ini ada kuis di sebuah kafe. Rian datang bersama tantenya, Erna, dan teman mereka dari Spanyol, Lucia. Pembawa acara membacakan pertanyaannya."
+      },
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Here's question one. What is the deepest lake in Indonesia?"
+        },
+        {
+          "speaker": "Rian",
+          "text": "That's easy! It's Lake Toba."
+        },
+        {
+          "speaker": "Erna",
+          "text": "I'm not sure. Toba is the biggest, but is it the deepest?"
+        },
+        {
+          "speaker": "Lucia",
+          "text": "How deep is it?"
+        },
+        {
+          "speaker": "Rian",
+          "text": "About five hundred metres, I think."
+        },
+        {
+          "speaker": "Erna",
+          "text": "I visited Lake Matano last year. It's nearly six hundred metres deep!"
+        },
+        {
+          "speaker": "Rian",
+          "text": "Then Matano is deeper than Toba. OK, let's write that."
+        },
+        {
+          "speaker": "Host",
+          "text": "And question two. Which island has the biggest population?"
+        },
+        {
+          "speaker": "Lucia",
+          "text": "Can I guess? Is it Sumatra? It's really big."
+        },
+        {
+          "speaker": "Rian",
+          "text": "Yes, but Java has more people. We learned that at school."
+        },
+        {
+          "speaker": "Erna",
+          "text": "How many people live there?"
+        },
+        {
+          "speaker": "Rian",
+          "text": "More than a hundred and fifty million."
+        },
+        {
+          "speaker": "Lucia",
+          "text": "Wow, that's a lot of people! Java, then."
+        },
+        {
+          "speaker": "Host",
+          "text": "Now the answers. One, Lake Matano. Two, Java."
+        },
+        {
+          "speaker": "Erna",
+          "text": "Two points! We're the best team in the cafe!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-gap-measure",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-play-in-a-team",
+        "o5-read-fact-page"
+      ],
+      "instructions": {
+        "en": "Type 'deep', 'high', 'long', 'million' or 'wide'. Use each word one time.",
+        "id": "Ketik 'deep', 'high', 'long', 'million', atau 'wide'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "1. The water here is only half a metre ___, so small children can stand in it.\n2. This street is only three metres ___, so two cars can't drive next to each other.\n3. The road from the north coast to the south coast is ninety kilometres ___.\n4. The hill behind our school is two hundred metres ___. It's hard work to get to the top!\n5. More than ten ___ people live in Jakarta.",
+      "answers": [
+        [
+          "deep"
+        ],
+        [
+          "wide"
+        ],
+        [
+          "long"
+        ],
+        [
+          "high"
+        ],
+        [
+          "million"
+        ]
+      ],
+      "explanation": {
+        "en": "The number comes first: 'three metres wide'. Think about the direction: down is 'deep', up is 'high', from side to side is 'wide'.",
+        "id": "Angka disebut lebih dulu: 'three metres wide'. Bayangkan arahnya: ke bawah 'deep', ke atas 'high', dari sisi ke sisi 'wide', dari ujung ke ujung 'long'."
+      }
+    },
+    {
+      "id": "a02-match-places",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o3-quiz-questions",
+        "o5-read-fact-page"
+      ],
+      "instructions": {
+        "en": "What is it? Find the geography word for each sentence.",
+        "id": "Apa ini? Pasangkan setiap kalimat dengan kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It's water with land all around it.",
+          "right": "lake"
+        },
+        {
+          "left": "It's land with water all around it.",
+          "right": "island"
+        },
+        {
+          "left": "It's water on its way to the sea.",
+          "right": "river"
+        },
+        {
+          "left": "It's a mountain with fire inside it.",
+          "right": "volcano"
+        },
+        {
+          "left": "It's the land next to the sea.",
+          "right": "coast"
+        },
+        {
+          "left": "It's the main city of a country.",
+          "right": "capital"
+        },
+        {
+          "left": "It's the number of people in a place.",
+          "right": "population"
+        }
+      ]
+    },
+    {
+      "id": "a03-shadow-quiz-night",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-play-in-a-team",
+        "o4-st-and-th"
+      ],
+      "instructions": {
+        "en": "Join the team! Repeat after each speaker. Say the end of 'deepest' and 'biggest' clearly.",
+        "id": "Bergabunglah dengan tim ini! Tirukan setiap pembicara. Ucapkan akhir kata 'deepest' dan 'biggest' dengan jelas."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-quiz-night"
+    },
+    {
+      "id": "a04-choose-quiz-card",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-play-in-a-team",
+        "o6-write-quiz"
+      ],
+      "instructions": {
+        "en": "You're writing a quiz card. Choose the right question.",
+        "id": "Kamu sedang menulis kartu kuis. Pilih pertanyaan yang benar."
+      },
+      "scoring": "deterministic",
+      "stem": "Quiz card: \"___\"\nAnswer: \"The Kapuas.\"",
+      "options": [
+        "What is the most long river in Indonesia?",
+        "What is the longest river in Indonesia?",
+        "What is longest river in Indonesia?",
+        "What is the most longest river in Indonesia?"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'Long' is a short word, so use 'the' and '-est'. Don't put 'most' with it.",
+        "id": "'Long' adalah kata pendek, jadi pakai 'the' dan '-est' tanpa 'most'. 'Paling panjang' cukup menjadi 'the longest'."
+      }
+    },
+    {
+      "id": "a05-gap-er-or-est",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-play-in-a-team"
+      ],
+      "instructions": {
+        "en": "Type the word in brackets in the right form. You need one or two words.",
+        "id": "Ketik kata dalam kurung dalam bentuk yang tepat. Kamu perlu satu atau dua kata."
+      },
+      "scoring": "deterministic",
+      "text": "Rian: \"Which is ___ (small), Bali or Lombok?\"\nErna: \"Lombok. Bali is a little ___ (big) than Lombok.\"\nLucia: \"And what's the ___ (busy) airport in Indonesia?\"\nErna: \"The one near Jakarta, I think.\"\nLucia: \"Oh no, look at number nine. It's the ___ (difficult) question on the page!\"\nRian: \"Don't worry. Our team is the ___ (good) in this room.\"",
+      "answers": [
+        [
+          "smaller",
+          "the smaller"
+        ],
+        [
+          "bigger"
+        ],
+        [
+          "busiest"
+        ],
+        [
+          "most difficult"
+        ],
+        [
+          "best"
+        ]
+      ],
+      "explanation": {
+        "en": "Two islands: '-er'. One of all the airports, questions or teams: 'the ...-est', 'the most' or 'the best'.",
+        "id": "Bali dan Lombok hanya dua pulau, jadi pakai '-er'. Untuk satu di antara semua bandara, pertanyaan, atau tim, pakai '-est', 'most', atau bentuk khusus 'best'."
+      }
+    },
+    {
+      "id": "a06-match-world-quiz",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-play-in-a-team",
+        "o3-quiz-questions"
+      ],
+      "instructions": {
+        "en": "A world quiz! Match each question with its answer.",
+        "id": "Kuis dunia! Pasangkan setiap pertanyaan dengan jawabannya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "What's the highest mountain in the world?",
+          "right": "Mount Everest"
+        },
+        {
+          "left": "What's the biggest ocean in the world?",
+          "right": "the Pacific"
+        },
+        {
+          "left": "What's the deepest lake in the world?",
+          "right": "Lake Baikal"
+        },
+        {
+          "left": "What's the smallest country in the world?",
+          "right": "Vatican City"
+        },
+        {
+          "left": "What's the biggest country in the world?",
+          "right": "Russia"
+        },
+        {
+          "left": "What's the biggest island in the world?",
+          "right": "Greenland"
+        }
+      ]
+    },
+    {
+      "id": "a07-read-set-fact-page",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-fact-page"
+      ],
+      "instructions": {
+        "en": "Read this fact page. Then answer the questions.",
+        "id": "Bacalah halaman fakta ini. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "INDONESIA IN NUMBERS\n\nLAKES\nLake Toba in North Sumatra is the biggest lake in the country. It's nearly 100 kilometres long and about 500 metres deep, and there's a large island in the middle of it. Lake Matano in South Sulawesi is much smaller, but it's the deepest: about 590 metres.\n\nRIVERS\nThe Kapuas in West Kalimantan is the longest river in Indonesia, at about 1,140 kilometres. The longest river on Java is the Bengawan Solo. Its length isn't the same in every book, but it's about 550 to 600 kilometres.\n\nMOUNTAINS\nIndonesia has more than a hundred active volcanoes. The highest one is Mount Kerinci on Sumatra (3,805 metres). Mount Rinjani on Lombok is 3,726 metres high, and Mount Semeru on Java is 3,676 metres. But the highest mountain in Indonesia isn't a volcano. It's Puncak Jaya in Papua, and it's 4,884 metres high.",
+      "questions": [
+        {
+          "stem": "How much deeper is Lake Matano than Lake Toba?",
+          "options": [
+            "Less than 50 metres",
+            "Between 50 and 100 metres",
+            "More than 100 metres"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Matano is about 590 metres deep, and Toba is about 500. The difference is about 90 metres.",
+            "id": "Dalamnya Matano sekitar 590 meter dan Toba sekitar 500 meter, jadi selisihnya sekitar 90 meter."
+          }
+        },
+        {
+          "stem": "Which sentence about the two rivers is true?",
+          "options": [
+            "Both rivers are longer than 1,000 kilometres.",
+            "The Bengawan Solo is the longest river in Indonesia.",
+            "The Kapuas is more than 500 kilometres longer than the Bengawan Solo."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The Kapuas is about 1,140 kilometres long, and the Bengawan Solo is 600 or a little less. The Bengawan Solo is number one only on Java.",
+            "id": "Panjang Kapuas sekitar 1.140 kilometer, sedangkan Bengawan Solo paling panjang sekitar 600 kilometer, jadi selisihnya lebih dari 500. Bengawan Solo hanya yang terpanjang di Jawa."
+          }
+        },
+        {
+          "stem": "You read on a quiz card: \"Kerinci is the highest mountain in Indonesia.\" What is wrong with this sentence?",
+          "options": [
+            "Mount Rinjani is higher than Kerinci.",
+            "Kerinci is only the highest volcano.",
+            "Kerinci isn't on Sumatra."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Kerinci is number one for volcanoes. Puncak Jaya is higher, but it isn't a volcano.",
+            "id": "Kerinci hanya nomor satu di antara gunung berapi. Puncak Jaya lebih tinggi, tetapi bukan gunung berapi."
+          }
+        },
+        {
+          "stem": "A friend wants to stay on an island in a lake. Which province is the best for this trip?",
+          "options": [
+            "North Sumatra",
+            "South Sulawesi",
+            "West Kalimantan"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "There's a large island in the middle of Lake Toba, and the lake is in North Sumatra.",
+            "id": "Pulau besar itu ada di tengah Danau Toba, dan Danau Toba ada di Sumatera Utara."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a08-pairs-th-st",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-st-and-th"
+      ],
+      "instructions": {
+        "en": "Listen to the end of each word. Which word do you hear? The meanings aren't important here.",
+        "id": "Dengarkan akhir setiap kata. Kata mana yang kamu dengar? Artinya tidak penting dalam latihan ini."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "tenth",
+          "b": "tent",
+          "focus": "TH and T"
+        },
+        {
+          "a": "both",
+          "b": "boat",
+          "focus": "TH and T"
+        },
+        {
+          "a": "fourth",
+          "b": "fort",
+          "focus": "TH and T"
+        },
+        {
+          "a": "guest",
+          "b": "guess",
+          "focus": "ST and S"
+        },
+        {
+          "a": "coast",
+          "b": "coat",
+          "focus": "ST and T"
+        },
+        {
+          "a": "past",
+          "b": "pass",
+          "focus": "ST and S"
+        }
+      ]
+    },
+    {
+      "id": "a09-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-play-in-a-team",
+        "o6-write-quiz"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a quiz question.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan kuis."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "live",
+        "the",
+        "How",
+        "people",
+        "on",
+        "many",
+        "smallest",
+        "island"
+      ],
+      "answer": "How many people live on the smallest island",
+      "explanation": {
+        "en": "'How many' goes with 'people'. Then say the verb and the place: 'live on the smallest island'.",
+        "id": "'How many' langsung diikuti 'people', lalu kata kerja dan tempatnya. Untuk pulau, pakai 'on', dan 'the' berada sebelum 'smallest'."
+      }
+    },
+    {
+      "id": "a10-listen-dina",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-play-in-a-team",
+        "o3-quiz-questions"
+      ],
+      "instructions": {
+        "en": "Dina's team is talking about a quiz question. Listen. Whose answer is the team going to write?",
+        "id": "Tim Dina sedang membahas satu pertanyaan kuis. Dengarkan. Jawaban siapa yang akan mereka tulis?"
+      },
+      "scoring": "deterministic",
+      "audio_text": "OK, the highest mountain on Java. I said Slamet, and Rafi said Merapi. But my father knows a lot about mountains, and he says that Semeru is higher than both of them. Rafi, are you happy with that? Yes? Good. Then let's write that one.",
+      "stem": "Whose answer is the team going to write?",
+      "options": [
+        "Dina's",
+        "Rafi's",
+        "Her father's"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Slamet was Dina's idea, and Merapi was Rafi's. At the end they both choose Semeru, and that is her father's answer.",
+        "id": "Slamet adalah tebakan Dina, dan Merapi tebakan Rafi. Akhirnya keduanya memilih Semeru, yaitu jawaban ayah Dina."
+      }
+    },
+    {
+      "id": "a11-roleplay-quiz-team",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-play-in-a-team"
+      ],
+      "instructions": {
+        "en": "Play the quiz with Frans. Agree on every answer.",
+        "id": "Ikuti kuis bersama Frans. Sepakati setiap jawaban."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It's quiz night in your neighbourhood, and you and Frans are a team. You have the question sheet, so read each question to him. 1. What is the longest river in Indonesia? 2. Which lake is deeper, Lake Toba or Lake Matano? 3. Which island has the biggest population? Talk about each question and choose one answer together.",
+        "id": "Malam ini ada kuis di lingkunganmu, dan kamu satu tim dengan Frans. Kamu yang memegang lembar soal, jadi bacakan setiap pertanyaan kepadanya. 1. What is the longest river in Indonesia? 2. Which lake is deeper, Lake Toba or Lake Matano? 3. Which island has the biggest population? Bahas setiap pertanyaan, lalu pilih satu jawaban bersama."
+      },
+      "tutor_role": "Frans, a cheerful neighbour of 60 who loves quizzes and speaks clearly in short sentences. He waits for the learner to read each question. Question 1: he says 'I think it's the Mahakam.' It is wrong: the right answer is the Kapuas. If the learner says the Kapuas, he asks 'Are you sure? Why?' and agrees after any reason. Question 2: he says 'Toba is bigger, but I'm not sure about deeper. What do you think?' The right answer is Lake Matano. Question 3: he guesses Sumatra, because it is bigger than Java. The right answer is Java. He is happy to change his mind. The small surprise: after question 3 he says 'Oh! There's one more question on the back: What is the most interesting place in your province?' and he asks the learner for an answer and a reason. If the team chooses a wrong answer, he tells the learner the right one kindly at the end. He asks one question at a time and does not use words above A2.",
+      "learner_role": {
+        "en": "Yourself, in a quiz team with Frans",
+        "id": "Dirimu sendiri, satu tim dengan Frans"
+      },
+      "goals": [
+        {
+          "en": "Read the questions to Frans and ask 'What do you think?'",
+          "id": "Bacakan pertanyaannya kepada Frans dan tanyakan 'What do you think?'"
+        },
+        {
+          "en": "Guess: 'I think it's ...' or 'I'm not sure, but ...'",
+          "id": "Tebak jawabannya: 'I think it's ...' atau 'I'm not sure, but ...'"
+        },
+        {
+          "en": "Compare two places: 'Lake Matano is deeper than ...'",
+          "id": "Bandingkan dua tempat: 'Lake Matano is deeper than ...'"
+        },
+        {
+          "en": "Agree on an answer: 'OK, let's write ...'",
+          "id": "Sepakati satu jawaban: 'OK, let's write ...'"
+        },
+        {
+          "en": "Answer the last question about your province, with a reason",
+          "id": "Jawab pertanyaan terakhir tentang provinsimu beserta alasannya"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-superlatives",
+        "g-comparatives",
+        "g-article-the"
+      ],
+      "target_vocab_ids": [
+        "v-guess",
+        "v-not-sure",
+        "v-population",
+        "v-river",
+        "v-lake",
+        "v-province"
+      ],
+      "max_turns": 18,
+      "mode": "fluency"
+    },
+    {
+      "id": "a12-read-aloud-directions",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-st-and-th"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 's' and 't' in 'longest', 'biggest' and 'coast', and 'th' in 'north' and 'south'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 's' dan 't' dalam 'longest', 'biggest', dan 'coast', serta bunyi 'th' dalam 'north' dan 'south'."
+      },
+      "scoring": "pron",
+      "text": "The longest beach is on the south coast, but the biggest town is in the north.",
+      "focus_phonemes": [
+        "S",
+        "T",
+        "TH"
+      ]
+    },
+    {
+      "id": "a13-read-results",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o1-play-in-a-team",
+        "o5-read-fact-page"
+      ],
+      "instructions": {
+        "en": "Read the message about last night's quiz. Then answer the question.",
+        "id": "Bacalah pesan tentang kuis tadi malam. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Thank you all for a great quiz night! Here are the points for our three rounds.\n\nTeam Mango: 7, 9 and 5\nTeam Coconut: 8, 6 and 8\nTeam Papaya: 6, 8 and 9\n\nThe winner gets a big chocolate cake. The team with the worst round gets three small ones, because we're nice people!\n\nSee you next month,\nAnggi",
+      "stem": "What does Team Mango get?",
+      "options": [
+        "Three small cakes",
+        "A big chocolate cake",
+        "No cake"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Mango has 21 points, Coconut 22 and Papaya 23, so Papaya is the winner. But the worst round is Mango's last one, with 5 points.",
+        "id": "Jumlah poin Mango 21, Coconut 22, dan Papaya 23, jadi Papaya yang menang. Namun, babak terburuk adalah babak ketiga Mango dengan 5 poin, jadi tim itu mendapat tiga kue kecil."
+      }
+    },
+    {
+      "id": "a14-listen-set-round-two",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-quiz-questions"
+      ],
+      "instructions": {
+        "en": "It's round two of the quiz. Listen to the four questions and choose the right answers.",
+        "id": "Sekarang babak kedua kuis. Dengarkan keempat pertanyaannya, lalu pilih jawaban yang benar."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Welcome back to round two! Question one. This river goes to the sea on the west coast of Kalimantan. Which river is it? Question two. Mount Semeru is nearly three thousand seven hundred metres high. This volcano is higher, but it isn't the highest volcano in Indonesia. What's its name? Question three. This island isn't in the sea. It's in the middle of the biggest lake in the country. What is it? Question four. More than four million people live on Bali. This province has a bigger population, but it's the smallest province in Indonesia. Which one is it?",
+      "replays_allowed": 3,
+      "questions": [
+        {
+          "stem": "Question one",
+          "options": [
+            "The Mahakam, in East Kalimantan",
+            "The Musi, in South Sumatra",
+            "The Kapuas, in West Kalimantan"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The host says 'the west coast of Kalimantan'. The Mahakam is on the other side of the island.",
+            "id": "Pembawa acara menyebut pesisir barat Kalimantan, jadi jawabannya Kapuas. Mahakam mengalir ke pesisir timur."
+          }
+        },
+        {
+          "stem": "Question two",
+          "options": [
+            "Mount Kerinci (about 3,800 metres)",
+            "Mount Rinjani (about 3,730 metres)",
+            "Mount Slamet (about 3,430 metres)"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Semeru is nearly 3,700 metres high, so Slamet is lower. Rinjani and Kerinci are both higher, but Kerinci is the highest volcano.",
+            "id": "Tinggi Semeru hampir 3.700 meter, jadi Slamet lebih rendah. Rinjani dan Kerinci lebih tinggi, tetapi Kerinci adalah gunung berapi tertinggi, jadi jawabannya Rinjani."
+          }
+        },
+        {
+          "stem": "Question three",
+          "options": [
+            "Samosir, in North Sumatra",
+            "Nias, near the west coast of Sumatra",
+            "Weh, near the north coast of Aceh"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The biggest lake is Lake Toba, and Samosir is in the middle of it. Nias and Weh are in the sea.",
+            "id": "Danau terbesar adalah Danau Toba, dan Samosir ada di tengahnya. Nias dan Weh dikelilingi laut."
+          }
+        },
+        {
+          "stem": "Question four",
+          "options": [
+            "Yogyakarta, with nearly four million people",
+            "Jakarta, with more than ten million people",
+            "West Java, with about fifty million people"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Jakarta is the smallest province on the map, but more than ten million people live there. Yogyakarta has fewer people than Bali, and West Java is much bigger on the map.",
+            "id": "Jakarta adalah provinsi dengan wilayah terkecil, tetapi penduduknya lebih banyak daripada Bali, yang berpenduduk empat juta lebih. Penduduk Yogyakarta lebih sedikit daripada Bali. Jawa Barat berpenduduk paling banyak, tetapi wilayahnya luas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a15-speak-three-facts",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-three-facts"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A group of visitors from other countries wants to know more about Indonesia. Tell them about your island or your province. Say where it is. Then tell them three interesting facts, for example about a mountain, a river, a city, the people or the food. Use 'the biggest', 'the oldest' or 'the best' at least two times, and compare your place with another place one time.",
+        "id": "Sekelompok tamu dari negara lain ingin tahu lebih banyak tentang Indonesia. Ceritakan pulau atau provinsimu. Sebutkan letaknya. Lalu sampaikan tiga fakta menarik, misalnya tentang gunung, sungai, kota, penduduk, atau makanan. Pakai bentuk seperti 'the biggest', 'the oldest', atau 'the best' sedikitnya dua kali, dan bandingkan daerahmu dengan daerah lain satu kali."
+      },
+      "content_points": [
+        "where the island or province is",
+        "three facts about the place",
+        "at least two superlatives with 'the'",
+        "one comparison with another place"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My island is Java. Is very big and many people. The high mountain is Semeru. Food is good. Jakarta is big city."
+        },
+        {
+          "band": "at",
+          "text": "I'm from Lombok. It's an island east of Bali, and it's a little smaller than Bali. Here are three facts. First, the highest mountain on the island is Mount Rinjani. It's 3,726 metres high. Second, there's a beautiful lake high on this mountain. Third, the biggest city is Mataram, and it's near the west coast. I think our beaches are the best in Indonesia!"
+        },
+        {
+          "band": "above",
+          "text": "Hello, everyone! I'm from West Kalimantan, on the island of Borneo. Our capital is Pontianak. It isn't the biggest city in Indonesia, but it's one of the most unusual, because the equator, the line around the middle of the world, goes through it. My second fact is about water. The Kapuas is the longest river in the country, and it's much longer than any river on Java. A lot of people live next to it and travel by boat every day. And here's my last fact. We have a group of lakes called Sentarum. In the rainy season they're wide and deep, but in the dry season they get smaller and smaller, and in some years you can walk there! Which fact is the most surprising for you?"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 150
+    },
+    {
+      "id": "a16-fix-highest",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-quiz"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Mount Kerinci is highest volcano in Indonesia.",
+      "accepted_answers": [
+        "Mount Kerinci is the highest volcano in Indonesia.",
+        "Mount Kerinci's the highest volcano in Indonesia."
+      ],
+      "error_category": "article",
+      "explanation": {
+        "en": "Only one volcano can be number one, so you need 'the': 'the highest volcano'.",
+        "id": "Yang tertinggi hanya ada satu, jadi harus ada 'the': 'the highest volcano'. Dalam bahasa Indonesia, 'tertinggi' tidak memerlukan kata tambahan."
+      }
+    },
+    {
+      "id": "a17-write-five-questions",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-quiz"
+      ],
+      "instructions": {
+        "en": "Write five quiz questions with answers. Write about 60 words.",
+        "id": "Tulislah lima pertanyaan kuis beserta jawabannya, kira-kira 60 kata."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your English class is having a quiz night, and the other students come from different parts of the country. Write five questions about your region for the quiz, and write the right answer after each one. Ask about different things, such as a mountain, a river, a city, the population or the food. Use 'the ...-est' or 'the most' in two questions, 'How many' in one question and 'or' in one question: 'Which is bigger, ... or ...?'",
+        "id": "Kelas bahasa Inggrismu akan mengadakan malam kuis, dan teman-teman sekelasmu berasal dari berbagai daerah. Tulis lima pertanyaan tentang daerahmu untuk kuis itu, dan tulis jawaban yang benar setelah setiap pertanyaan. Tanyakan hal yang berbeda-beda, misalnya gunung, sungai, kota, jumlah penduduk, atau makanan. Pakai 'the ...-est' atau 'the most' dalam dua pertanyaan, 'How many' dalam satu pertanyaan, dan 'or' dalam satu pertanyaan: 'Which is bigger, ... or ...?'"
+      },
+      "content_points": [
+        "five questions about the writer's region",
+        "an answer after each question",
+        "two questions with a superlative",
+        "one question with 'How many' and one with a comparison"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "1. What the big city? Semarang\n2. Where is Mount Slamet? In Central Java\n3. How much people in Central Java? Many\n4. What food is good?\n5. Is Solo big? yes"
+        },
+        {
+          "band": "at",
+          "text": "Quiz: Central Java\n\n1. What is the highest mountain in Central Java? Mount Slamet.\n2. What is the capital of the province? Semarang.\n3. Which city is bigger, Semarang or Solo? Semarang.\n4. How many people live in Central Java? More than thirty million.\n5. What is the most famous old building near Magelang? Borobudur. It is more than a thousand years old."
+        },
+        {
+          "band": "above",
+          "text": "How well do you know North Sulawesi?\n\n1. Our capital is on the coast, and it's the biggest city in the province. What is its name? Manado.\n2. Which place is farther north, Manado or Gorontalo? Manado. It's also hotter there than in the mountains!\n3. What is the highest mountain in North Sulawesi? Mount Klabat. It's nearly 2,000 metres high, and you can see it from the sea.\n4. There's a big lake near the town of Tondano, and a lot of people fish there. What is it called? Lake Tondano. That was the easiest question!\n5. How many people live in the province? More than two and a half million.\n\nFive points? Then you're the best guest at our table!"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 160
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-choose-quiz-card",
+      "a05-gap-er-or-est",
+      "a14-listen-set-round-two",
+      "a07-read-set-fact-page",
+      "a15-speak-three-facts",
+      "a17-write-five-questions",
+      "a16-fix-highest"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-superlatives",
+      "g-comparatives",
+      "g-much-many-a-lot-of",
+      "g-article-the"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-lake"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-river"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-volcano"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-coast"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-population"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-province"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-capital"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-north"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-south"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-deep"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-wide"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-guess"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-how-deep"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-superlatives"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-comparatives"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-article-the"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-st"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th-north"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. Indonesian leads the learner wrong in five places: 'terbesar' needs no article, so 'the' is dropped; 'paling besar' becomes 'the most big'; river names take no article; 'tinggi' covers 'high' and 'tall'; and the point and the comma change places in numbers. The critic checked the geographical facts on the web on 2026-12-30. Where sources differ (Lake Toba 505 or 529 metres deep, the Bengawan Solo 548 or 600 kilometres long), the text is rounded and no answer depends on the exact figure."
+  }
+}
