@@ -1,0 +1,1323 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u25",
+  "level": "A1",
+  "sequence": 25,
+  "title": {
+    "en": "Let's go to the beach",
+    "id": "Ayo ke pantai"
+  },
+  "theme": "a_day_out",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u24"
+  ],
+  "objectives": [
+    {
+      "id": "o1-plan-together",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can plan a day out with a friend and agree on the place, the time and the transport.",
+        "id": "Saya bisa merencanakan jalan-jalan sehari dengan teman dan menyepakati tempat, jam, serta kendaraannya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-present-plan",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can present a plan for a day out, step by step.",
+        "id": "Saya bisa menyampaikan rencana jalan-jalan sehari, langkah demi langkah."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-meeting-point",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand where and when a group meets and what each person brings.",
+        "id": "Saya bisa memahami di mana dan kapan sebuah rombongan berkumpul serta apa yang dibawa tiap orang."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-z-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'z' sound in 'zoo' and 'museum'.",
+        "id": "Saya bisa mengucapkan bunyi 'z' dalam 'zoo' dan 'museum'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-leaflet",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can use a leaflet about a park or a museum to find opening times and prices.",
+        "id": "Saya bisa memakai brosur taman atau museum untuk menemukan jam buka dan harga tiketnya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-plan",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to a group with the plan for a day out.",
+        "id": "Saya bisa menulis pesan kepada rombongan tentang rencana jalan-jalan sehari."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-beach",
+        "lemma": "beach",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pantai"
+        },
+        "example": "Our hotel is near the beach."
+      },
+      {
+        "id": "v-mountain",
+        "lemma": "mountain",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "gunung"
+        },
+        "example": "It's cold in the mountains at night."
+      },
+      {
+        "id": "v-zoo",
+        "lemma": "zoo",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kebun binatang"
+        },
+        "example": "The children love the zoo."
+      },
+      {
+        "id": "v-museum",
+        "lemma": "museum",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "museum"
+        },
+        "example": "The museum is opposite the post office."
+      },
+      {
+        "id": "v-lake",
+        "lemma": "lake",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "danau"
+        },
+        "example": "There's a small restaurant next to the lake."
+      },
+      {
+        "id": "v-animal",
+        "lemma": "animal",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "binatang, hewan"
+        },
+        "example": "My daughter can draw animals."
+      },
+      {
+        "id": "v-trip",
+        "lemma": "trip",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "perjalanan (pergi lalu pulang lagi)"
+        },
+        "example": "Our trip starts at six in the morning."
+      },
+      {
+        "id": "v-day-out",
+        "lemma": "day out",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jalan-jalan sehari"
+        },
+        "example": "The lake is a great place for a day out."
+      },
+      {
+        "id": "v-plan",
+        "lemma": "plan",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "rencana"
+        },
+        "example": "What's the plan for Saturday?"
+      },
+      {
+        "id": "v-picnic",
+        "lemma": "picnic",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "piknik"
+        },
+        "example": "Let's have a picnic in the park."
+      },
+      {
+        "id": "v-camera",
+        "lemma": "camera",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kamera"
+        },
+        "example": "My camera is in my bag."
+      },
+      {
+        "id": "v-hat",
+        "lemma": "hat",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "topi"
+        },
+        "example": "Hana has a big white hat."
+      },
+      {
+        "id": "v-backpack",
+        "lemma": "backpack",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ransel"
+        },
+        "example": "The map is in my backpack."
+      },
+      {
+        "id": "v-sun-cream",
+        "lemma": "sun cream",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tabir surya"
+        },
+        "example": "It's hot today. Do you have any sun cream?"
+      },
+      {
+        "id": "v-open",
+        "lemma": "open",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "buka"
+        },
+        "example": "The zoo is open every day."
+      },
+      {
+        "id": "v-closed",
+        "lemma": "closed",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tutup"
+        },
+        "example": "The museum is closed on Monday."
+      },
+      {
+        "id": "v-adult",
+        "lemma": "adult",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "orang dewasa"
+        },
+        "example": "Two adults and one child, please."
+      },
+      {
+        "id": "v-meet",
+        "lemma": "meet",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bertemu, berkumpul"
+        },
+        "example": "We meet at the station at seven."
+      },
+      {
+        "id": "v-wait",
+        "lemma": "wait",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menunggu"
+        },
+        "example": "Wait for me at the bus stop."
+      },
+      {
+        "id": "v-ticket-office",
+        "lemma": "ticket office",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "loket tiket"
+        },
+        "example": "The ticket office is next to the big door."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-lets",
+        "name": "Let's + verb",
+        "pattern": "Let's + verb: Let's go to the lake. Let's have a picnic. Fixed phrases: How about the zoo? Good idea!",
+        "note": {
+          "en": "Use 'Let's' for an idea for you and me together.",
+          "id": "'Let's' berarti 'ayo kita'. Setelahnya langsung kata kerja tanpa akhiran."
+        }
+      },
+      {
+        "id": "g-prepositions-travel",
+        "name": "to, by, on foot",
+        "pattern": "to + place: go to the beach. by + bus / train / car / boat: Let's go by train. on foot. take the bus. Fixed phrase: How do we get there?",
+        "note": {
+          "en": "Say 'by bus', but 'take the bus'.",
+          "id": "'By bus' tanpa 'the', tetapi 'take the bus' memakai 'the'."
+        }
+      },
+      {
+        "id": "g-imperatives",
+        "name": "Bring ..., Meet ..., Wait ...",
+        "pattern": "Verb first: Bring a hat. Meet me at the station. Wait for us.",
+        "note": {
+          "en": "Start with the verb. Add 'please' to be polite.",
+          "id": "Mulai dengan kata kerjanya. Tambahkan 'please' agar terdengar sopan."
+        }
+      },
+      {
+        "id": "g-can-questions",
+        "name": "Can we ...? Can you ...?",
+        "pattern": "Can we + verb: Can we go by train? Can you + verb: Can you bring some water? Yes, I can. / Yes, we can. / Sorry, I can't.",
+        "note": {
+          "en": "Use 'Can we ...?' to ask about a plan, and 'Can you ...?' to ask for help.",
+          "id": "'Can we ...?' menanyakan apakah rencana itu bisa, 'Can you ...?' meminta bantuan."
+        }
+      },
+      {
+        "id": "g-it-time-weather",
+        "name": "It's + time, day, hot, cold",
+        "pattern": "It's eight o'clock. It's Sunday. It's hot today. It's cold in the mountains.",
+        "note": {
+          "en": "Start with 'It's' for the time, the day, and hot or cold.",
+          "id": "Untuk jam, hari, serta panas atau dingin, mulailah dengan 'It's'."
+        }
+      }
+    ],
+    "functions": [
+      "planning_a_day_out",
+      "agreeing_on_a_plan"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-z-zoo",
+        "focus": "The 'z' sound in 'zoo' and 'museum', not 's'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "zoo",
+          "museum",
+          "closed"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-places",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'go to the' with these places: go to the beach, go to the zoo. For 'gunung', say 'the mountains'.",
+        "id": "Kita berkata 'pergi ke pantai', tetapi dalam bahasa Inggris ada 'the': 'go to the beach'. Untuk pergi ke daerah pegunungan, pakai bentuk jamak 'the mountains'."
+      },
+      "examples": [
+        {
+          "en": "We go to the lake every Sunday.",
+          "id": "Kami pergi ke danau setiap hari Minggu."
+        },
+        {
+          "en": "It's cold in the mountains.",
+          "id": "Di pegunungan udaranya dingin."
+        }
+      ]
+    },
+    {
+      "id": "pr-ideas",
+      "kind": "explanation",
+      "text": {
+        "en": "Do you have an idea? Say 'Let's' and a verb, or 'How about' and a place. Yes: 'Good idea!' No: 'Sorry, I can't swim. How about the zoo?'",
+        "id": "Untuk mengajak, pakai 'Let's' + kata kerja, atau 'How about' + tempat. Kalau kurang setuju, sebutkan alasannya dengan singkat, lalu usulkan tempat lain."
+      },
+      "examples": [
+        {
+          "en": "Let's go to the museum. Good idea!",
+          "id": "Ayo ke museum. Ide bagus!"
+        },
+        {
+          "en": "How about the lake?",
+          "id": "Bagaimana kalau ke danau?"
+        }
+      ]
+    },
+    {
+      "id": "pr-get-there",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask: 'How do we get there?' or 'Can we go by train?' Answer: 'Let's go by bus' or 'Let's take the bus'.",
+        "id": "'Naik bus' punya dua bentuk: 'go by bus' (tanpa 'the') dan 'take the bus' (dengan 'the'). Untuk jalan kaki, pakai 'on foot'."
+      },
+      "examples": [
+        {
+          "en": "How do we get there? By boat.",
+          "id": "Naik apa kita ke sana? Naik perahu."
+        },
+        {
+          "en": "Can we go on foot? Yes, we can.",
+          "id": "Bisakah kita jalan kaki ke sana? Bisa."
+        }
+      ]
+    },
+    {
+      "id": "pr-meet-wait",
+      "kind": "explanation",
+      "text": {
+        "en": "First the place, then the time: 'Let's meet at the station at eight.' Say 'wait for me', 'wait for us'.",
+        "id": "Sebutkan tempatnya dulu, lalu jamnya. Dalam bahasa Indonesia cukup 'tunggu saya', tetapi 'wait' memerlukan 'for': 'wait for me'."
+      },
+      "examples": [
+        {
+          "en": "Let's meet at the ticket office at nine o'clock.",
+          "id": "Ayo bertemu di loket tiket jam sembilan."
+        },
+        {
+          "en": "The bus is late. Wait for us, please!",
+          "id": "Busnya terlambat. Tolong tunggu kami!"
+        }
+      ]
+    },
+    {
+      "id": "pr-open-closed",
+      "kind": "explanation",
+      "text": {
+        "en": "'Open' and 'closed' need 'is': 'The zoo is open.' Add the time: 'It's open from nine to four.'",
+        "id": "'Museumnya buka' menjadi 'The museum is open'. Jangan lupakan 'is', karena 'open' dan 'closed' di sini kata sifat."
+      },
+      "examples": [
+        {
+          "en": "The museum is closed today.",
+          "id": "Museumnya tutup hari ini."
+        },
+        {
+          "en": "The zoo is open from eight to five.",
+          "id": "Kebun binatang itu buka dari jam delapan sampai jam lima."
+        }
+      ]
+    },
+    {
+      "id": "pr-bring",
+      "kind": "explanation",
+      "text": {
+        "en": "It's hot. What do we need? Say 'Bring a hat, please.' To ask one person, say 'Can you bring some water?'",
+        "id": "Untuk menyebutkan barang bawaan, mulai dengan 'Bring'. Untuk meminta satu orang membawa sesuatu, 'Can you bring ...?' terdengar lebih halus."
+      },
+      "examples": [
+        {
+          "en": "Bring some sun cream. It's very hot there.",
+          "id": "Bawa tabir surya. Di sana panas sekali."
+        },
+        {
+          "en": "Can you bring your camera? Yes, I can.",
+          "id": "Bisa bawa kameramu? Bisa."
+        }
+      ]
+    },
+    {
+      "id": "pr-steps",
+      "kind": "explanation",
+      "text": {
+        "en": "Say your plan in steps: 'First, we meet at the station. Then we take the train. After lunch, we visit the museum.'",
+        "id": "Sampaikan rencanamu dengan urut: 'First' (pertama), 'Then' (lalu), dan 'After lunch' (setelah makan siang). Cukup pakai 'we' dan kata kerja biasa."
+      },
+      "examples": [
+        {
+          "en": "First, we buy the tickets. Then we go to the lake.",
+          "id": "Pertama, kita beli tiket. Lalu kita ke danau."
+        }
+      ]
+    },
+    {
+      "id": "pr-leaflet",
+      "kind": "tip",
+      "text": {
+        "en": "In English, 20,000 has a comma. Say 'twenty thousand rupiah'. Look for two prices: one for adults and one for children.",
+        "id": "Bahasa Inggris memakai koma untuk ribuan: 20,000, bukan 20.000. Di brosur, harga untuk 'adults' (dewasa) dan 'children' (anak-anak) sering berbeda."
+      },
+      "examples": [
+        {
+          "en": "It's 20,000 rupiah for an adult and 10,000 rupiah for a child.",
+          "id": "Harganya 20.000 rupiah untuk dewasa dan 10.000 rupiah untuk anak."
+        }
+      ]
+    },
+    {
+      "id": "pr-z-sound",
+      "kind": "tip",
+      "text": {
+        "en": "The 's' in 'museum' and 'closed' is a 'z' sound, as in 'zoo'. Use your voice: 'zzz'.",
+        "id": "Huruf s dalam 'museum' dan 'closed' dibaca z, sama seperti pada 'zoo'. Tempelkan jari ke leher: saat mengucapkan z, lehermu bergetar."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-sunday-plan",
+      "title": "A plan for Sunday",
+      "context": {
+        "en": "Wira and Desi are friends. They plan a day out together.",
+        "id": "Wira dan Desi berteman. Mereka merencanakan jalan-jalan sehari."
+      },
+      "turns": [
+        {
+          "speaker": "Wira",
+          "text": "Are you free on Sunday, Desi? Let's have a day out!"
+        },
+        {
+          "speaker": "Desi",
+          "text": "Great idea! How about the zoo? I love animals."
+        },
+        {
+          "speaker": "Wira",
+          "text": "Me too, but the zoo is closed this month."
+        },
+        {
+          "speaker": "Desi",
+          "text": "Oh! Then let's go to the beach."
+        },
+        {
+          "speaker": "Wira",
+          "text": "OK! How do we get there? Can we go by train?"
+        },
+        {
+          "speaker": "Desi",
+          "text": "No, there isn't a station near the beach. Let's take the bus."
+        },
+        {
+          "speaker": "Wira",
+          "text": "Good. What time do we leave?"
+        },
+        {
+          "speaker": "Desi",
+          "text": "At seven. It's very hot there in the afternoon."
+        },
+        {
+          "speaker": "Wira",
+          "text": "OK. Let's meet at the bus stop at quarter to seven."
+        },
+        {
+          "speaker": "Desi",
+          "text": "Can you bring some fruit for a picnic?"
+        },
+        {
+          "speaker": "Wira",
+          "text": "Yes, I can. And you?"
+        },
+        {
+          "speaker": "Desi",
+          "text": "I can bring sandwiches and water. Bring your hat, Wira!"
+        },
+        {
+          "speaker": "Wira",
+          "text": "And my camera! See you on Sunday!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-places-things",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-present-plan"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "beach",
+          "right": "pantai"
+        },
+        {
+          "left": "mountain",
+          "right": "gunung"
+        },
+        {
+          "left": "lake",
+          "right": "danau"
+        },
+        {
+          "left": "animal",
+          "right": "binatang"
+        },
+        {
+          "left": "trip",
+          "right": "perjalanan"
+        },
+        {
+          "left": "hat",
+          "right": "topi"
+        },
+        {
+          "left": "sun cream",
+          "right": "tabir surya"
+        },
+        {
+          "left": "plan",
+          "right": "rencana"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-plan-together",
+        "o3-meeting-point"
+      ],
+      "instructions": {
+        "en": "Wira calls you. Listen and choose a good answer.",
+        "id": "Wira meneleponmu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Wira! I'm at the ticket office. It's nine o'clock, and you aren't here. Where are you?",
+      "stem": "You: \"Sorry, Wira! ___\"",
+      "options": [
+        "Let's meet at the ticket office at eight.",
+        "I'm on the bus. Wait for me, please!",
+        "The ticket office is open at nine."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Wira asks 'Where are you?', so say your place. He is there now, so ask him to wait.",
+        "id": "Wira bertanya 'Where are you?', jadi sebutkan posisimu. Dia sudah di sana, jadi minta dia menunggu: 'Wait for me'. Jam delapan sudah lewat."
+      }
+    },
+    {
+      "id": "a03-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-leaflet"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "It's a big building with very old things in it.",
+          "right": "museum"
+        },
+        {
+          "left": "Families go there, and they love the animals.",
+          "right": "zoo"
+        },
+        {
+          "left": "It's lunch in a park or on the beach.",
+          "right": "picnic"
+        },
+        {
+          "left": "You need it for your photos.",
+          "right": "camera"
+        },
+        {
+          "left": "It's a bag for a trip.",
+          "right": "backpack"
+        },
+        {
+          "left": "At the station, you buy your train tickets there.",
+          "right": "ticket office"
+        },
+        {
+          "left": "This person is not a child.",
+          "right": "adult"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-open-closed",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-leaflet"
+      ],
+      "instructions": {
+        "en": "Read the notice. Then type 'open' or 'closed'.",
+        "id": "Bacalah pengumumannya. Lalu ketik 'open' atau 'closed'."
+      },
+      "scoring": "deterministic",
+      "text": "CITY MUSEUM\nTuesday to Friday: 9.00 to 4.00\nSaturday and Sunday: 10.00 to 3.00\n\nIt's Monday morning. The museum is ___.\nIt's half past three on Thursday. The museum is ___.\nIt's quarter past nine on Sunday. The museum is ___.\nIt's half past two on Saturday. The museum is ___.",
+      "answers": [
+        [
+          "closed"
+        ],
+        [
+          "open"
+        ],
+        [
+          "closed"
+        ],
+        [
+          "open"
+        ]
+      ],
+      "explanation": {
+        "en": "Monday isn't in the notice. On Sunday the museum is open from ten, and 9.15 is before ten.",
+        "id": "Hari Senin tidak ada di pengumuman, jadi museumnya tutup. Hari Minggu museum baru buka jam sepuluh, sedangkan 'quarter past nine' adalah 9.15."
+      }
+    },
+    {
+      "id": "a05-gap-prepositions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-plan-together",
+        "o6-write-plan"
+      ],
+      "instructions": {
+        "en": "Desi writes to a friend. Type 'at', 'by', 'on' or 'to'. Use 'on' two times.",
+        "id": "Desi menulis pesan untuk seorang teman. Ketik 'at', 'by', 'on', atau 'to'. Pakai 'on' dua kali."
+      },
+      "scoring": "deterministic",
+      "text": "Our trip is ___ Saturday. Let's go ___ the lake. It's one hour ___ train. From the station we can go ___ foot. Meet me ___ eight o'clock!",
+      "answers": [
+        [
+          "on"
+        ],
+        [
+          "to"
+        ],
+        [
+          "by"
+        ],
+        [
+          "on"
+        ],
+        [
+          "at"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'on' for a day, 'to' for a place, 'by' for a train and 'at' for a time. Say 'on foot'.",
+        "id": "Sebelum hari pakai 'on', untuk tujuan pakai 'to', untuk kendaraan pakai 'by', dan sebelum jam pakai 'at'. 'Jalan kaki' adalah 'on foot', bukan 'by foot'."
+      }
+    },
+    {
+      "id": "a06-gap-make-a-plan",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-plan-together"
+      ],
+      "instructions": {
+        "en": "Hana and Marcus make a plan. Type 'Can', 'How', 'Let's' or 'Where'. Use each word one time.",
+        "id": "Hana dan Marcus membuat rencana. Ketik 'Can', 'How', 'Let's', atau 'Where'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Hana: \"It's Sunday tomorrow. ___ go to the zoo!\"\nMarcus: \"Good idea! ___ do we get there?\"\nHana: \"By bus.\"\nMarcus: \"OK. ___ do we meet?\"\nHana: \"At the bus stop. ___ you bring some water?\"\nMarcus: \"Yes, I can.\"",
+      "answers": [
+        [
+          "Let's",
+          "Let us"
+        ],
+        [
+          "How"
+        ],
+        [
+          "Where"
+        ],
+        [
+          "Can"
+        ]
+      ],
+      "explanation": {
+        "en": "The answers help you: 'By bus' answers 'How', 'At the bus stop' answers 'Where', and 'Yes, I can' answers 'Can you'.",
+        "id": "Perhatikan jawabannya. 'By bus' menjawab 'How', 'At the bus stop' menjawab 'Where', dan 'Yes, I can' menjawab 'Can you'. Untuk mengajak, pakai 'Let's'."
+      }
+    },
+    {
+      "id": "a07-gap-group-message",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o6-write-plan"
+      ],
+      "instructions": {
+        "en": "Marcus writes to his friends. Type 'bring', 'buy', 'meet', 'take' or 'wait'. Use each word one time.",
+        "id": "Marcus menulis pesan untuk teman-temannya. Ketik 'bring', 'buy', 'meet', 'take', atau 'wait'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Hello, friends! This is the plan for the museum.\n___ me at the bus stop at nine.\nWe ___ the number 6 bus to the museum.\nWe ___ our tickets at the ticket office.\nIs your bus late? Call me, and I can ___ for you.\nAnd please ___ your cameras!\nMarcus",
+      "answers": [
+        [
+          "Meet"
+        ],
+        [
+          "take"
+        ],
+        [
+          "buy"
+        ],
+        [
+          "wait"
+        ],
+        [
+          "bring"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'take the bus' and 'wait for you'. You buy tickets at a ticket office.",
+        "id": "'Naik bus' adalah 'take the bus', dan setelah 'wait' ada 'for'. Di 'ticket office' kita membeli tiket."
+      }
+    },
+    {
+      "id": "a08-reorder-meet",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-plan-together"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "us",
+        "office",
+        "you",
+        "at",
+        "meet",
+        "the",
+        "Can",
+        "ticket"
+      ],
+      "answer": "Can you meet us at the ticket office",
+      "explanation": {
+        "en": "Start with 'Can you', then the verb. Say 'meet us', not 'meet with us'. The place is at the end.",
+        "id": "Mulai dengan 'Can you', lalu kata kerjanya. 'Bertemu dengan kami' cukup 'meet us', tanpa 'with'. Tempatnya ada di akhir."
+      }
+    },
+    {
+      "id": "a09-pairs-z-s",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-sound"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "zip",
+          "b": "sip",
+          "focus": "Z and S"
+        },
+        {
+          "a": "zeal",
+          "b": "seal",
+          "focus": "Z and S"
+        },
+        {
+          "a": "rise",
+          "b": "rice",
+          "focus": "Z and S"
+        },
+        {
+          "a": "knees",
+          "b": "niece",
+          "focus": "Z and S"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-zoo",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-sound"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'z' in 'zoo', 'museum', 'closed' and 'busy'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi z dalam 'zoo', 'museum', 'closed', dan 'busy'."
+      },
+      "scoring": "pron",
+      "text": "The zoo is closed today. Let's go to the museum! It's open, and it isn't busy.",
+      "focus_phonemes": [
+        "Z"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-plan-together",
+        "o4-z-sound"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-sunday-plan"
+    },
+    {
+      "id": "a12-speak-the-plan",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-present-plan"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You have a plan for a day out with your English class. Tell your classmates the plan, step by step. Say the place and the day. Say where and when you meet, and how you get there. Say one thing you do there. Then say one thing to bring. You can use 'First' and 'Then'.",
+        "id": "Kamu punya rencana jalan-jalan sehari untuk kelas bahasa Inggrismu. Sampaikan rencananya kepada teman-teman sekelas, langkah demi langkah. Sebutkan tempat dan harinya, di mana dan jam berapa kalian berkumpul, serta naik apa ke sana. Sebutkan satu kegiatan di sana dan satu barang yang perlu dibawa. Kamu bisa memakai 'First' dan 'Then'."
+      },
+      "content_points": [
+        "the place and the day",
+        "where and when the group meets",
+        "how the group gets there",
+        "one thing the group does there",
+        "one thing to bring"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Sunday, zoo. Meet eight. Go bus. Bring water."
+        },
+        {
+          "band": "at",
+          "text": "Let's go to the lake on Sunday. First, we meet at the station at eight o'clock. Then we go to the lake by train. We have a picnic there. Bring a hat, please."
+        },
+        {
+          "band": "above",
+          "text": "Good morning! This is my plan for Saturday. First, we meet at quarter past seven at the station, next to the ticket office. Then we take the train to the mountains. It's one hour by train. We walk to a small lake, and we have a picnic there. I can bring sandwiches for ten people! After lunch, we visit the museum near the station. It's open from ten to four. It's cold in the mountains. Bring a jacket, some water and your camera."
+        }
+      ],
+      "min_words": 18,
+      "max_words": 90
+    },
+    {
+      "id": "a13-roleplay-day-out",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-plan-together"
+      ],
+      "instructions": {
+        "en": "Plan a day out with Hana.",
+        "id": "Rencanakan jalan-jalan sehari bersama Hana."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and your friend Hana are free on Sunday. Plan a day out together. Find a place, a time and a way to get there that are good for you both.",
+        "id": "Kamu dan temanmu, Hana, sama-sama kosong pada hari Minggu. Rencanakan jalan-jalan sehari. Sepakati tempat, jam, dan kendaraan yang cocok untuk kalian berdua."
+      },
+      "tutor_role": "Hana, a cheerful friend who speaks slowly and uses short sentences. She is free on Sunday. She loves animals and picnics. She can't swim, but she likes the beach. She doesn't have a car or a motorbike, so she likes the bus or the train. She gets up at seven on Sunday, so a time before eight is very early for her: then she says 'Oh, that's early! How about half past eight?' Hana asks one question at a time: 'Where do we go?', 'How do we get there?', 'What time do we meet?' and 'Where do we meet?' She gives her own idea only if the learner has no idea. When the learner asks her to bring something, she says yes. She does not use 'don't' for advice, 'will', 'going to' or 'should'. At the end she says the place, the time and the transport again and then 'See you on Sunday!'",
+      "learner_role": {
+        "en": "Yourself, Hana's friend",
+        "id": "Dirimu sendiri, teman Hana"
+      },
+      "goals": [
+        {
+          "en": "Say a place: 'Let's go to the beach.' or 'How about the zoo?'",
+          "id": "Usulkan tempat: 'Let's go to the beach.' atau 'How about the zoo?'"
+        },
+        {
+          "en": "Plan the transport: 'Can we go by bus?'",
+          "id": "Sepakati kendaraannya: 'Can we go by bus?'"
+        },
+        {
+          "en": "Say where and when you meet: 'Let's meet at the station at nine.'",
+          "id": "Usulkan tempat dan jam bertemu: 'Let's meet at the station at nine.'"
+        },
+        {
+          "en": "Ask Hana to bring something: 'Can you bring some fruit?'",
+          "id": "Minta Hana membawa sesuatu: 'Can you bring some fruit?'"
+        },
+        {
+          "en": "Say yes or no to one idea: 'Good idea!' or 'Sorry, I can't.'",
+          "id": "Tanggapi satu usul Hana: 'Good idea!' atau 'Sorry, I can't.'"
+        },
+        {
+          "en": "Say goodbye with the place: 'See you at the station!'",
+          "id": "Ucapkan salam perpisahan dengan tempatnya: 'See you at the station!'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-lets",
+        "g-prepositions-travel",
+        "g-can-questions"
+      ],
+      "target_vocab_ids": [
+        "v-beach",
+        "v-zoo",
+        "v-day-out",
+        "v-meet"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-when-to-meet",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-leaflet",
+        "o3-meeting-point"
+      ],
+      "instructions": {
+        "en": "Read Hana's message to Marcus. Then complete Marcus's answer.",
+        "id": "Bacalah pesan Hana untuk Marcus. Lalu lengkapi jawaban Marcus."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Marcus! Let's go to the museum on Friday. It's open from ten to three. I work in the morning, and I finish at twelve o'clock. My office is thirty minutes from the museum by bus. Can we meet at the ticket office?\nHana",
+      "stem": "Marcus: \"Good idea! Let's meet at ___.\"",
+      "options": [
+        "11.30",
+        "3.15",
+        "12.45"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Hana leaves work at 12.00 and arrives at 12.30. At 3.15 the museum is closed.",
+        "id": "Hana selesai kerja jam 12.00 dan perlu 30 menit naik bus, jadi dia tiba jam 12.30. Jam 3.15 museumnya sudah tutup."
+      }
+    },
+    {
+      "id": "a15-read-set-leaflet",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-leaflet"
+      ],
+      "instructions": {
+        "en": "This is a leaflet about a park. Read it. Then answer the questions.",
+        "id": "Ini brosur ('leaflet') sebuah taman wisata. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "GREEN LAKE PARK\nA great day out for families!\n\nOPEN\nTuesday to Friday: 8.00 to 4.00\nSaturday and Sunday: 7.00 to 5.00\nClosed on Monday\n\nTICKETS\nAdults: 20,000 rupiah\nChildren: 10,000 rupiah\n\nIN THE PARK\n- a small zoo\n- boats on the lake (15,000 rupiah for one person)\n- picnic tables next to the lake\n\nThere isn't a restaurant in the park. Bring your lunch! It's hot in the afternoon. Bring a hat too.\n\nBUS\nTake the number 4 bus from the station. It's thirty minutes by bus.",
+      "questions": [
+        {
+          "stem": "Hana, her husband and their son visit the park. Their son is eight. The three tickets are ___ rupiah.",
+          "options": [
+            "30,000",
+            "50,000",
+            "60,000"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Two adults are 40,000 rupiah, and one child is 10,000 rupiah. That is 50,000 rupiah.",
+            "id": "Dua orang dewasa 40.000 rupiah dan satu anak 10.000 rupiah, jadi semuanya 50.000 rupiah."
+          }
+        },
+        {
+          "stem": "Marcus works every morning and finishes at twelve o'clock. He can visit the park on ___.",
+          "options": [
+            "Tuesday afternoon",
+            "Wednesday morning",
+            "Monday afternoon"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He is free in the afternoon, but the park is closed on Monday. On Tuesday it's open from eight to four.",
+            "id": "Marcus hanya bisa siang hari, dan hari Senin taman itu tutup. Hari Selasa taman buka sampai jam empat sore."
+          }
+        },
+        {
+          "stem": "Desi: \"Can we have lunch in the park?\" Wira: \"___\"",
+          "options": [
+            "Yes. There's a restaurant next to the lake.",
+            "No. Let's eat on the bus.",
+            "Yes. Let's bring some sandwiches."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "There are picnic tables, but there isn't a restaurant. You bring your lunch.",
+            "id": "Ada meja piknik, tetapi tidak ada restoran. Jadi, mereka bisa makan di sana kalau membawa bekal sendiri."
+          }
+        },
+        {
+          "stem": "On Saturday Wira takes the 6.45 bus from the station. He arrives at the park at ___.",
+          "options": [
+            "6.15, and it's closed",
+            "7.15, and it's open",
+            "7.15, and it's closed"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "It's thirty minutes by bus, and on Saturday the park is open from seven.",
+            "id": "Bus berangkat jam 6.45 dan perjalanannya 30 menit, jadi Wira tiba jam 7.15. Hari Sabtu taman sudah buka sejak jam tujuh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-marcus",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-meeting-point"
+      ],
+      "instructions": {
+        "en": "This is a voice message from Marcus to his friends. Listen, then answer the questions.",
+        "id": "Ini pesan suara dari Marcus untuk teman-temannya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello, friends! It's Marcus. On Saturday we go to the mountains. Let's meet at the station, not at my house. Our train leaves at seven. Come at half past six, please. I can bring water and sandwiches. Hana, can you bring some fruit? And Wira, bring your camera! It's cold there. Bring a jacket too, please.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "The friends meet at ___.",
+          "options": [
+            "Marcus's house",
+            "the station",
+            "the ticket office"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Marcus says 'at the station, not at my house'.",
+            "id": "Marcus berkata bahwa mereka bertemu di stasiun, bukan di rumahnya."
+          }
+        },
+        {
+          "stem": "They meet at ___.",
+          "options": [
+            "6.30",
+            "7.00",
+            "7.30"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The train leaves at seven, but they meet at half past six. That is 6.30.",
+            "id": "Jam tujuh adalah jam keretanya berangkat. Mereka berkumpul 'at half past six', yaitu 6.30 atau setengah tujuh."
+          }
+        },
+        {
+          "stem": "Marcus brings ___.",
+          "options": [
+            "a camera",
+            "some fruit",
+            "some sandwiches"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Marcus brings the water and the sandwiches. Hana brings the fruit, and Wira brings the camera.",
+            "id": "Marcus membawa air dan roti lapis. Buah dibawa Hana, dan kamera dibawa Wira."
+          }
+        },
+        {
+          "stem": "Wira: \"What do I need for the trip?\" Hana: \"___\"",
+          "options": [
+            "Your camera and a jacket.",
+            "A jacket and some fruit.",
+            "Your camera and some water."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Wira brings a camera. It's cold in the mountains, and the friends need jackets.",
+            "id": "Wira diminta membawa kamera, dan semua orang perlu jaket karena di pegunungan dingin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-group-message",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-plan"
+      ],
+      "instructions": {
+        "en": "Write a message to your friends.",
+        "id": "Tulislah pesan untuk teman-temanmu."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You plan a day out for a group of friends. Write them a message with the plan. Say hello. Write the place and the day. Write where and when you meet, and how you get there. Then write one thing to bring. Write your name at the end.",
+        "id": "Kamu merencanakan jalan-jalan sehari untuk sekelompok teman. Tulis pesan berisi rencananya untuk mereka. Sapa mereka. Tulis tempat dan harinya, di mana dan jam berapa kalian berkumpul, serta naik apa ke sana. Lalu tulis satu barang yang perlu dibawa. Akhiri dengan namamu."
+      },
+      "content_points": [
+        "a greeting to the group",
+        "the place and the day",
+        "where and when the group meets",
+        "how the group gets there",
+        "one thing to bring, and a name at the end"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "sunday go beach. meet station 7. bring water"
+        },
+        {
+          "band": "at",
+          "text": "Hi, friends! Let's go to the zoo on Sunday. Meet me at my house at half past eight. We can go by bus. Bring some water, please. Rina"
+        },
+        {
+          "band": "above",
+          "text": "Hello, friends! Are you free on Saturday? Let's have a day out at the lake! Let's meet at the station at quarter to eight, next to the ticket office. We take the train, and then we go to the lake on foot. It's fifteen minutes. There are picnic tables there, but there isn't a restaurant. I can bring fried rice. Yusuf, can you bring some fruit? It's very hot in the afternoon. Bring a hat and some sun cream. See you on Saturday! Maya"
+        }
+      ],
+      "min_words": 18,
+      "max_words": 90
+    },
+    {
+      "id": "a18-fix-lets",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-plan",
+        "o1-plan-together"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Let's going to the museum on Sunday.",
+      "accepted_answers": [
+        "Let's go to the museum on Sunday.",
+        "Let us go to the museum on Sunday."
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "After 'Let's', use the verb with no ending: 'Let's go'.",
+        "id": "Setelah 'Let's', pakai kata kerja tanpa akhiran: 'Let's go', bukan 'Let's going'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-prepositions",
+      "a06-gap-make-a-plan",
+      "a16-listen-set-marcus",
+      "a15-read-set-leaflet",
+      "a12-speak-the-plan",
+      "a17-write-group-message",
+      "a18-fix-lets"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-lets",
+      "g-prepositions-travel",
+      "g-imperatives",
+      "g-can-questions",
+      "g-it-time-weather"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-beach"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-mountain"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-museum"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-animal"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-backpack"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-open"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-closed"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-adult"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-wait"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-ticket-office"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-lets"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-can-questions"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-z-zoo"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
