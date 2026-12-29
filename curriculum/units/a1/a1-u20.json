@@ -1,0 +1,1354 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u20",
+  "level": "A1",
+  "sequence": 20,
+  "title": {
+    "en": "When is your birthday?",
+    "id": "Ulang tahunmu kapan?"
+  },
+  "theme": "birthdays_and_dates",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u19"
+  ],
+  "objectives": [
+    {
+      "id": "o1-birthdays-and-bring",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask people for their birthday and ask a friend to bring something to a party.",
+        "id": "Saya bisa menanyakan tanggal ulang tahun orang dan meminta teman membawa sesuatu ke pesta."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-dates-in-my-year",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say important dates in my year and what my family does on those days.",
+        "id": "Saya bisa menyebutkan tanggal penting dalam setahun dan apa yang dilakukan keluarga saya pada hari itu."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-party-message",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand the date, the time and the place of a party in a voice message.",
+        "id": "Saya bisa memahami tanggal, jam, dan tempat pesta dalam pesan suara."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-th-birthday",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound in 'birthday' and 'month'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' dalam 'birthday' dan 'month'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-invitation",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a party invitation and find when and where the party is.",
+        "id": "Saya bisa membaca undangan pesta dan menemukan kapan dan di mana pestanya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-answer-invitation",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short email to answer an invitation and ask one question about the party.",
+        "id": "Saya bisa menulis email singkat untuk membalas undangan dan mengajukan satu pertanyaan tentang pestanya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-birthday",
+        "lemma": "birthday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ulang tahun"
+        },
+        "example": "When is your birthday?"
+      },
+      {
+        "id": "v-january",
+        "lemma": "January",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Januari"
+        },
+        "example": "The first of January is a holiday."
+      },
+      {
+        "id": "v-february",
+        "lemma": "February",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Februari"
+        },
+        "example": "My English class starts in February."
+      },
+      {
+        "id": "v-march",
+        "lemma": "March",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Maret"
+        },
+        "example": "My wife's birthday is in March."
+      },
+      {
+        "id": "v-april",
+        "lemma": "April",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "April"
+        },
+        "example": "We're very busy in April."
+      },
+      {
+        "id": "v-may",
+        "lemma": "May",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Mei"
+        },
+        "example": "Tasya's birthday is on the twentieth of May."
+      },
+      {
+        "id": "v-june",
+        "lemma": "June",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Juni"
+        },
+        "example": "I visit my grandparents in June."
+      },
+      {
+        "id": "v-july",
+        "lemma": "July",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Juli"
+        },
+        "example": "There isn't any school in July."
+      },
+      {
+        "id": "v-august",
+        "lemma": "August",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Agustus"
+        },
+        "example": "The seventeenth of August is a holiday in Indonesia."
+      },
+      {
+        "id": "v-september",
+        "lemma": "September",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "September"
+        },
+        "example": "He starts his new job in September."
+      },
+      {
+        "id": "v-october",
+        "lemma": "October",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Oktober"
+        },
+        "example": "Gilang's birthday is on the third of October."
+      },
+      {
+        "id": "v-november",
+        "lemma": "November",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "November"
+        },
+        "example": "We have a big meeting in November."
+      },
+      {
+        "id": "v-december",
+        "lemma": "December",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Desember"
+        },
+        "example": "The hotel is very busy in December."
+      },
+      {
+        "id": "v-month",
+        "lemma": "month",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bulan (dalam setahun)"
+        },
+        "example": "There are twelve months in a year."
+      },
+      {
+        "id": "v-year",
+        "lemma": "year",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tahun"
+        },
+        "example": "I need a new planner every year."
+      },
+      {
+        "id": "v-date",
+        "lemma": "date",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tanggal"
+        },
+        "example": "What's the date today?"
+      },
+      {
+        "id": "v-first",
+        "lemma": "first",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pertama, tanggal satu"
+        },
+        "example": "Monday is my first day at work."
+      },
+      {
+        "id": "v-second",
+        "lemma": "second",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kedua, tanggal dua"
+        },
+        "example": "The party is on the second of June."
+      },
+      {
+        "id": "v-third",
+        "lemma": "third",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ketiga, tanggal tiga"
+        },
+        "example": "March is the third month of the year."
+      },
+      {
+        "id": "v-party",
+        "lemma": "party",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pesta"
+        },
+        "example": "There are twenty people at the party."
+      },
+      {
+        "id": "v-present",
+        "lemma": "present",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kado, hadiah"
+        },
+        "example": "There's a present for Marta on the table."
+      },
+      {
+        "id": "v-invitation",
+        "lemma": "invitation",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "undangan"
+        },
+        "example": "Thank you for the invitation!"
+      },
+      {
+        "id": "v-bring",
+        "lemma": "bring",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membawa (ke sini, ke suatu acara)"
+        },
+        "example": "Can you bring some cups, please?"
+      },
+      {
+        "id": "v-holiday",
+        "lemma": "holiday",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hari libur"
+        },
+        "example": "We don't work today. It's a holiday."
+      },
+      {
+        "id": "v-happy-birthday",
+        "lemma": "Happy birthday!",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "Selamat ulang tahun!"
+        },
+        "example": "Happy birthday, Marta! This present is for you."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-prepositions-time",
+        "name": "on + date, in + month",
+        "pattern": "on + date: on the fifth of May, on 5 May. in + month: in May. at + time: at five o'clock. Write '5 May' and say 'the fifth of May'.",
+        "note": {
+          "en": "Use 'on' when there is a date. Use 'in' when there is only a month.",
+          "id": "Pakai 'on' kalau ada tanggalnya, dan 'in' kalau hanya ada nama bulan."
+        }
+      },
+      {
+        "id": "g-be-questions",
+        "name": "When is ...? Is it ...?",
+        "pattern": "When is your birthday? It's on the fifth of May. Is the party on Saturday? Yes, it is. / No, it isn't. What's the date today?",
+        "note": {
+          "en": "Put 'is' after 'when'. Do not use 'do' here.",
+          "id": "Setelah 'when' langsung pakai 'is', tanpa 'do': 'When is the party?'"
+        }
+      },
+      {
+        "id": "g-present-simple-wh",
+        "name": "What do you do on ...?",
+        "pattern": "What do you do on your birthday? What time does the party start? Where do you live?",
+        "note": {
+          "en": "With an action, use 'do' or 'does' after 'what' and 'where'.",
+          "id": "Kalau pertanyaannya tentang kegiatan, pakai 'do' atau 'does' setelah kata tanya."
+        }
+      },
+      {
+        "id": "g-how-many",
+        "name": "How many people, how many guests",
+        "pattern": "How many + people / guests / children + do you have? How many people are there?",
+        "note": {
+          "en": "'People' has no -s: how many people.",
+          "id": "'People' sudah berarti lebih dari satu orang, jadi tanpa -s."
+        }
+      },
+      {
+        "id": "g-can-requests",
+        "name": "Can you bring ...?",
+        "pattern": "Can you bring + a / some + thing? + please. Answer: OK! / Yes! / Sorry, ...",
+        "note": {
+          "en": "Use 'Can you bring ...?' when you ask for help with a party.",
+          "id": "Pakai 'Can you bring ...?' untuk meminta tolong dibawakan sesuatu. Tambahkan 'please' supaya sopan."
+        }
+      }
+    ],
+    "functions": [
+      "asking_for_dates",
+      "planning_a_party",
+      "answering_an_invitation"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-th-birthday",
+        "focus": "The 'th' sound in 'birthday' and 'month', not 't'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "birthday",
+          "month",
+          "fifth",
+          "tenth"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-months",
+      "kind": "explanation",
+      "text": {
+        "en": "There are twelve months: January, February, March, April, May, June, July, August, September, October, November, December. Write 'May', not 'may'.",
+        "id": "Nama bulan dalam bahasa Inggris mirip dengan bahasa Indonesia, tetapi ejaannya berbeda: 'March' untuk Maret, 'August' untuk Agustus. Huruf pertamanya selalu besar."
+      },
+      "examples": [
+        {
+          "en": "My birthday is in June.",
+          "id": "Ulang tahun saya bulan Juni."
+        },
+        {
+          "en": "August is a busy month.",
+          "id": "Agustus bulan yang sibuk."
+        }
+      ]
+    },
+    {
+      "id": "pr-ordinals",
+      "kind": "explanation",
+      "text": {
+        "en": "For dates, learn first (1), second (2) and third (3). Then add -th: fourth (4), sixth (6), tenth (10), fourteenth (14). Look at these five words: fifth (5), eighth (8), ninth (9), twelfth (12), twentieth (20). Then: twenty-first (21), thirtieth (30).",
+        "id": "Untuk tanggal, bahasa Inggris memakai bilangan tingkat, seperti 'pertama' dan 'kedua'. Tiga yang pertama harus dihafal. Yang lain memakai -th, dan ejaan beberapa kata berubah sedikit: 'five' menjadi 'fifth', 'eight' menjadi 'eighth', 'twelve' menjadi 'twelfth', 'twenty' menjadi 'twentieth'."
+      },
+      "examples": [
+        {
+          "en": "It's the first of March today.",
+          "id": "Hari ini tanggal satu Maret."
+        },
+        {
+          "en": "The meeting is on the twenty-second of July.",
+          "id": "Rapatnya tanggal dua puluh dua Juli."
+        }
+      ]
+    },
+    {
+      "id": "pr-say-dates",
+      "kind": "explanation",
+      "text": {
+        "en": "Write '5 May'. Say 'the fifth of May'. When you write the date, do not use 'the' and 'of'.",
+        "id": "Urutannya sama dengan bahasa Indonesia: tanggal dulu, lalu bulan. Namun, saat dibaca ada tambahan 'the' dan 'of'."
+      },
+      "examples": [
+        {
+          "en": "12 April: the twelfth of April",
+          "id": "12 April: tanggal dua belas April"
+        },
+        {
+          "en": "31 July: the thirty-first of July",
+          "id": "31 Juli: tanggal tiga puluh satu Juli"
+        }
+      ]
+    },
+    {
+      "id": "pr-on-in-at",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'on' for a date: on 5 May. Use 'in' for a month: in May. Use 'at' for a time: at five o'clock.",
+        "id": "Lihat apakah ada tanggalnya. 'On 5 May' memakai 'on', seperti hari. 'In May' memakai 'in' karena hanya ada nama bulan. Untuk jam, tetap pakai 'at'."
+      },
+      "examples": [
+        {
+          "en": "My mother's birthday is in October.",
+          "id": "Ulang tahun ibu saya bulan Oktober."
+        },
+        {
+          "en": "My father's birthday is on the ninth of July.",
+          "id": "Ulang tahun ayah saya tanggal sembilan Juli."
+        }
+      ]
+    },
+    {
+      "id": "pr-when-is",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask 'When is your birthday?' Answer 'It's on the third of June' or 'It's in June'. On that day, say 'Happy birthday!'",
+        "id": "Bahasa Indonesia berkata 'Ulang tahunmu kapan?', tetapi dalam bahasa Inggris 'when' ada di depan. Jawabannya dimulai dengan 'It's', dan tanggalnya memakai 'on'."
+      },
+      "examples": [
+        {
+          "en": "When is your son's birthday? It's on 30 January.",
+          "id": "Kapan ulang tahun anakmu? Tanggal 30 Januari."
+        }
+      ]
+    },
+    {
+      "id": "pr-what-do-you-do",
+      "kind": "explanation",
+      "text": {
+        "en": "For an action, ask 'What do you do on your birthday?' For a number, ask 'How many people are there?' Say 'people' with no -s.",
+        "id": "Untuk menanyakan kegiatan pada tanggal tertentu, pakai 'What do you do on ...?'. Untuk jumlah tamu, pakai 'How many guests' atau 'How many people', bukan 'peoples'."
+      },
+      "examples": [
+        {
+          "en": "What do you do on 1 January? We cook lunch for our family.",
+          "id": "Apa yang kalian lakukan pada 1 Januari? Kami memasak makan siang untuk keluarga."
+        },
+        {
+          "en": "How many people are there in your family? Six.",
+          "id": "Ada berapa orang di keluargamu? Enam."
+        }
+      ]
+    },
+    {
+      "id": "pr-can-you-bring",
+      "kind": "explanation",
+      "text": {
+        "en": "You have a party, and you need some cups. Ask a friend: 'Can you bring some cups, please?' You ask for a thing here, so use 'some', not 'any'.",
+        "id": "'Can you bring ...?' berarti 'Bisa bawakan ...?' atau 'Tolong bawa ..., ya'. Setelah 'bring', sebutkan bendanya dengan 'a' atau 'some'. Walaupun bentuknya pertanyaan, ini permintaan, jadi pakai 'some', bukan 'any'."
+      },
+      "examples": [
+        {
+          "en": "Can you bring some ice cream? OK!",
+          "id": "Bisa bawa es krim? Oke!"
+        },
+        {
+          "en": "Can you bring a big chair, please?",
+          "id": "Tolong bawa satu kursi besar, ya."
+        }
+      ]
+    },
+    {
+      "id": "pr-answer-invitation",
+      "kind": "culture_note",
+      "text": {
+        "en": "Answer an invitation with 'thank you' first. Then say yes or no: 'Yes, I'm free' or 'Sorry, I'm not free on Saturday.'",
+        "id": "Dalam bahasa Inggris, balasan undangan sebaiknya jelas, ya atau tidak, supaya tuan rumah tahu jumlah tamunya. Jawaban 'tidak' tetap sopan kalau diawali terima kasih dan maaf."
+      },
+      "examples": [
+        {
+          "en": "Thank you for the invitation. Sorry, I'm busy on 4 June.",
+          "id": "Terima kasih atas undangannya. Maaf, saya sibuk tanggal 4 Juni."
+        }
+      ]
+    },
+    {
+      "id": "pr-th-birthday",
+      "kind": "tip",
+      "text": {
+        "en": "Put your tongue between your teeth for 'th': birthday, month, fifth, tenth. Do not say 'birt-day' or 'mont'.",
+        "id": "Untuk 'th', letakkan ujung lidah di antara gigi, lalu embuskan udara. Dalam 'birthday', bunyi ini ada di tengah. Dalam 'month' dan 'tenth', bunyi ini ada di akhir dan sering tertukar dengan t."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-birthday-party",
+      "title": "A party in May",
+      "context": {
+        "en": "Tasya and Gilang work in the same office. It's twelve o'clock, and they have lunch.",
+        "id": "Tasya dan Gilang bekerja di kantor yang sama. Sekarang jam dua belas, dan mereka makan siang bersama."
+      },
+      "turns": [
+        {
+          "speaker": "Tasya",
+          "text": "Gilang, when is your birthday?"
+        },
+        {
+          "speaker": "Gilang",
+          "text": "It's on the third of October. And your birthday?"
+        },
+        {
+          "speaker": "Tasya",
+          "text": "It's in May, on the twentieth."
+        },
+        {
+          "speaker": "Gilang",
+          "text": "The twentieth of May? That's this Saturday!"
+        },
+        {
+          "speaker": "Tasya",
+          "text": "Yes, and there's a party at my home. Are you free?"
+        },
+        {
+          "speaker": "Gilang",
+          "text": "Yes, I am! What time does it start?"
+        },
+        {
+          "speaker": "Tasya",
+          "text": "At four o'clock in the afternoon."
+        },
+        {
+          "speaker": "Gilang",
+          "text": "How many people are there on your list?"
+        },
+        {
+          "speaker": "Tasya",
+          "text": "Twelve, but I have six glasses. Can you bring some glasses, please?"
+        },
+        {
+          "speaker": "Gilang",
+          "text": "OK, six glasses. Do you need any food?"
+        },
+        {
+          "speaker": "Tasya",
+          "text": "No, thank you. And I don't need a present!"
+        },
+        {
+          "speaker": "Gilang",
+          "text": "No present? What about a birthday cake?"
+        },
+        {
+          "speaker": "Tasya",
+          "text": "Oh, a cake? Yes, please!"
+        },
+        {
+          "speaker": "Gilang",
+          "text": "Good! See you on Saturday, Tasya!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-dates",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-dates-in-my-year",
+        "o3-party-message"
+      ],
+      "instructions": {
+        "en": "Match the words with the date.",
+        "id": "Pasangkan cara membacanya dengan tanggalnya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "the first of June",
+          "right": "1 June"
+        },
+        {
+          "left": "the second of June",
+          "right": "2 June"
+        },
+        {
+          "left": "the third of June",
+          "right": "3 June"
+        },
+        {
+          "left": "the fifth of June",
+          "right": "5 June"
+        },
+        {
+          "left": "the twelfth of June",
+          "right": "12 June"
+        },
+        {
+          "left": "the thirteenth of June",
+          "right": "13 June"
+        },
+        {
+          "left": "the twentieth of June",
+          "right": "20 June"
+        },
+        {
+          "left": "the thirtieth of June",
+          "right": "30 June"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-birthdays-and-bring"
+      ],
+      "instructions": {
+        "en": "Gilang asks you a question. Listen and choose a good answer.",
+        "id": "Gilang bertanya kepadamu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! It's Gilang. My birthday is on the third of October, and my wife's birthday is in October, too. When is your birthday?",
+      "stem": "You: \"___\"",
+      "options": [
+        "It's at four o'clock.",
+        "It's on Friday morning.",
+        "It's on the ninth of April."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Gilang asks for the date of your birthday. A birthday is on a date, such as the ninth of April.",
+        "id": "'When is your birthday?' menanyakan tanggal ulang tahunmu, jadi jawabannya tanggal dan bulan, bukan jam atau hari."
+      }
+    },
+    {
+      "id": "a03-gap-months",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-dates-in-my-year"
+      ],
+      "instructions": {
+        "en": "Type the months.",
+        "id": "Ketik nama bulannya."
+      },
+      "scoring": "deterministic",
+      "text": "January is the first month of the year.\nThe third month of the year is ___.\nThe fifth month is ___.\nThe eighth month is ___.\nThe twelfth month is ___.",
+      "answers": [
+        [
+          "March"
+        ],
+        [
+          "May"
+        ],
+        [
+          "August"
+        ],
+        [
+          "December"
+        ]
+      ],
+      "explanation": {
+        "en": "Three is March, five is May, eight is August, and twelve is December.",
+        "id": "Bulan ketiga Maret, kelima Mei, kedelapan Agustus, dan kedua belas Desember. Perhatikan ejaannya: 'March', 'August', 'December'."
+      }
+    },
+    {
+      "id": "a04-match-clues",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-invitation"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You read it and find the day, the time and the place of a party.",
+          "right": "invitation"
+        },
+        {
+          "left": "It's in a beautiful box, and it's for you on your birthday.",
+          "right": "present"
+        },
+        {
+          "left": "You don't go to work or to school on this day.",
+          "right": "holiday"
+        },
+        {
+          "left": "It starts in January and finishes in December.",
+          "right": "year"
+        },
+        {
+          "left": "There are twelve of these in a year.",
+          "right": "month"
+        },
+        {
+          "left": "There are guests, food and drinks, and people say 'Happy birthday!'",
+          "right": "party"
+        }
+      ]
+    },
+    {
+      "id": "a05-gap-on-in-at",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-dates-in-my-year"
+      ],
+      "instructions": {
+        "en": "Type 'on', 'in' or 'at'.",
+        "id": "Ketik 'on', 'in', atau 'at'."
+      },
+      "scoring": "deterministic",
+      "text": "Tasya: \"My birthday is ___ May.\"\nGilang: \"My birthday is ___ the third of October.\"\nMarta: \"My party starts ___ five o'clock.\"\nBu Ningsih: \"We don't have any classes ___ December.\"\nGilang: \"We don't work ___ 17 August.\"",
+      "answers": [
+        [
+          "in"
+        ],
+        [
+          "on"
+        ],
+        [
+          "at"
+        ],
+        [
+          "in"
+        ],
+        [
+          "on"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'in' with a month: May, December. Use 'on' with a date: the third of October, 17 August. Use 'at' with a time.",
+        "id": "'May' dan 'December' hanya nama bulan, jadi pakai 'in'. Kalau ada tanggalnya, pakai 'on'. Untuk jam, pakai 'at'."
+      }
+    },
+    {
+      "id": "a06-gap-questions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-birthdays-and-bring"
+      ],
+      "instructions": {
+        "en": "Gilang and Marta talk about her party. Read the answers. Then type 'Can', 'How many', 'What', 'When' or 'Where'. Use each one time.",
+        "id": "Gilang dan Marta mengobrol tentang pesta Marta. Bacalah jawabannya. Lalu ketik 'Can', 'How many', 'What', 'When', atau 'Where'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Gilang: \"___ is your party?\"\nMarta: \"It's on the fourth of November.\"\nGilang: \"___ time does it start?\"\nMarta: \"At five o'clock.\"\nGilang: \"___ do you live?\"\nMarta: \"At 12 Melati Street.\"\nGilang: \"___ guests do you have?\"\nMarta: \"Fifteen. ___ you bring some juice, please?\"\nGilang: \"OK! Two bottles.\"",
+      "answers": [
+        [
+          "When"
+        ],
+        [
+          "What"
+        ],
+        [
+          "Where"
+        ],
+        [
+          "How many"
+        ],
+        [
+          "Can"
+        ]
+      ],
+      "explanation": {
+        "en": "Look at the answers: a date is 'When', an address is 'Where', and a number is 'How many'. Marta asks for juice with 'Can you bring ...?'",
+        "id": "Lihat jawabannya: tanggal untuk 'When', alamat untuk 'Where', dan jumlah tamu untuk 'How many'. Marta meminta dibawakan jus, jadi dia memakai 'Can you bring ...?'"
+      }
+    },
+    {
+      "id": "a07-reorder-can-bring",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-birthdays-and-bring"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Ask a friend for help.",
+        "id": "Susun kata-kata berikut menjadi permintaan kepada seorang teman."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "some",
+        "to",
+        "bring",
+        "party",
+        "Can",
+        "the",
+        "glasses",
+        "you"
+      ],
+      "answer": "Can you bring some glasses to the party",
+      "explanation": {
+        "en": "Start with 'Can you bring'. Then say the thing, and then the place.",
+        "id": "Mulai dengan 'Can you bring', lalu bendanya, 'some glasses', dan terakhir tujuannya, 'to the party'."
+      }
+    },
+    {
+      "id": "a08-dictation-date",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-party-message"
+      ],
+      "instructions": {
+        "en": "Listen and type the sentence.",
+        "id": "Dengarkan, lalu ketik kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "My father's birthday is on the second of April.",
+      "accepted_answers": [
+        "My father's birthday is on the second of April.",
+        "My father's birthday is on 2 April.",
+        "My father's birthday is on the 2nd of April.",
+        "My father's birthday is on 2nd April.",
+        "My father's birthday is on the 2 of April."
+      ]
+    },
+    {
+      "id": "a09-pairs-th-t",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-birthday"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "both",
+          "b": "boat",
+          "focus": "TH and T"
+        },
+        {
+          "a": "faith",
+          "b": "fate",
+          "focus": "TH and T"
+        },
+        {
+          "a": "math",
+          "b": "mat",
+          "focus": "TH and T"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-th",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-birthday"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'th' in 'birthday', 'month', 'fourth', 'tenth' and 'both'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'th' dalam 'birthday', 'month', 'fourth', 'tenth', dan 'both'."
+      },
+      "scoring": "pron",
+      "text": "My birthday is on the fourth of the month. My son's birthday is on the tenth. We both have a party!",
+      "focus_phonemes": [
+        "TH"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-birthdays-and-bring",
+        "o4-th-birthday"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-birthday-party"
+    },
+    {
+      "id": "a12-speak-my-year",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-dates-in-my-year"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a new friend about three dates in your year: your birthday, a birthday in your family, and a holiday. Say each date with 'on'. For two of the dates, say one thing you or your family do on that day.",
+        "id": "Ceritakan kepada teman baru tiga tanggal dalam setahun: ulang tahunmu, ulang tahun seorang anggota keluargamu, dan satu hari libur. Sebutkan setiap tanggal dengan 'on'. Untuk dua dari tanggal itu, sebutkan satu hal yang kamu atau keluargamu lakukan pada hari itu."
+      },
+      "content_points": [
+        "the speaker's birthday, with a date",
+        "the birthday of a person in the family, with a date",
+        "a holiday, with a date",
+        "what the speaker or the family does on two of these days"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My birthday ten March. My mother July. Seventeen August holiday, play football."
+        },
+        {
+          "band": "at",
+          "text": "My birthday is on the tenth of March. I have dinner with my family. My mother's birthday is on the second of July. On the seventeenth of August we don't work, and we play football."
+        },
+        {
+          "band": "above",
+          "text": "There are three big days in my year. My birthday is on the twenty-first of April. I meet my friends at a cafe, and we eat ice cream. My father's birthday is in the same month, on the thirtieth. My sister makes a cake, and I cook fried rice for ten people! The first of January is a holiday. We don't work, and we visit my grandparents in Solo."
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-party",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-birthdays-and-bring"
+      ],
+      "instructions": {
+        "en": "Talk with Marta about birthdays and your party.",
+        "id": "Berbicaralah dengan Marta tentang ulang tahun dan pestamu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Marta is your new classmate. You have a birthday party at your home. You choose the date and the time. Ask Marta 'When is your birthday?', tell Marta about your party, and ask for help with the food or the drinks.",
+        "id": "Marta teman sekelasmu yang baru. Kamu mengadakan pesta ulang tahun di rumah, dan kamu sendiri yang menentukan tanggal dan jamnya. Tanyakan ulang tahun Marta, ceritakan pestamu, lalu minta Marta membawa makanan atau minuman."
+      },
+      "tutor_role": "Marta, a cheerful new classmate who speaks slowly and uses short sentences. Marta's birthday is on the eighth of November. On that day Marta has dinner with two sisters at a restaurant. Marta is free at the weekend and every evening. Marta says these things only when the learner asks. Marta asks one short question at a time about the learner's party: 'When is the party?', 'What time does it start?', 'How many people are there?' and 'What do you need?' When the learner asks 'Can you bring ...?', Marta says 'OK!' and asks for the number: 'How many bottles?' At the end Marta says the date and the time of the party and says 'Thank you for the invitation!'",
+      "learner_role": {
+        "en": "Yourself, with a birthday party this month",
+        "id": "Dirimu sendiri, yang bulan ini mengadakan pesta ulang tahun"
+      },
+      "goals": [
+        {
+          "en": "Ask for Marta's birthday: 'When is your birthday?'",
+          "id": "Tanyakan ulang tahun Marta: 'When is your birthday?'"
+        },
+        {
+          "en": "Ask about that day: 'What do you do on your birthday?'",
+          "id": "Tanyakan kegiatannya pada hari itu: 'What do you do on your birthday?'"
+        },
+        {
+          "en": "Say the date and the time of your party: 'It's on the fifth of June, at four o'clock.'",
+          "id": "Sebutkan tanggal dan jam pestamu: 'It's on the fifth of June, at four o'clock.'"
+        },
+        {
+          "en": "Ask Marta for help: 'Can you bring some juice, please?'",
+          "id": "Minta tolong kepada Marta: 'Can you bring some juice, please?'"
+        },
+        {
+          "en": "Say how many people there are: 'There are ten people.'",
+          "id": "Sebutkan jumlah orangnya: 'There are ten people.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-prepositions-time",
+        "g-be-questions",
+        "g-can-requests",
+        "g-present-simple-wh"
+      ],
+      "target_vocab_ids": [
+        "v-birthday",
+        "v-bring",
+        "v-party"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-office-list",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-invitation"
+      ],
+      "instructions": {
+        "en": "This is a note on the office wall. Read it and complete the sentence.",
+        "id": "Ini pengumuman di dinding kantor. Bacalah, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "OUR BIRTHDAYS\nTasya: 20 May\nGilang: 3 October\nLilis: 9 May\nJohan: 28 October\nReni: 6 August\n\nThere's one party for the birthdays in each month. It's on the first Friday of the month, at four o'clock.",
+      "stem": "The party on the first Friday of October is for ___.",
+      "options": [
+        "Tasya and Lilis",
+        "Gilang and Johan",
+        "Gilang and Reni"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "There are two birthdays in October: 3 October and 28 October. They are Gilang's and Johan's birthdays.",
+        "id": "Satu pesta untuk semua yang berulang tahun pada bulan itu. Pada bulan Oktober ada Gilang (tanggal 3) dan Johan (tanggal 28)."
+      }
+    },
+    {
+      "id": "a15-read-set-invitation",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-invitation"
+      ],
+      "instructions": {
+        "en": "Read the invitation. Then answer the questions.",
+        "id": "Bacalah undangan ini, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "A BIRTHDAY PARTY FOR BU NINGSIH!\n\nHello, class! Our English teacher has a birthday in September, and we have a party.\n\nDate: Saturday, 16 September\nTime: 3.30 to 5.30 in the afternoon\nPlace: Marta's house, 12 Melati Street, opposite the park\n\nWe have a cake and some tea. Can you bring some fruit or some juice? We don't need any presents. There's one big present from the class.\n\nAre you free? Please call Marta. Her phone number is 555 0128.\n\nSee you at the party!\nMarta and Gilang",
+      "questions": [
+        {
+          "stem": "When is the party?",
+          "options": [
+            "On the sixteenth of September",
+            "On the sixth of September",
+            "On the sixteenth of December"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "You read '16 September', and you say 'the sixteenth of September'.",
+            "id": "'16 September' dibaca 'the sixteenth of September'. 'Sixth' berarti tanggal enam."
+          }
+        },
+        {
+          "stem": "The party finishes at ___.",
+          "options": [
+            "half past three",
+            "half past six",
+            "half past five"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The party is from 3.30 to 5.30. It starts at half past three and finishes at half past five.",
+            "id": "Pestanya dari 3.30 sampai 5.30. Ingat, 'half past five' berarti setengah enam."
+          }
+        },
+        {
+          "stem": "Marta: \"Can you bring ___, please?\"",
+          "options": [
+            "a present",
+            "six bananas",
+            "a birthday cake"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The guests bring fruit or juice, and bananas are fruit. The cake and the present are there.",
+            "id": "Tamu diminta membawa buah atau jus, dan pisang termasuk buah. Kue dan kado sudah ada."
+          }
+        },
+        {
+          "stem": "Bu Ningsih is ___.",
+          "options": [
+            "a teacher",
+            "Marta's mother",
+            "a student in the class"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The invitation is from the students. It says 'our English teacher'.",
+            "id": "Undangan ini dari para murid, dan pestanya untuk guru bahasa Inggris mereka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-gilang",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-party-message"
+      ],
+      "instructions": {
+        "en": "This is a voice message from Gilang to Marta. Listen, then answer the questions.",
+        "id": "Ini pesan suara dari Gilang untuk Marta. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Marta! It's Gilang. My son's birthday party is on the twenty-fifth of June. It's a Sunday. The party starts at half past two. It isn't at our home this year. It's at the cafe behind the school. We have a very big cake, but we don't have any ice cream. Can you bring some, please?",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "What's the date of the party?",
+          "options": [
+            "15 June",
+            "25 June",
+            "25 July"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Twenty-fifth is 25, and fifteenth is 15. The month is June, not July.",
+            "id": "'The twenty-fifth of June' adalah tanggal 25 Juni. Tanggal 15 adalah 'the fifteenth'."
+          }
+        },
+        {
+          "stem": "The party starts at ___.",
+          "options": [
+            "1.30",
+            "3.30",
+            "2.30"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The party starts at half past two. 'Half past two' is 2.30, not 1.30.",
+            "id": "'Half past two' berarti lewat tiga puluh menit dari jam dua, yaitu setengah tiga."
+          }
+        },
+        {
+          "stem": "Where is the party?",
+          "options": [
+            "At a cafe",
+            "At Gilang's home",
+            "At a school"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The cafe is behind the school. The party isn't at Gilang's home this year.",
+            "id": "Tahun ini pestanya tidak di rumah Gilang, tetapi di kafe di belakang sekolah."
+          }
+        },
+        {
+          "stem": "Gilang: \"Marta, we need ___.\"",
+          "options": [
+            "a big cake",
+            "some ice cream",
+            "a present"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "They have a cake, but they don't have any ice cream.",
+            "id": "Kuenya sudah ada. Yang belum ada adalah es krim, dan Gilang meminta Marta membawanya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-answer",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-answer-invitation"
+      ],
+      "instructions": {
+        "en": "Write a short email to Marta.",
+        "id": "Tulislah email singkat untuk Marta."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "This is an email from Marta: 'Hi! My birthday party is on Saturday, 4 November, at my home. Are you free?' Write a short email to Marta. Say hello and thank you for the invitation. Say yes or no. Ask one question about the party, such as the time, the place, the guests or the food. End with your name.",
+        "id": "Ini email dari Marta: 'Hi! My birthday party is on Saturday, 4 November, at my home. Are you free?' Tulis balasan singkat untuknya. Sapa Marta dan ucapkan terima kasih atas undangannya. Jawab ya atau tidak. Ajukan satu pertanyaan tentang pestanya, misalnya tentang jam, tempat, tamu, atau makanannya. Tutup dengan namamu."
+      },
+      "content_points": [
+        "a greeting to Marta",
+        "thank you for the invitation",
+        "yes or no: free or not free on that day",
+        "one question about the party",
+        "a name at the end"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "marta thank you. i free 4 november. what time party"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Marta! Thank you for the invitation. Yes, I'm free on 4 November. What time does the party start? See you on Saturday! Dewi"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Marta! Happy birthday, and thank you very much for the invitation. Yes, I'm free on Saturday, 4 November. I work in the morning, but I finish at one o'clock. I don't have your address. Where do you live? And how many people are there at the party? I have twenty cups and some big glasses at home. Do you need any? See you on Saturday! Yusuf"
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-on-date",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o2-dates-in-my-year",
+        "o6-answer-invitation"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My birthday is in the fifth of May.",
+      "accepted_answers": [
+        "My birthday is on the fifth of May.",
+        "My birthday is on 5 May.",
+        "My birthday is the fifth of May.",
+        "My birthday is on the 5th of May.",
+        "My birthday is on 5th May."
+      ],
+      "error_category": "preposition",
+      "explanation": {
+        "en": "There is a date here, and a date needs 'on'. Use 'in' for a month: 'in May'.",
+        "id": "Di sini ada tanggalnya, jadi pakai 'on'. 'In' hanya untuk nama bulan tanpa tanggal: 'in May'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-on-in-at",
+      "a06-gap-questions",
+      "a16-listen-set-gilang",
+      "a15-read-set-invitation",
+      "a12-speak-my-year",
+      "a17-write-answer",
+      "a18-fix-on-date"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-prepositions-time",
+      "g-be-questions",
+      "g-present-simple-wh",
+      "g-how-many",
+      "g-can-requests"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-birthday"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-month"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-date"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-first"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-second"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-third"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-present"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-invitation"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bring"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-holiday"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-prepositions-time"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-can-requests"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th-birthday"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
