@@ -1,0 +1,1281 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u19",
+  "level": "A1",
+  "sequence": 19,
+  "title": {
+    "en": "We don't have any eggs",
+    "id": "Telurnya habis"
+  },
+  "theme": "groceries",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u18"
+  ],
+  "objectives": [
+    {
+      "id": "o1-check-what-we-need",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can check with someone at home what we have and what we need to buy.",
+        "id": "Saya bisa mengecek bersama orang di rumah apa yang masih ada dan apa yang perlu dibeli."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-my-kitchen",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say what there is in my kitchen and what is missing for a meal.",
+        "id": "Saya bisa menyebutkan apa yang ada di dapur saya dan apa yang kurang untuk memasak."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-food-and-numbers",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can note the food and the numbers when people plan their shopping.",
+        "id": "Saya bisa mencatat bahan makanan dan jumlahnya saat orang merencanakan belanja."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-last-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say all the last sounds in 'milk' and 'eggs'.",
+        "id": "Saya bisa mengucapkan semua bunyi terakhir dalam 'milk' dan 'eggs'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-dinner-messages",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read messages between two people about food for dinner.",
+        "id": "Saya bisa membaca pesan antara dua orang tentang bahan untuk makan malam."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-shopping-list",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a shopping list with numbers for a family meal.",
+        "id": "Saya bisa menulis daftar belanja beserta jumlahnya untuk makan bersama keluarga."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-some",
+        "lemma": "some",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sejumlah, beberapa (jumlahnya tidak disebut)"
+        },
+        "example": "There's some milk in the fridge."
+      },
+      {
+        "id": "v-any",
+        "lemma": "any",
+        "pos": "determiner",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "satu pun, sama sekali (dalam pertanyaan dan kalimat 'tidak')"
+        },
+        "example": "We don't have any bread."
+      },
+      {
+        "id": "v-need",
+        "lemma": "need",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membutuhkan, perlu"
+        },
+        "example": "I need two eggs for my breakfast."
+      },
+      {
+        "id": "v-how-many",
+        "lemma": "how many",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berapa (jumlah)"
+        },
+        "example": "How many chairs do we need?"
+      },
+      {
+        "id": "v-kilo",
+        "lemma": "kilo",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kilo, kilogram"
+        },
+        "example": "A kilo of rice, please."
+      },
+      {
+        "id": "v-packet",
+        "lemma": "packet",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bungkus"
+        },
+        "example": "There are three packets of noodles in the cupboard."
+      },
+      {
+        "id": "v-tomato",
+        "lemma": "tomato",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tomat"
+        },
+        "example": "The tomatoes at the market are very cheap."
+      },
+      {
+        "id": "v-potato",
+        "lemma": "potato",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kentang"
+        },
+        "example": "I like fish with potatoes."
+      },
+      {
+        "id": "v-onion",
+        "lemma": "onion",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bawang bombai"
+        },
+        "example": "There's a small onion on the table."
+      },
+      {
+        "id": "v-garlic",
+        "lemma": "garlic",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bawang putih"
+        },
+        "example": "My father likes rice with garlic."
+      },
+      {
+        "id": "v-chilli",
+        "lemma": "chilli",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "cabai"
+        },
+        "example": "There are two chillies in this salad."
+      },
+      {
+        "id": "v-oil",
+        "lemma": "oil",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "minyak (untuk memasak)"
+        },
+        "example": "There's a bottle of oil next to the salt."
+      },
+      {
+        "id": "v-salt",
+        "lemma": "salt",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "garam"
+        },
+        "example": "This soup is good, but it needs some salt."
+      },
+      {
+        "id": "v-flour",
+        "lemma": "flour",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tepung terigu"
+        },
+        "example": "A bakery needs flour every day."
+      },
+      {
+        "id": "v-butter",
+        "lemma": "butter",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mentega"
+        },
+        "example": "I eat bread with butter."
+      },
+      {
+        "id": "v-cheese",
+        "lemma": "cheese",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "keju"
+        },
+        "example": "A cheese sandwich, please."
+      },
+      {
+        "id": "v-meat",
+        "lemma": "meat",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "daging"
+        },
+        "example": "My sister doesn't eat meat."
+      },
+      {
+        "id": "v-carrot",
+        "lemma": "carrot",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "wortel"
+        },
+        "example": "There are some carrots in the salad."
+      },
+      {
+        "id": "v-shopping-list",
+        "lemma": "shopping list",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "daftar belanja"
+        },
+        "example": "The shopping list is on the fridge."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-some-any",
+        "name": "some and any",
+        "pattern": "We have some + eggs / milk. We need some + eggs / milk. We don't have any + eggs / milk. Do we have any + eggs / milk?",
+        "note": {
+          "en": "Use 'some' in a sentence with no 'not'. Use 'any' with 'not' and in questions.",
+          "id": "Pakai 'some' dalam kalimat positif, dan 'any' dalam kalimat 'tidak' atau pertanyaan."
+        }
+      },
+      {
+        "id": "g-how-many",
+        "name": "How many ... do we need?",
+        "pattern": "How many + word with -s + do we need / do we have? Answer: Six. / Two kilos. a kilo of potatoes, two kilos of rice, a packet of flour, a bottle of oil.",
+        "note": {
+          "en": "'How many' asks for a number. The next word has -s: how many eggs.",
+          "id": "'How many' menanyakan jumlah. Benda setelahnya memakai -s: 'how many eggs'."
+        }
+      },
+      {
+        "id": "g-there-is-negative",
+        "name": "There isn't any, there aren't any",
+        "pattern": "There isn't any + salt / milk. There aren't any + eggs / onions.",
+        "note": {
+          "en": "Use 'aren't' for a word with -s. Use 'isn't' for salt, oil or milk.",
+          "id": "Pakai 'aren't' untuk kata dengan -s, dan 'isn't' untuk 'salt', 'oil', atau 'milk'."
+        }
+      },
+      {
+        "id": "g-present-simple-dont",
+        "name": "We don't have, we don't need",
+        "pattern": "I / We + don't have any + food. I / We + don't need any + food.",
+        "note": {
+          "en": "Put 'don't' before 'have' and 'need'.",
+          "id": "Letakkan 'don't' sebelum 'have' dan 'need'."
+        }
+      },
+      {
+        "id": "g-present-simple-do-questions",
+        "name": "Do we have ...? Do we need ...?",
+        "pattern": "Do we have any + food? Do we need any + food? Yes, we do. / No, we don't. What do we need?",
+        "note": {
+          "en": "Start with 'Do we'. Answer with 'Yes, we do' or 'No, we don't'.",
+          "id": "Mulai pertanyaan dengan 'Do we', lalu jawab dengan 'Yes, we do' atau 'No, we don't'."
+        }
+      }
+    ],
+    "functions": [
+      "checking_what_is_needed",
+      "talking_about_quantity"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-lk-milk",
+        "focus": "Both last sounds in 'milk': 'l' and 'k'",
+        "phonemes": [
+          "L",
+          "K"
+        ],
+        "examples": [
+          "milk",
+          "a glass of milk"
+        ]
+      },
+      {
+        "id": "p-gz-eggs",
+        "focus": "Both last sounds in 'eggs': 'g' and 'z'",
+        "phonemes": [
+          "G",
+          "Z"
+        ],
+        "examples": [
+          "eggs",
+          "bags"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-food-words",
+      "kind": "explanation",
+      "text": {
+        "en": "Use -s for two or more tomatoes, potatoes, onions, carrots or eggs. Do not use -s with oil, salt, flour, butter, cheese, meat or garlic.",
+        "id": "Tomat, kentang, dan wortel bisa dihitung satu per satu, jadi bentuk jamaknya memakai -s atau -es: 'tomatoes', 'potatoes'. Minyak, garam, tepung, dan daging tidak memakai -s. 'Garlic' juga tidak, walaupun 'onions' memakainya."
+      },
+      "examples": [
+        {
+          "en": "I like potatoes and carrots.",
+          "id": "Saya suka kentang dan wortel."
+        },
+        {
+          "en": "There's garlic in this soup.",
+          "id": "Ada bawang putih di sup ini."
+        }
+      ]
+    },
+    {
+      "id": "pr-some",
+      "kind": "explanation",
+      "text": {
+        "en": "'Some eggs' is two eggs or more, but you don't say the number. Use 'some' after 'we have', 'we need' and 'there is'.",
+        "id": "'Some' dipakai kalau jumlahnya tidak disebut. Bahasa Indonesia sering tidak memerlukan kata ini: 'We have some milk' cukup menjadi 'Kita punya susu'."
+      },
+      "examples": [
+        {
+          "en": "We have some rice.",
+          "id": "Kita punya beras."
+        },
+        {
+          "en": "There are some onions in the box.",
+          "id": "Ada beberapa bawang bombai di dalam kotak."
+        }
+      ]
+    },
+    {
+      "id": "pr-any",
+      "kind": "explanation",
+      "text": {
+        "en": "Use 'any' with 'don't', 'isn't' and 'aren't'. Use it in questions too: 'Do we have any milk?'",
+        "id": "Dalam kalimat 'tidak' dan dalam pertanyaan, 'some' berganti menjadi 'any'. Jadi, 'Kita tidak punya telur' menjadi 'We don't have any eggs'."
+      },
+      "examples": [
+        {
+          "en": "We don't have any cheese.",
+          "id": "Kita tidak punya keju."
+        },
+        {
+          "en": "Do we have any chillies? Yes, we do.",
+          "id": "Kita punya cabai? Punya."
+        }
+      ]
+    },
+    {
+      "id": "pr-there-isnt",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'there aren't any onions' for a word with -s. Say 'there isn't any salt' for a word with no -s.",
+        "id": "'Tidak ada' punya dua bentuk. Pilih 'there aren't any' untuk kata dengan -s, dan 'there isn't any' untuk kata tanpa -s."
+      },
+      "examples": [
+        {
+          "en": "There aren't any tomatoes at home.",
+          "id": "Tidak ada tomat di rumah."
+        },
+        {
+          "en": "There isn't any oil in this bottle.",
+          "id": "Tidak ada minyak di botol ini."
+        }
+      ]
+    },
+    {
+      "id": "pr-need",
+      "kind": "explanation",
+      "text": {
+        "en": "A cake with no sugar? You need some sugar! Say 'we need', not 'we are need'. With 'not', say 'we don't need'.",
+        "id": "'Need' berarti membutuhkan atau perlu. Setelahnya langsung bendanya, tanpa 'are': 'we need sugar'. Untuk 'tidak perlu', katakan 'we don't need'."
+      },
+      "examples": [
+        {
+          "en": "I need some flour for the cake.",
+          "id": "Saya perlu tepung untuk kue itu."
+        },
+        {
+          "en": "We don't need any bread today.",
+          "id": "Hari ini kita tidak perlu roti."
+        }
+      ]
+    },
+    {
+      "id": "pr-how-many",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask for a number with 'How many': 'How many eggs do we need?' The word after 'many' has -s. For a price, ask 'How much is it?'",
+        "id": "Dua pertanyaan ini sama-sama bisa diterjemahkan dengan 'berapa'. 'How many' menanyakan jumlah barang, dan bendanya memakai -s. 'How much is it?' menanyakan harga."
+      },
+      "examples": [
+        {
+          "en": "How many carrots do we need? Four.",
+          "id": "Kita perlu berapa wortel? Empat."
+        },
+        {
+          "en": "How many eggs do we have? Two.",
+          "id": "Kita punya berapa telur? Dua."
+        }
+      ]
+    },
+    {
+      "id": "pr-kilo-of",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'a kilo of potatoes', 'a packet of flour' and 'a bottle of oil'. For two or more, say 'two kilos of rice'.",
+        "id": "Di antara ukuran dan bahannya ada kata 'of': 'sekilo kentang' menjadi 'a kilo of potatoes'. Untuk dua atau lebih, akhiran -s ada pada ukurannya: 'two kilos of rice'."
+      },
+      "examples": [
+        {
+          "en": "We need a packet of salt.",
+          "id": "Kita perlu sebungkus garam."
+        },
+        {
+          "en": "There are two bottles of milk in the fridge.",
+          "id": "Ada dua botol susu di kulkas."
+        }
+      ]
+    },
+    {
+      "id": "pr-milk-eggs",
+      "kind": "tip",
+      "text": {
+        "en": "Say two sounds at the end of 'milk': 'l' and 'k'. Say two sounds at the end of 'eggs' and 'bags': 'g' and 'z'.",
+        "id": "Jangan sampai satu bunyinya hilang. Ucapkan l dan k dalam 'milk', serta g dan z dalam 'eggs' dan 'bags'. Jangan sisipkan vokal seperti 'milek'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-saturday-kitchen",
+      "title": "What do we need?",
+      "context": {
+        "en": "Endah and Yanto are married. It's Saturday morning, and they are in the kitchen. Yanto has a pen and a notebook.",
+        "id": "Endah dan Yanto suami istri. Sabtu pagi ini mereka ada di dapur. Yanto memegang pena dan buku catatan."
+      },
+      "turns": [
+        {
+          "speaker": "Endah",
+          "text": "Yanto, do we have any potatoes?"
+        },
+        {
+          "speaker": "Yanto",
+          "text": "Yes, we have some. But there aren't any carrots."
+        },
+        {
+          "speaker": "Endah",
+          "text": "OK. We need some carrots for the soup."
+        },
+        {
+          "speaker": "Yanto",
+          "text": "How many carrots do we need?"
+        },
+        {
+          "speaker": "Endah",
+          "text": "Five, please. And how many eggs do we have?"
+        },
+        {
+          "speaker": "Yanto",
+          "text": "Sorry, there aren't any eggs in the fridge."
+        },
+        {
+          "speaker": "Endah",
+          "text": "Oh! We need eight eggs for the cake."
+        },
+        {
+          "speaker": "Yanto",
+          "text": "Eight eggs? That's a very big cake!"
+        },
+        {
+          "speaker": "Endah",
+          "text": "Yes! My parents are our guests on Sunday, and they like cake."
+        },
+        {
+          "speaker": "Yanto",
+          "text": "Do we need any flour?"
+        },
+        {
+          "speaker": "Endah",
+          "text": "Yes, we do. Two packets, please."
+        },
+        {
+          "speaker": "Yanto",
+          "text": "Carrots, eggs and flour. Anything else?"
+        },
+        {
+          "speaker": "Endah",
+          "text": "No, thank you. We have some butter and some sugar."
+        },
+        {
+          "speaker": "Yanto",
+          "text": "Good! Here's our shopping list."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-food",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-kitchen"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "potato",
+          "right": "kentang"
+        },
+        {
+          "left": "onion",
+          "right": "bawang bombai"
+        },
+        {
+          "left": "garlic",
+          "right": "bawang putih"
+        },
+        {
+          "left": "chilli",
+          "right": "cabai"
+        },
+        {
+          "left": "carrot",
+          "right": "wortel"
+        },
+        {
+          "left": "flour",
+          "right": "tepung terigu"
+        },
+        {
+          "left": "cheese",
+          "right": "keju"
+        },
+        {
+          "left": "meat",
+          "right": "daging"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-check-what-we-need",
+        "o3-food-and-numbers"
+      ],
+      "instructions": {
+        "en": "Yanto is in the kitchen. Listen and choose a good answer.",
+        "id": "Yanto sedang di dapur. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "We have some flour and some sugar, but there isn't any butter. What do we need for the cake?",
+      "stem": "You: \"___\"",
+      "options": [
+        "We need some flour.",
+        "We need some butter.",
+        "We don't need any butter."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "There is flour and sugar at home, but no butter. The cake needs it.",
+        "id": "Tepung dan gula sudah ada. Yang belum ada adalah mentega: 'there isn't any butter'."
+      }
+    },
+    {
+      "id": "a03-gap-food",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-my-kitchen"
+      ],
+      "instructions": {
+        "en": "Endah talks about her food. Look at the Indonesian word and type the English word.",
+        "id": "Endah bercerita tentang bahan masakannya. Lihat kata bahasa Indonesia dalam kurung, lalu ketik kata bahasa Inggrisnya."
+      },
+      "scoring": "deterministic",
+      "text": "Endah: \"I need some ___ (daging) and three ___ (bawang bombai) for dinner.\"\nEndah: \"This soup needs some ___ (garam).\"\nEndah: \"Do we have any ___ (mentega) for the bread?\"",
+      "answers": [
+        [
+          "meat"
+        ],
+        [
+          "onions"
+        ],
+        [
+          "salt"
+        ],
+        [
+          "butter"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'three', add -s: onions. Meat, salt and butter have no -s.",
+        "id": "Setelah 'three', 'onion' memakai -s. 'Meat', 'salt', dan 'butter' tidak memakai -s."
+      }
+    },
+    {
+      "id": "a04-gap-have-some-any",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-check-what-we-need",
+        "o2-my-kitchen"
+      ],
+      "instructions": {
+        "en": "This is the food in Kiki's kitchen. Type 'have some' or 'don't have any'.",
+        "id": "Ini bahan makanan di dapur Kiki. Ketik 'have some' atau 'don't have any'."
+      },
+      "scoring": "deterministic",
+      "text": "Rice: yes\nOnions: no\nOil: no\nChillies: yes\n\nKiki: \"We ___ rice, but we ___ onions.\"\nKiki: \"We ___ chillies, but we ___ oil.\"",
+      "answers": [
+        [
+          "have some"
+        ],
+        [
+          "don't have any",
+          "do not have any"
+        ],
+        [
+          "have some"
+        ],
+        [
+          "don't have any",
+          "do not have any"
+        ]
+      ],
+      "explanation": {
+        "en": "'Yes' on the list: have some. 'No' on the list: don't have any.",
+        "id": "Kalau bahannya ada, pakai 'some'. Setelah 'don't have', 'some' berganti menjadi 'any'."
+      }
+    },
+    {
+      "id": "a05-gap-there-isnt",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-my-kitchen"
+      ],
+      "instructions": {
+        "en": "Lukman talks about his kitchen. Type 'is', 'are', 'isn't' or 'aren't'. Use each word one time.",
+        "id": "Lukman bercerita tentang dapurnya. Ketik 'is', 'are', 'isn't', atau 'aren't'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Lukman: \"In my cupboard, there ___ some salt, but there ___ any garlic.\"\nLukman: \"In my fridge, there ___ some eggs, but there ___ any tomatoes.\"",
+      "answers": [
+        [
+          "is"
+        ],
+        [
+          "isn't",
+          "is not"
+        ],
+        [
+          "are"
+        ],
+        [
+          "aren't",
+          "are not"
+        ]
+      ],
+      "explanation": {
+        "en": "Salt and garlic have no -s: is, isn't. Eggs and tomatoes have -s: are, aren't. 'Any' is with 'not'.",
+        "id": "'Salt' dan 'garlic' tanpa -s, jadi 'is' atau 'isn't'. 'Eggs' dan 'tomatoes' memakai 'are' atau 'aren't'. Kata 'any' menandai kalimat 'tidak'."
+      }
+    },
+    {
+      "id": "a06-gap-questions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-check-what-we-need"
+      ],
+      "instructions": {
+        "en": "Read the answers. Then type 'Are', 'Do', 'How many' or 'How much' in the questions. Use each one time.",
+        "id": "Bacalah jawabannya. Lalu lengkapi pertanyaannya dengan 'Are', 'Do', 'How many', atau 'How much'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Lukman: \"___ potatoes do we need?\"\nKiki: \"Six.\"\nLukman: \"___ we have any oil?\"\nKiki: \"No, we don't.\"\nLukman: \"___ there any chillies in the fridge?\"\nKiki: \"Yes, there are.\"\nLukman: \"___ is this cheese?\"\nShop assistant: \"It's forty thousand rupiah.\"",
+      "answers": [
+        [
+          "How many"
+        ],
+        [
+          "Do"
+        ],
+        [
+          "Are"
+        ],
+        [
+          "How much"
+        ]
+      ],
+      "explanation": {
+        "en": "'Six' is a number of potatoes: How many. 'Forty thousand rupiah' is a price: How much. 'We don't' answers 'Do we ...?'",
+        "id": "'Six' adalah jumlah kentang, jadi 'How many'. 'Forty thousand rupiah' adalah harga, jadi 'How much'. Jawaban 'we don't' cocok dengan 'Do we', dan 'there are' dengan 'Are there'."
+      }
+    },
+    {
+      "id": "a07-gap-numbers-of-things",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o3-food-and-numbers",
+        "o6-shopping-list"
+      ],
+      "instructions": {
+        "en": "Type the word in brackets. Add -s or -es where you need it.",
+        "id": "Ketik kata dalam kurung. Tambahkan -s atau -es jika perlu."
+      },
+      "scoring": "deterministic",
+      "text": "Kiki: \"How many ___ (egg) do we need?\"\nLukman: \"Ten. And six ___ (tomato).\"\nKiki: \"OK. And two ___ (kilo) of rice?\"\nLukman: \"Yes, please. And there isn't any ___ (oil).\"",
+      "answers": [
+        [
+          "eggs"
+        ],
+        [
+          "tomatoes"
+        ],
+        [
+          "kilos"
+        ],
+        [
+          "oil"
+        ]
+      ],
+      "explanation": {
+        "en": "Use -s after 'how many' and after a number. Write 'tomatoes' with -es. 'Oil' has no -s.",
+        "id": "Setelah 'how many' dan setelah angka, bendanya memakai -s. 'Tomato' memakai -es. 'Oil' tidak bisa dihitung satu per satu, jadi tanpa -s."
+      }
+    },
+    {
+      "id": "a08-reorder-how-many",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-check-what-we-need"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "need",
+        "onions",
+        "do",
+        "the",
+        "many",
+        "for",
+        "we",
+        "How",
+        "soup"
+      ],
+      "answer": "How many onions do we need for the soup",
+      "explanation": {
+        "en": "Start with 'How many' and the thing: 'How many onions'. Then say 'do we need', and at the end 'for the soup'.",
+        "id": "Mulai dengan 'How many' dan bendanya, lalu 'do we need'. Bahasa Indonesia berkata 'Kita perlu berapa ...?', tetapi dalam bahasa Inggris 'How many' ada di depan."
+      }
+    },
+    {
+      "id": "a09-dictation-kilos",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-food-and-numbers"
+      ],
+      "instructions": {
+        "en": "Listen and type the sentence.",
+        "id": "Dengarkan, lalu ketik kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "We need two kilos of potatoes.",
+      "accepted_answers": [
+        "We need two kilos of potatoes.",
+        "We need 2 kilos of potatoes."
+      ]
+    },
+    {
+      "id": "a10-read-aloud-endings",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-last-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say all the last sounds in 'milk', 'eggs', 'bags' and 'packets'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan semua bunyi terakhir dalam 'milk', 'eggs', 'bags', dan 'packets'."
+      },
+      "scoring": "pron",
+      "text": "There's some milk, but there aren't any eggs. We have three bags of rice and two packets of salt.",
+      "focus_phonemes": [
+        "L",
+        "K",
+        "G",
+        "Z",
+        "S"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-check-what-we-need",
+        "o4-last-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-saturday-kitchen"
+    },
+    {
+      "id": "a12-speak-my-kitchen",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-my-kitchen"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You cook dinner for your family today, and a friend helps you. Tell your friend what's for dinner. Say what you have in your kitchen: two things with 'some'. Say what you don't have: two things with 'any'. Then say what you need, with a number, a kilo, a packet or a bottle.",
+        "id": "Hari ini kamu memasak makan malam untuk keluargamu, dan seorang teman membantumu. Katakan apa menu makan malamnya. Sebutkan dua bahan yang ada di dapurmu dengan 'some', dan dua bahan yang tidak ada dengan 'any'. Lalu sebutkan apa yang kamu perlukan beserta jumlahnya, misalnya dalam kilo, bungkus, atau botol."
+      },
+      "content_points": [
+        "what is for dinner",
+        "two things there are in the kitchen, with 'some'",
+        "two things that are missing, with 'not' and 'any'",
+        "what the speaker needs, with a number or a kilo, packet or bottle"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Dinner soup. I have carrot, potato. No onion, no salt. Need onion."
+        },
+        {
+          "band": "at",
+          "text": "Dinner today is chicken soup. I have some carrots and some potatoes. But I don't have any onions, and there isn't any salt. I need two onions and a packet of salt."
+        },
+        {
+          "band": "above",
+          "text": "Dinner today is fried rice with eggs and vegetables. There's some rice in the cupboard, and there are some carrots and chillies in the fridge. But I don't have any eggs, and there isn't any oil in the bottle. There are six people in my family. I need six eggs, a small bottle of oil and some garlic. We don't need any meat this evening."
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-list",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-check-what-we-need"
+      ],
+      "instructions": {
+        "en": "Talk with Lukman and make a shopping list.",
+        "id": "Berbicaralah dengan Lukman dan buatlah daftar belanja."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and your brother Lukman live in the same flat. Four friends are your guests for dinner this evening. You make fried rice with eggs. You have the shopping list, and Lukman is next to the fridge. Ask Lukman what there is, and say what you need.",
+        "id": "Kamu dan saudaramu, Lukman, tinggal di apartemen yang sama. Malam ini empat teman makan malam di tempat kalian, dan menunya nasi goreng telur. Kamu memegang daftar belanja, sedangkan Lukman berdiri di sebelah kulkas. Tanyakan apa yang ada, lalu sebutkan apa yang perlu dibeli."
+      },
+      "tutor_role": "Lukman, the learner's friendly brother, who speaks slowly and uses short sentences. In the kitchen there are two kilos of rice, three eggs, some garlic and some salt. There aren't any tomatoes or chillies, and there isn't any oil. Lukman says what there is only when the learner asks. He uses 'some' and 'any': 'Yes, we have some garlic', 'No, there isn't any oil'. If the learner asks 'How many eggs do we need?', he says 'Six, one egg for each person. We have three.' When the learner names a food for the list, he asks for the number: 'How many tomatoes do we need?' or 'One bottle?' He asks one question at a time. When there are three things on the list, he asks 'Anything else?' and then 'What's on our list?'",
+      "learner_role": {
+        "en": "Yourself, with the shopping list",
+        "id": "Dirimu sendiri, pemegang daftar belanja"
+      },
+      "goals": [
+        {
+          "en": "Ask about two foods: 'Do we have any eggs?'",
+          "id": "Tanyakan dua bahan makanan: 'Do we have any eggs?'"
+        },
+        {
+          "en": "Ask for a number: 'How many eggs do we need?'",
+          "id": "Tanyakan jumlahnya: 'How many eggs do we need?'"
+        },
+        {
+          "en": "Say what you need, with a number: 'We need six tomatoes.'",
+          "id": "Sebutkan yang kalian perlukan beserta jumlahnya: 'We need six tomatoes.'"
+        },
+        {
+          "en": "Say one thing you don't need: 'We don't need any rice.'",
+          "id": "Sebutkan satu bahan yang tidak perlu dibeli: 'We don't need any rice.'"
+        },
+        {
+          "en": "At the end, say the list: 'Three eggs, a bottle of oil and six tomatoes.'",
+          "id": "Di akhir, sebutkan isi daftarnya: 'Three eggs, a bottle of oil and six tomatoes.'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-some-any",
+        "g-how-many",
+        "g-present-simple-do-questions",
+        "g-present-simple-dont"
+      ],
+      "target_vocab_ids": [
+        "v-need",
+        "v-how-many",
+        "v-any",
+        "v-shopping-list"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-cake-note",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-dinner-messages"
+      ],
+      "instructions": {
+        "en": "Endah makes a cake today. Read her list and the message from Yanto. Then choose.",
+        "id": "Hari ini Endah membuat kue. Bacalah daftarnya dan pesan dari Yanto, lalu pilih jawabannya."
+      },
+      "scoring": "deterministic",
+      "passage": "FOR THE CAKE\n4 eggs\n1 packet of flour\nsome butter\nsome sugar\n\nHi, Endah! I'm in the kitchen. There are two eggs in the fridge. We have some butter and some sugar, but there isn't any flour.\nYanto",
+      "stem": "What does Endah need from the shop?",
+      "options": [
+        "Four eggs and some butter",
+        "A packet of flour and some sugar",
+        "Two eggs and a packet of flour"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "The cake needs four eggs, and there are two at home. There isn't any flour. Butter and sugar are at home.",
+        "id": "Kue itu perlu empat telur, dan di rumah ada dua, jadi kurang dua lagi. Tepung tidak ada, sedangkan mentega dan gula sudah ada."
+      }
+    },
+    {
+      "id": "a15-read-set-messages",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-dinner-messages"
+      ],
+      "instructions": {
+        "en": "Kiki and Lukman are brother and sister. They live in the same flat. Read their messages. Then answer the questions.",
+        "id": "Kiki dan Lukman kakak beradik dan tinggal di apartemen yang sama. Bacalah pesan mereka, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Kiki: Hi, Lukman! I'm at the market. Do we have any potatoes for dinner?\n\nLukman: Yes, we do. There are five big potatoes.\n\nKiki: Good, that's fine for the soup. And carrots?\n\nLukman: Sorry, we don't have any carrots.\n\nKiki: OK, I need six carrots and some meat. Anything else?\n\nLukman: Yes! There isn't any salt in the kitchen.\n\nKiki: Lukman, the salt is on the shelf, behind the oil!\n\nLukman: Oh, here it is! But we need some rice for breakfast.\n\nKiki: OK, two kilos. See you at five!",
+      "questions": [
+        {
+          "stem": "Kiki needs ___ from the market.",
+          "options": [
+            "potatoes, carrots and salt",
+            "carrots, meat and rice",
+            "meat, rice and potatoes"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "They have potatoes and salt at home. They don't have any carrots, and they need meat and rice.",
+            "id": "Kentang dan garam sudah ada di rumah. Yang perlu dibeli adalah wortel, daging, dan beras."
+          }
+        },
+        {
+          "stem": "How many potatoes do they need for the soup?",
+          "options": [
+            "Five",
+            "Six",
+            "Two"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "There are five at home, and Kiki says 'that's fine for the soup'. Six is for carrots, and two is for kilos of rice.",
+            "id": "Di rumah ada lima kentang, dan menurut Kiki itu cukup untuk sup. Enam adalah jumlah wortel, dan dua adalah kilo beras."
+          }
+        },
+        {
+          "stem": "Lukman's kitchen: which sentence is true?",
+          "options": [
+            "\"There isn't any salt.\"",
+            "\"There are some carrots.\"",
+            "\"There's some oil.\""
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The salt is behind the oil. Salt and oil are both in the kitchen.",
+            "id": "Garamnya ada di belakang minyak, jadi garam dan minyak sama-sama ada di dapur. Lukman hanya belum melihat garamnya."
+          }
+        },
+        {
+          "stem": "The rice is for ___.",
+          "options": [
+            "the soup",
+            "the morning",
+            "dinner"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Lukman says 'for breakfast', and breakfast is in the morning.",
+            "id": "Beras itu untuk sarapan ('breakfast'), jadi untuk pagi hari, bukan untuk makan malam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-kiki",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-food-and-numbers"
+      ],
+      "instructions": {
+        "en": "This is a voice message from Kiki to Lukman. Listen, then answer the questions.",
+        "id": "Ini pesan suara dari Kiki untuk Lukman. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Lukman! It's Kiki. Here's our shopping list for the salad. We need eight tomatoes and three onions. We have some cheese, but we don't have any oil. One small bottle, please. For breakfast we need twelve eggs. We don't need any bread. There are two bags on the kitchen table. Thank you!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Which list is right?",
+          "options": [
+            "8 tomatoes, 3 onions, cheese, 12 eggs",
+            "8 tomatoes, 3 onions, 1 bottle of oil, 12 eggs",
+            "3 tomatoes, 8 onions, 1 bottle of oil, 2 eggs"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "They need eight tomatoes, three onions, oil and twelve eggs. They have some cheese.",
+            "id": "Yang diperlukan adalah delapan tomat, tiga bawang bombai, sebotol minyak, dan dua belas telur. Keju sudah ada."
+          }
+        },
+        {
+          "stem": "Kiki has some ___ at home.",
+          "options": [
+            "cheese and bread",
+            "oil and eggs",
+            "bread and oil"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She says 'We have some cheese', and there are two bags of bread on the table.",
+            "id": "Kiki punya keju, dan ada dua kantong roti di meja dapur. Minyak dan telur masih perlu dibeli."
+          }
+        },
+        {
+          "stem": "Kiki: \"We need ___ for breakfast.\"",
+          "options": [
+            "some tomatoes",
+            "some bread",
+            "some eggs"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The tomatoes are for the salad. They have bread. The eggs are for breakfast.",
+            "id": "Tomat untuk salad, dan roti sudah ada. Telurnya untuk sarapan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-list",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-shopping-list"
+      ],
+      "instructions": {
+        "en": "Write a message with a shopping list.",
+        "id": "Tulislah pesan yang berisi daftar belanja."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You have four guests for dinner on Saturday. Your brother is at the market. Write a message to your brother. Write what's for dinner. Then write four things you need, with a number or a kilo, packet or bottle. Write one thing you don't need, with 'any'.",
+        "id": "Hari Sabtu ada empat tamu yang makan malam di rumahmu, dan sekarang kakakmu ada di pasar. Tulis pesan untuknya. Tulis menu makan malamnya. Lalu tulis empat bahan yang kamu perlukan beserta jumlahnya, misalnya dalam kilo, bungkus, atau botol. Tulis juga satu bahan yang tidak perlu dibeli dengan 'any'."
+      },
+      "content_points": [
+        "what is for dinner",
+        "four things to buy",
+        "a number, kilo, packet or bottle with each thing",
+        "one thing they don't need, with 'any'"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "dinner soup. need potato, carrot 4, chicken. rice no"
+        },
+        {
+          "band": "at",
+          "text": "Hi! Dinner on Saturday is chicken soup. We need a chicken, six potatoes, four carrots and a packet of salt. We don't need any rice. Thank you!"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Dimas! We have four guests on Saturday, and dinner is fish with potatoes and a big salad. Here's our shopping list: two kilos of fish, two kilos of potatoes, ten tomatoes, three onions and a small bottle of oil. There aren't any chillies at home. Five chillies, please! We don't need any garlic or salt. We have some in the cupboard. Thank you very much!"
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-some",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-shopping-list",
+        "o1-check-what-we-need"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "We don't have some flour, but we have some butter.",
+      "accepted_answers": [
+        "We don't have any flour, but we have some butter.",
+        "We do not have any flour, but we have some butter.",
+        "We have no flour, but we have some butter.",
+        "We don't have flour, but we have some butter.",
+        "We do not have flour, but we have some butter."
+      ],
+      "error_category": "quantifier_countability",
+      "explanation": {
+        "en": "After 'don't have', use 'any', not 'some'. After 'we have', 'some' is right.",
+        "id": "Setelah 'don't have', pakai 'any'. 'Some' di bagian kedua sudah benar, karena kalimatnya positif."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-have-some-any",
+      "a07-gap-numbers-of-things",
+      "a16-listen-set-kiki",
+      "a15-read-set-messages",
+      "a12-speak-my-kitchen",
+      "a17-write-list",
+      "a18-fix-some"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-some-any",
+      "g-how-many",
+      "g-there-is-negative",
+      "g-present-simple-dont",
+      "g-present-simple-do-questions"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-some"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-any"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-need"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-how-many"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-packet"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-tomato"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-onion"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-garlic"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-flour"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-shopping-list"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-some-any"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-how-many"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-lk-milk"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-gz-eggs"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
