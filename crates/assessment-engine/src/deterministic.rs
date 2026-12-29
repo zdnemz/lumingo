@@ -143,9 +143,12 @@ pub fn score_dictation(response: &str, accepted: &[String]) -> f64 {
 }
 
 /// 1 when the rewritten sentence equals an accepted answer after normalisation, otherwise 0.
+/// A missing or extra comma, semicolon or colon is not a grammar mistake, so
+/// they do not count. An apostrophe does ("my parents' house").
 pub fn score_error_correction(response: &str, accepted: &[String]) -> f64 {
-    let given = normalize(response);
-    if !given.is_empty() && accepted.iter().any(|a| normalize(a) == given) {
+    let bare = |text: &str| normalize(&text.replace([',', ';', ':'], " "));
+    let given = bare(response);
+    if !given.is_empty() && accepted.iter().any(|a| bare(a) == given) {
         1.0
     } else {
         0.0
@@ -170,6 +173,20 @@ mod tests {
     fn a_set_scores_the_share_correct_and_an_empty_set_scores_zero() {
         assert_eq!(score_share(3, 4), 0.75);
         assert_eq!(score_share(0, 0), 0.0);
+    }
+
+    #[test]
+    fn a_correction_ignores_commas_but_not_apostrophes() {
+        let accepted = s(&["When it rains, I stay at my parents' house."]);
+        let score = |text: &str| score_error_correction(text, &accepted);
+        assert_eq!(
+            score("when it rains I stay at my parents\u{2019} house"),
+            1.0
+        );
+        assert_eq!(score("When it rains , I stay at my parents' house."), 1.0);
+        assert_eq!(score("When it rains, I stay at my parents house."), 0.0);
+        assert_eq!(score("When it rains, I stays at my parents' house."), 0.0);
+        assert_eq!(score(","), 0.0);
     }
 
     #[test]
