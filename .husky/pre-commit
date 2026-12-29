@@ -1,7 +1,7 @@
 # Runs on every `git commit` in this repository.
 #
-# 1. lint-staged formats and fixes only the staged files (rustfmt on Rust,
-#    eslint --fix on the web app) and stages the result again.
+# 1. lint-staged formats only the staged Rust files with rustfmt and stages the
+#    result again.
 # 2. scripts/verify.sh runs the same checks as .github/workflows/ci.yml, so a
 #    green commit is a green push.
 #
@@ -10,21 +10,18 @@
 #
 # The quick mode of scripts/verify.sh runs exactly these commands:
 #   scripts/check-case-collisions.mjs
-#   scripts/check-export-only.mjs
 #   scripts/check-docs.mjs
 #   scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
 #   scripts/check-bench-contract.mjs
 #   cargo fmt --all -- --check
 #   scripts/check-license-register.mjs
-#   pnpm --dir apps/web lint
-#   pnpm --dir apps/web typecheck
 #
 # Skip everything:
 #   git commit --no-verify                   (CI still runs every check)
 cd "$(git rev-parse --show-toplevel)" || exit 1
 
 if ! command -v pnpm >/dev/null 2>&1; then
-    echo "pre-commit: pnpm is not on PATH. Install it (the web app needs it) and commit again." >&2
+    echo "pre-commit: pnpm is not on PATH. Install it (the hook tooling needs it) and commit again." >&2
     exit 1
 fi
 

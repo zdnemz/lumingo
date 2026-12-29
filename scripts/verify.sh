@@ -11,17 +11,14 @@
 #
 # The quick mode runs exactly these commands:
 #   scripts/check-case-collisions.mjs
-#   scripts/check-export-only.mjs
 #   scripts/check-docs.mjs
 #   scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
 #   scripts/check-bench-contract.mjs
 #   cargo fmt --all -- --check
 #   scripts/check-license-register.mjs
-#   pnpm --dir apps/web lint
-#   pnpm --dir apps/web typecheck
 #
-# The full mode adds clippy, the tests, the build and the dependency license
-# checks; the quick mode skips them, so a quick commit can still fail CI.
+# The full mode adds clippy, the tests and the dependency license check; the
+# quick mode skips them, so a quick commit can still fail CI.
 #
 # The benchmark report's check reads the result files the report names and
 # holds the numbers the report quotes to them — the soak section's, the
@@ -44,11 +41,6 @@ else
     quick=0
 fi
 
-if ! command -v pnpm >/dev/null 2>&1; then
-    echo "pre-commit: pnpm is not on PATH. Install it (the web app needs it) and commit again." >&2
-    exit 1
-fi
-
 started=$(date +%s)
 current=""
 on_exit() {
@@ -67,22 +59,15 @@ step() {
 }
 
 if [ "$quick" = 1 ]; then
-    printf 'pre-commit: LUMINGO_PRECOMMIT=quick — running: scripts/check-case-collisions.mjs, scripts/check-export-only.mjs, scripts/check-docs.mjs, scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md, scripts/check-bench-contract.mjs, cargo fmt --all -- --check, scripts/check-license-register.mjs, pnpm --dir apps/web lint, pnpm --dir apps/web typecheck.\n'
-    printf 'pre-commit: clippy, the tests, the build and the dependency license checks are skipped.\n'
+    printf 'pre-commit: LUMINGO_PRECOMMIT=quick — running: scripts/check-case-collisions.mjs, scripts/check-docs.mjs, scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md, scripts/check-bench-contract.mjs, cargo fmt --all -- --check, scripts/check-license-register.mjs.\n'
+    printf 'pre-commit: clippy, the tests and the dependency license check are skipped.\n'
 fi
 
 # First, because it is instant and because the mistake it catches is invisible
-# on this machine: TypeScript strips the extension before resolving an import,
-# so `KeyGuide.tsx` and `keyGuide.ts` are one module on Windows, where CI runs,
-# while this file system keeps them apart.
+# on this machine: two paths that differ only in case are one file on Windows,
+# where CI runs, while this file system keeps them apart.
 step "no two tracked paths differ only in case"
 node scripts/check-case-collisions.mjs
-
-# The web app is a static export and the Rust server embeds it, so nothing in
-# apps/web may need a Node server at run time. This runs in the quick mode too:
-# it is a second or two of work and it catches a break before the build does.
-step "the web export must not need a server feature"
-node scripts/check-export-only.mjs
 
 # The release documents state facts about the code, so they must still say the
 # truth. This runs in the quick mode too: it is a second of work, and a
@@ -124,44 +109,12 @@ if [ "$quick" = 0 ]; then
     step "cargo test --workspace"
     cargo test --workspace
 
-    step "the generated TypeScript types are up to date"
-    if ! git diff --quiet -- apps/web/src/generated \
-        || [ -n "$(git ls-files --others --exclude-standard -- apps/web/src/generated)" ]; then
-        printf 'The tests regenerated apps/web/src/generated and it differs from what is committed.\n'
-        printf 'Stage it and commit again: git add apps/web/src/generated\n' >&2
-        git status --short -- apps/web/src/generated >&2
-        false
-    fi
-
     if command -v cargo-deny >/dev/null 2>&1; then
         step "cargo deny check licenses"
         cargo deny check licenses
     else
         printf '\n==> skipped: cargo deny (not installed). Install with: cargo install cargo-deny --locked\n'
     fi
-
-    step "pnpm install --frozen-lockfile (root tooling)"
-    pnpm install --frozen-lockfile
-
-    step "pnpm --dir apps/web install --frozen-lockfile"
-    pnpm --dir apps/web install --frozen-lockfile
-fi
-
-step "pnpm --dir apps/web lint"
-pnpm --dir apps/web lint
-
-step "pnpm --dir apps/web typecheck"
-pnpm --dir apps/web typecheck
-
-if [ "$quick" = 0 ]; then
-    step "pnpm --dir apps/web test"
-    pnpm --dir apps/web test
-
-    step "pnpm --dir apps/web build"
-    pnpm --dir apps/web build
-
-    step "pnpm --dir apps/web run check:licenses"
-    pnpm --dir apps/web run check:licenses
 fi
 
 current=""
