@@ -1,0 +1,1358 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u26",
+  "level": "A2",
+  "sequence": 26,
+  "title": {
+    "en": "Have you ever eaten durian?",
+    "id": "Kamu pernah makan durian?"
+  },
+  "theme": "new_experiences",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u25"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-a-visitor",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a visitor about experiences and ask how it was.",
+        "id": "Saya bisa menanyakan pengalaman seorang tamu dan bagaimana kesannya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-done-never-done",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can talk about something special I have done and something I have never done.",
+        "id": "Saya bisa bercerita tentang hal istimewa yang pernah saya lakukan dan hal yang belum pernah saya lakukan."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-traveller-story",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand which things a traveller has tried and which was the best.",
+        "id": "Saya bisa memahami hal apa saja yang pernah dicoba seorang pelancong dan mana yang terbaik."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-v-sound",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'v' sound in 'have you ever' and 'never'.",
+        "id": "Saya bisa mengucapkan bunyi 'v' dalam 'have you ever' dan 'never'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-a-list",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a visitor's list of things to try in Indonesia and see what is done and what is not.",
+        "id": "Saya bisa membaca daftar hal yang ingin dicoba seorang wisatawan di Indonesia dan mengetahui mana yang sudah dan belum dilakukan."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-three-things",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to a foreign friend about three things they should try here.",
+        "id": "Saya bisa menulis pesan kepada teman dari luar negeri tentang tiga hal yang sebaiknya dicoba di sini."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-try",
+        "lemma": "try",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mencoba, mencicipi"
+        },
+        "example": "Try this sauce. My mother made it."
+      },
+      {
+        "id": "v-taste",
+        "lemma": "taste",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "terasa, rasanya"
+        },
+        "example": "This soup tastes a little strange."
+      },
+      {
+        "id": "v-strong-smell",
+        "lemma": "strong smell",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bau yang kuat, bau yang menyengat"
+        },
+        "example": "There's a strong smell in the fridge."
+      },
+      {
+        "id": "v-sweet",
+        "lemma": "sweet",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "manis"
+        },
+        "example": "Is your coffee sweet enough?"
+      },
+      {
+        "id": "v-sour",
+        "lemma": "sour",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "asam, kecut"
+        },
+        "example": "These oranges are very sour."
+      },
+      {
+        "id": "v-bitter",
+        "lemma": "bitter",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "pahit"
+        },
+        "example": "Some green vegetables taste bitter."
+      },
+      {
+        "id": "v-salty",
+        "lemma": "salty",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "asin"
+        },
+        "example": "The fish was too salty for me."
+      },
+      {
+        "id": "v-spicy",
+        "lemma": "spicy",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pedas"
+        },
+        "example": "Is the chicken spicy?"
+      },
+      {
+        "id": "v-awful",
+        "lemma": "awful",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sangat tidak enak, buruk sekali"
+        },
+        "example": "The weather was awful last week."
+      },
+      {
+        "id": "v-amazing",
+        "lemma": "amazing",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "luar biasa, menakjubkan"
+        },
+        "example": "The view from the bridge is amazing."
+      },
+      {
+        "id": "v-night-market",
+        "lemma": "night market",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pasar malam"
+        },
+        "example": "We bought socks at the night market."
+      },
+      {
+        "id": "v-traditional-dance",
+        "lemma": "traditional dance",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tari tradisional"
+        },
+        "example": "My niece is learning a traditional dance."
+      },
+      {
+        "id": "v-go-camping",
+        "lemma": "go camping",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berkemah"
+        },
+        "example": "We go camping every June."
+      },
+      {
+        "id": "v-tent",
+        "lemma": "tent",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tenda"
+        },
+        "example": "Our tent is big enough for four people."
+      },
+      {
+        "id": "v-hold",
+        "lemma": "hold",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "memegang, menggendong"
+        },
+        "example": "Can you hold my bag for a minute?"
+      },
+      {
+        "id": "v-visitor",
+        "lemma": "visitor",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tamu, wisatawan"
+        },
+        "example": "The museum has a lot of visitors on Sundays."
+      },
+      {
+        "id": "v-experience",
+        "lemma": "experience",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pengalaman"
+        },
+        "example": "My first flight was a strange experience."
+      },
+      {
+        "id": "v-abroad",
+        "lemma": "abroad",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ke luar negeri, di luar negeri"
+        },
+        "example": "My aunt works abroad."
+      },
+      {
+        "id": "v-ever",
+        "lemma": "ever",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pernah (dalam pertanyaan)"
+        },
+        "example": "Have you ever seen snow?"
+      },
+      {
+        "id": "v-lucky-you",
+        "lemma": "Lucky you!",
+        "pos": "interjection",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "Beruntung sekali kamu!"
+        },
+        "example": "A week in Bali? Lucky you!"
+      },
+      {
+        "id": "v-no-way",
+        "lemma": "No way!",
+        "pos": "interjection",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "Masa? Yang benar?"
+        },
+        "example": "No way! You met her at the airport?"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-perfect-ever-never",
+        "name": "Have you ever ...? I've never ...",
+        "pattern": "Have you ever + past participle? Yes, I have. / No, I haven't. I / you / we / they + have ('ve) + past participle: I've eaten durian. he / she + has: She's been abroad. never: I've never seen snow. been to + place: He's been to Japan.",
+        "note": {
+          "en": "Use it for things in your life up to now, with no date. 'Ever' is for questions. For yes, say 'I've eaten it', with no 'ever'.",
+          "id": "Pakai bentuk ini untuk pengalaman hidup sampai sekarang, tanpa menyebut waktunya. 'Ever' hanya untuk pertanyaan. Untuk 'saya pernah makan durian', cukup katakan 'I've eaten durian'. Untuk 'belum pernah', pakai 'never'."
+        }
+      },
+      {
+        "id": "g-past-simple-be",
+        "name": "How was it? It was ...",
+        "pattern": "How was it? It was sour. How were the cakes? They were too sweet.",
+        "note": {
+          "en": "After 'Have you ever ...?', ask 'How was it?' to learn more. For two or more things, ask 'How were they?'",
+          "id": "Setelah tahu seseorang pernah melakukannya, tanyakan kesannya dengan 'How was it?'. Untuk benda jamak, pakai 'were': 'How were they?'"
+        }
+      },
+      {
+        "id": "g-superlatives",
+        "name": "the best ... I've ever ...",
+        "pattern": "the + superlative + noun + I've ever + past participle: the best soup I've ever eaten, the strangest fruit I've ever seen, the most beautiful beach I've ever been to.",
+        "note": {
+          "en": "Here 'ever' is good without a question: the best cake I've ever eaten.",
+          "id": "Dalam pola ini 'ever' boleh dipakai walaupun bukan pertanyaan. 'The best cake I've ever eaten' berarti 'kue terenak yang pernah saya makan'."
+        }
+      },
+      {
+        "id": "g-too-enough",
+        "name": "too spicy, not brave enough",
+        "pattern": "too + adjective: too spicy. not + adjective + enough: not sweet enough. enough + noun: enough chairs.",
+        "note": {
+          "en": "'Too' is before the adjective: too cold. 'Enough' is after the adjective: not brave enough.",
+          "id": "'Too' berarti 'terlalu' dan ada di depan kata sifat. 'Enough' berarti 'cukup' dan ada di belakang kata sifat: 'not brave enough'."
+        }
+      },
+      {
+        "id": "g-could-past",
+        "name": "couldn't stop, couldn't sleep",
+        "pattern": "could / couldn't + verb: It was so good. I couldn't stop!",
+        "note": {
+          "en": "Use 'couldn't' to tell what was not possible in your story.",
+          "id": "Pakai 'couldn't' untuk menceritakan hal yang tidak bisa kamu lakukan saat itu: 'I couldn't sleep'."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_experiences",
+      "reacting_to_news"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-v-ever",
+        "focus": "The 'v' in 'ever' and 'never': top teeth on the bottom lip, with your voice, not 'f' or 'p'",
+        "phonemes": [
+          "V"
+        ],
+        "examples": [
+          "have",
+          "ever",
+          "never",
+          "visitor"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-taste",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'tastes' and 'smells', use an adjective and no 'is': It tastes sweet. It smells awful.",
+        "id": "Setelah 'tastes' dan 'smells', langsung pakai kata sifat, tanpa 'is'. Bedakan 'spicy' (pedas) dengan 'hot', yang bisa berarti panas atau pedas. Karena itu, 'spicy' lebih jelas."
+      },
+      "examples": [
+        {
+          "en": "Dark chocolate tastes bitter.",
+          "id": "Cokelat hitam rasanya pahit."
+        },
+        {
+          "en": "This cheese smells strange.",
+          "id": "Keju ini baunya aneh."
+        }
+      ]
+    },
+    {
+      "id": "pr-have-you-ever",
+      "kind": "explanation",
+      "text": {
+        "en": "'Have you ever eaten durian?' asks about your whole life. The date is not important. Short answers: Yes, I have. No, I haven't.",
+        "id": "'Have you ever ...?' berarti 'Apa kamu pernah ...?'. Yang ditanyakan adalah pengalaman sepanjang hidup, bukan kapan terjadinya. Jawaban singkatnya memakai 'have', bukan 'do' atau 'did'."
+      },
+      "examples": [
+        {
+          "en": "Have you ever cooked for twenty people? Yes, I have.",
+          "id": "Kamu pernah memasak untuk dua puluh orang? Pernah."
+        },
+        {
+          "en": "Has your son ever flown? No, he hasn't.",
+          "id": "Apa anakmu pernah naik pesawat? Belum."
+        }
+      ]
+    },
+    {
+      "id": "pr-pernah",
+      "kind": "explanation",
+      "text": {
+        "en": "'Ever' is for questions. For yes, say 'I've seen snow'. For no, say 'I've never seen snow'. 'Never' is already negative, so don't use 'not' with it.",
+        "id": "Hati-hati, 'pernah' tidak selalu menjadi 'ever'. 'Saya pernah melihat salju' menjadi 'I've seen snow', bukan 'I ever saw snow'. 'Saya belum pernah melihat salju' menjadi 'I've never seen snow'. 'Never' sudah negatif, jadi jangan ditambah 'not'."
+      },
+      "examples": [
+        {
+          "en": "My uncle has worked in Malaysia.",
+          "id": "Paman saya pernah bekerja di Malaysia."
+        },
+        {
+          "en": "We've never been abroad.",
+          "id": "Kami belum pernah ke luar negeri."
+        }
+      ]
+    },
+    {
+      "id": "pr-participles",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'have', use the third form of the verb (the past participle). Some are the same as the past: tried, tasted, held, slept. Some are different: eat, ate, eaten; see, saw, seen; ride, rode, ridden; be, was, been.",
+        "id": "Setelah 'have' atau 'has', pakai bentuk ketiga kata kerja (V3 atau past participle). Yang berakhiran -ed sama dengan bentuk lampaunya. Untuk yang tidak beraturan, hafalkan tiga bentuk sekaligus, seperti 'eat, ate, eaten' dan 'see, saw, seen'."
+      },
+      "examples": [
+        {
+          "en": "I've ridden a horse on a beach.",
+          "id": "Saya pernah menunggang kuda di pantai."
+        },
+        {
+          "en": "She's never eaten jackfruit.",
+          "id": "Dia belum pernah makan nangka."
+        }
+      ]
+    },
+    {
+      "id": "pr-been-to",
+      "kind": "explanation",
+      "text": {
+        "en": "For a place you know from a visit, say 'been to': I've been to Lombok.",
+        "id": "Untuk tempat yang pernah kamu kunjungi, pakai 'been to'. 'I've been to Lombok' berarti kamu pernah ke Lombok dan sudah kembali."
+      },
+      "examples": [
+        {
+          "en": "Have you ever been to a night market?",
+          "id": "Kamu pernah ke pasar malam?"
+        }
+      ]
+    },
+    {
+      "id": "pr-how-was-it",
+      "kind": "explanation",
+      "text": {
+        "en": "First ask 'Have you ever ...?' Then ask about that one time in the past simple: When did you try it? How was it? With a date such as 'last year', use the past simple.",
+        "id": "Mulai dengan 'Have you ever ...?'. Kalau jawabannya pernah, lanjutkan dengan past simple, karena kamu sekarang membicarakan satu kejadian. Kalau ada waktunya, seperti 'last year', jangan pakai 'have'."
+      },
+      "examples": [
+        {
+          "en": "I've tried it once. It was too spicy for me.",
+          "id": "Saya pernah mencobanya sekali. Terlalu pedas buat saya."
+        },
+        {
+          "en": "We went camping last year, and I couldn't sleep.",
+          "id": "Tahun lalu kami berkemah, dan saya tidak bisa tidur."
+        }
+      ]
+    },
+    {
+      "id": "pr-the-best-ever",
+      "kind": "explanation",
+      "text": {
+        "en": "For something very special, say 'It's the best soup I've ever eaten'.",
+        "id": "Untuk sesuatu yang sangat istimewa, gabungkan 'the best' atau 'the biggest' dengan 'I've ever'."
+      },
+      "examples": [
+        {
+          "en": "That was the longest night I've ever had.",
+          "id": "Itu malam terpanjang yang pernah saya alami."
+        }
+      ]
+    },
+    {
+      "id": "pr-reactions",
+      "kind": "culture_note",
+      "text": {
+        "en": "Good news? Say 'Lucky you!' or 'That sounds amazing!' A big surprise? Say 'No way!' It's friendly, but only with people you know well.",
+        "id": "Tanggapi cerita temanmu supaya obrolan terus berjalan. 'Lucky you!' untuk kabar yang menyenangkan, 'No way!' untuk kabar yang mengejutkan. 'No way!' cukup santai, jadi jangan dipakai dalam situasi resmi. Artinya di sini bukan 'tidak ada jalan'."
+      },
+      "examples": [
+        {
+          "en": "No way! You've slept in a tent in the snow?",
+          "id": "Masa? Kamu pernah tidur di tenda di tengah salju?"
+        }
+      ]
+    },
+    {
+      "id": "pr-v-sound",
+      "kind": "tip",
+      "text": {
+        "en": "For 'v', put your top teeth on your bottom lip and use your voice. 'Very' and 'ferry' are different words.",
+        "id": "Dalam bahasa Indonesia, huruf v sering dibaca f. Dalam bahasa Inggris, bunyinya berbeda. Letakkan gigi atas di bibir bawah, lalu bersuara sampai bibirmu bergetar. Ucapkan 'have you ever' tanpa jeda."
+      },
+      "examples": [
+        {
+          "en": "Have you ever driven a van?",
+          "id": "Kamu pernah mengemudikan mobil van?"
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-first-durian",
+      "title": "The first piece",
+      "context": {
+        "en": "Nurul is at a night market in Medan with Kofi, a visitor from Ghana.",
+        "id": "Nurul sedang di pasar malam di Medan bersama Kofi, tamu dari Ghana."
+      },
+      "turns": [
+        {
+          "speaker": "Nurul",
+          "text": "Welcome to the night market, Kofi! Are you hungry?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "Always! But what's that strong smell?"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "That's durian. Have you ever eaten it?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "No, I've never tried it. Is it sweet?"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "Yes, and a little bitter. Here, take a small piece."
+        },
+        {
+          "speaker": "Kofi",
+          "text": "Thank you. Hmm. Oh! It smells awful, but it tastes amazing!"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "My husband couldn't eat it at first. Now he buys two every week."
+        },
+        {
+          "speaker": "Kofi",
+          "text": "And what about you? Have you ever eaten anything strange?"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "Yes, I have. I ate fried insects in Thailand two years ago."
+        },
+        {
+          "speaker": "Kofi",
+          "text": "No way! How were they?"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "Not bad, but too salty. Have you ever been to Thailand?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "No, never. This is my first time in Asia."
+        },
+        {
+          "speaker": "Nurul",
+          "text": "Lucky you! You have a lot of good food in front of you."
+        },
+        {
+          "speaker": "Kofi",
+          "text": "This is the best fruit I've ever eaten. Can I take some to my hotel?"
+        },
+        {
+          "speaker": "Nurul",
+          "text": "Oh no, please don't! One small piece, and the whole hotel can smell it."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-tastes",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-a-visitor",
+        "o3-traveller-story"
+      ],
+      "instructions": {
+        "en": "How do these things taste? Match the food with the word.",
+        "id": "Bagaimana rasanya? Pasangkan makanan dan minuman ini dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "black coffee with no sugar",
+          "right": "bitter"
+        },
+        {
+          "left": "a spoon of honey",
+          "right": "sweet"
+        },
+        {
+          "left": "a very young mango",
+          "right": "sour"
+        },
+        {
+          "left": "sea water",
+          "right": "salty"
+        },
+        {
+          "left": "noodles with ten chillies",
+          "right": "spicy"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-ingrid",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-traveller-story"
+      ],
+      "instructions": {
+        "en": "Ingrid is a visitor in Bogor. Listen, then complete the sentence.",
+        "id": "Ingrid adalah tamu di Bogor. Dengarkan, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Ingrid! I'm at the market with my host family. They gave me a small green fruit, and I put all of it in my mouth. Now they're laughing at my face, and I'm eating sugar from a spoon!",
+      "stem": "The green fruit was very ___.",
+      "options": [
+        "sweet",
+        "sour",
+        "salty"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Ingrid made a funny face, and then she needed sugar. So the fruit was sour.",
+        "id": "Wajah Ingrid jadi lucu dan dia langsung makan gula. Jadi, buah itu asam ('sour'). Kalau buahnya manis, dia tidak memerlukan gula."
+      }
+    },
+    {
+      "id": "a03-gap-participles",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-done-never-done"
+      ],
+      "instructions": {
+        "en": "Kofi talks about his life. Type the verb in brackets in the right form.",
+        "id": "Kofi bercerita tentang hidupnya. Ketik kata kerja dalam kurung dalam bentuk yang tepat."
+      },
+      "scoring": "deterministic",
+      "text": "\"I've ___ (see) elephants many times, and I've ___ (ride) a horse on a beach. But I've never ___ (sleep) in a tent, because I'm afraid of snakes. My sister isn't. She has ___ (hold) one! She has also ___ (be) to ten countries, and she has ___ (try) the street food in all of them.\"",
+      "answers": [
+        [
+          "seen"
+        ],
+        [
+          "ridden"
+        ],
+        [
+          "slept"
+        ],
+        [
+          "held"
+        ],
+        [
+          "been"
+        ],
+        [
+          "tried"
+        ]
+      ],
+      "explanation": {
+        "en": "After 'have' and 'has', use the third form: seen, ridden, slept, held, been, tried.",
+        "id": "Setelah 'have' dan 'has', pakai bentuk ketiga. 'Slept', 'held', dan 'tried' sama dengan bentuk lampaunya. 'Seen', 'ridden', dan 'been' berbeda, jadi perlu dihafal."
+      }
+    },
+    {
+      "id": "a04-reorder-tent",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-a-visitor"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question for a visitor.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan untuk seorang tamu."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "slept",
+        "you",
+        "a",
+        "ever",
+        "Have",
+        "tent",
+        "in"
+      ],
+      "answer": "Have you ever slept in a tent",
+      "explanation": {
+        "en": "Start with 'Have you'. Put 'ever' before the verb.",
+        "id": "Mulai dengan 'Have you'. 'Ever' ada tepat di depan kata kerja 'slept'."
+      }
+    },
+    {
+      "id": "a05-choose-pernah",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-done-never-done"
+      ],
+      "instructions": {
+        "en": "A visitor asks about snow. How do you say 'Saya pernah melihat salju'?",
+        "id": "Seorang tamu bertanya tentang salju. Bagaimana kamu mengatakan 'Saya pernah melihat salju'?"
+      },
+      "scoring": "deterministic",
+      "stem": "\"___ It was in Turkey, on a work trip.\"",
+      "options": [
+        "I ever saw snow.",
+        "I've ever seen snow.",
+        "I've seen snow."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Use 'ever' in the question, but not in the answer 'I've seen snow'.",
+        "id": "'Ever' dipakai dalam pertanyaan. Untuk pernyataan 'pernah', cukup pakai 'have' dan bentuk ketiga: 'I've seen snow'."
+      }
+    },
+    {
+      "id": "a06-shadow-durian",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-a-visitor",
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Say a clear 'v' in 'ever' and 'never'.",
+        "id": "Dengarkan setiap baris lalu tirukan. Ucapkan v dengan jelas dalam 'ever' dan 'never'."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-first-durian"
+    },
+    {
+      "id": "a07-gap-dance",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-a-visitor"
+      ],
+      "instructions": {
+        "en": "Sari and Omar talk at work. Type one word in each gap: 'did', 'ever', 'have', 'never' or 'was'. Use each word one time.",
+        "id": "Sari dan Omar mengobrol di kantor. Ketik satu kata di setiap bagian kosong: 'did', 'ever', 'have', 'never', atau 'was'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Sari: \"Have you ___ seen a traditional dance from Bali?\"\nOmar: \"Yes, I ___. I saw one in Ubud with my parents.\"\nSari: \"Lucky you! I've ___ been to Bali. When ___ you go?\"\nOmar: \"Last August. There were fifty dancers, and the music ___ amazing.\"",
+      "answers": [
+        [
+          "ever"
+        ],
+        [
+          "have"
+        ],
+        [
+          "never"
+        ],
+        [
+          "did"
+        ],
+        [
+          "was"
+        ]
+      ],
+      "explanation": {
+        "en": "'Have you ever' asks about a life. 'When did you go?' asks about one time, so it is in the past simple.",
+        "id": "'Have you ever' menanyakan pengalaman, jadi jawaban singkatnya 'Yes, I have'. 'When did you go?' menanyakan satu waktu tertentu, jadi memakai past simple."
+      }
+    },
+    {
+      "id": "a08-read-aloud-vivi",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'v' with your voice, not 'f' or 'p'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi v dengan suara, bukan f atau p."
+      },
+      "scoring": "pron",
+      "text": "Have you ever visited a village in Vietnam? I've never been there, but my neighbour Vivi has. She loved every evening.",
+      "focus_phonemes": [
+        "V"
+      ]
+    },
+    {
+      "id": "a09-read-set-hannah",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-a-list"
+      ],
+      "instructions": {
+        "en": "Hannah put this list on her host family's fridge. Read it, then answer the questions.",
+        "id": "Hannah menempelkan daftar ini di kulkas keluarga tempat dia menginap. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THINGS TO TRY IN INDONESIA\nby Hannah, from Germany\n\n1. Eat durian. I've tried it twice. The first time was awful. The second time, I couldn't stop!\n2. See a traditional dance. I've seen three: in Solo, in Ubud and in Padang. The dancers in Padang danced with plates in their hands. I was afraid for the plates!\n3. Sleep in a tent on a mountain. I went camping with Dewi's family in July. We had a tent, but it was too cold. Nobody slept, so we sat in the car all night.\n4. Hold a snake. I had a chance at the zoo in Surabaya. The snake was very quiet. I wasn't! In the end Dewi held it.\n5. Cook rendang. I've watched Dewi's mother three times, and I've eaten a lot of it. She never lets me near the pan.\n6. Ride in a becak. I've done this one in Yogyakarta, and I've also driven one! The driver sat in my seat and laughed.\n\nI'm flying home in ten days. What should I do first?",
+      "questions": [
+        {
+          "stem": "How many of the six things has Hannah really done?",
+          "options": [
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She has eaten durian, seen a dance and ridden in a becak. She didn't sleep in the tent, Dewi held the snake, and she hasn't cooked.",
+            "id": "Hannah sudah makan durian, menonton tari tradisional, dan naik becak. Dia belum benar-benar tidur di tenda, belum memegang ular (Dewi yang memegangnya), dan belum memasak rendang."
+          }
+        },
+        {
+          "stem": "What does Hannah think about durian now?",
+          "options": [
+            "She likes it a lot.",
+            "It smells too strong.",
+            "Once was enough for her."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The first time was awful, but the second time she couldn't stop.",
+            "id": "Pengalaman pertamanya buruk, tetapi kali kedua dia tidak bisa berhenti makan. Artinya, sekarang dia suka."
+          }
+        },
+        {
+          "stem": "Why does Hannah write \"I wasn't!\" about the snake?",
+          "options": [
+            "She made it angry.",
+            "She couldn't find it.",
+            "She was afraid of it."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The snake was quiet, but Hannah wasn't quiet. She was afraid and made a lot of noise, so Dewi held it.",
+            "id": "Ularnya tenang, tetapi Hannah tidak. Dia ketakutan dan berisik, jadi akhirnya Dewi yang memegangnya."
+          }
+        },
+        {
+          "stem": "What happened on the mountain?",
+          "options": [
+            "Hannah slept badly in the tent.",
+            "The night was too cold for the tent.",
+            "The family didn't have a tent."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "They had a tent, but it was too cold. They sat in the car.",
+            "id": "Mereka punya tenda, tetapi udaranya terlalu dingin. Tidak ada yang tidur, dan mereka duduk di mobil sepanjang malam."
+          }
+        },
+        {
+          "stem": "How can Dewi's mother help Hannah with number 5?",
+          "options": [
+            "She can let Hannah cook.",
+            "She can make more rendang.",
+            "She can show her again."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Hannah has watched three times and eaten a lot. She has never cooked it, because Dewi's mother does everything.",
+            "id": "Hannah sudah tiga kali menonton dan sering memakannya. Yang belum pernah adalah memasaknya, karena ibu Dewi tidak pernah membiarkannya mendekati wajan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a10-match-reactions",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-ask-a-visitor"
+      ],
+      "instructions": {
+        "en": "Your friends tell you some news. Match the news with a good answer.",
+        "id": "Teman-temanmu menyampaikan kabar. Pasangkan setiap kabar dengan tanggapan yang cocok."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "I have two free tickets to Japan!",
+          "right": "Lucky you! Can I be the second person?"
+        },
+        {
+          "left": "I held a snake last week. It was three metres long.",
+          "right": "No way! Were you afraid?"
+        },
+        {
+          "left": "We tried the new cafe. The coffee was awful.",
+          "right": "Oh, thanks. I won't go there, then."
+        },
+        {
+          "left": "I've never seen the sea.",
+          "right": "Really? Let's drive to the beach on Sunday!"
+        },
+        {
+          "left": "I couldn't sleep in the tent. It was too cold.",
+          "right": "Poor you! Go home and have a nap."
+        }
+      ]
+    },
+    {
+      "id": "a11-speak-one-and-never",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-done-never-done"
+      ],
+      "instructions": {
+        "en": "Speak for about forty-five seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh lima detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're with a group of visitors from different countries. Everyone tells the group two things. First, tell them about something special you've done: food, a trip, an animal, a dance. When was it, and how was it? Then tell them about something you've never done. Why not? Would you like to try it?",
+        "id": "Kamu sedang bersama sekelompok tamu dari berbagai negara. Setiap orang menceritakan dua hal. Pertama, ceritakan hal istimewa yang pernah kamu lakukan, misalnya makanan, perjalanan, hewan, atau tarian. Kapan itu, dan bagaimana rasanya? Lalu ceritakan hal yang belum pernah kamu lakukan. Mengapa belum? Apa kamu ingin mencobanya?"
+      },
+      "content_points": [
+        "something special the speaker has done, with 'I've'",
+        "when it was and how it was, in the past simple",
+        "something the speaker has never done",
+        "a reason, or whether the speaker would like to try it"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I ever go to Komodo island. Very hot. I see komodo, big. I never go to abroad. Ticket expensive."
+        },
+        {
+          "band": "at",
+          "text": "I've been to Komodo Island. I went there with my brother three years ago. It was very hot, but it was amazing. We saw six dragons, and one was longer than my bed! I've never been abroad, because the tickets are too expensive. I'd like to go to Japan and see the snow."
+        },
+        {
+          "band": "above",
+          "text": "I've done a lot of small things, but only one really big thing. I've slept in a tent on Mount Rinjani. It was in 2021, with four friends from work. The first night was terrible, because the wind was very strong and I couldn't feel my feet. But in the morning we opened the tent, and there was a blue lake below us. It was the most beautiful place I've ever seen. And what have I never done? Well, don't laugh, but I've never eaten durian! I'm from Medan, and my whole family loves it. For me, the smell is too strong. I'd like to try it one day, but I'm not brave enough at the moment."
+        }
+      ],
+      "min_words": 25,
+      "max_words": 140
+    },
+    {
+      "id": "a12-listen-set-diego",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-traveller-story"
+      ],
+      "instructions": {
+        "en": "Diego is from Chile. He is talking on a radio programme for visitors. Listen, then answer the questions.",
+        "id": "Diego berasal dari Chile. Dia berbicara dalam acara radio untuk wisatawan. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, I'm Diego, and this is my third week in Indonesia. I've eaten durian, jackfruit and snake fruit. The durian was too strong for me. Sorry, everyone! In Lombok, I slept in a tent on the beach, and at two in the morning the sea came in. We laughed until breakfast. But the best thing wasn't a beach. It was a night market in Makassar. An old man gave me fish soup and a chair, and we talked for two hours with only ten words of English. I've never held a snake. And I'm happy about that!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Which of these has Diego never done?",
+          "options": [
+            "Eaten snake fruit",
+            "Slept near the sea",
+            "Held a snake"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "He has eaten snake fruit (salak), and he slept on the beach. But he has never held a snake.",
+            "id": "'Snake fruit' adalah buah salak, dan Diego sudah memakannya. Yang belum pernah dia lakukan adalah memegang ular."
+          }
+        },
+        {
+          "stem": "How was the night in the tent?",
+          "options": [
+            "Dry and quiet",
+            "Wet but funny",
+            "Cold and sad"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The sea came into the tent, so it was wet. But they laughed until breakfast.",
+            "id": "Air laut masuk ke tenda, jadi mereka basah. Tetapi mereka tertawa sampai waktu sarapan."
+          }
+        },
+        {
+          "stem": "What was the best thing on Diego's trip?",
+          "options": [
+            "An evening at a market",
+            "A morning on a beach",
+            "A meal in a hotel"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He says the best thing wasn't a beach. It was a night market in Makassar.",
+            "id": "Diego berkata yang terbaik bukan pantai, melainkan pasar malam di Makassar."
+          }
+        },
+        {
+          "stem": "Why did Diego like that evening?",
+          "options": [
+            "The soup wasn't too spicy.",
+            "The old man spoke good English.",
+            "He enjoyed his time with the old man."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "They had only ten words, but they talked for two hours. He says nothing about spicy soup.",
+            "id": "Mereka hanya punya sepuluh kata bahasa Inggris, tetapi mengobrol dua jam. Diego senang karena keramahan orang itu, bukan karena bahasa Inggrisnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13-gap-rahmat",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-done-never-done",
+        "o5-read-a-list"
+      ],
+      "instructions": {
+        "en": "Read about Rahmat. Type one word in each gap: 'abroad', 'camping', 'experience', 'tent' or 'visitors'. Use each word one time.",
+        "id": "Bacalah tentang Rahmat. Ketik satu kata di setiap bagian kosong: 'abroad', 'camping', 'experience', 'tent', atau 'visitors'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "My cousin Rahmat is a forest guide in North Sumatra. Every week he meets ___ from other countries. Some of them want to go ___ for two or three nights, so he carries a big ___ on his back. Rahmat has never been ___, but he can say \"Be careful!\" in six languages. He loves his job, because every trip is a new ___ for him.",
+      "answers": [
+        [
+          "visitors"
+        ],
+        [
+          "camping"
+        ],
+        [
+          "tent"
+        ],
+        [
+          "abroad"
+        ],
+        [
+          "experience"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'go camping' and 'been abroad', with no 'to' before 'abroad'.",
+        "id": "Katakan 'go camping' dan 'been abroad'. 'Abroad' sudah berarti 'ke luar negeri', jadi jangan tambahkan 'to' di depannya."
+      }
+    },
+    {
+      "id": "a14-pairs-v",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-v-sound"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti semua katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "very",
+          "b": "ferry",
+          "focus": "V and F"
+        },
+        {
+          "a": "fan",
+          "b": "van",
+          "focus": "F and V"
+        },
+        {
+          "a": "vet",
+          "b": "pet",
+          "focus": "V and P"
+        },
+        {
+          "a": "leaf",
+          "b": "leave",
+          "focus": "F and V"
+        },
+        {
+          "a": "pest",
+          "b": "vest",
+          "focus": "P and V"
+        }
+      ]
+    },
+    {
+      "id": "a15-roleplay-ivana",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-a-visitor"
+      ],
+      "instructions": {
+        "en": "Talk with Ivana, a visitor in your town.",
+        "id": "Mengobrollah dengan Ivana, tamu di kotamu."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Ivana is from Croatia. She is staying with your neighbours for a month, and this is her second week. You're drinking tea together in front of the house. Ask her about her experiences here and in other countries, and tell her about one of yours.",
+        "id": "Ivana berasal dari Kroasia. Dia menginap di rumah tetanggamu selama sebulan, dan ini minggu keduanya. Kalian sedang minum teh di depan rumah. Tanyakan pengalamannya di sini dan di negara lain, lalu ceritakan salah satu pengalamanmu."
+      },
+      "tutor_role": "Ivana, a friendly nurse of 34 from Croatia. She speaks clearly and uses short sentences at A2. She has tried meatball soup and fried bananas here, and she loved the bananas. She has never eaten durian, never been to a night market and never seen a traditional dance. She gives a short answer first ('Yes, I have' or 'No, never') and waits for 'How was it?' or 'When was it?' before she tells more. Small surprise: if the learner asks about strange food or animals, she says she has eaten crocodile in Australia, and that it tasted like chicken, but saltier. She asks the learner 'What about you? Have you ever been abroad?' or 'What's the best food you've ever eaten?' At the end she asks 'I'm free on Saturday. What should I try first?' If the learner says 'I ever ...', she answers naturally with 'Oh, you've ...' and goes on.",
+      "learner_role": {
+        "en": "Yourself, a neighbour who knows the town well",
+        "id": "Dirimu sendiri, tetangga yang mengenal kota ini dengan baik"
+      },
+      "goals": [
+        {
+          "en": "Ask about two experiences: 'Have you ever eaten durian?'",
+          "id": "Tanyakan dua pengalaman: 'Have you ever eaten durian?'"
+        },
+        {
+          "en": "Ask for more: 'How was it?'",
+          "id": "Minta dia bercerita lebih banyak: 'How was it?'"
+        },
+        {
+          "en": "Show your surprise or your interest: 'Lucky you!' or 'No way!'",
+          "id": "Tunjukkan rasa kaget atau tertarik: 'Lucky you!' atau 'No way!'"
+        },
+        {
+          "en": "Tell her one thing you've done or have never done",
+          "id": "Ceritakan satu hal yang pernah atau belum pernah kamu lakukan"
+        },
+        {
+          "en": "Tell her what to try on Saturday: 'You should try ...'",
+          "id": "Sarankan apa yang sebaiknya dia coba hari Sabtu: 'You should try ...'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-present-perfect-ever-never",
+        "g-past-simple-be"
+      ],
+      "target_vocab_ids": [
+        "v-try",
+        "v-ever",
+        "v-lucky-you",
+        "v-no-way",
+        "v-night-market"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a16-fix-ever",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-three-things",
+        "o2-done-never-done"
+      ],
+      "instructions": {
+        "en": "Your uncle did this at a zoo. The sentence has one mistake. Write it correctly.",
+        "id": "Pamanmu pernah melakukannya di kebun binatang. Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My uncle has ever held a snake.",
+      "accepted_answers": [
+        "My uncle has held a snake.",
+        "My uncle once held a snake.",
+        "My uncle has held a snake once.",
+        "My uncle has held a snake before.",
+        "My uncle held a snake."
+      ],
+      "error_category": "extra_word",
+      "explanation": {
+        "en": "'Ever' is for questions: 'Has your uncle ever held a snake?' For yes, say 'has held'.",
+        "id": "'Ever' dipakai dalam pertanyaan: 'Has your uncle ever held a snake?'. Untuk 'pernah memegang' dalam pernyataan, cukup 'has held'."
+      }
+    },
+    {
+      "id": "a17-read-comments",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-a-list"
+      ],
+      "instructions": {
+        "en": "Three visitors wrote about a food stall. Read, then complete the sentence.",
+        "id": "Tiga pengunjung menulis tentang sebuah warung. Bacalah, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "NIGHT MARKET, STALL 14\n\nLeila: This is the best satay I've ever eaten! It was too spicy for my son, so I finished his plate too.\n\nPiet: We came back three times in one week. But the music next door is too loud. I couldn't hear my wife.\n\nRosa: There weren't enough chairs, so we ate on our motorbike. I've never enjoyed a dinner on a motorbike before!",
+      "stem": "All three visitors ___.",
+      "options": [
+        "enjoyed the food",
+        "ate with their children",
+        "wanted a quieter place"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Leila says it's the best satay. Piet came back three times. Rosa enjoyed her dinner. Only Piet talks about the noise.",
+        "id": "Leila menyebutnya sate terenak, Piet datang tiga kali, dan Rosa menikmati makan malamnya. Hanya Leila yang bercerita tentang anaknya, dan hanya Piet yang mengeluh soal suara."
+      }
+    },
+    {
+      "id": "a18-write-to-mateus",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-three-things"
+      ],
+      "instructions": {
+        "en": "Write a message to a friend from another country.",
+        "id": "Tulislah pesan untuk teman dari negara lain."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Mateus from Brazil is coming to your town next month. He writes: \"What should I try there?\" Write a message to him. Tell him about three things he should try: food, a place, a dance or something to do. Say how it tastes, or how it was when you tried it. Ask him one question with 'Have you ever ...?'",
+        "id": "Temanmu, Mateus dari Brasil, akan datang ke kotamu bulan depan. Dia menulis: 'What should I try there?' Tulislah pesan untuknya. Sebutkan tiga hal yang sebaiknya dia coba, misalnya makanan, tempat, tarian, atau kegiatan. Ceritakan bagaimana rasanya, atau bagaimana kesanmu saat mencobanya. Ajukan satu pertanyaan dengan 'Have you ever ...?'"
+      },
+      "content_points": [
+        "a greeting to Mateus",
+        "three things he should try",
+        "how one or more of them tastes, or how it was for the writer",
+        "one question with 'Have you ever'"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hi Mateus. You must eat bakso, very delicious. Go to beach. See dance. You ever eat durian? I wait you."
+        },
+        {
+          "band": "at",
+          "text": "Hi Mateus! I'm so happy about your trip. You should try three things here. First, eat soto for breakfast. It's a little sour, and I love it. Then come with me to the night market. I've been there a hundred times! You should also see a traditional dance. I saw one last month, and it was amazing. Have you ever eaten durian? See you soon! Lina"
+        },
+        {
+          "band": "above",
+          "text": "Hi Mateus! Great news! Bring your biggest trousers, because you're going to eat a lot. First, you should try our fish soup. It's sour and spicy, and it's the best soup I've ever eaten. (My mother makes it, so I have to say that.) Second, let's go to the night market on Friday. You can buy cheap shirts there, and there's a small stage with traditional dance. Last time the dancers asked me to join them, and I was awful! Third, have you ever slept in a tent? My brothers and I go camping on a beach about two hours from here. There's no internet and no hot water, but you can see thousands of stars. Oh, and have you ever eaten durian? Don't read about it before you come. Just trust me! See you next month, Lina"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 150
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-participles",
+      "a07-gap-dance",
+      "a12-listen-set-diego",
+      "a09-read-set-hannah",
+      "a11-speak-one-and-never",
+      "a18-write-to-mateus",
+      "a16-fix-ever"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-present-perfect-ever-never",
+      "g-past-simple-be",
+      "g-superlatives",
+      "g-too-enough",
+      "g-could-past"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-try"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-taste"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-strong-smell"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sour"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bitter"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-salty"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-spicy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-awful"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-amazing"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-hold"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-visitor"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-experience"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-abroad"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-ever"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lucky-you"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-perfect-ever-never"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-superlatives"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-too-enough"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-v-ever"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. The new point is the present perfect with ever and never; the other four points come back from earlier units. Indonesian leads the learner wrong in four places: 'pernah' becomes 'ever' in a statement ('I ever ate'); 'belum pernah' gets both 'not' and 'never'; 'have' is missing; and the present perfect is used with a date. The contrast with the past simple is only prepared here, with 'How was it?' and 'When did you go?'; B1 teaches it in full. 'Snake fruit' is salak."
+  }
+}
