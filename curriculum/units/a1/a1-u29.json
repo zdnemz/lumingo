@@ -1,0 +1,1268 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u29",
+  "level": "A1",
+  "sequence": 29,
+  "title": {
+    "en": "I'm not working today",
+    "id": "Hari ini saya libur"
+  },
+  "theme": "a_day_off",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u28"
+  ],
+  "objectives": [
+    {
+      "id": "o1-work-days-days-off",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can talk with a friend about our work days and what we are doing on a day off.",
+        "id": "Saya bisa mengobrol dengan teman tentang hari kerja kami dan apa yang sedang kami lakukan saat libur."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-every-day-and-today",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say what a person does every day and what is different today.",
+        "id": "Saya bisa menceritakan apa yang dilakukan seseorang setiap hari dan apa yang berbeda hari ini."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-every-day-or-now",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can tell if a speaker is talking about every day or about now.",
+        "id": "Saya bisa mengetahui apakah pembicara menceritakan kebiasaan sehari-hari atau hal yang terjadi sekarang."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-ih-iy-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the first vowels in 'sitting' and 'sleeping'.",
+        "id": "Saya bisa membedakan dan mengucapkan vokal pertama dalam 'sitting' dan 'sleeping'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-different-day",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short story about a day that is not like other days.",
+        "id": "Saya bisa membaca cerita pendek tentang hari yang tidak seperti biasanya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-postcard",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a postcard about where I am and what I am doing on my day off.",
+        "id": "Saya bisa menulis kartu pos tentang di mana saya berada dan apa yang sedang saya lakukan saat libur."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-day-off",
+        "lemma": "day off",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hari libur (dari pekerjaan)"
+        },
+        "example": "It's my day off, and I'm at home."
+      },
+      {
+        "id": "v-relax",
+        "lemma": "relax",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bersantai"
+        },
+        "example": "We relax in the garden on Sunday."
+      },
+      {
+        "id": "v-still",
+        "lemma": "still",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "masih"
+        },
+        "example": "It's ten o'clock, and my son is still in bed."
+      },
+      {
+        "id": "v-stay-at-home",
+        "lemma": "stay at home",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di rumah saja, tidak keluar rumah"
+        },
+        "example": "We're staying at home today."
+      },
+      {
+        "id": "v-shift",
+        "lemma": "shift",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "giliran kerja, sif"
+        },
+        "example": "My shift starts at six in the morning."
+      },
+      {
+        "id": "v-bake",
+        "lemma": "bake",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "memanggang (roti atau kue)"
+        },
+        "example": "My father bakes bread every Saturday."
+      },
+      {
+        "id": "v-boss",
+        "lemma": "boss",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "atasan, bos"
+        },
+        "example": "My boss is in a meeting right now."
+      },
+      {
+        "id": "v-colleague",
+        "lemma": "colleague",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "rekan kerja"
+        },
+        "example": "Eko is my colleague. We work in a hotel."
+      },
+      {
+        "id": "v-lie-on-the-sofa",
+        "lemma": "lie on the sofa",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berbaring di sofa"
+        },
+        "example": "I'm lying on the sofa with a book."
+      },
+      {
+        "id": "v-novel",
+        "lemma": "novel",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "novel"
+        },
+        "example": "This novel is about a family in Medan."
+      },
+      {
+        "id": "v-on-mondays",
+        "lemma": "on Mondays",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "setiap hari Senin"
+        },
+        "example": "I don't work on Mondays."
+      },
+      {
+        "id": "v-paint",
+        "lemma": "paint",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mengecat, melukis"
+        },
+        "example": "They're painting the school today."
+      },
+      {
+        "id": "v-plant",
+        "lemma": "plant",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tanaman"
+        },
+        "example": "There are ten plants in my room."
+      },
+      {
+        "id": "v-water-the-plants",
+        "lemma": "water the plants",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menyiram tanaman"
+        },
+        "example": "My grandmother waters the plants every morning."
+      },
+      {
+        "id": "v-different",
+        "lemma": "different",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berbeda, lain"
+        },
+        "example": "Today is different: my office is closed."
+      },
+      {
+        "id": "v-postcard",
+        "lemma": "postcard",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kartu pos"
+        },
+        "example": "This postcard is from my friend in Bali."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-continuous",
+        "name": "am, is, are + -ing: now, today",
+        "pattern": "I'm / He's / She's / We're / They're + verb + -ing + now / right now / today. With 'still': She's still sleeping. lie, lying.",
+        "note": {
+          "en": "Use -ing for an action now, or for a day that is different: 'I'm relaxing today.'",
+          "id": "Pakai -ing untuk kegiatan saat ini, atau untuk hari ini yang berbeda dari hari lain: 'I'm relaxing today.'"
+        }
+      },
+      {
+        "id": "g-present-continuous-negative",
+        "name": "I'm not, isn't, aren't + -ing: not now, not today",
+        "pattern": "I'm not / He isn't / She isn't / We aren't / They aren't + verb + -ing: I'm not working today.",
+        "note": {
+          "en": "'I'm not working today' is about one day: today.",
+          "id": "'I'm not working today' hanya bercerita tentang hari ini. Pada hari lain, kamu tetap bekerja."
+        }
+      },
+      {
+        "id": "g-present-continuous-questions",
+        "name": "Are you ...-ing?",
+        "pattern": "Are you working today? Yes, I am. / No, I'm not. What are you doing? Is he still sleeping?",
+        "note": {
+          "en": "For now or today, ask with 'am', 'is' or 'are' and -ing.",
+          "id": "Untuk saat ini atau hari ini, bertanyalah dengan 'am', 'is', atau 'are' dan -ing."
+        }
+      },
+      {
+        "id": "g-present-simple-i-you",
+        "name": "I, you, we, they + verb: every day",
+        "pattern": "I / You / We / They + verb + every day / on Mondays. I don't work on Mondays. Do you work on Mondays? No -ing with like, love, need and have (a thing): I like this novel.",
+        "note": {
+          "en": "For every day or every Monday, use the verb with no -ing: 'I work on Mondays.'",
+          "id": "Untuk kebiasaan setiap hari atau setiap Senin, pakai kata kerja tanpa -ing: 'I work on Mondays.'"
+        }
+      },
+      {
+        "id": "g-present-simple-he-she",
+        "name": "He, she + verb with -s: every day",
+        "pattern": "He / She / one person + verb + -s + every day / on Mondays: He starts at ten every day. She doesn't work on Mondays. Does she work on Mondays?",
+        "note": {
+          "en": "With one other person, add -s for every day: 'She works on Mondays.'",
+          "id": "Untuk kebiasaan satu orang lain, tambahkan -s: 'She works on Mondays.'"
+        }
+      }
+    ],
+    "functions": [
+      "contrasting_every_day_and_now",
+      "talking_about_a_day_off"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ih-iy-sitting-sleeping",
+        "focus": "The short sound in 'sitting' and the long sound in 'sleeping'",
+        "phonemes": [
+          "IH",
+          "IY"
+        ],
+        "examples": [
+          "sitting",
+          "still",
+          "sleeping",
+          "reading"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-two-times",
+      "kind": "explanation",
+      "text": {
+        "en": "Every day: 'I work in an office.' Now: 'I'm sitting in the garden.' Look at the verb. For now, use 'am', 'is' or 'are' and -ing.",
+        "id": "Bahasa Indonesia bisa memakai 'bekerja' untuk kebiasaan dan untuk saat ini. Bahasa Inggris membedakannya: 'I work' untuk kebiasaan, dan 'I'm working' untuk saat ini."
+      },
+      "examples": [
+        {
+          "en": "I drink coffee every day, but now I'm drinking tea.",
+          "id": "Saya minum kopi setiap hari, tetapi sekarang saya sedang minum teh."
+        },
+        {
+          "en": "Lina works in an office. She isn't working today.",
+          "id": "Lina bekerja di kantor. Hari ini dia tidak bekerja."
+        }
+      ]
+    },
+    {
+      "id": "pr-time-words",
+      "kind": "explanation",
+      "text": {
+        "en": "Time words help you. 'Every day' and 'on Mondays': I work. 'Now' and 'right now': I'm working. When today is different, say 'I'm not working today'.",
+        "id": "Kata waktu bisa menjadi petunjuk. 'Every day' dan 'on Mondays' menandakan kebiasaan. 'Now' dan 'right now' menandakan saat ini. Untuk hari ini yang berbeda dari hari lain, pakai -ing juga."
+      },
+      "examples": [
+        {
+          "en": "Sofia cooks dinner every day.",
+          "id": "Sofia memasak makan malam setiap hari."
+        },
+        {
+          "en": "Today her husband is cooking.",
+          "id": "Hari ini suaminya yang memasak."
+        }
+      ]
+    },
+    {
+      "id": "pr-on-mondays",
+      "kind": "explanation",
+      "text": {
+        "en": "'On Mondays', with -s, is every Monday. 'Today' is one day.",
+        "id": "Tambahkan -s pada nama hari untuk mengatakan 'setiap': 'on Mondays' berarti setiap Senin."
+      },
+      "examples": [
+        {
+          "en": "I go to the gym on Tuesdays.",
+          "id": "Saya pergi ke gym setiap Selasa."
+        },
+        {
+          "en": "My shop is closed on Fridays.",
+          "id": "Toko saya tutup setiap Jumat."
+        }
+      ]
+    },
+    {
+      "id": "pr-two-questions",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask 'Do you work on Mondays?' about every Monday. Ask 'Are you working today?' about today. Do not say 'Do you working?' or 'Are you work?'",
+        "id": "Ada dua pertanyaan yang berbeda. 'Do you' diikuti kata kerja tanpa -ing, sedangkan 'Are you' diikuti kata kerja dengan -ing. Jangan mencampurnya, termasuk saat menjawab."
+      },
+      "examples": [
+        {
+          "en": "Do you work on Sundays? No, I don't.",
+          "id": "Kamu bekerja setiap Minggu? Tidak."
+        },
+        {
+          "en": "Are you working now? No, I'm not.",
+          "id": "Kamu sedang bekerja sekarang? Tidak."
+        }
+      ]
+    },
+    {
+      "id": "pr-no-ing",
+      "kind": "tip",
+      "text": {
+        "en": "Do not use -ing with 'like', 'love' and 'need': say 'I like this novel', not 'I'm liking this novel'. With 'have' and a thing, say 'I have a car'.",
+        "id": "Kata 'like', 'love', dan 'need' tidak memakai -ing, walaupun artinya tentang sekarang. 'Have' yang berarti 'punya' juga begitu. Namun, 'I'm having lunch' benar, karena makan siang adalah kegiatan."
+      },
+      "examples": [
+        {
+          "en": "I'm reading a novel, and I love it.",
+          "id": "Saya sedang membaca novel, dan saya sangat menyukainya."
+        }
+      ]
+    },
+    {
+      "id": "pr-still-lying",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'still' after 'am', 'is' or 'are': 'He's still sleeping.' With -ing, 'lie' is 'lying'.",
+        "id": "'Still' berarti 'masih' dan terletak setelah 'am', 'is', atau 'are'. Perhatikan juga ejaan 'lie' yang berubah menjadi 'lying'."
+      },
+      "examples": [
+        {
+          "en": "It's eleven o'clock, and she's still lying on the sofa.",
+          "id": "Sudah jam sebelas, dan dia masih berbaring di sofa."
+        }
+      ]
+    },
+    {
+      "id": "pr-day-off-holiday",
+      "kind": "explanation",
+      "text": {
+        "en": "On a day off, you don't go to work, but your colleagues work. On a holiday such as the first of January, your office is closed.",
+        "id": "Kata 'libur' bisa menjadi 'day off' atau 'holiday'. 'Day off' adalah hari kamu tidak masuk kerja, sedangkan 'holiday' adalah hari libur bersama, seperti tanggal 1 Januari, atau liburan."
+      },
+      "examples": [
+        {
+          "en": "Monday is my day off.",
+          "id": "Senin adalah hari libur saya."
+        },
+        {
+          "en": "Are you working today? No, it's my day off.",
+          "id": "Kamu bekerja hari ini? Tidak, hari ini saya libur."
+        }
+      ]
+    },
+    {
+      "id": "pr-postcard",
+      "kind": "tip",
+      "text": {
+        "en": "A postcard is a card with a photo. Write to one person: where you are, the weather, and what you're doing right now.",
+        "id": "Kartu pos itu kecil, jadi tulis tiga atau empat kalimat saja: kamu ada di mana, bagaimana cuacanya, dan kamu sedang apa. Tutup dengan salam dan namamu."
+      },
+      "examples": [
+        {
+          "en": "Hi, Eko! I'm walking near the lake. It's sunny!",
+          "id": "Hai, Eko! Saya sedang berjalan-jalan di dekat danau. Cuacanya cerah!"
+        }
+      ]
+    },
+    {
+      "id": "pr-ih-iy",
+      "kind": "tip",
+      "text": {
+        "en": "The first sound in 'sitting' is short. In 'sleeping', it's long: 'eee'. Say 'still', 'sitting', and then 'reading', 'sleeping'.",
+        "id": "Bunyi 'i' dalam 'sitting' dan 'still' pendek dan santai. Dalam 'sleeping' dan 'reading', bunyinya panjang: tarik bibirmu seperti sedang tersenyum."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-monday-in-the-park",
+      "title": "Monday in the park",
+      "context": {
+        "en": "It's Monday morning. Lina is sitting in the park near a lake. Her friend Dani walks past.",
+        "id": "Hari Senin pagi, Lina sedang duduk di taman dekat danau. Temannya, Dani, lewat."
+      },
+      "turns": [
+        {
+          "speaker": "Dani",
+          "text": "Hi, Lina! Are you working today?"
+        },
+        {
+          "speaker": "Lina",
+          "text": "Hi, Dani! No, I'm not. I'm relaxing."
+        },
+        {
+          "speaker": "Dani",
+          "text": "But you work on Mondays."
+        },
+        {
+          "speaker": "Lina",
+          "text": "Yes, I do. But today they're painting our office. It's closed!"
+        },
+        {
+          "speaker": "Dani",
+          "text": "Great! What are you reading?"
+        },
+        {
+          "speaker": "Lina",
+          "text": "It's a novel. At work I read fifty emails every day!"
+        },
+        {
+          "speaker": "Dani",
+          "text": "I like novels too."
+        },
+        {
+          "speaker": "Lina",
+          "text": "And you? Is it your day off?"
+        },
+        {
+          "speaker": "Dani",
+          "text": "Yes, it is. I work at the weekend, but not on Mondays."
+        },
+        {
+          "speaker": "Lina",
+          "text": "Who's that man near the lake? Is he sleeping?"
+        },
+        {
+          "speaker": "Dani",
+          "text": "Oh, that's Eko, my colleague! His shift finishes at six."
+        },
+        {
+          "speaker": "Lina",
+          "text": "He's still wearing his uniform!"
+        },
+        {
+          "speaker": "Dani",
+          "text": "Yes. He goes home every morning, but today he's sleeping here."
+        },
+        {
+          "speaker": "Lina",
+          "text": "Let's buy three cups of coffee."
+        },
+        {
+          "speaker": "Dani",
+          "text": "Good idea!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-work-days-days-off"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "relax",
+          "right": "bersantai"
+        },
+        {
+          "left": "bake",
+          "right": "memanggang roti atau kue"
+        },
+        {
+          "left": "boss",
+          "right": "atasan"
+        },
+        {
+          "left": "colleague",
+          "right": "rekan kerja"
+        },
+        {
+          "left": "shift",
+          "right": "giliran kerja"
+        },
+        {
+          "left": "plant",
+          "right": "tanaman"
+        },
+        {
+          "left": "stay at home",
+          "right": "di rumah saja"
+        },
+        {
+          "left": "different",
+          "right": "berbeda"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-every-day-now",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-every-day-or-now"
+      ],
+      "instructions": {
+        "en": "Eko leaves you a voice message. Listen, then complete the sentence.",
+        "id": "Eko mengirim pesan suara untukmu. Dengarkan, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Eko. Sorry, I can't talk. I'm standing in the hotel kitchen, and I'm making fifty cups of coffee for our guests.",
+      "stem": "Eko is talking about ___.",
+      "options": [
+        "every day",
+        "right now",
+        "the weekend"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "He says 'I'm standing' and 'I'm making'. The -ing is for now. 'I make coffee' is for every day.",
+        "id": "Eko berkata 'I'm standing' dan 'I'm making'. Bentuk -ing menandakan kegiatan saat ini. Untuk kebiasaan, dia akan berkata 'I make coffee'."
+      }
+    },
+    {
+      "id": "a03-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-work-days-days-off",
+        "o6-write-postcard"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the words.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You don't go to work, and you can relax.",
+          "right": "a day off"
+        },
+        {
+          "left": "He or she works with you in the office.",
+          "right": "a colleague"
+        },
+        {
+          "left": "It's a book, but it isn't for homework.",
+          "right": "a novel"
+        },
+        {
+          "left": "You write it at the beach, and a friend reads it at home.",
+          "right": "a postcard"
+        },
+        {
+          "left": "It starts at ten at night and finishes at six.",
+          "right": "a shift"
+        },
+        {
+          "left": "It's green, and it needs water.",
+          "right": "a plant"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-every-day-now",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-every-day-and-today"
+      ],
+      "instructions": {
+        "en": "Sofia talks about her family. Type the verb in brackets: for every day, such as 'works', or for now, such as 'is working'. For 'not work', type 'isn't working'.",
+        "id": "Sofia bercerita tentang keluarganya. Ketik kata kerja dalam kurung: bentuk kebiasaan, seperti 'works', atau bentuk saat ini, seperti 'is working'. Untuk 'not work', ketik 'isn't working'."
+      },
+      "scoring": "deterministic",
+      "text": "Sofia: \"My husband ___ (drive) a bus every day, but he ___ (not drive) right now. It's his day off. Look! He ___ (water) the plants. Our two sons ___ (help) their father every Sunday, but now they ___ (sleep).\"",
+      "answers": [
+        [
+          "drives"
+        ],
+        [
+          "isn't driving",
+          "is not driving"
+        ],
+        [
+          "is watering"
+        ],
+        [
+          "help"
+        ],
+        [
+          "are sleeping"
+        ]
+      ],
+      "explanation": {
+        "en": "'Every day' and 'every Sunday': use the verb with no -ing. 'Right now', 'now' and 'Look!': use 'is' or 'are' and -ing.",
+        "id": "'Every day' dan 'every Sunday' menandakan kebiasaan, jadi tanpa -ing. 'Right now', 'now', dan 'Look!' menandakan saat ini, jadi pakai 'is' atau 'are' dan -ing."
+      }
+    },
+    {
+      "id": "a05-gap-two-questions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-work-days-days-off"
+      ],
+      "instructions": {
+        "en": "Type 'do', 'does', 'don't' or 'are'.",
+        "id": "Ketik 'do', 'does', 'don't', atau 'are'."
+      },
+      "scoring": "deterministic",
+      "text": "Lina: \"___ you work on Mondays?\"\nDani: \"No, I ___.\"\nLina: \"What ___ you doing right now?\"\nDani: \"I'm lying on the sofa.\"\nLina: \"And your wife? ___ she work on Mondays?\"\nDani: \"Yes, she ___. She's at the office now.\"",
+      "answers": [
+        [
+          "Do"
+        ],
+        [
+          "don't",
+          "do not"
+        ],
+        [
+          "are"
+        ],
+        [
+          "Does"
+        ],
+        [
+          "does"
+        ]
+      ],
+      "explanation": {
+        "en": "With 'work', ask 'Do you' or 'Does she'. With 'doing', ask 'are you'.",
+        "id": "Lihat kata kerjanya. 'Work' tanpa -ing memerlukan 'do' atau 'does', sedangkan 'doing' dengan -ing memerlukan 'are'."
+      }
+    },
+    {
+      "id": "a06-reorder-still",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-work-days-days-off"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "sofa",
+        "brother",
+        "on",
+        "still",
+        "your",
+        "Is",
+        "the",
+        "sleeping"
+      ],
+      "answer": "Is your brother still sleeping on the sofa",
+      "explanation": {
+        "en": "Start with 'Is' and the person. 'Still' comes before 'sleeping'.",
+        "id": "Mulai dengan 'Is' dan orangnya. 'Still' (masih) terletak sebelum 'sleeping'."
+      }
+    },
+    {
+      "id": "a07-choose-reply",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-work-days-days-off",
+        "o2-every-day-and-today"
+      ],
+      "instructions": {
+        "en": "Eko asks Dani a question. Choose the right answer for Dani.",
+        "id": "Eko bertanya kepada Dani. Pilih jawaban yang tepat untuk Dani."
+      },
+      "scoring": "deterministic",
+      "stem": "Eko: \"What do you do on your day off?\"\nDani: \"___\"",
+      "options": [
+        "I'm lying on the sofa right now.",
+        "I'm watering the plants.",
+        "I stay at home and bake bread."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'What do you do on your day off?' is about every day off, so do not use -ing. 'I'm lying' and 'I'm watering' are about now.",
+        "id": "Pertanyaannya tentang kebiasaan setiap libur, jadi jawabannya tanpa -ing. Dua jawaban lainnya menceritakan saat ini, seperti jawaban untuk 'What are you doing?'."
+      }
+    },
+    {
+      "id": "a08-match-but-today",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-every-day-and-today"
+      ],
+      "instructions": {
+        "en": "Today is different. Match the two parts of each sentence.",
+        "id": "Hari ini berbeda. Pasangkan kedua bagian setiap kalimat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Eko wears a uniform every day,",
+          "right": "but today he's wearing a T-shirt."
+        },
+        {
+          "left": "Lina reads fifty emails every day,",
+          "right": "but now she's reading a novel."
+        },
+        {
+          "left": "The children go to school at seven,",
+          "right": "but today they're still in bed."
+        },
+        {
+          "left": "Dani drives to work,",
+          "right": "but today he's walking."
+        },
+        {
+          "left": "Sofia bakes bread at work,",
+          "right": "but today she's baking a birthday cake."
+        },
+        {
+          "left": "We have lunch in the office,",
+          "right": "but today we're having lunch near the lake."
+        }
+      ]
+    },
+    {
+      "id": "a09-pairs-ih-iy",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ih-iy-sounds"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "pill",
+          "b": "peel",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "sick",
+          "b": "seek",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "still",
+          "b": "steal",
+          "focus": "IH and IY"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-sitting",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ih-iy-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. The sound is short in 'sitting', 'sister' and 'still'. It is long in 'sleeping', 'reading' and 'tea'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Bunyinya pendek dalam 'sitting', 'sister', dan 'still', tetapi panjang dalam 'sleeping', 'reading', dan 'tea'."
+      },
+      "scoring": "pron",
+      "text": "I'm sitting in the kitchen with a cup of tea. My sister is still sleeping. I'm reading her novel!",
+      "focus_phonemes": [
+        "IH",
+        "IY"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-work-days-days-off",
+        "o4-ih-iy-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-monday-in-the-park"
+    },
+    {
+      "id": "a12-speak-different-day",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-every-day-and-today"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a classmate about a person you know. It's the person's day off. Say who it is. Say two things he or she does every day. Then say what is different today: one thing the person is doing now and one thing he or she isn't doing.",
+        "id": "Ceritakan kepada teman sekelas tentang orang yang kamu kenal. Hari ini orang itu libur. Sebutkan siapa orangnya dan dua hal yang dia lakukan setiap hari. Lalu sebutkan apa yang berbeda hari ini: satu hal yang sedang dia lakukan dan satu hal yang tidak sedang dia lakukan."
+      },
+      "content_points": [
+        "who the person is",
+        "two things the person does every day, with -s on the verb",
+        "one thing the person is doing now, with is and -ing",
+        "one thing the person isn't doing today"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My mother teacher. Every day she work. Today she sleep, not work."
+        },
+        {
+          "band": "at",
+          "text": "My brother is a cook. He gets up at five every day, and he works in a hotel. Today is his day off. He isn't cooking. He's lying on the sofa and watching a film."
+        },
+        {
+          "band": "above",
+          "text": "My neighbour is a nurse in a big hospital. She starts work at nine at night, and she sleeps in the morning. But today is different, and she isn't sleeping! It's ten o'clock, and she's sitting in our garden with my mother. They're drinking tea and laughing. Her husband works on Tuesdays, but today he's staying at home too. He's painting their door yellow!"
+        }
+      ],
+      "min_words": 18,
+      "max_words": 90
+    },
+    {
+      "id": "a13-roleplay-dani",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-work-days-days-off"
+      ],
+      "instructions": {
+        "en": "Talk with Dani about work days and days off.",
+        "id": "Berbicaralah dengan Dani tentang hari kerja dan hari libur."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It's your day off, and you're relaxing at home. Your friend Dani calls you. Tell him what you're doing. Talk about the days when you work or study, and ask about his days.",
+        "id": "Hari ini kamu libur dan sedang bersantai di rumah. Temanmu, Dani, menelepon. Ceritakan apa yang sedang kamu lakukan. Ceritakan juga pada hari apa saja kamu bekerja atau belajar, dan tanyakan hari-hari Dani."
+      },
+      "tutor_role": "Dani, a friendly friend who speaks slowly and uses short sentences. He works in a hotel. He works from Wednesday to Sunday, and he doesn't work on Mondays and Tuesdays. Today is his day off too. He is at home, and he is baking bread. His wife isn't at home: she works on Mondays, and she is at her office now. Dani starts with 'Hi! It's Dani. Are you working today?' He asks one question at a time, such as 'What are you doing right now?', 'Do you work on Saturdays?' and 'Is your family at home?' He talks about his own days when the learner asks. If the learner has no job, he asks about school or about work at home. He uses the present simple for every day and the present continuous for now. At the end he says that his bread is hot and says goodbye.",
+      "learner_role": {
+        "en": "Yourself, at home on your day off",
+        "id": "Dirimu sendiri, di rumah pada hari libur"
+      },
+      "goals": [
+        {
+          "en": "Say that you're not working: 'No, I'm not. It's my day off.'",
+          "id": "Katakan bahwa kamu sedang libur: 'No, I'm not. It's my day off.'"
+        },
+        {
+          "en": "Say what you're doing now: 'I'm reading a novel.'",
+          "id": "Sebutkan kegiatanmu saat ini: 'I'm reading a novel.'"
+        },
+        {
+          "en": "Say your work days or school days: 'I work from Monday to Friday.'",
+          "id": "Sebutkan hari kerjamu atau hari sekolahmu: 'I work from Monday to Friday.'"
+        },
+        {
+          "en": "Ask about his days: 'Do you work on Sundays?'",
+          "id": "Tanyakan hari kerjanya: 'Do you work on Sundays?'"
+        },
+        {
+          "en": "Ask about now: 'What are you doing?'",
+          "id": "Tanyakan kegiatannya saat ini: 'What are you doing?'"
+        },
+        {
+          "en": "Say goodbye: 'See you, Dani!'",
+          "id": "Ucapkan salam perpisahan: 'See you, Dani!'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-present-continuous",
+        "g-present-continuous-questions",
+        "g-present-simple-i-you"
+      ],
+      "target_vocab_ids": [
+        "v-day-off",
+        "v-relax",
+        "v-stay-at-home",
+        "v-on-mondays"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-night-shift",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-different-day",
+        "o1-work-days-days-off"
+      ],
+      "instructions": {
+        "en": "Read the list of shifts and the boss's message. Then answer the question.",
+        "id": "Bacalah daftar giliran kerja dan pesan dari atasan. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "LAKE HOTEL: NIGHT SHIFT, 10.00 TO 6.00\nOn Fridays: Dani and Eko\nOn Saturdays: Dani and Sofia\nOn Sundays: Eko and Sofia\n\nMessage from the boss, Sunday, 9.30 at night:\nSofia has a cold, and she's staying at home today. Dani is putting on his uniform. Thank you, Dani!",
+      "stem": "It's eleven o'clock on Sunday night. Who's working in the hotel?",
+      "options": [
+        "Dani and Eko",
+        "Dani and Sofia",
+        "Eko and Sofia"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Eko and Sofia work on Sundays, but today is different. Sofia is at home, and Dani is working.",
+        "id": "Setiap Minggu yang bekerja adalah Eko dan Sofia. Malam ini berbeda: Sofia pilek dan di rumah saja, jadi Dani menggantikannya."
+      }
+    },
+    {
+      "id": "a15-read-set-boss",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-different-day"
+      ],
+      "instructions": {
+        "en": "Read this short story about Lina's boss. Then answer the questions.",
+        "id": "Bacalah cerita pendek tentang atasan Lina. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "A DIFFERENT DAY\n\nLina's boss is a busy woman. She starts work at seven every day, and she has lunch in her office. She reads emails in bed!\n\nBut today is different. It's twelve o'clock, and the boss isn't in her office. Her phone is in a cupboard. She's standing in the garden in old clothes, and she's painting a wall with her son. Her husband is baking a cake. The wall is yellow, her shoes are yellow, and she's laughing.\n\n\"I love this day off!\" she says. \"Let's paint the door too!\"",
+      "questions": [
+        {
+          "stem": "It's a work day, and it's twelve o'clock. Lina's boss is ___.",
+          "options": [
+            "at home with her family",
+            "in the office",
+            "in a restaurant"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "On a work day, she has lunch in her office. She's at home only today.",
+            "id": "Pada hari kerja, dia makan siang di kantornya. Dia ada di rumah hanya hari ini, karena libur."
+          }
+        },
+        {
+          "stem": "Today the boss isn't ___.",
+          "options": [
+            "wearing old clothes",
+            "working in the garden",
+            "reading her emails"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Her phone is in a cupboard, so she isn't reading emails. She's painting a wall in the garden.",
+            "id": "Ponselnya ada di dalam lemari, jadi dia tidak sedang membaca email. Dia sedang mengecat dinding di kebun."
+          }
+        },
+        {
+          "stem": "What's happening at the boss's house?",
+          "options": [
+            "Two people are painting.",
+            "The son is baking a cake.",
+            "The husband is working in his office."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The boss and her son are painting. Her husband is baking the cake.",
+            "id": "Yang mengecat ada dua orang, yaitu si atasan dan anaknya. Yang memanggang kue adalah suaminya."
+          }
+        },
+        {
+          "stem": "At the end of the story, the boss ___.",
+          "options": [
+            "is tired and goes to bed",
+            "likes her day",
+            "needs her phone"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She's laughing, and she says 'I love this day off!'",
+            "id": "Dia tertawa dan berkata 'I love this day off!'. Dia bahkan ingin mengecat pintu juga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-sofia",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-every-day-or-now"
+      ],
+      "instructions": {
+        "en": "Sofia leaves a voice message for Lina. Listen, then answer the questions.",
+        "id": "Sofia mengirim pesan suara untuk Lina. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, Lina! It's Sofia. I work at night, and I sleep in the morning. But this is my day off! It's nine o'clock in the morning, and I'm not sleeping. I'm sitting on the beach. The children are swimming. My husband drives a bus on Saturdays, but today he's lying next to me with a novel.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "On a work day, at nine o'clock in the morning, Sofia is ___.",
+          "options": [
+            "at the hotel",
+            "on the beach",
+            "in bed"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "'I sleep in the morning' is about every work day. The beach is only for today.",
+            "id": "'I sleep in the morning' menceritakan kebiasaannya pada hari kerja. Pantai hanya untuk hari ini."
+          }
+        },
+        {
+          "stem": "Right now Sofia's children are ___.",
+          "options": [
+            "in the water",
+            "at school",
+            "in bed"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "She says 'The children are swimming'. That's now.",
+            "id": "Sofia berkata 'The children are swimming'. Itu sedang terjadi sekarang."
+          }
+        },
+        {
+          "stem": "Today Sofia's husband is ___.",
+          "options": [
+            "driving a bus",
+            "relaxing",
+            "swimming with the children"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He drives a bus on Saturdays, but now he's lying on the beach with a novel.",
+            "id": "'He drives a bus on Saturdays' adalah kebiasaannya. Hari ini dia berbaring di pantai sambil membaca novel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-postcard",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-postcard"
+      ],
+      "instructions": {
+        "en": "Write a postcard to a colleague or a classmate.",
+        "id": "Tulislah kartu pos untuk rekan kerja atau teman sekelas."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "It's your day off, and you're in a lovely place. Your colleague or classmate is at work or at school. Write a postcard to him or her. Say hello. Say where you are, and write about the weather. Say two things you're doing now and one thing you aren't doing. Write your name at the end.",
+        "id": "Hari ini kamu libur dan sedang berada di tempat yang indah. Rekan kerja atau teman sekelasmu sedang bekerja atau belajar. Tulis kartu pos untuknya. Sapa dia. Tulis kamu ada di mana dan bagaimana cuacanya. Lalu tulis dua hal yang sedang kamu lakukan dan satu hal yang tidak sedang kamu lakukan. Tulis namamu di akhir."
+      },
+      "content_points": [
+        "a greeting to one person",
+        "where the writer is",
+        "the weather",
+        "two things the writer is doing now, with am and -ing",
+        "one thing the writer isn't doing",
+        "a name at the end"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "hi eko i in beach. hot. i swim and eat fish. not work"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Eko! I'm in Malang, and it's cloudy. I'm sitting in a small cafe. I'm drinking coffee and reading a novel. I'm not working today! See you on Tuesday! Rina"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Lina! How are you? I'm at Lake Toba with my family. It's sunny, but it isn't very hot. I get up at five every day, but today I'm relaxing. I'm lying on a chair next to the water, and I'm eating fried rice from the hotel. My sister is swimming, but I'm not swimming with her. The water is very cold! Are you busy at work? See you on Monday! Bayu"
+        }
+      ],
+      "min_words": 18,
+      "max_words": 90
+    },
+    {
+      "id": "a18-fix-lying",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-postcard"
+      ],
+      "instructions": {
+        "en": "This sentence is from a postcard. It has one mistake. Write it correctly.",
+        "id": "Kalimat ini diambil dari kartu pos dan memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "It's sunny, and I lying on the beach right now.",
+      "accepted_answers": [
+        "It's sunny, and I'm lying on the beach right now.",
+        "It is sunny, and I am lying on the beach right now.",
+        "It's sunny and I'm lying on the beach right now."
+      ],
+      "error_category": "copula",
+      "explanation": {
+        "en": "With -ing, you need 'am': 'I'm lying'. The verb with -ing is not complete without it.",
+        "id": "Sebelum kata kerja dengan -ing harus ada 'am', 'is', atau 'are'. 'Saya sedang berbaring' menjadi 'I'm lying', bukan 'I lying'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-every-day-now",
+      "a05-gap-two-questions",
+      "a16-listen-set-sofia",
+      "a15-read-set-boss",
+      "a12-speak-different-day",
+      "a17-write-postcard",
+      "a18-fix-lying"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-present-continuous",
+      "g-present-continuous-negative",
+      "g-present-continuous-questions",
+      "g-present-simple-i-you",
+      "g-present-simple-he-she"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-day-off"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-relax"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-still"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stay-at-home"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-shift"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-colleague"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-lie-on-the-sofa"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-on-mondays"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-water-the-plants"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-different"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-continuous"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-simple-he-she"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ih-iy-sitting-sleeping"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
