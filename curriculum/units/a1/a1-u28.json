@@ -1,0 +1,1257 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u28",
+  "level": "A1",
+  "sequence": 28,
+  "title": {
+    "en": "What are you doing?",
+    "id": "Kamu sedang apa?"
+  },
+  "theme": "happening_now",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u27"
+  ],
+  "objectives": [
+    {
+      "id": "o1-call-and-ask",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can call someone, ask what they are doing and say if I am busy.",
+        "id": "Saya bisa menelepon seseorang, menanyakan apa yang sedang dilakukannya, dan mengatakan apakah saya sibuk."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-busy-place",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe what different people are doing in a busy place.",
+        "id": "Saya bisa menceritakan apa yang sedang dilakukan orang-orang di tempat yang ramai."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-family-call",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand what the people in a family are doing from a phone call.",
+        "id": "Saya bisa memahami apa yang sedang dilakukan anggota keluarga dari percakapan telepon."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-uh-uw-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the first vowels in 'cooking' and 'doing'.",
+        "id": "Saya bisa membedakan dan mengucapkan vokal pertama dalam 'cooking' dan 'doing'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-group-chat",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a group chat and see who is busy and who is free.",
+        "id": "Saya bisa membaca obrolan grup dan mengetahui siapa yang sibuk dan siapa yang senggang."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-captions",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write captions that say what is happening in my photos.",
+        "id": "Saya bisa menulis keterangan tentang apa yang sedang terjadi dalam foto-foto saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-talk",
+        "lemma": "talk",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berbicara, mengobrol"
+        },
+        "example": "The teacher is talking to a student."
+      },
+      {
+        "id": "v-write",
+        "lemma": "write",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menulis"
+        },
+        "example": "Nina is writing an email."
+      },
+      {
+        "id": "v-sit",
+        "lemma": "sit",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "duduk"
+        },
+        "example": "We're sitting in the park."
+      },
+      {
+        "id": "v-stand",
+        "lemma": "stand",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berdiri"
+        },
+        "example": "A man is standing at the door."
+      },
+      {
+        "id": "v-look-at",
+        "lemma": "look at",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "melihat, memandang"
+        },
+        "example": "Look at this photo!"
+      },
+      {
+        "id": "v-look-for",
+        "lemma": "look for",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mencari"
+        },
+        "example": "I'm looking for my glasses."
+      },
+      {
+        "id": "v-laugh",
+        "lemma": "laugh",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tertawa"
+        },
+        "example": "The children are laughing."
+      },
+      {
+        "id": "v-cry",
+        "lemma": "cry",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menangis"
+        },
+        "example": "The baby is crying."
+      },
+      {
+        "id": "v-carry",
+        "lemma": "carry",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membawa (barang di tangan atau di punggung), mengangkat"
+        },
+        "example": "She's carrying a big box."
+      },
+      {
+        "id": "v-sweep",
+        "lemma": "sweep",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "menyapu"
+        },
+        "example": "My brother is sweeping the floor."
+      },
+      {
+        "id": "v-wash-the-car",
+        "lemma": "wash the car",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mencuci mobil"
+        },
+        "example": "We wash the car on Sunday."
+      },
+      {
+        "id": "v-build",
+        "lemma": "build",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membangun, membuat (rumah, dinding, lemari)"
+        },
+        "example": "They're building a new school on my street."
+      },
+      {
+        "id": "v-video-call",
+        "lemma": "video call",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "panggilan video"
+        },
+        "example": "I'm on a video call with my sister."
+      },
+      {
+        "id": "v-group-chat",
+        "lemma": "group chat",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "obrolan grup"
+        },
+        "example": "There's a message in our group chat."
+      },
+      {
+        "id": "v-noise",
+        "lemma": "noise",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "suara bising, bunyi"
+        },
+        "example": "There's a noise in the kitchen."
+      },
+      {
+        "id": "v-right-now",
+        "lemma": "right now",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "saat ini, sekarang"
+        },
+        "example": "I'm not busy right now."
+      },
+      {
+        "id": "v-happen",
+        "lemma": "happen",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "terjadi"
+        },
+        "example": "What's happening outside?"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-continuous-questions",
+        "name": "Questions with am, is, are and -ing",
+        "pattern": "Are you / Is he / Is she / Are they + verb + -ing? Yes, I am. / No, he isn't. What are you doing? What's she doing? What's happening?",
+        "note": {
+          "en": "Put 'am', 'is' or 'are' before the person: 'Are you working?' Do not use 'do' here.",
+          "id": "Letakkan 'am', 'is', atau 'are' di depan orangnya: 'Are you working?'. Jangan memakai 'do' di sini."
+        }
+      },
+      {
+        "id": "g-present-continuous-negative",
+        "name": "I'm not, isn't, aren't + -ing",
+        "pattern": "I'm not + verb + -ing. He / She / It isn't + verb + -ing. You / We / They aren't + verb + -ing.",
+        "note": {
+          "en": "Put 'not' after 'am', 'is' or 'are': 'She isn't sleeping.'",
+          "id": "Letakkan 'not' setelah 'am', 'is', atau 'are': 'She isn't sleeping' (Dia tidak sedang tidur)."
+        }
+      },
+      {
+        "id": "g-present-continuous",
+        "name": "am, is, are + -ing: now",
+        "pattern": "I'm / He's / She's / We're / They're + verb + -ing. carry, carrying. write, writing. sit, sitting. Fixed phrases: on the phone, on a video call.",
+        "note": {
+          "en": "Use it for an action now: 'He's washing the car.'",
+          "id": "Pakai bentuk ini untuk kegiatan yang sedang berlangsung: 'He's washing the car.'"
+        }
+      },
+      {
+        "id": "g-object-pronouns",
+        "name": "me, him, her, it, us, them",
+        "pattern": "verb + me / you / him / her / it / us / them: help him. After at, for, to and with: look at it, look for them, talk to her.",
+        "note": {
+          "en": "Use 'him', not 'he', after a verb or after 'at', 'for', 'to' and 'with'.",
+          "id": "Setelah kata kerja atau setelah 'at', 'for', 'to', dan 'with', pakai 'him', bukan 'he'."
+        }
+      }
+    ],
+    "functions": [
+      "asking_what_is_happening",
+      "describing_actions_now"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-uh-uw-cooking-doing",
+        "focus": "The short sound in 'cooking' and the long sound in 'doing'",
+        "phonemes": [
+          "UH",
+          "UW"
+        ],
+        "examples": [
+          "cooking",
+          "looking",
+          "doing",
+          "food"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-ask-now",
+      "kind": "explanation",
+      "text": {
+        "en": "'You're working' is a sentence. For a question, put 'are' first: 'Are you working?' The answer is 'Yes, I am' or 'No, I'm not'.",
+        "id": "Untuk bertanya, tukar urutannya: 'You are working' menjadi 'Are you working?'. Jangan menambahkan 'do', karena pertanyaan ini sudah memakai 'am', 'is', atau 'are'."
+      },
+      "examples": [
+        {
+          "en": "Are you having lunch? Yes, I am.",
+          "id": "Kamu sedang makan siang? Ya."
+        },
+        {
+          "en": "Is Nina sleeping? No, she isn't.",
+          "id": "Apakah Nina sedang tidur? Tidak."
+        },
+        {
+          "en": "Are they playing football? Yes, they are.",
+          "id": "Apakah mereka sedang bermain sepak bola? Ya."
+        }
+      ]
+    },
+    {
+      "id": "pr-what-doing",
+      "kind": "explanation",
+      "text": {
+        "en": "'What are you doing?' is about now. 'What do you do?' is about your job. For one other person, ask 'What's he doing?' or 'What's she doing?'",
+        "id": "'What are you doing?' berarti 'Kamu sedang apa?', sedangkan 'What do you do?' menanyakan pekerjaan. 'What's happening?' berarti 'Ada apa?' atau 'Apa yang sedang terjadi?'."
+      },
+      "examples": [
+        {
+          "en": "What's your brother doing? He's washing the car.",
+          "id": "Kakakmu sedang apa? Dia sedang mencuci mobil."
+        },
+        {
+          "en": "What's happening outside? They're building a house.",
+          "id": "Ada apa di luar? Mereka sedang membangun rumah."
+        }
+      ]
+    },
+    {
+      "id": "pr-not-now",
+      "kind": "explanation",
+      "text": {
+        "en": "For 'no', put 'not' after 'am', 'is' or 'are'. Keep the -ing: 'I'm not working', 'he isn't sleeping', 'they aren't talking'.",
+        "id": "Untuk 'tidak sedang', letakkan 'not' setelah 'am', 'is', atau 'are'. Jangan memakai 'don't' atau 'doesn't': 'I don't working' itu salah."
+      },
+      "examples": [
+        {
+          "en": "I'm not watching TV. I'm reading.",
+          "id": "Saya tidak sedang menonton TV. Saya sedang membaca."
+        },
+        {
+          "en": "The children aren't crying. They're laughing.",
+          "id": "Anak-anak itu tidak menangis. Mereka tertawa."
+        }
+      ]
+    },
+    {
+      "id": "pr-ing-spelling",
+      "kind": "tip",
+      "text": {
+        "en": "Look at the word before -ing. Sit, sitting: 't' two times. Write, writing: no 'e'. Carry, carrying: keep the 'y'.",
+        "id": "Perhatikan ejaannya. 'Sit' dan 'run' menggandakan huruf terakhir: 'sitting', 'running'. 'Write' dan 'dance' kehilangan huruf e: 'writing', 'dancing'. 'Carry' dan 'cry' tinggal ditambah -ing."
+      },
+      "examples": [
+        {
+          "en": "Mira is sitting on the bus and writing a message.",
+          "id": "Mira sedang duduk di bus dan menulis pesan."
+        }
+      ]
+    },
+    {
+      "id": "pr-look-at-for",
+      "kind": "explanation",
+      "text": {
+        "en": "You look at a photo: it's here. You look for your keys: where are they?",
+        "id": "'Look at' berarti melihat ke sesuatu, sedangkan 'look for' berarti mencari. Kata kecilnya mengubah arti."
+      },
+      "examples": [
+        {
+          "en": "I'm looking at your photo. It's lovely!",
+          "id": "Saya sedang melihat fotomu. Bagus sekali!"
+        },
+        {
+          "en": "I'm looking for my phone. It isn't in my bag.",
+          "id": "Saya sedang mencari ponsel saya. Ponselnya tidak ada di tas."
+        }
+      ]
+    },
+    {
+      "id": "pr-him-them",
+      "kind": "explanation",
+      "text": {
+        "en": "After a verb, use 'me', 'him', 'her', 'it', 'us' or 'them'. Use these words after 'at', 'for', 'to' and 'with' too.",
+        "id": "Kata 'dia' selalu sama dalam bahasa Indonesia. Dalam bahasa Inggris, 'he' berubah menjadi 'him' dan 'she' menjadi 'her' jika terletak setelah kata kerja, 'at', 'for', 'to', atau 'with'."
+      },
+      "examples": [
+        {
+          "en": "My father is carrying a table. I'm helping him.",
+          "id": "Ayah saya sedang mengangkat meja. Saya membantunya."
+        },
+        {
+          "en": "Where are the children? I'm looking for them.",
+          "id": "Di mana anak-anak? Saya sedang mencari mereka."
+        }
+      ]
+    },
+    {
+      "id": "pr-on-the-phone",
+      "kind": "tip",
+      "text": {
+        "en": "On the phone, say 'Hi, it's Mira.' Then ask 'Are you busy?' Your friend can say 'No, I'm not' or 'Sorry, I'm working right now.'",
+        "id": "Di telepon, sebutkan namamu dengan 'It's ...' kepada teman yang sudah kamu kenal. Tanyakan 'Are you busy?' dulu sebelum bercerita. Itu sopan, dan temanmu bisa menjawab dengan jujur."
+      },
+      "examples": [
+        {
+          "en": "Hi, it's Adit. Are you busy?",
+          "id": "Hai, ini Adit. Kamu sedang sibuk?"
+        }
+      ]
+    },
+    {
+      "id": "pr-captions",
+      "kind": "tip",
+      "text": {
+        "en": "A caption is a short sentence under a photo. Who is in the photo? What's happening? Write 'is' or 'are' and the -ing.",
+        "id": "'Caption' adalah keterangan di bawah foto. Tulis siapa orangnya dan apa yang sedang terjadi. 'My father sweeping' belum menjadi kalimat lengkap, karena 'is' tidak ada."
+      },
+      "examples": [
+        {
+          "en": "My father is sweeping the garden.",
+          "id": "Ayah saya sedang menyapu kebun."
+        }
+      ]
+    },
+    {
+      "id": "pr-uh-uw",
+      "kind": "tip",
+      "text": {
+        "en": "The first sound in 'cooking' and 'looking' is short. In 'doing', the 'o' is long. It's the sound in 'food' and 'shoe'.",
+        "id": "Bunyi 'oo' dalam 'cooking' dan 'looking' pendek, dan bibirmu santai. Bunyi 'o' dalam 'doing' panjang: majukan dan bulatkan bibirmu, seperti pada 'food'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-what-is-that-noise",
+      "title": "What's that noise?",
+      "context": {
+        "en": "Mira calls Adit on the phone. Adit's family is very busy, and there's a noise in his house.",
+        "id": "Mira menelepon Adit. Keluarga Adit sedang sibuk, dan ada suara bising di rumahnya."
+      },
+      "turns": [
+        {
+          "speaker": "Mira",
+          "text": "Hi, Adit! It's Mira. Are you busy?"
+        },
+        {
+          "speaker": "Adit",
+          "text": "Hi, Mira! No, I'm not. I'm sitting in the living room."
+        },
+        {
+          "speaker": "Mira",
+          "text": "What's that noise? What's happening?"
+        },
+        {
+          "speaker": "Adit",
+          "text": "It's my mother. She's building a cupboard."
+        },
+        {
+          "speaker": "Mira",
+          "text": "Is your father helping her?"
+        },
+        {
+          "speaker": "Adit",
+          "text": "No, he isn't. He's sweeping the kitchen."
+        },
+        {
+          "speaker": "Mira",
+          "text": "And what's your brother doing?"
+        },
+        {
+          "speaker": "Adit",
+          "text": "He's washing the car."
+        },
+        {
+          "speaker": "Mira",
+          "text": "Are you helping them?"
+        },
+        {
+          "speaker": "Adit",
+          "text": "No, I'm not. I'm talking to you!"
+        },
+        {
+          "speaker": "Mira",
+          "text": "Oh, Adit! I'm looking for my English book. It's red."
+        },
+        {
+          "speaker": "Adit",
+          "text": "Is your name in it?"
+        },
+        {
+          "speaker": "Mira",
+          "text": "Yes, it is! Is it at your house?"
+        },
+        {
+          "speaker": "Adit",
+          "text": "Yes. I'm looking at it right now!"
+        },
+        {
+          "speaker": "Mira",
+          "text": "Great! Are you free at four o'clock?"
+        },
+        {
+          "speaker": "Adit",
+          "text": "Yes, I am. See you at four!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-actions",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-busy-place"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "talk",
+          "right": "berbicara"
+        },
+        {
+          "left": "write",
+          "right": "menulis"
+        },
+        {
+          "left": "sit",
+          "right": "duduk"
+        },
+        {
+          "left": "stand",
+          "right": "berdiri"
+        },
+        {
+          "left": "laugh",
+          "right": "tertawa"
+        },
+        {
+          "left": "cry",
+          "right": "menangis"
+        },
+        {
+          "left": "sweep",
+          "right": "menyapu"
+        },
+        {
+          "left": "look for",
+          "right": "mencari"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-call-and-ask",
+        "o3-family-call"
+      ],
+      "instructions": {
+        "en": "Adit calls you. Listen and choose a good answer.",
+        "id": "Adit meneleponmu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! It's Adit. What's that noise? Is your sister building a wall?",
+      "stem": "You: \"___\"",
+      "options": [
+        "No, she isn't. She's fixing an old chair.",
+        "No, she doesn't. She has a new chair.",
+        "No, I'm not. I'm sitting on a chair."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "Adit asks 'Is your sister ...?', so the answer is 'Yes, she is' or 'No, she isn't'.",
+        "id": "Pertanyaannya 'Is your sister ...?', jadi jawabannya 'she is' atau 'she isn't'. 'She doesn't' cocok untuk pertanyaan dengan 'does'."
+      }
+    },
+    {
+      "id": "a03-match-situations",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-busy-place"
+      ],
+      "instructions": {
+        "en": "What's happening? Match the two sentences.",
+        "id": "Apa yang sedang terjadi? Pasangkan kedua kalimatnya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "There isn't a seat for me on the bus.",
+          "right": "I'm standing."
+        },
+        {
+          "left": "My keys aren't in my bag or on the table.",
+          "right": "I'm looking for them."
+        },
+        {
+          "left": "This film is very funny.",
+          "right": "We're laughing."
+        },
+        {
+          "left": "The baby doesn't have any milk.",
+          "right": "She's crying."
+        },
+        {
+          "left": "The kitchen floor isn't clean.",
+          "right": "He's sweeping it."
+        },
+        {
+          "left": "The sofa is very big.",
+          "right": "They're carrying it together."
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-questions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-call-and-ask"
+      ],
+      "instructions": {
+        "en": "Mira is on the phone with Nina. Type 'is' or 'are'. After 'No', type 'isn't' or 'aren't'.",
+        "id": "Mira sedang menelepon Nina. Ketik 'is' atau 'are'. Setelah 'No', ketik 'isn't' atau 'aren't'."
+      },
+      "scoring": "deterministic",
+      "text": "Mira: \"Hi, Nina! What ___ you doing?\"\nNina: \"I'm cooking lunch.\"\nMira: \"___ your children helping you?\"\nNina: \"No, they ___. They're playing outside.\"\nMira: \"And your husband? ___ he working today?\"\nNina: \"No, he ___. He's on a video call with his brother.\"",
+      "answers": [
+        [
+          "are"
+        ],
+        [
+          "Are"
+        ],
+        [
+          "aren't",
+          "are not"
+        ],
+        [
+          "Is"
+        ],
+        [
+          "isn't",
+          "is not"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'are' with 'you' and 'your children', and 'is' with 'he'. In a question, 'is' or 'are' comes before the person.",
+        "id": "Pakai 'are' untuk 'you' dan 'your children', dan 'is' untuk 'he'. Dalam pertanyaan, 'is' atau 'are' ada di depan orangnya. Setelah 'No', tambahkan 'not'."
+      }
+    },
+    {
+      "id": "a05-gap-now-and-not",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-busy-place"
+      ],
+      "instructions": {
+        "en": "Read the list. Then type the verb in brackets with 'is' or 'are' and -ing. For 'not sleep', type 'isn't sleeping' or 'aren't sleeping'.",
+        "id": "Bacalah daftarnya. Lalu ketik kata kerja dalam kurung dengan 'is' atau 'are' dan -ing. Untuk 'not sleep', ketik 'isn't sleeping' atau 'aren't sleeping'."
+      },
+      "scoring": "deterministic",
+      "text": "PAK BROTO'S HOUSE NOW\nPak Broto: read a book\nHis wife: write an email\nHis sons: wash the car\n\nPak Broto ___ (not watch) TV.\nHis wife ___ (write) an email.\nHis sons ___ (not play) football.\nThey ___ (wash) the car.",
+      "answers": [
+        [
+          "isn't watching",
+          "is not watching"
+        ],
+        [
+          "is writing"
+        ],
+        [
+          "aren't playing",
+          "are not playing"
+        ],
+        [
+          "are washing"
+        ]
+      ],
+      "explanation": {
+        "en": "One person: 'is' or 'isn't'. Two or more people: 'are' or 'aren't'. Then the verb with -ing. 'Write' has no 'e' in 'writing'.",
+        "id": "Untuk satu orang, pakai 'is' atau 'isn't'. Untuk dua orang atau lebih, pakai 'are' atau 'aren't'. Setelah itu, kata kerjanya tetap memakai -ing. Huruf e dalam 'write' hilang: 'writing'."
+      }
+    },
+    {
+      "id": "a06-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-call-and-ask"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question.",
+        "id": "Susun kata-kata berikut menjadi kalimat tanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "doing",
+        "are",
+        "right",
+        "What",
+        "children",
+        "now",
+        "your"
+      ],
+      "answer": "What are your children doing right now",
+      "explanation": {
+        "en": "'What' is first, then 'are' and the people, then 'doing'. The time is at the end.",
+        "id": "'What' ada di depan, lalu 'are', orangnya, dan 'doing'. Keterangan waktu 'right now' ada di akhir."
+      }
+    },
+    {
+      "id": "a07-choose-answer",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-call-and-ask"
+      ],
+      "instructions": {
+        "en": "Mira is talking to Nina on the phone. Choose the right answer for Nina.",
+        "id": "Mira sedang berbicara dengan Nina di telepon. Pilih jawaban yang tepat untuk Nina."
+      },
+      "scoring": "deterministic",
+      "stem": "Mira: \"What's your husband doing?\"\nNina: \"___\"",
+      "options": [
+        "He's a cook in a hotel.",
+        "He cooks every Sunday.",
+        "He's cooking fish for dinner."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'What's he doing?' is about now, so use 'He's cooking'. 'He's a cook' is his job.",
+        "id": "Pertanyaannya tentang saat ini, jadi pakai -ing. 'He's a cook' adalah pekerjaan, dan 'He cooks every Sunday' adalah kebiasaan."
+      }
+    },
+    {
+      "id": "a08-gap-pronouns",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-call-and-ask",
+        "o2-busy-place"
+      ],
+      "instructions": {
+        "en": "Type 'her', 'him', 'it' or 'them'. Use each word one time.",
+        "id": "Ketik 'her', 'him', 'it', atau 'them'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Nina: \"Where are my glasses? I'm looking for ___.\"\nAdit: \"They're on your head, Nina!\"\n\nMira: \"Your father is carrying a big table. Are you helping ___?\"\nAdit: \"Yes, I am.\"\n\nMira: \"Is that your sister on the phone?\"\nNina: \"Yes. I'm talking to ___ about the party.\"\n\nAdit: \"This is my new guitar. Look at ___!\"",
+      "answers": [
+        [
+          "them"
+        ],
+        [
+          "him"
+        ],
+        [
+          "her"
+        ],
+        [
+          "it"
+        ]
+      ],
+      "explanation": {
+        "en": "Glasses: them. Your father: him. Your sister: her. A guitar is a thing: it.",
+        "id": "'Glasses' memakai 'them', karena kata itu berbentuk jamak. 'Your father' menjadi 'him', 'your sister' menjadi 'her', dan satu benda menjadi 'it'."
+      }
+    },
+    {
+      "id": "a09-listen-vowel",
+      "type": "mcq",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-uh-uw-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to three words. Two words have the short sound in 'cooking'. One word has the long sound in 'doing'.",
+        "id": "Dengarkan tiga kata. Dua kata memiliki bunyi pendek seperti dalam 'cooking'. Satu kata memiliki bunyi panjang seperti dalam 'doing'."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Looking. Shoe. Good.",
+      "stem": "Which word has the long sound in 'doing'?",
+      "options": [
+        "looking",
+        "shoe",
+        "good"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'Shoe' and 'doing' have the same long sound. 'Looking' and 'good' have the short sound.",
+        "id": "'Shoe' dan 'doing' sama-sama memiliki bunyi panjang dengan bibir bulat. Dalam 'looking' dan 'good', bunyinya pendek, walaupun ditulis dengan 'oo'."
+      }
+    },
+    {
+      "id": "a10-read-aloud-cooking",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-uh-uw-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. The sound is short in 'cooking', 'looking' and 'book'. It is long in 'doing', 'soup' and 'food'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Bunyinya pendek dalam 'cooking', 'looking', dan 'book', tetapi panjang dalam 'doing', 'soup', dan 'food'."
+      },
+      "scoring": "pron",
+      "text": "What are you doing? I'm cooking soup for lunch. My sister isn't cooking. She's looking at a book about food.",
+      "focus_phonemes": [
+        "UH",
+        "UW"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-call-and-ask",
+        "o4-uh-uw-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-what-is-that-noise"
+    },
+    {
+      "id": "a12-speak-busy-place",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-busy-place"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're on the phone with a friend. You're in a busy place, such as a park, a market or a station. Say where you are. Say what three different people are doing, such as 'A man is carrying a big bag.' Then say one thing a person isn't doing.",
+        "id": "Kamu sedang menelepon temanmu dari tempat yang ramai, misalnya taman, pasar, atau stasiun. Bayangkan tempatnya. Sebutkan di mana kamu berada, lalu apa yang sedang dilakukan tiga orang yang berbeda, misalnya 'A man is carrying a big bag.' Terakhir, sebutkan satu hal yang tidak sedang dilakukan seseorang."
+      },
+      "content_points": [
+        "where the speaker is",
+        "what three different people are doing, with is or are and -ing",
+        "one thing a person isn't doing, with isn't or aren't"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I in market. Woman sell fish. Man carry box. Baby cry."
+        },
+        {
+          "band": "at",
+          "text": "I'm in the park. A boy is running, and two girls are riding their bikes. An old man is sitting near the lake. He isn't talking. He's reading a book."
+        },
+        {
+          "band": "above",
+          "text": "Hi! I'm at the station, and it's very busy here. A woman is standing next to me with her baby. The baby isn't crying. He's looking at the trains and laughing! Two students are sitting on their bags and drawing. A man in a red jacket is running, but the train is leaving. What are you doing right now?"
+        }
+      ],
+      "min_words": 15,
+      "max_words": 90
+    },
+    {
+      "id": "a13-roleplay-call-adit",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-call-and-ask"
+      ],
+      "instructions": {
+        "en": "Call Adit and ask what he's doing.",
+        "id": "Telepon Adit dan tanyakan dia sedang apa."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It's Sunday afternoon, and you're at home. You call your friend Adit. Ask if he's busy and what he's doing. Ask about a person in his family too. Then tell Adit what you're doing.",
+        "id": "Sekarang Minggu sore dan kamu ada di rumah. Kamu menelepon temanmu, Adit. Tanyakan apakah dia sibuk dan sedang apa. Tanyakan juga tentang anggota keluarganya. Lalu ceritakan kepada Adit apa yang sedang kamu lakukan."
+      },
+      "tutor_role": "Adit, a friendly friend who speaks slowly and uses short sentences. He is at home. He is cooking noodles, but he can talk. His sister is not sleeping: she is sweeping the garden. His parents are not at home: they are buying fruit at the market. There is a noise because his neighbour is building a wall. Adit says 'Hello?' first and waits. He talks about a person only when the learner asks. He asks one question at a time, such as 'And you? What are you doing?', 'Are you busy right now?' and 'Is your family at home?' He uses only the present simple and the present continuous. At the end he says that his noodles are ready and says goodbye.",
+      "learner_role": {
+        "en": "Yourself, at home on a Sunday afternoon",
+        "id": "Dirimu sendiri, di rumah pada Minggu sore"
+      },
+      "goals": [
+        {
+          "en": "Say your name and ask if Adit is busy: 'Hi, Adit! It's ... Are you busy?'",
+          "id": "Sebutkan namamu dan tanyakan apakah Adit sibuk: 'Hi, Adit! It's ... Are you busy?'"
+        },
+        {
+          "en": "Ask about now: 'What are you doing?'",
+          "id": "Tanyakan kegiatannya saat ini: 'What are you doing?'"
+        },
+        {
+          "en": "Ask about his family: 'Is your sister sleeping?'",
+          "id": "Tanyakan tentang keluarganya: 'Is your sister sleeping?'"
+        },
+        {
+          "en": "Say what you're doing: 'I'm sitting in my room.'",
+          "id": "Sebutkan apa yang sedang kamu lakukan: 'I'm sitting in my room.'"
+        },
+        {
+          "en": "Say if you're busy: 'I'm not busy right now.'",
+          "id": "Katakan apakah kamu sibuk: 'I'm not busy right now.'"
+        },
+        {
+          "en": "Say goodbye: 'Bye, Adit! See you!'",
+          "id": "Ucapkan salam perpisahan: 'Bye, Adit! See you!'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-present-continuous-questions",
+        "g-present-continuous-negative",
+        "g-present-continuous"
+      ],
+      "target_vocab_ids": [
+        "v-talk",
+        "v-sit",
+        "v-noise",
+        "v-right-now"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-find-adit",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-group-chat",
+        "o2-busy-place"
+      ],
+      "instructions": {
+        "en": "Read Adit's message to Mira. Then answer the question.",
+        "id": "Bacalah pesan Adit untuk Mira. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Mira!\nI'm in the cafe next to the bank. It's very busy here! I'm sitting near the window, and I'm wearing a yellow T-shirt. Nina isn't here. She's working today. Are you on the bus?\nAdit",
+      "stem": "Mira is at the door of the cafe. Which person is Adit?",
+      "options": [
+        "A man in a yellow T-shirt. He's standing near the window.",
+        "A man in a yellow T-shirt. He's sitting alone and drinking tea.",
+        "A man in a white T-shirt. He's sitting near the window."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "Adit is sitting, not standing, and his T-shirt is yellow. Nina isn't there, so he's alone.",
+        "id": "Adit sedang duduk, bukan berdiri, dan kausnya kuning. Nina tidak datang, jadi dia sendirian."
+      }
+    },
+    {
+      "id": "a15-read-set-group-chat",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-group-chat"
+      ],
+      "instructions": {
+        "en": "Neighbours are writing in a group chat. Read it. Then answer the questions.",
+        "id": "Para tetangga sedang menulis di obrolan grup. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "OUR STREET (group chat)\n\nNina, 4.05: Hi! I'm carrying thirty chairs to the garden for my daughter's party. They're big! Who's free right now?\n\nAdit, 4.06: Sorry, Nina. I'm in the shop, and I'm helping a customer. I finish at six.\n\nMira, 4.08: I'm not at home. I'm sitting on the bus to Bogor.\n\nPak Broto, 4.09: My son is playing the guitar, and I'm looking at your chairs from my window. We aren't busy!\n\nNina, 4.10: Great! Thank you, Pak Broto!",
+      "questions": [
+        {
+          "stem": "It's 4.05. Nina ___.",
+          "options": [
+            "is sitting in the garden",
+            "needs help",
+            "is buying chairs"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "She's carrying thirty big chairs, and she asks 'Who's free?' So she needs help.",
+            "id": "Nina sedang mengangkat tiga puluh kursi besar dan bertanya siapa yang senggang. Artinya, dia perlu bantuan."
+          }
+        },
+        {
+          "stem": "Who can help Nina right now?",
+          "options": [
+            "Adit",
+            "Mira",
+            "Pak Broto and his son"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Pak Broto writes 'We aren't busy'. Adit is working, and Mira is on the bus.",
+            "id": "Pak Broto menulis 'We aren't busy', jadi dia dan anaknya senggang. Adit sedang bekerja, dan Mira sedang di bus."
+          }
+        },
+        {
+          "stem": "Adit can't help. He's ___.",
+          "options": [
+            "at work",
+            "at a party",
+            "at home"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He's helping a customer in a shop, and he finishes at six.",
+            "id": "Dia sedang melayani pelanggan di toko dan baru selesai jam enam. Jadi, dia sedang bekerja."
+          }
+        },
+        {
+          "stem": "Nina calls Mira at 4.10: \"Are you in your room?\" Mira: \"___\"",
+          "options": [
+            "Yes, I am. I'm playing the guitar.",
+            "No, I'm not. I'm going to Bogor.",
+            "No, I'm not. I'm helping a customer."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Mira is on the bus to Bogor. The guitar is from Pak Broto's house, and the customer is in Adit's shop.",
+            "id": "Mira sedang di bus menuju Bogor. Yang bermain gitar adalah anak Pak Broto, dan yang melayani pelanggan adalah Adit."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-nina",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-family-call"
+      ],
+      "instructions": {
+        "en": "Nina is on the phone with a friend. You hear only Nina. She talks about her family. Listen, then answer the questions.",
+        "id": "Nina sedang menelepon seorang teman. Kamu hanya mendengar suara Nina. Dia bercerita tentang keluarganya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hello! It's Nina. I'm at my parents' house. No, I'm not busy. I'm sitting in the garden with the baby. My father is fixing his motorbike, and my brother is helping him. My mother isn't here. She's buying fish at the market. The noise? That's the baby. She isn't crying. She's laughing!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Nina's father and brother are ___.",
+          "options": [
+            "working together",
+            "sitting with Nina",
+            "buying a motorbike"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Her father is fixing his motorbike, and her brother is helping him.",
+            "id": "Ayahnya sedang memperbaiki sepeda motor, dan kakaknya membantu. Jadi, keduanya sedang bekerja bersama."
+          }
+        },
+        {
+          "stem": "Nina's mother is ___.",
+          "options": [
+            "cooking fish",
+            "sleeping",
+            "shopping"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She's buying fish at the market, so she's shopping. She isn't at home.",
+            "id": "Ibunya sedang membeli ikan di pasar, jadi dia sedang berbelanja, bukan memasak di rumah."
+          }
+        },
+        {
+          "stem": "What's the noise?",
+          "options": [
+            "The motorbike is very old.",
+            "The baby is laughing.",
+            "The baby is crying."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Nina says 'She isn't crying. She's laughing!'",
+            "id": "Nina berkata 'She isn't crying. She's laughing!'. Jadi, bayinya tertawa, bukan menangis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-captions",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-captions"
+      ],
+      "instructions": {
+        "en": "Write captions for three photos.",
+        "id": "Tulislah keterangan untuk tiga foto."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You have three photos for your family's group chat. Photo 1: a person in your family at home. Photo 2: people on your street. Photo 3: you at work, at school or at home. Write one caption for each photo. Say who is in it and what's happening. In one caption, write what a person isn't doing too.",
+        "id": "Kamu punya tiga foto untuk obrolan grup keluargamu. Foto 1: seorang anggota keluargamu di rumah. Foto 2: orang-orang di jalan dekat rumahmu. Foto 3: kamu di tempat kerja, di sekolah, atau di rumah. Tulis satu keterangan untuk setiap foto: siapa orangnya dan apa yang sedang terjadi. Dalam salah satunya, tulis juga apa yang tidak sedang dilakukan orang itu."
+      },
+      "content_points": [
+        "photo 1: what a person in the family is doing",
+        "photo 2: what people on the street are doing",
+        "photo 3: what the writer is doing",
+        "one thing a person isn't doing, with not and -ing"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "1 my father wash motorbike. 2 people talking street. 3 me work"
+        },
+        {
+          "band": "at",
+          "text": "1. My father is washing his motorbike. 2. Two boys are playing football on my street. 3. I'm sitting in my office. I'm not sleeping!"
+        },
+        {
+          "band": "above",
+          "text": "1. This is my grandmother in her kitchen. She's making a cake for my brother's birthday, and he's looking at it! 2. It's raining on my street. A man and a woman are standing under one umbrella, and they're laughing. 3. I'm at work, and I'm carrying ten boxes. My friend Dewi isn't helping me. She's taking this photo!"
+        }
+      ],
+      "min_words": 12,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-question",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-captions",
+        "o1-call-and-ask"
+      ],
+      "instructions": {
+        "en": "You write a question under a friend's photo. The sentence has one mistake. Write it correctly.",
+        "id": "Kamu menulis pertanyaan di bawah foto temanmu. Kalimatnya memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "What you are doing in this photo?",
+      "accepted_answers": [
+        "What are you doing in this photo?"
+      ],
+      "error_category": "question_formation",
+      "explanation": {
+        "en": "In a question, 'are' comes before 'you': 'What are you doing?'",
+        "id": "Dalam pertanyaan, 'are' pindah ke depan 'you'. Urutan 'kamu sedang apa' tidak bisa disalin langsung ke bahasa Inggris."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-questions",
+      "a05-gap-now-and-not",
+      "a16-listen-set-nina",
+      "a15-read-set-group-chat",
+      "a12-speak-busy-place",
+      "a17-write-captions",
+      "a18-fix-question"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-present-continuous-questions",
+      "g-present-continuous-negative",
+      "g-present-continuous",
+      "g-object-pronouns"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-talk"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sit"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stand"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-look-at"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-look-for"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-laugh"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-carry"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-noise"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-right-now"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-happen"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-continuous-questions"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-continuous-negative"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-uh-uw-cooking-doing"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
