@@ -1,0 +1,1292 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u24",
+  "level": "A1",
+  "sequence": 24,
+  "title": {
+    "en": "I love this song",
+    "id": "Saya suka sekali lagu ini"
+  },
+  "theme": "free_time",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u23"
+  ],
+  "objectives": [
+    {
+      "id": "o1-suggest-answer",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can suggest something to do with a friend and say yes or no to an idea politely.",
+        "id": "Saya bisa mengusulkan kegiatan kepada teman dan menerima atau menolak usul dengan sopan."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-songs-films-sports",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can talk about songs, films or sports I like and the people I enjoy them with.",
+        "id": "Saya bisa bercerita tentang lagu, film, atau olahraga kesukaan saya dan dengan siapa saya menikmatinya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-same-tastes",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand if two friends like the same singers and films.",
+        "id": "Saya bisa memahami apakah dua teman menyukai penyanyi dan film yang sama."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-th-them",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound in 'them' and 'together'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' dalam 'them' dan 'together'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-film-review",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a short film review and see if the writer likes the film.",
+        "id": "Saya bisa membaca ulasan film singkat dan mengetahui apakah penulisnya menyukai film itu."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-invitation",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write an invitation to a friend for a film, a game or a concert.",
+        "id": "Saya bisa menulis undangan kepada teman untuk menonton film, pertandingan, atau konser."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-music",
+        "lemma": "music",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "musik"
+        },
+        "example": "I like quiet music at night."
+      },
+      {
+        "id": "v-song",
+        "lemma": "song",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "lagu"
+        },
+        "example": "This song is very old."
+      },
+      {
+        "id": "v-singer",
+        "lemma": "singer",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "penyanyi"
+        },
+        "example": "Her brother is a singer in a hotel."
+      },
+      {
+        "id": "v-film",
+        "lemma": "film",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "film"
+        },
+        "example": "The film starts at seven."
+      },
+      {
+        "id": "v-cinema",
+        "lemma": "cinema",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bioskop"
+        },
+        "example": "There is a cinema opposite the station."
+      },
+      {
+        "id": "v-concert",
+        "lemma": "concert",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "konser"
+        },
+        "example": "The concert is in the park."
+      },
+      {
+        "id": "v-match",
+        "lemma": "match",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "pertandingan"
+        },
+        "example": "The football match is on Sunday."
+      },
+      {
+        "id": "v-tennis",
+        "lemma": "tennis",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "tenis"
+        },
+        "example": "My parents play tennis on Friday."
+      },
+      {
+        "id": "v-badminton",
+        "lemma": "badminton",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bulu tangkis, badminton"
+        },
+        "example": "We play badminton next to the school."
+      },
+      {
+        "id": "v-hobby",
+        "lemma": "hobby",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hobi"
+        },
+        "example": "My hobby is music."
+      },
+      {
+        "id": "v-love",
+        "lemma": "love",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "suka sekali, cinta"
+        },
+        "example": "I love this song!"
+      },
+      {
+        "id": "v-listen-to",
+        "lemma": "listen to",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mendengarkan"
+        },
+        "example": "I listen to music on the bus."
+      },
+      {
+        "id": "v-together",
+        "lemma": "together",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "bersama-sama"
+        },
+        "example": "We have lunch together on Monday."
+      },
+      {
+        "id": "v-idea",
+        "lemma": "idea",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "ide, usul"
+        },
+        "example": "That is a good idea."
+      },
+      {
+        "id": "v-great",
+        "lemma": "great",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hebat, bagus sekali"
+        },
+        "example": "She is a great singer."
+      },
+      {
+        "id": "v-boring",
+        "lemma": "boring",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "membosankan"
+        },
+        "example": "This book is long and boring."
+      },
+      {
+        "id": "v-maybe",
+        "lemma": "maybe",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mungkin, barangkali"
+        },
+        "example": "Maybe she is at the cinema."
+      },
+      {
+        "id": "v-me",
+        "lemma": "me",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "saya, aku (setelah kata kerja atau with)"
+        },
+        "example": "Call me in the evening."
+      },
+      {
+        "id": "v-him",
+        "lemma": "him",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "dia (laki-laki, setelah kata kerja atau with)"
+        },
+        "example": "He is my friend, and I like him."
+      },
+      {
+        "id": "v-us",
+        "lemma": "us",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kami, kita (setelah kata kerja atau with)"
+        },
+        "example": "Sing this song with us!"
+      },
+      {
+        "id": "v-them",
+        "lemma": "them",
+        "pos": "pronoun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mereka (setelah kata kerja atau with)"
+        },
+        "example": "These songs are great. I love them."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-object-pronouns",
+        "name": "me, you, him, her, it, us, them",
+        "pattern": "verb + me / you / him / her / it / us / them: I love her. with / to / for + me / you / him / her / it / us / them: Play with us.",
+        "note": {
+          "en": "Before the verb: I, he, she, we, they. After the verb: me, him, her, us, them.",
+          "id": "Sebelum kata kerja: I, he, she, we, they. Sesudah kata kerja: me, him, her, us, them."
+        }
+      },
+      {
+        "id": "g-lets",
+        "name": "Let's ... How about ...?",
+        "pattern": "Let's + verb: Let's go to the cinema. Fixed phrases: How about + a film / Sunday? That's a great idea. Maybe next week.",
+        "note": {
+          "en": "Use 'Let's' and a verb for an idea for you and me.",
+          "id": "Pakai 'Let's' dan kata kerja untuk mengajak seseorang."
+        }
+      },
+      {
+        "id": "g-present-simple-do-questions",
+        "name": "Do you like ...?",
+        "pattern": "Do + you / they + like / play / listen to + noun? Yes, I do. / No, I don't. Yes, I love it. What music do you like?",
+        "note": {
+          "en": "Ask 'Do you like films?' before your idea.",
+          "id": "Tanyakan 'Do you like ...?' sebelum mengajak."
+        }
+      },
+      {
+        "id": "g-present-simple-dont",
+        "name": "I don't like ...",
+        "pattern": "I / you / we / they + don't + verb: I don't like tennis. We don't listen to old songs.",
+        "note": {
+          "en": "Use 'don't' before the verb: I don't like it.",
+          "id": "Letakkan 'don't' sebelum kata kerja: 'I don't like it'."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_free_time",
+      "making_suggestions"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-dh-them-together",
+        "focus": "The voiced 'th' sound in 'them' and 'together', not 'd'",
+        "phonemes": [
+          "DH"
+        ],
+        "examples": [
+          "them",
+          "together",
+          "this",
+          "brother"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-like-love",
+      "kind": "explanation",
+      "text": {
+        "en": "'I love it' is 'I like it very much'. You can love a person, a song or a film. To say no, use 'don't like'.",
+        "id": "'Love' lebih kuat daripada 'like' dan bukan hanya untuk orang. Untuk lagu, film, atau olahraga, artinya 'suka sekali'."
+      },
+      "examples": [
+        {
+          "en": "I love this song.",
+          "id": "Saya suka sekali lagu ini."
+        },
+        {
+          "en": "We love badminton, but we don't like tennis.",
+          "id": "Kami suka sekali bulu tangkis, tetapi tidak suka tenis."
+        }
+      ]
+    },
+    {
+      "id": "pr-listen-watch-play",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn the verb with the noun: listen to music, watch a film, play tennis, go to a concert, go to the cinema.",
+        "id": "Hafalkan kata kerja bersama kata bendanya. 'Mendengarkan musik' adalah 'listen to music', jadi jangan lupakan 'to'."
+      },
+      "examples": [
+        {
+          "en": "I listen to old songs in the car.",
+          "id": "Saya mendengarkan lagu lama di mobil."
+        },
+        {
+          "en": "They go to the cinema on Friday.",
+          "id": "Mereka pergi ke bioskop pada hari Jumat."
+        }
+      ]
+    },
+    {
+      "id": "pr-him-them",
+      "kind": "explanation",
+      "text": {
+        "en": "The word changes after the verb: I, me. He, him. She, her. We, us. They, them. 'You' and 'it' do not change.",
+        "id": "Dalam bahasa Indonesia, 'dia' bisa dipakai sebelum dan sesudah kata kerja. Dalam bahasa Inggris, kata itu berubah sesudah kata kerja: 'He is a singer', tetapi 'I like him'."
+      },
+      "examples": [
+        {
+          "en": "She's a great singer. I love her.",
+          "id": "Dia penyanyi yang hebat. Saya suka sekali padanya."
+        },
+        {
+          "en": "My friends are here. Do you know them?",
+          "id": "Teman-teman saya ada di sini. Kamu kenal mereka?"
+        }
+      ]
+    },
+    {
+      "id": "pr-with-things",
+      "kind": "explanation",
+      "text": {
+        "en": "Use the same words after 'with', 'to' and 'for'. For one thing, use 'it'. For two or more things, use 'them'.",
+        "id": "Bentuk yang sama dipakai setelah 'with', 'to', dan 'for'. 'Them' tidak hanya untuk orang, tetapi juga untuk benda yang lebih dari satu."
+      },
+      "examples": [
+        {
+          "en": "Come to the concert with us.",
+          "id": "Datanglah ke konser bersama kami."
+        },
+        {
+          "en": "These songs are old, but I like them.",
+          "id": "Lagu-lagu ini lama, tetapi saya menyukainya."
+        }
+      ]
+    },
+    {
+      "id": "pr-lets",
+      "kind": "explanation",
+      "text": {
+        "en": "You have an idea for you and a friend. Say 'Let's' and then the verb, without 'to'.",
+        "id": "'Let's' berarti 'ayo' atau 'yuk'. Setelahnya langsung kata kerja, tanpa 'to' dan tanpa -s."
+      },
+      "examples": [
+        {
+          "en": "Let's watch a film.",
+          "id": "Ayo nonton film."
+        },
+        {
+          "en": "Let's play badminton together.",
+          "id": "Yuk, main bulu tangkis bersama."
+        }
+      ]
+    },
+    {
+      "id": "pr-how-about",
+      "kind": "explanation",
+      "text": {
+        "en": "'How about' is for an idea too, but it has a thing or a day after it: How about a film? How about Sunday?",
+        "id": "'How about' juga dipakai untuk mengusulkan sesuatu. Di unit ini, setelahnya selalu benda, kegiatan, atau hari, seperti 'a film' atau 'Sunday'."
+      },
+      "examples": [
+        {
+          "en": "How about a concert on Saturday?",
+          "id": "Bagaimana kalau konser hari Sabtu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-yes-no",
+      "kind": "tip",
+      "text": {
+        "en": "To say yes: 'That's a great idea!' To say no politely, start with 'Sorry'. Then give a new idea. 'Maybe' is not yes and not no.",
+        "id": "Jangan hanya menjawab 'No'. Awali dengan 'Sorry', sebutkan alasan singkat, lalu usulkan hal lain. 'Maybe' berarti belum pasti."
+      },
+      "examples": [
+        {
+          "en": "Sorry, I'm busy on Friday. How about Sunday?",
+          "id": "Maaf, saya sibuk hari Jumat. Bagaimana kalau hari Minggu?"
+        },
+        {
+          "en": "Maybe. What time does it start?",
+          "id": "Mungkin. Mulainya jam berapa?"
+        }
+      ]
+    },
+    {
+      "id": "pr-match-concert",
+      "kind": "tip",
+      "text": {
+        "en": "A match is for sport: a football match, a tennis match. A concert is for music. You watch a film at the cinema.",
+        "id": "'Match' di sini berarti pertandingan olahraga, sedangkan 'concert' untuk musik. 'Film' adalah yang kamu tonton, dan 'cinema' adalah tempatnya."
+      }
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "For 'th' in 'them' and 'together', put your tongue between your teeth and use your voice. Do not say 'd'.",
+        "id": "Untuk 'th' dalam 'them' dan 'together', letakkan ujung lidah di antara gigi, lalu bunyikan suaramu. Jangan menggantinya dengan d. 'Them' bukan 'dem'."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-this-song-is-great",
+      "title": "This song is great!",
+      "context": {
+        "en": "Rizky and Amel are at a cafe. They listen to a song and make a plan for the weekend.",
+        "id": "Rizky dan Amel ada di sebuah kafe. Mereka mendengarkan lagu dan membuat rencana untuk akhir pekan."
+      },
+      "turns": [
+        {
+          "speaker": "Amel",
+          "text": "Oh, I love this song! Who's the singer?"
+        },
+        {
+          "speaker": "Rizky",
+          "text": "It's Nadia Laut. My sister and I listen to her every day."
+        },
+        {
+          "speaker": "Amel",
+          "text": "She's great!"
+        },
+        {
+          "speaker": "Rizky",
+          "text": "There's a concert on Saturday evening. Let's go together!"
+        },
+        {
+          "speaker": "Amel",
+          "text": "Sorry, I work on Saturday. How about a film on Sunday?"
+        },
+        {
+          "speaker": "Rizky",
+          "text": "Maybe. What film?"
+        },
+        {
+          "speaker": "Amel",
+          "text": "It's The Old Bridge. It's three hours, but my brothers love it."
+        },
+        {
+          "speaker": "Rizky",
+          "text": "Sorry, I don't like long films. They're boring."
+        },
+        {
+          "speaker": "Amel",
+          "text": "OK. Do you like badminton?"
+        },
+        {
+          "speaker": "Rizky",
+          "text": "Yes, I do. It's my hobby!"
+        },
+        {
+          "speaker": "Amel",
+          "text": "Tono and Clara play on Sunday morning. Let's play with them."
+        },
+        {
+          "speaker": "Rizky",
+          "text": "That's a great idea! What time?"
+        },
+        {
+          "speaker": "Amel",
+          "text": "At eight o'clock. Call me on Saturday night."
+        },
+        {
+          "speaker": "Rizky",
+          "text": "OK. See you on Sunday!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-free-time",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-songs-films-sports"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "song",
+          "right": "lagu"
+        },
+        {
+          "left": "singer",
+          "right": "penyanyi"
+        },
+        {
+          "left": "cinema",
+          "right": "bioskop"
+        },
+        {
+          "left": "match",
+          "right": "pertandingan"
+        },
+        {
+          "left": "together",
+          "right": "bersama-sama"
+        },
+        {
+          "left": "great",
+          "right": "hebat"
+        },
+        {
+          "left": "boring",
+          "right": "membosankan"
+        },
+        {
+          "left": "maybe",
+          "right": "mungkin"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-suggest-answer",
+        "o3-same-tastes"
+      ],
+      "instructions": {
+        "en": "Amel has an idea. Listen and choose a good answer.",
+        "id": "Amel punya usul. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! It's Amel. There's a badminton match at the school on Friday. Let's watch it together!",
+      "stem": "You: \"___\"",
+      "options": [
+        "Yes, I am. I'm at the match.",
+        "No, it doesn't. It starts at seven.",
+        "That's a great idea! What time?"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'Let's watch it' is an idea. Say 'That's a great idea!' or 'Sorry, I'm busy'.",
+        "id": "'Let's watch it' adalah ajakan, bukan pertanyaan 'Are you ...?' atau 'Does it ...?'. Jadi, jawab dengan menerima atau menolak ajakan itu."
+      }
+    },
+    {
+      "id": "a03-match-riddles",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-songs-films-sports"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You watch films here.",
+          "right": "cinema"
+        },
+        {
+          "left": "Two teams play, and people watch them.",
+          "right": "match"
+        },
+        {
+          "left": "There are singers here, and people listen to them.",
+          "right": "concert"
+        },
+        {
+          "left": "You love it, and you do it when you're free.",
+          "right": "hobby"
+        },
+        {
+          "left": "You say this when you don't know: yes or no?",
+          "right": "maybe"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-verbs",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-songs-films-sports"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'go', 'listen', 'play' or 'watch'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'go', 'listen', 'play', atau 'watch'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Tono: \"On Friday evening I ___ films at the cinema. On Saturday I ___ to music and cook for my family. On Sunday we ___ tennis together, and then we ___ to a cafe.\"",
+      "answers": [
+        [
+          "watch"
+        ],
+        [
+          "listen"
+        ],
+        [
+          "play"
+        ],
+        [
+          "go"
+        ]
+      ],
+      "explanation": {
+        "en": "Learn the phrases: watch films, listen to music, play tennis, go to a cafe.",
+        "id": "Hafalkan pasangannya: 'watch films', 'listen to music', 'play tennis', dan 'go to a cafe'. 'Listen' dan 'go' sama-sama diikuti 'to'."
+      }
+    },
+    {
+      "id": "a05-gap-him-her-it-them",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-songs-films-sports"
+      ],
+      "instructions": {
+        "en": "Type 'her', 'him', 'it' or 'them'. Use each word one time.",
+        "id": "Ketik 'her', 'him', 'it', atau 'them'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Clara: \"My brother loves tennis, and I play with ___ on Monday. My two sisters are singers. I go to concerts with ___. My mother loves old songs, so I sing for ___ in the evening. This is a new song. Do you like ___?\"",
+      "answers": [
+        [
+          "him"
+        ],
+        [
+          "them"
+        ],
+        [
+          "her"
+        ],
+        [
+          "it"
+        ]
+      ],
+      "explanation": {
+        "en": "My brother: him. My two sisters: them. My mother: her. A song: it.",
+        "id": "'My brother' menjadi 'him', 'my two sisters' menjadi 'them', dan 'my mother' menjadi 'her'. Satu lagu adalah benda, jadi pakai 'it'."
+      }
+    },
+    {
+      "id": "a06-gap-before-after",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-songs-films-sports",
+        "o1-suggest-answer"
+      ],
+      "instructions": {
+        "en": "Type the right word from the brackets.",
+        "id": "Ketik kata yang tepat dari dalam kurung."
+      },
+      "scoring": "deterministic",
+      "text": "Rizky: \"Amel and Tono are my friends. ___ (They / Them) love films, and I go to the cinema with ___ (they / them). Clara is busy on Friday, but ___ (she / her) plays badminton with ___ (we / us) on Sunday. Do you like badminton? Call ___ (I / me)!\"",
+      "answers": [
+        [
+          "They"
+        ],
+        [
+          "them"
+        ],
+        [
+          "she"
+        ],
+        [
+          "us"
+        ],
+        [
+          "me"
+        ]
+      ],
+      "explanation": {
+        "en": "Before the verb, use 'they' and 'she'. After the verb or 'with', use 'them', 'us' and 'me'.",
+        "id": "Sebelum kata kerja pakai 'they' dan 'she'. Sesudah kata kerja atau 'with', pakai 'them', 'us', dan 'me'."
+      }
+    },
+    {
+      "id": "a07-gap-ideas",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-suggest-answer"
+      ],
+      "instructions": {
+        "en": "Type 'Do you', 'How about' or 'Let's'. Use each one time.",
+        "id": "Ketik 'Do you', 'How about', atau 'Let's'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Clara: \"___ like concerts?\"\nTono: \"Yes, I love them.\"\nClara: \"Great! ___ go to a concert on Friday.\"\nTono: \"Sorry, I'm busy on Friday. ___ Saturday?\"",
+      "answers": [
+        [
+          "Do you"
+        ],
+        [
+          "Let's"
+        ],
+        [
+          "How about"
+        ]
+      ],
+      "explanation": {
+        "en": "'Do you' starts a question. 'Let's' has a verb after it, and 'How about' has a day or a thing after it.",
+        "id": "'Do you' membuka pertanyaan. Setelah 'Let's' ada kata kerja ('go'), sedangkan setelah 'How about' ada hari atau benda ('Saturday')."
+      }
+    },
+    {
+      "id": "a08-reorder-lets",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-suggest-answer"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Give a friend an idea.",
+        "id": "Susun kata-kata berikut menjadi ajakan untuk teman."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "them",
+        "badminton",
+        "Let's",
+        "with",
+        "play"
+      ],
+      "answer": "Let's play badminton with them",
+      "explanation": {
+        "en": "Start with 'Let's' and the verb. After 'with', use 'them'.",
+        "id": "Mulai dengan 'Let's' dan kata kerjanya, lalu nama olahraganya. Setelah 'with', pakai 'them'."
+      }
+    },
+    {
+      "id": "a09-pairs-dh-d",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-them"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "there",
+          "b": "dare",
+          "focus": "DH and D"
+        },
+        {
+          "a": "those",
+          "b": "doze",
+          "focus": "DH and D"
+        },
+        {
+          "a": "breathe",
+          "b": "breed",
+          "focus": "DH and D"
+        },
+        {
+          "a": "lather",
+          "b": "ladder",
+          "focus": "DH and D"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-them",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-them"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'th' in 'brothers', 'this', 'them' and 'together'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'th' dalam 'brothers', 'this', 'them', dan 'together'."
+      },
+      "scoring": "pron",
+      "text": "My brothers love this song. I listen to it with them, and we sing it together.",
+      "focus_phonemes": [
+        "DH"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-suggest-answer",
+        "o4-th-them"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-this-song-is-great"
+    },
+    {
+      "id": "a12-speak-things-i-love",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-songs-films-sports"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a new friend about your free time. Say one song, film or sport you love. Then say one thing about it, such as 'It's great' or 'It's funny'. Say who you listen, watch or play with, and use 'him', 'her' or 'them'. At the end, say one thing you don't like.",
+        "id": "Ceritakan waktu luangmu kepada teman baru. Sebutkan satu lagu, film, atau olahraga yang kamu suka sekali, lalu jelaskan seperti apa, misalnya 'It's great' atau 'It's funny'. Sebutkan dengan siapa kamu mendengarkan, menonton, atau bermain, dan pakai 'him', 'her', atau 'them'. Lalu sebutkan satu hal yang tidak kamu sukai."
+      },
+      "content_points": [
+        "a song, a film or a sport the speaker loves, and what it is like",
+        "who the speaker listens, watches or plays with, with him, her or them",
+        "one thing the speaker doesn't like"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I love badminton. My brother play. I not like football."
+        },
+        {
+          "band": "at",
+          "text": "I love badminton. It's great! My brother plays too, and I play with him on Sunday. I don't like football. It's boring."
+        },
+        {
+          "band": "above",
+          "text": "My hobby is music, and I love old songs. They're beautiful, and my grandmother knows all of them. I visit her on Saturday, and we sing together in the kitchen. My two sons like new songs, so I listen to them in the car too. We go to the cinema on Sunday, but I don't like long films. I sleep, and my sons watch the film!"
+        }
+      ],
+      "min_words": 15,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-weekend",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-suggest-answer"
+      ],
+      "instructions": {
+        "en": "Talk with Rizky and make a plan for the weekend.",
+        "id": "Berbicaralah dengan Rizky dan buat rencana untuk akhir pekan."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Rizky is your friend from work. It's Thursday, and you are both free at the weekend. Find one thing you both like, and choose a day and a time.",
+        "id": "Rizky adalah teman kerjamu. Hari ini hari Kamis, dan kalian berdua punya waktu luang pada akhir pekan. Temukan satu kegiatan yang kalian sukai, lalu tentukan hari dan jamnya."
+      },
+      "tutor_role": "Rizky, a friendly man who speaks slowly and uses short sentences. He loves music and badminton, and he likes funny films. He doesn't like tennis, and long films are boring for him. First he says hello and gives an idea: 'Let's go to a football match on Saturday!' If the learner says no, he asks for a new idea. If the learner gives an idea that Rizky doesn't like, he says 'Sorry, I don't like it' and asks 'How about a concert?' When they both like an idea, he says 'That's a great idea!' and asks 'What day?' if he does not know the day. Then he gives a time: 'How about four o'clock?' He never asks two questions in one turn.",
+      "learner_role": {
+        "en": "Yourself, a friend of Rizky",
+        "id": "Dirimu sendiri, teman Rizky"
+      },
+      "goals": [
+        {
+          "en": "Say no politely to his first idea: 'Sorry, I don't like football.'",
+          "id": "Tolak usul pertamanya dengan sopan: 'Sorry, I don't like football.'"
+        },
+        {
+          "en": "Ask what he likes: 'Do you like badminton?'",
+          "id": "Tanyakan kesukaannya: 'Do you like badminton?'"
+        },
+        {
+          "en": "Give an idea with 'Let's': 'Let's watch a film.'",
+          "id": "Ajak dia dengan 'Let's': 'Let's watch a film.'"
+        },
+        {
+          "en": "Give a new idea with 'How about': 'How about badminton on Sunday?'",
+          "id": "Beri usul lain dengan 'How about': 'How about badminton on Sunday?'"
+        },
+        {
+          "en": "Say yes to a day and a time: 'Great! Sunday at four o'clock.'",
+          "id": "Setujui hari dan jamnya: 'Great! Sunday at four o'clock.'"
+        },
+        {
+          "en": "Say goodbye: 'See you on Sunday!'",
+          "id": "Ucapkan salam perpisahan: 'See you on Sunday!'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-lets",
+        "g-present-simple-do-questions",
+        "g-present-simple-dont",
+        "g-object-pronouns"
+      ],
+      "target_vocab_ids": [
+        "v-idea",
+        "v-great",
+        "v-film",
+        "v-concert",
+        "v-badminton"
+      ],
+      "max_turns": 14,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-chat",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-film-review",
+        "o1-suggest-answer"
+      ],
+      "instructions": {
+        "en": "Read the messages from Clara and Tono. Then complete the sentence.",
+        "id": "Bacalah pesan Clara dan Tono. Lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "Clara: Hi, Tono! Do you like funny films? There's a new film at the cinema. Let's watch it on Saturday evening!\n\nTono: Hi, Clara! I love funny films, but my parents visit us on Saturday, and I cook dinner for them. How about Sunday afternoon?\n\nClara: Great! See you at the cinema.",
+      "stem": "On Saturday evening Tono is ___.",
+      "options": [
+        "at home with his parents",
+        "at the cinema with Clara",
+        "at his parents' house"
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "His parents visit him on Saturday, and he cooks for them. The film is on Sunday.",
+        "id": "Orang tua Tono berkunjung ke rumahnya hari Sabtu, dan dia memasak untuk mereka ('them'). Menonton filmnya hari Minggu."
+      }
+    },
+    {
+      "id": "a15-read-set-review",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-film-review"
+      ],
+      "instructions": {
+        "en": "This is a film review from Amel's page. Read it. Then answer the questions.",
+        "id": "Ini ulasan film ('film review') di halaman Amel. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "FILM REVIEW: A SONG FOR PADANG\n\nMutia is a bus driver in Padang. She sings on the bus every morning, and people love her. On her birthday, a singer from Jakarta gets on her bus and listens to her. \"Let's sing together!\" he says.\n\nIt's a long film, and the first thirty minutes are boring. But then it's great, and the songs are beautiful. I love all of them! Mutia's mother is lovely too. I listen to the music at home every day now, and on Sunday I'm at the cinema again. Watch it with your family!\n\nAmel",
+      "questions": [
+        {
+          "stem": "Does Amel like the film?",
+          "options": [
+            "No, she doesn't. It's boring.",
+            "Yes, but she doesn't like the songs.",
+            "Yes, she does. She loves it."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Only the start is boring. She loves the songs, and she watches the film again on Sunday.",
+            "id": "Hanya bagian awalnya yang membosankan. Amel suka sekali lagu-lagunya dan menonton film itu lagi hari Minggu."
+          }
+        },
+        {
+          "stem": "Mutia is at work. She is ___.",
+          "options": [
+            "at a concert",
+            "on a bus",
+            "at the cinema"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Mutia is a bus driver, so she works on a bus. She isn't a singer at concerts.",
+            "id": "Mutia sopir bus, jadi dia bekerja di dalam bus. Dia bernyanyi di sana, bukan di konser."
+          }
+        },
+        {
+          "stem": "\"Let's sing together!\" This is the singer's idea for ___.",
+          "options": [
+            "Mutia and him",
+            "Amel and him",
+            "Mutia and her mother"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "The singer listens to Mutia and then says 'Let's'. The idea is for Mutia and him.",
+            "id": "Penyanyi itu mendengarkan Mutia, lalu berkata 'Let's'. Jadi, dia mengajak Mutia bernyanyi bersamanya."
+          }
+        },
+        {
+          "stem": "The film starts at seven o'clock. For Amel, it's boring at ___.",
+          "options": [
+            "half past eight",
+            "quarter past seven",
+            "eight o'clock"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "The first thirty minutes are boring. That is from seven o'clock to half past seven.",
+            "id": "Tiga puluh menit pertama membosankan, yaitu dari jam tujuh sampai setengah delapan. Jam 7.15 termasuk di dalamnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-friends",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-same-tastes"
+      ],
+      "instructions": {
+        "en": "Clara talks about her friend Amel. Listen, then answer the questions.",
+        "id": "Clara bercerita tentang temannya, Amel. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, I'm Clara. My friend Amel and I both love music. We listen to Raka Embun together. He's a great singer, and we love him. Amel likes old songs too, but I don't like them. On Friday we go to the cinema. I love funny films, but they're boring for Amel. She likes long, quiet films.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Do Clara and Amel both like Raka Embun?",
+          "options": [
+            "No, only Clara likes him.",
+            "Yes, they both love him.",
+            "No, only Amel likes him."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Clara says 'we love him'. 'We' is Clara and Amel.",
+            "id": "Clara berkata 'we love him'. 'We' berarti Clara dan Amel."
+          }
+        },
+        {
+          "stem": "Clara doesn't like ___.",
+          "options": [
+            "old songs",
+            "funny films",
+            "the cinema"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Amel likes old songs, but Clara says 'I don't like them'. 'Them' is the old songs.",
+            "id": "Amel suka lagu lama, tetapi Clara berkata 'I don't like them'. 'Them' adalah lagu-lagu lama itu."
+          }
+        },
+        {
+          "stem": "There's a new film at the cinema, and it's very funny. ___",
+          "options": [
+            "Amel loves it, but Clara doesn't.",
+            "They both love it.",
+            "Clara loves it, but Amel doesn't."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Clara loves funny films. They're boring for Amel.",
+            "id": "Clara suka sekali film lucu, tetapi bagi Amel film seperti itu membosankan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-invitation",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-invitation"
+      ],
+      "instructions": {
+        "en": "Write an invitation to Tono.",
+        "id": "Tulislah undangan untuk Tono."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Invite your friend Tono to a film, a match or a concert. Write him a short message. Say hello. Write what it is, the day, the time and the place. Use 'Let's' one time. Then write what is good about it, such as 'The singer is great'. End with your name.",
+        "id": "Undang temanmu, Tono, untuk menonton film, pertandingan, atau konser. Tulis pesan singkat untuknya. Sapa dia. Tulis acaranya, harinya, jamnya, dan tempatnya. Pakai 'Let's' satu kali. Lalu tulis apa yang bagus dari acara itu, misalnya 'The singer is great'. Tutup dengan namamu."
+      },
+      "content_points": [
+        "a greeting to Tono",
+        "the film, the match or the concert, with the day and the time",
+        "the place",
+        "an idea with Let's",
+        "what is good about it",
+        "the writer's name"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "tono let's concert saturday. seven. singer good"
+        },
+        {
+          "band": "at",
+          "text": "Hi, Tono! There's a concert in the park on Saturday at seven o'clock. Let's go together! The singer is great, and I love her songs. Intan"
+        },
+        {
+          "band": "above",
+          "text": "Hello, Tono! Do you like badminton? There's a big match at the school on Sunday at four o'clock, and my two brothers are in the team. They play very well, and I love their matches. Let's watch them together! A ticket is ten thousand rupiah. How about dinner with us after the match? My mother cooks for the team every Sunday. Call me on Friday! Yusuf"
+        }
+      ],
+      "min_words": 18,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-he-him",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-invitation",
+        "o2-songs-films-sports"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My brother loves this film, so let's watch it with he.",
+      "accepted_answers": [
+        "My brother loves this film, so let's watch it with him.",
+        "My brother loves this film, so let us watch it with him."
+      ],
+      "error_category": "pronoun",
+      "explanation": {
+        "en": "After 'with', use 'him', not 'he'.",
+        "id": "Setelah 'with', 'he' berubah menjadi 'him'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-him-her-it-them",
+      "a07-gap-ideas",
+      "a16-listen-set-friends",
+      "a15-read-set-review",
+      "a12-speak-things-i-love",
+      "a17-write-invitation",
+      "a18-fix-he-him"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-object-pronouns",
+      "g-lets",
+      "g-present-simple-do-questions",
+      "g-present-simple-dont"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-love"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-listen-to"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-together"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cinema"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-match"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-boring"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-maybe"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-him"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-us"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-them"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-object-pronouns"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-lets"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-dh-them-together"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
