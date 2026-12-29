@@ -1,0 +1,1315 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u24",
+  "level": "A2",
+  "sequence": 24,
+  "title": {
+    "en": "You're just like your mother",
+    "id": "Kamu mirip sekali dengan ibumu"
+  },
+  "theme": "family_likeness",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u23"
+  ],
+  "objectives": [
+    {
+      "id": "o1-who-we-are-like",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can talk with a friend about who we are like in our families.",
+        "id": "Saya bisa mengobrol dengan teman tentang siapa di keluarga yang mirip dengan kami."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-compare-two",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can compare two people I know: how they are the same and how they are different.",
+        "id": "Saya bisa membandingkan dua orang yang saya kenal: apa persamaan dan perbedaannya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-siblings-differ",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand how two sisters or brothers are different when one of them talks about it.",
+        "id": "Saya bisa memahami perbedaan dua saudara kandung saat salah satunya bercerita."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-z-dh-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'z' sound in 'as' and the 'th' sound in 'mother' in one sentence.",
+        "id": "Saya bisa mengucapkan bunyi 'z' dalam 'as' dan bunyi 'th' dalam 'mother' dalam satu kalimat."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-twins-page",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a magazine page about twins and find out what is true for one, for the other or for both.",
+        "id": "Saya bisa membaca halaman majalah tentang saudara kembar dan mengetahui mana yang berlaku untuk salah satu atau keduanya."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-birthday-book",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a warm description of a family member for a birthday book.",
+        "id": "Saya bisa menulis gambaran yang hangat tentang anggota keluarga untuk buku kenangan ulang tahun."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-personality",
+        "lemma": "personality",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "kepribadian, sifat"
+        },
+        "example": "The two boys have the same face but not the same personality."
+      },
+      {
+        "id": "v-patient",
+        "lemma": "patient",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "sabar"
+        },
+        "example": "Our maths teacher is very patient."
+      },
+      {
+        "id": "v-stubborn",
+        "lemma": "stubborn",
+        "pos": "adjective",
+        "level_tag": "B2",
+        "gloss": {
+          "id": "keras kepala"
+        },
+        "example": "My grandfather is stubborn. He never wears his glasses."
+      },
+      {
+        "id": "v-shy",
+        "lemma": "shy",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pemalu"
+        },
+        "example": "I was a shy child, and I hid behind my mother."
+      },
+      {
+        "id": "v-funny",
+        "lemma": "funny",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lucu"
+        },
+        "example": "You're so funny! Tell me that story again."
+      },
+      {
+        "id": "v-generous",
+        "lemma": "generous",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "murah hati, suka memberi"
+        },
+        "example": "Bu Endah is generous. She always brings us fruit."
+      },
+      {
+        "id": "v-talkative",
+        "lemma": "talkative",
+        "pos": "adjective",
+        "level_tag": "B2",
+        "gloss": {
+          "id": "suka mengobrol, banyak bicara"
+        },
+        "example": "My uncle is talkative, and phone calls with him take an hour."
+      },
+      {
+        "id": "v-hard-working",
+        "lemma": "hard-working",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "pekerja keras, rajin"
+        },
+        "example": "She is hard-working, and she opens her shop at five."
+      },
+      {
+        "id": "v-lazy",
+        "lemma": "lazy",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "malas"
+        },
+        "example": "I'm a bit lazy on Sundays."
+      },
+      {
+        "id": "v-calm",
+        "lemma": "calm",
+        "pos": "adjective",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "tenang"
+        },
+        "example": "He was calm, but I was very nervous."
+      },
+      {
+        "id": "v-loud",
+        "lemma": "loud",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "keras (suaranya)"
+        },
+        "example": "Your music is too loud!"
+      },
+      {
+        "id": "v-twins",
+        "lemma": "twins",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "saudara kembar"
+        },
+        "example": "The twins have one big birthday party every year."
+      },
+      {
+        "id": "v-voice",
+        "lemma": "voice",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "suara (manusia)"
+        },
+        "example": "I know that voice! It's my cousin."
+      },
+      {
+        "id": "v-smile",
+        "lemma": "smile",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "senyum"
+        },
+        "example": "The baby has a lovely smile."
+      },
+      {
+        "id": "v-laugh",
+        "lemma": "laugh",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tertawa"
+        },
+        "example": "We laughed until midnight."
+      },
+      {
+        "id": "v-tell-jokes",
+        "lemma": "tell jokes",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "melucu, menceritakan lelucon"
+        },
+        "example": "Dad loves telling jokes at dinner."
+      },
+      {
+        "id": "v-get-angry",
+        "lemma": "get angry",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "marah, menjadi marah"
+        },
+        "example": "He gets angry when people are late."
+      },
+      {
+        "id": "v-look-like",
+        "lemma": "look like",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mirip (wajah atau penampilannya)"
+        },
+        "example": "Do you look like your sister?"
+      },
+      {
+        "id": "v-just-like",
+        "lemma": "be just like",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mirip sekali dengan (terutama sifatnya)"
+        },
+        "example": "He never stops working. He's just like his mother."
+      },
+      {
+        "id": "v-the-same-as",
+        "lemma": "the same as",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sama dengan"
+        },
+        "example": "Your phone is the same as mine."
+      },
+      {
+        "id": "v-different-from",
+        "lemma": "different from",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berbeda dari"
+        },
+        "example": "Life in the city is different from life in a village."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-as-as",
+        "name": "as tall as, not as tall as",
+        "pattern": "as + adjective + as: He's as tall as me. not as + adjective + as: I'm not as patient as my wife. With -ly: She talks as quickly as her dad.",
+        "note": {
+          "en": "Two people are the same: 'as tall as'. With 'not', the first one is less.",
+          "id": "Untuk menyatakan sama, apit kata sifatnya dengan dua 'as'. Dengan 'not', artinya tidak se-: 'not as patient as' berarti tidak sesabar."
+        }
+      },
+      {
+        "id": "g-possessive-pronouns",
+        "name": "mine, yours, his, hers, ours, theirs",
+        "pattern": "my voice = mine, your voice = yours, his voice = his, her voice = hers, our house = ours, their house = theirs",
+        "note": {
+          "en": "No noun after these words: 'Her hair is long. Mine is short.'",
+          "id": "Setelah kata-kata ini tidak ada kata benda lagi: 'mine', bukan 'mine hair'."
+        }
+      },
+      {
+        "id": "g-possessive-s",
+        "name": "my father's nose, my father's",
+        "pattern": "person + 's + thing: my father's nose. Without the thing: My nose is the same as my father's. Two or more people: my parents' house.",
+        "note": {
+          "en": "The person comes first, then 's, and then the thing.",
+          "id": "Orangnya disebut dulu, lalu 's, lalu bendanya. Urutan ini terbalik dari 'hidung ayah saya'."
+        }
+      },
+      {
+        "id": "g-adverbs-manner",
+        "name": "speak softly, laugh loudly",
+        "pattern": "verb + -ly word: He speaks softly. She works hard. They sing well.",
+        "note": {
+          "en": "With a verb, use -ly. Learn 'well' and 'hard': no -ly.",
+          "id": "Kata yang menjelaskan cara biasanya berakhiran -ly. Hafalkan dua pengecualian: 'sing well' dan 'work hard'."
+        }
+      },
+      {
+        "id": "g-present-simple-doesnt",
+        "name": "he doesn't, she doesn't",
+        "pattern": "he / she / name + doesn't + verb: She doesn't get angry. He doesn't talk much.",
+        "note": {
+          "en": "No -s on the verb after 'doesn't'.",
+          "id": "Setelah 'doesn't', kata kerjanya tanpa -s."
+        }
+      }
+    ],
+    "functions": [
+      "describing_character",
+      "comparing_people"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-z-as",
+        "focus": "The 'z' sound in 'as' and 'is', not 's'",
+        "phonemes": [
+          "Z"
+        ],
+        "examples": [
+          "as",
+          "is",
+          "his"
+        ]
+      },
+      {
+        "id": "p-dh-mother",
+        "focus": "The 'th' sound in 'mother' and 'brother', not 'd'",
+        "phonemes": [
+          "DH"
+        ],
+        "examples": [
+          "mother",
+          "brother",
+          "father",
+          "they"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-look-like-be-like",
+      "kind": "explanation",
+      "text": {
+        "en": "'She looks like her mother': the face, the hair, the eyes. 'She's like her mother': usually the personality.",
+        "id": "Kata 'mirip' punya dua padanan. 'Look like' dipakai untuk wajah atau penampilan, sedangkan 'be like' biasanya untuk sifat. 'Just like' berarti mirip sekali."
+      },
+      "examples": [
+        {
+          "en": "I look like my father, but I'm like my mother.",
+          "id": "Wajah saya mirip Ayah, tetapi sifat saya mirip Ibu."
+        },
+        {
+          "en": "You never say no. You're just like Grandma!",
+          "id": "Kamu tidak pernah menolak. Kamu mirip sekali dengan Nenek!"
+        }
+      ]
+    },
+    {
+      "id": "pr-as-as",
+      "kind": "explanation",
+      "text": {
+        "en": "Two people are the same: 'Dita is as tall as Ria.' We need 'as' two times. Don't say 'same tall with'.",
+        "id": "'Sama tinggi dengan' menjadi 'as tall as'. Jangan menerjemahkannya kata demi kata menjadi 'same tall with'. Kata sifatnya juga tidak memakai -er."
+      },
+      "examples": [
+        {
+          "en": "My little brother is as strong as me.",
+          "id": "Adik laki-laki saya sama kuatnya dengan saya."
+        },
+        {
+          "en": "She works as quickly as a machine!",
+          "id": "Dia bekerja secepat mesin!"
+        }
+      ]
+    },
+    {
+      "id": "pr-not-as-as",
+      "kind": "explanation",
+      "text": {
+        "en": "'I'm not as shy as my sister' means that my sister is shyer than me. Look at the person after the second 'as'.",
+        "id": "Perhatikan siapa yang lebih. Dalam 'I'm not as shy as my sister', yang lebih pemalu adalah kakak saya. Pola ini juga terdengar lebih halus daripada menyebut kekurangan orang secara langsung."
+      },
+      "examples": [
+        {
+          "en": "Dad isn't as calm as Mum.",
+          "id": "Ayah tidak setenang Ibu."
+        },
+        {
+          "en": "My cooking isn't as good as yours.",
+          "id": "Masakan saya tidak seenak masakanmu."
+        }
+      ]
+    },
+    {
+      "id": "pr-mine-hers",
+      "kind": "explanation",
+      "text": {
+        "en": "'Her eyes are brown, and mine are black.' 'Mine' means 'my eyes' here, so we don't say 'eyes' two times.",
+        "id": "Untuk membandingkan milik dua orang, sebut bendanya sekali saja. Setelah itu, pakai 'mine', 'yours', 'his', 'hers', 'ours', atau 'theirs'. Dengan nama atau sebutan orang, cukup tambahkan 's."
+      },
+      "examples": [
+        {
+          "en": "Is that your smile or your mother's?",
+          "id": "Itu senyummu atau senyum ibumu?"
+        },
+        {
+          "en": "Their house is quiet. Ours isn't!",
+          "id": "Rumah mereka tenang. Rumah kami tidak!"
+        }
+      ]
+    },
+    {
+      "id": "pr-same-different",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'the same as' and 'different from'. 'Same' needs 'the' before it.",
+        "id": "'Sama dengan' adalah 'the same as', bukan 'same with'. Jangan lupa 'the' di depannya. Untuk 'berbeda dari', katakan 'different from'."
+      },
+      "examples": [
+        {
+          "en": "Your birthday is the same as my son's!",
+          "id": "Tanggal lahirmu sama dengan tanggal lahir anak saya!"
+        },
+        {
+          "en": "The new house is different from the old one.",
+          "id": "Rumah baru itu berbeda dari rumah yang lama."
+        }
+      ]
+    },
+    {
+      "id": "pr-character",
+      "kind": "explanation",
+      "text": {
+        "en": "Say a word for the personality, and then show it: 'He's shy. He doesn't talk to new people.'",
+        "id": "Satu kata sifat saja sering kurang jelas. Tambahkan satu kebiasaan sebagai contoh. Untuk kebiasaan satu orang, pakai -s ('she laughs') atau 'doesn't' ('she doesn't laugh')."
+      },
+      "examples": [
+        {
+          "en": "My aunt is generous. She gives us lunch every Sunday.",
+          "id": "Bibi saya murah hati. Dia memberi kami makan siang setiap Minggu."
+        }
+      ]
+    },
+    {
+      "id": "pr-kind-words",
+      "kind": "tip",
+      "text": {
+        "en": "'Stubborn', 'lazy' and 'talkative' aren't always kind words. With 'a bit' and a smile, they sound softer: 'You're a bit lazy today!'",
+        "id": "Kata seperti 'stubborn' dan 'lazy' bisa menyinggung perasaan. Kalau bercanda dengan keluarga atau teman dekat, tambahkan 'a bit' (agak) supaya lebih halus: 'He's a bit stubborn.' Untuk orang yang belum akrab, lebih aman menghindarinya."
+      }
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "'As', 'is' and 'his' end with a 'z' sound. In 'mother' and 'brother', put your tongue between your teeth and use your voice.",
+        "id": "Huruf s dalam 'as', 'is', dan 'his' berbunyi z. Untuk 'th' dalam 'mother' dan 'brother', letakkan ujung lidah di antara gigi dan keluarkan suara. Jangan menggantinya dengan d."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-family-lunch",
+      "title": "A loud family lunch",
+      "context": {
+        "en": "Samuel is having lunch at Putri's house. It's his first visit. Putri's mother is telling a story in the kitchen, and everybody is laughing.",
+        "id": "Samuel sedang makan siang di rumah Putri. Ini kunjungan pertamanya. Ibu Putri sedang bercerita di dapur, dan semua orang tertawa."
+      },
+      "turns": [
+        {
+          "speaker": "Samuel",
+          "text": "Your mother is so funny, Putri!"
+        },
+        {
+          "speaker": "Putri",
+          "text": "I know. She tells jokes all day."
+        },
+        {
+          "speaker": "Samuel",
+          "text": "You're just like her. You laugh as loudly as she does!"
+        },
+        {
+          "speaker": "Putri",
+          "text": "Really? My grandmother says I'm like my father. We're both stubborn."
+        },
+        {
+          "speaker": "Samuel",
+          "text": "Your father? But he's so quiet!"
+        },
+        {
+          "speaker": "Putri",
+          "text": "He's quiet, but he never asks for help. When he's lost, he doesn't even look at a map!"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "And your brother? Is he as talkative as you?"
+        },
+        {
+          "speaker": "Putri",
+          "text": "Arif? No, he's quite shy. He doesn't say much, but he's a good listener."
+        },
+        {
+          "speaker": "Samuel",
+          "text": "That's like me. My twin brother is the talkative one."
+        },
+        {
+          "speaker": "Putri",
+          "text": "You have a twin? Do you look like him?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "Not really. His hair is curly, and mine is straight. But his voice is the same as mine."
+        },
+        {
+          "speaker": "Putri",
+          "text": "So how do people know on the phone?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "They don't! Our mother always asks, 'Which one are you?'"
+        },
+        {
+          "speaker": "Putri",
+          "text": "And who's more patient, you or him?"
+        },
+        {
+          "speaker": "Samuel",
+          "text": "He is. I get angry easily. I'm just like our dad!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-personality",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-who-we-are-like",
+        "o5-twins-page"
+      ],
+      "instructions": {
+        "en": "What are these people like? Match each person with a word.",
+        "id": "Seperti apa sifat orang-orang ini? Pasangkan setiap orang dengan kata yang tepat."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "Kak Rosa waits for an hour and never gets angry.",
+          "right": "patient"
+        },
+        {
+          "left": "Doni feels nervous and stops talking when a new person comes in.",
+          "right": "shy"
+        },
+        {
+          "left": "Everybody laughs at Uncle Hugo's stories.",
+          "right": "funny"
+        },
+        {
+          "left": "Bu Yanti always pays for our lunch.",
+          "right": "generous"
+        },
+        {
+          "left": "Fitri talks from breakfast to bedtime.",
+          "right": "talkative"
+        },
+        {
+          "left": "Grandpa never changes his plan, and he never says sorry.",
+          "right": "stubborn"
+        },
+        {
+          "left": "Leo stays in bed and doesn't help at home.",
+          "right": "lazy"
+        },
+        {
+          "left": "Nisa has two jobs, and she studies at night.",
+          "right": "hard-working"
+        }
+      ]
+    },
+    {
+      "id": "a02-gap-as-as",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-compare-two"
+      ],
+      "instructions": {
+        "en": "These people are the same, or not the same. Type 'as ... as' with the word in brackets, for example 'as strong as'.",
+        "id": "Orang-orang ini sama atau tidak sama. Ketik 'as ... as' dengan kata dalam kurung, misalnya 'as strong as'."
+      },
+      "scoring": "deterministic",
+      "text": "1. Nina is 160 cm. Her twin sister is 160 cm too. Nina is ___ (tall) her sister.\n2. Grandpa is 74, and Grandma is 70. Grandma isn't ___ (old) Grandpa.\n3. My father sings beautifully, and Ilham does too. Ilham sings ___ (beautifully) my father.\n4. My soup is OK, but everybody wants my mother's! Mine isn't ___ (good) hers.",
+      "answers": [
+        [
+          "as tall as"
+        ],
+        [
+          "as old as"
+        ],
+        [
+          "as beautifully as"
+        ],
+        [
+          "as good as"
+        ]
+      ],
+      "explanation": {
+        "en": "Put the word between 'as' and 'as'. Don't change it: no -er. With 'sings', keep -ly.",
+        "id": "Letakkan kata itu di antara dua 'as' tanpa mengubahnya, jadi tidak ada -er. Setelah kata kerja 'sings', akhiran -ly tetap dipakai."
+      }
+    },
+    {
+      "id": "a03-choose-meaning",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-compare-two",
+        "o1-who-we-are-like"
+      ],
+      "instructions": {
+        "en": "Read what Rangga's mother says. What does she mean?",
+        "id": "Bacalah perkataan ibu Rangga. Apa maksudnya?"
+      },
+      "scoring": "deterministic",
+      "stem": "\"Rangga isn't as patient as his sister.\"",
+      "options": [
+        "His sister is more patient.",
+        "Rangga is more patient.",
+        "They're both very patient."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "In 'not as ... as', the second person has more of it. So his sister is the patient one.",
+        "id": "Dalam 'not as ... as', orang yang disebut setelah 'as' kedualah yang lebih sabar, yaitu saudara perempuannya. Rangga tidak sesabar dia."
+      }
+    },
+    {
+      "id": "a04-shadow-lunch",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-who-we-are-like",
+        "o4-z-dh-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Say 'z' in 'as' and 'is'.",
+        "id": "Dengarkan setiap baris lalu tirukan. Ucapkan bunyi z dalam 'as' dan 'is'."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-family-lunch"
+    },
+    {
+      "id": "a05-match-same-meaning",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-who-we-are-like",
+        "o2-compare-two"
+      ],
+      "instructions": {
+        "en": "Find two sentences with the same meaning.",
+        "id": "Temukan dua kalimat yang artinya sama."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "My son looks like me.",
+          "right": "We have the same face."
+        },
+        {
+          "left": "My son is shy and stubborn, just like me.",
+          "right": "We have the same personality."
+        },
+        {
+          "left": "My aunt has a loud voice.",
+          "right": "You can hear her from the street."
+        },
+        {
+          "left": "My aunt tells a lot of jokes.",
+          "right": "She likes to make people laugh."
+        },
+        {
+          "left": "My boss is very calm.",
+          "right": "He doesn't get angry easily."
+        },
+        {
+          "left": "My boss's car is the same as mine.",
+          "right": "We have the same car."
+        }
+      ]
+    },
+    {
+      "id": "a06-listen-set-maria",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-siblings-differ"
+      ],
+      "instructions": {
+        "en": "Yohanes talks about himself and his sister, Maria. Listen, then answer the questions.",
+        "id": "Yohanes bercerita tentang dirinya dan kakaknya, Maria. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "I'm Yohanes, and I have one sister, Maria. She's two years older than me, but I'm as tall as she is. People often say that we're very different, and it's true. Maria plans everything carefully, and she's never late. I'm the talkative one, and I lose my keys every week! But I'm more patient than her. When our dad has a problem with his phone, he doesn't call Maria, because she gets angry quickly. He calls me, and I explain it again and again.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Maria and Yohanes are standing next to each other in a photo. Who is taller?",
+          "options": [
+            "Maria",
+            "Yohanes",
+            "Nobody. They're the same."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Maria is older, but Yohanes says he's as tall as she is.",
+            "id": "Maria memang lebih tua, tetapi 'as tall as she is' berarti tinggi mereka sama."
+          }
+        },
+        {
+          "stem": "It's nine o'clock. The meeting is starting, and one of them is still looking for the car keys. Who is it?",
+          "options": [
+            "Maria",
+            "Yohanes",
+            "Both of them"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Maria is never late, and Yohanes often loses his keys.",
+            "id": "Maria tidak pernah terlambat, sedangkan Yohanes kehilangan kuncinya setiap minggu."
+          }
+        },
+        {
+          "stem": "Why does their father ask Yohanes for help?",
+          "options": [
+            "Maria doesn't answer her phone.",
+            "Yohanes knows more about phones.",
+            "Yohanes doesn't get angry with him."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Maria gets angry quickly. Yohanes is patient and explains the same thing many times.",
+            "id": "Maria cepat marah, sedangkan Yohanes sabar dan mau menjelaskan berkali-kali. Yohanes tidak berkata bahwa dia lebih paham soal ponsel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a07-gap-mine-hers",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-who-we-are-like",
+        "o2-compare-two"
+      ],
+      "instructions": {
+        "en": "Whose is it? Type 'his', 'hers', 'mine' or 'ours' in each gap. Use each word one time.",
+        "id": "Punya siapa? Ketik 'his', 'hers', 'mine', atau 'ours' di setiap bagian kosong. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "1. \"My sister and I have the same nose, but her hair is brown, and ___ is black.\"\n2. \"My wife and I love your children. They sit and read so quietly! ___ never sit down.\"\n3. \"My husband and I are both teachers. My voice is loud, but ___ is very soft.\"\n4. \"I have my grandmother's eyes, but I don't have her smile. ___ was beautiful.\"",
+      "answers": [
+        [
+          "mine"
+        ],
+        [
+          "Ours"
+        ],
+        [
+          "his"
+        ],
+        [
+          "Hers"
+        ]
+      ],
+      "explanation": {
+        "en": "My hair: mine. Our children: ours. My husband's voice: his. My grandmother's smile: hers.",
+        "id": "'Mine' menggantikan 'my hair', 'ours' menggantikan 'our children', 'his' menggantikan suara suami, dan 'hers' menggantikan senyum nenek."
+      }
+    },
+    {
+      "id": "a08-reorder-laugh",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-compare-two"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Two people are different.",
+        "id": "Susun kata-kata berikut. Dua orang ini berbeda."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "laugh",
+        "as",
+        "cousin",
+        "loudly",
+        "She",
+        "my",
+        "doesn't",
+        "as"
+      ],
+      "answer": "She doesn't laugh as loudly as my cousin",
+      "explanation": {
+        "en": "After 'doesn't', use 'laugh' with no -s. Then say 'as loudly as' and the other person.",
+        "id": "Setelah 'doesn't', pakai 'laugh' tanpa -s. Lalu letakkan 'loudly' di antara dua 'as', dan sebutkan orang yang dibandingkan."
+      }
+    },
+    {
+      "id": "a09-pairs-z-dh",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-dh-sounds"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "his",
+          "b": "hiss",
+          "focus": "Z and S"
+        },
+        {
+          "a": "plays",
+          "b": "place",
+          "focus": "Z and S"
+        },
+        {
+          "a": "they",
+          "b": "day",
+          "focus": "DH and D"
+        },
+        {
+          "a": "then",
+          "b": "den",
+          "focus": "DH and D"
+        },
+        {
+          "a": "those",
+          "b": "doze",
+          "focus": "DH and D"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-photo-note",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o1-who-we-are-like",
+        "o5-twins-page"
+      ],
+      "instructions": {
+        "en": "Read Agnes's message to her aunt. Then complete the sentence.",
+        "id": "Bacalah pesan Agnes untuk bibinya, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "passage": "Dear Aunt Rosa,\nThank you for the old family photos! I love the one of you and your little brother, Uncle Ben, on your bikes. I showed it to my son, and he pointed at Uncle Ben. \"Mum, why am I in this photo?\" he asked. It's true! They have the same ears and the same big smile. But Uncle Ben was a quiet boy, and my son never stops talking. I think he got that from you!\nLove, Agnes",
+      "stem": "Agnes's son ___.",
+      "options": [
+        "looks like Aunt Rosa, but he's quiet like Uncle Ben",
+        "looks like Uncle Ben, but he's talkative like Aunt Rosa",
+        "looks like Uncle Ben, and he's quiet like him too"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "He has Uncle Ben's ears and smile. But he never stops talking, and Agnes thinks that's from Aunt Rosa.",
+        "id": "Telinga dan senyumnya sama dengan Paman Ben, jadi wajahnya mirip Paman Ben. Namun, dia tidak pernah berhenti bicara, dan menurut Agnes sifat itu berasal dari Bibi Rosa."
+      }
+    },
+    {
+      "id": "a11-speak-two-people",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-compare-two"
+      ],
+      "instructions": {
+        "en": "Speak for about forty seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Tell a friend about two people you know well, for example your parents, two cousins or two neighbours. Who are they? What is the same about them? What is different? Use 'as ... as' or 'not as ... as', and give an example of what one of them does or doesn't do.",
+        "id": "Ceritakan kepada teman tentang dua orang yang kamu kenal baik, misalnya orang tuamu, dua sepupu, atau dua tetangga. Siapa mereka? Apa yang sama? Apa yang berbeda? Pakai 'as ... as' atau 'not as ... as', dan berikan contoh hal yang biasa atau tidak biasa dilakukan salah satunya."
+      },
+      "content_points": [
+        "who the two people are",
+        "one thing that is the same",
+        "one thing that is different, with 'as ... as' or 'not as ... as'",
+        "an example of what one of them does or doesn't do"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "My father and my mother. Father is tall, mother not tall. Mother talk many. Father same patient with mother."
+        },
+        {
+          "band": "at",
+          "text": "I'm going to tell you about my two cousins, Rio and Bayu. They look like brothers, and Rio is as tall as Bayu. But Bayu is very different from Rio. Rio is funny, and he tells jokes all the time. Bayu isn't as talkative as Rio. He doesn't like parties, but he's very generous."
+        },
+        {
+          "band": "above",
+          "text": "My neighbours, Bu Ratna and her sister, live in the same house, and they're both over seventy. They have the same white hair and the same loud laugh, so you always know when they're at home! But their personalities are quite different. Bu Ratna is hard-working. She gets up at four and waters all her plants before breakfast. Her sister isn't as active as she is. She sits outside, drinks tea and talks to everybody in the street. Bu Ratna often says, 'You're so lazy!', and her sister just smiles. I think she's the patient one, because she never gets angry."
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    },
+    {
+      "id": "a12-fix-as-stubborn",
+      "type": "error_correction",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-compare-two",
+        "o6-birthday-book"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My daughter is as stubborn like me.",
+      "accepted_answers": [
+        "My daughter is as stubborn as me.",
+        "My daughter is as stubborn as I am.",
+        "My daughter is as stubborn as I.",
+        "My daughter is stubborn like me.",
+        "My daughter is stubborn, like me."
+      ],
+      "error_category": "comparison",
+      "explanation": {
+        "en": "With 'as', we need it two times: 'as stubborn as me'. 'Stubborn like me' is OK too, but then there is no 'as'.",
+        "id": "Kalau memakai 'as', kata itu harus muncul dua kali: 'as stubborn as me'. 'Stubborn like me' (keras kepala seperti saya) juga benar, tetapi tanpa 'as'."
+      }
+    },
+    {
+      "id": "a13-read-set-twins",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-twins-page"
+      ],
+      "instructions": {
+        "en": "Read this page from a magazine. Then answer the questions.",
+        "id": "Bacalah halaman majalah ini, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "TWO SISTERS, ONE FACE\n\nLeila and Samira are twins from Casablanca, in Morocco. They're 27, and they look the same: the same eyes, the same smile, the same loud laugh. But are they really the same?\n\nLeila is a baker. She starts work at three in the morning, and she's never tired. \"I'm hard-working,\" she says, \"but I'm not as patient as Samira. I get angry when people walk slowly!\"\n\nSamira teaches small children. She speaks softly, and she never shouts. After school she likes quiet places. \"At a party, Leila talks to everybody,\" she says. \"I stand near the door and look at my phone.\"\n\nBoth sisters sing at family weddings. \"But Samira's voice is the beautiful one,\" says Leila. \"When I sing, our cat leaves the room!\"\n\nThey don't live together now. Every Friday they have dinner at their parents' house. So who cooks? \"Dad does,\" they say. \"We're both terrible cooks!\"",
+      "questions": [
+        {
+          "stem": "Who is shy?",
+          "options": [
+            "Leila",
+            "Samira",
+            "Both of them"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "At parties Leila talks to everybody, but Samira stands near the door.",
+            "id": "Di pesta, Leila mengobrol dengan semua orang, sedangkan Samira berdiri di dekat pintu sambil melihat ponselnya."
+          }
+        },
+        {
+          "stem": "The twins are laughing in the next room. Whose laugh can you hear?",
+          "options": [
+            "Only Leila's",
+            "Only Samira's",
+            "Leila's and Samira's"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "They have the same loud laugh. Samira speaks softly, but she doesn't laugh softly.",
+            "id": "Tawa mereka sama-sama keras. Samira memang berbicara dengan lembut, tetapi tidak saat tertawa."
+          }
+        },
+        {
+          "stem": "Why is Samira the right person for her job?",
+          "options": [
+            "She's calm and patient.",
+            "She's never tired.",
+            "She's as funny as the children."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Leila says Samira is more patient, and Samira never shouts at the children.",
+            "id": "Menurut Leila, Samira lebih sabar darinya. Samira juga berbicara dengan lembut dan tidak pernah berteriak. Yang tidak pernah lelah adalah Leila."
+          }
+        },
+        {
+          "stem": "A friend is getting married and wants one good singer. Who should she ask?",
+          "options": [
+            "Leila, because her voice is louder",
+            "Samira, because she sings better",
+            "Their father, because he sings at weddings"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Leila says that Samira's voice is the beautiful one.",
+            "id": "Kata Leila, suara Samira yang indah, sedangkan kucing mereka langsung pergi kalau Leila menyanyi."
+          }
+        },
+        {
+          "stem": "What is true about Friday evenings?",
+          "options": [
+            "The twins eat their father's food.",
+            "Leila makes bread for the family.",
+            "The twins cook with their parents."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They go to their parents' house, and their dad cooks. The twins can't cook well.",
+            "id": "Mereka makan malam di rumah orang tua, dan yang memasak adalah ayah mereka, karena keduanya tidak pandai memasak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a14-read-aloud-family",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-z-dh-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'z' in 'as' and 'is', and say the 'th' in 'brother', 'father' and 'mother' with your voice.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi z dalam 'as' dan 'is', serta 'th' yang bersuara dalam 'brother', 'father', dan 'mother'."
+      },
+      "scoring": "pron",
+      "text": "My brother is as tall as my father, and he has my mother's smile. But he isn't as funny as she is.",
+      "focus_phonemes": [
+        "Z",
+        "DH"
+      ]
+    },
+    {
+      "id": "a15-dictation-voice",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-siblings-differ",
+        "o4-z-dh-sounds"
+      ],
+      "instructions": {
+        "en": "Listen and write the sentence.",
+        "id": "Dengarkan, lalu tulis kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Her voice isn't as loud as her brother's.",
+      "accepted_answers": [
+        "Her voice isn't as loud as her brother's.",
+        "Her voice is not as loud as her brother's.",
+        "Her voice isn't as loud as her brothers'."
+      ]
+    },
+    {
+      "id": "a16-roleplay-family",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-who-we-are-like"
+      ],
+      "instructions": {
+        "en": "Talk with Tiwi about your families.",
+        "id": "Mengobrollah dengan Tiwi tentang keluarga kalian."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're drinking coffee with your friend Tiwi. She's looking at a photo of her family on her phone. Tell her who you're like in your family, and ask about hers.",
+        "id": "Kamu sedang minum kopi bersama temanmu, Tiwi. Dia sedang melihat foto keluarganya di ponsel. Ceritakan kamu mirip siapa di keluargamu, dan tanyakan tentang keluarganya."
+      },
+      "tutor_role": "Tiwi, a warm and funny friend who speaks clearly in short sentences. She asks only one question in each turn. She starts with 'Look, this is my family. Everybody says I'm just like my mum! Who are you like in your family?' She is talkative and generous, just like her mother. She has her father's eyes. When the learner has said something about looks, she asks about personality: 'And are you as patient as he is?' or 'What does she do?' If the learner gives only one word, she asks for an example. After four or five turns comes the small surprise: Tiwi says 'Do you see this woman next to me? She isn't me. She's my twin sister, Tika!' She waits for the learner's questions. Tika looks like Tiwi, but she is shy, she doesn't talk much, and she is not as lazy as Tiwi. Tiwi says kind things about the learner's family. If a learner doesn't want to talk about the family, she asks about a good friend. At the end she says 'I'm a bit like you!' and gives one reason from the conversation.",
+      "learner_role": {
+        "en": "Yourself, with your own family or friends",
+        "id": "Dirimu sendiri, dengan keluarga atau temanmu sendiri"
+      },
+      "goals": [
+        {
+          "en": "Say who you look like: 'I look like my ...'",
+          "id": "Katakan wajahmu mirip siapa: 'I look like my ...'"
+        },
+        {
+          "en": "Say who you're like and why: 'I'm stubborn, just like my ...'",
+          "id": "Katakan sifatmu mirip siapa dan mengapa: 'I'm stubborn, just like my ...'"
+        },
+        {
+          "en": "Compare two people with 'as ... as' or 'not as ... as'",
+          "id": "Bandingkan dua orang dengan 'as ... as' atau 'not as ... as'"
+        },
+        {
+          "en": "Ask Tiwi two questions about her family",
+          "id": "Ajukan dua pertanyaan kepada Tiwi tentang keluarganya"
+        },
+        {
+          "en": "Find one thing that is the same for you and Tiwi",
+          "id": "Temukan satu hal yang sama antara kamu dan Tiwi"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-as-as",
+        "g-possessive-s",
+        "g-possessive-pronouns",
+        "g-present-simple-doesnt"
+      ],
+      "target_vocab_ids": [
+        "v-look-like",
+        "v-just-like",
+        "v-patient",
+        "v-talkative",
+        "v-twins"
+      ],
+      "max_turns": 16,
+      "mode": "fluency"
+    },
+    {
+      "id": "a17-write-birthday-book",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-birthday-book"
+      ],
+      "instructions": {
+        "en": "Write a page for a birthday book.",
+        "id": "Tulislah satu halaman untuk buku kenangan ulang tahun."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "A person in your family has a big birthday soon. Everybody is writing a page for a birthday book, and the person is going to read it at the party. Write your page. Say what the person is like, and give an example of what he or she does. Say who is like this person, or who isn't. End with a warm birthday wish.",
+        "id": "Salah satu anggota keluargamu akan merayakan ulang tahun yang istimewa. Setiap orang menulis satu halaman untuk buku kenangan, dan dia akan membacanya di pesta. Tulislah halamanmu. Ceritakan seperti apa sifatnya, dan beri contoh kebiasaannya. Sebutkan siapa yang mirip atau tidak mirip dengannya. Tutup dengan ucapan selamat ulang tahun yang hangat."
+      },
+      "content_points": [
+        "who the page is for",
+        "two words for the person's personality",
+        "an example of what the person does or doesn't do",
+        "a comparison with another person in the family",
+        "a birthday wish and a name"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Happy birthday grandmother. You is patient and good. You cook. I like you same with my mother."
+        },
+        {
+          "band": "at",
+          "text": "Dear Grandma,\nHappy 70th birthday! You're the most generous person in our family. You always cook for everybody, and you never get angry with the children. Mum is patient too, but she isn't as patient as you. I love your loud laugh. Mine is the same as yours! Have a wonderful day.\nLove, Dimas"
+        },
+        {
+          "band": "above",
+          "text": "Dear Uncle Tono,\nHappy 50th birthday! When I was small, I was a bit afraid of you, because your voice was so loud. But now I know that nobody in our family is as kind as you. You drive for an hour to repair my bike, and you don't even want a cup of coffee! You're stubborn, of course. You never look at a map, and we always arrive late. My dad says I'm just like you, and I'm happy about that. I can't tell jokes as well as you do, but I'm learning. Thank you for all the stories, the bad songs and the good advice.\nWith love from your niece, Sekar"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    },
+    {
+      "id": "a18-fix-possessive",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-birthday-book",
+        "o1-who-we-are-like"
+      ],
+      "instructions": {
+        "en": "Your cousin wrote this for the birthday book. It has one mistake. Write it correctly.",
+        "id": "Sepupumu menulis kalimat ini untuk buku kenangan. Ada satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Your smile is the same as my mother.",
+      "accepted_answers": [
+        "Your smile is the same as my mother's.",
+        "Your smile is the same as my mother's smile.",
+        "You have the same smile as my mother."
+      ],
+      "error_category": "word_form",
+      "explanation": {
+        "en": "We compare two smiles, not a smile and a person. Say 'my mother's'.",
+        "id": "Yang dibandingkan adalah dua senyum, bukan senyum dengan orang. Jadi, tulis 'my mother's', artinya senyum ibu saya."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a02-gap-as-as",
+      "a07-gap-mine-hers",
+      "a06-listen-set-maria",
+      "a13-read-set-twins",
+      "a11-speak-two-people",
+      "a17-write-birthday-book",
+      "a18-fix-possessive"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-as-as",
+      "g-possessive-pronouns",
+      "g-possessive-s",
+      "g-adverbs-manner",
+      "g-present-simple-doesnt"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-patient"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-stubborn"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-shy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-generous"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-talkative"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-calm"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-twins"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-voice"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-look-like"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-just-like"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-the-same-as"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-as-as"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-possessive-pronouns"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-z-as"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-dh-mother"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
