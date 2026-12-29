@@ -1,0 +1,1370 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u22",
+  "level": "A2",
+  "sequence": 22,
+  "title": {
+    "en": "You mustn't feed the monkeys",
+    "id": "Monyetnya jangan diberi makan"
+  },
+  "theme": "in_a_national_park",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u21"
+  ],
+  "objectives": [
+    {
+      "id": "o1-ask-explain-rules",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can ask a park ranger about the rules and explain them to another visitor.",
+        "id": "Saya bisa menanyakan aturan kepada penjaga taman dan menjelaskannya kepada pengunjung lain."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-tell-a-group",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can tell a group what they must do, mustn't do and don't have to do on a walk.",
+        "id": "Saya bisa memberi tahu rombongan apa yang wajib, dilarang, dan tidak harus dilakukan saat berjalan di alam."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-safety-talk",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand a ranger's safety talk before a walk.",
+        "id": "Saya bisa memahami penjelasan keselamatan dari penjaga taman sebelum berjalan."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-th-st-sounds",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound in 'path', and the last two sounds in 'must' and 'forest'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' dalam 'path', serta dua bunyi terakhir dalam 'must' dan 'forest'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-signs-leaflet",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read park signs and a leaflet, and say which visitors break the rules.",
+        "id": "Saya bisa membaca rambu dan selebaran taman, lalu menyebutkan pengunjung mana yang melanggar aturan."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-rules",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short set of rules for visitors to a natural place near my home.",
+        "id": "Saya bisa menulis beberapa aturan singkat untuk pengunjung tempat alami di dekat rumah saya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-ranger",
+        "lemma": "ranger",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "penjaga taman nasional"
+        },
+        "example": "The ranger knows every tree in this park."
+      },
+      {
+        "id": "v-national-park",
+        "lemma": "national park",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "taman nasional"
+        },
+        "example": "We spent two days in a national park."
+      },
+      {
+        "id": "v-forest",
+        "lemma": "forest",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "hutan"
+        },
+        "example": "It is cool and quiet in the forest."
+      },
+      {
+        "id": "v-path",
+        "lemma": "path",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jalan setapak"
+        },
+        "example": "This path goes to the river."
+      },
+      {
+        "id": "v-trail",
+        "lemma": "trail",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "jalur jalan kaki di alam"
+        },
+        "example": "The trail is five kilometres long."
+      },
+      {
+        "id": "v-visitor",
+        "lemma": "visitor",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pengunjung"
+        },
+        "example": "Every visitor gets a free map."
+      },
+      {
+        "id": "v-wild-animal",
+        "lemma": "wild animal",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "binatang liar"
+        },
+        "example": "A wild animal isn't a pet."
+      },
+      {
+        "id": "v-monkey",
+        "lemma": "monkey",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "monyet"
+        },
+        "example": "A monkey took my sunglasses!"
+      },
+      {
+        "id": "v-snake",
+        "lemma": "snake",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ular"
+        },
+        "example": "There was a green snake in the tree."
+      },
+      {
+        "id": "v-bite",
+        "lemma": "bite",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menggigit"
+        },
+        "example": "Careful! That dog can bite."
+      },
+      {
+        "id": "v-danger",
+        "lemma": "danger",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bahaya"
+        },
+        "example": "The sign says: Danger! Deep water!"
+      },
+      {
+        "id": "v-dangerous",
+        "lemma": "dangerous",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "berbahaya"
+        },
+        "example": "Swimming here at night is dangerous."
+      },
+      {
+        "id": "v-safe",
+        "lemma": "safe",
+        "pos": "adjective",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "aman"
+        },
+        "example": "Is the old bridge safe?"
+      },
+      {
+        "id": "v-sign",
+        "lemma": "sign",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "rambu, papan petunjuk"
+        },
+        "example": "I didn't see the sign at the gate."
+      },
+      {
+        "id": "v-rule",
+        "lemma": "rule",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "aturan"
+        },
+        "example": "There is one important rule here."
+      },
+      {
+        "id": "v-litter",
+        "lemma": "litter",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "sampah yang dibuang sembarangan"
+        },
+        "example": "We picked up two bags of litter on the beach."
+      },
+      {
+        "id": "v-campfire",
+        "lemma": "campfire",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "api unggun"
+        },
+        "example": "We sat around the campfire and sang."
+      },
+      {
+        "id": "v-protect",
+        "lemma": "protect",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "melindungi"
+        },
+        "example": "These trees protect the village from the wind."
+      },
+      {
+        "id": "v-get-lost",
+        "lemma": "get lost",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tersesat"
+        },
+        "example": "Take a map, because it is easy to get lost."
+      },
+      {
+        "id": "v-stay-on",
+        "lemma": "stay on (the path)",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tetap di (jalan setapak)"
+        },
+        "example": "Please stay on the path, children."
+      },
+      {
+        "id": "v-keep-away-from",
+        "lemma": "keep away from",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "jangan mendekati, menjauh dari"
+        },
+        "example": "Keep away from the edge of the river."
+      },
+      {
+        "id": "v-watch-out",
+        "lemma": "Watch out!",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "Awas!"
+        },
+        "example": "Watch out! There is a motorbike behind you."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-must-mustnt",
+        "name": "must and mustn't",
+        "pattern": "must + verb: You must listen. mustn't (must not) + verb: You mustn't swim here. The same for every person: he must, they mustn't.",
+        "note": {
+          "en": "There is no 'to' after 'must', and no -s: 'she must go'. 'Mustn't' means 'don't do it'.",
+          "id": "Setelah 'must' dan 'mustn't' langsung kata kerja, tanpa 'to' dan tanpa -s: 'she must go'. 'Mustn't' berarti tidak boleh."
+        }
+      },
+      {
+        "id": "g-have-to",
+        "name": "have to, has to",
+        "pattern": "I, you, we, they: have to + verb. He, she: has to + verb. She has to wait. Question: Do we have to pay?",
+        "note": {
+          "en": "'Have to' is close to 'must'. In questions, say 'Do I have to ...?'",
+          "id": "Artinya hampir sama dengan 'must'. Untuk bertanya, lebih umum memakai 'Do I have to ...?' daripada 'Must I ...?'."
+        }
+      },
+      {
+        "id": "g-dont-have-to",
+        "name": "don't have to, doesn't have to",
+        "pattern": "don't have to + verb: You don't have to pay. With he and she, doesn't have to: She doesn't have to come.",
+        "note": {
+          "en": "It isn't necessary, but you can do it. It's not a rule against something.",
+          "id": "Artinya tidak harus atau tidak perlu, tetapi boleh. Jangan memakainya untuk larangan."
+        }
+      },
+      {
+        "id": "g-adverbs-manner",
+        "name": "walk slowly, listen carefully",
+        "pattern": "verb + adjective + -ly: walk slowly, talk quietly, listen carefully. easy, easily.",
+        "note": {
+          "en": "The word with -ly says how a person does something. It comes after the verb.",
+          "id": "Kata berakhiran -ly menjelaskan cara: 'walk slowly' berarti berjalan dengan pelan. Letakkan setelah kata kerjanya."
+        }
+      },
+      {
+        "id": "g-imperatives-dont",
+        "name": "Don't + verb",
+        "pattern": "Don't + verb: Don't run. Please don't touch it.",
+        "note": {
+          "en": "Use it for a quick warning or a rule on a sign.",
+          "id": "Untuk peringatan yang cepat atau aturan di rambu, mulai dengan 'Don't' dan kata kerja."
+        }
+      }
+    ],
+    "functions": [
+      "explaining_rules",
+      "giving_a_warning"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-th-path",
+        "focus": "The 'th' sound in 'path', not 't'",
+        "phonemes": [
+          "TH"
+        ],
+        "examples": [
+          "path",
+          "three",
+          "north"
+        ]
+      },
+      {
+        "id": "p-final-st",
+        "focus": "The last two sounds in 'must' and 'forest': 's' and then 't'",
+        "phonemes": [
+          "S",
+          "T"
+        ],
+        "examples": [
+          "must",
+          "forest",
+          "last"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-must",
+      "kind": "explanation",
+      "text": {
+        "en": "'You must' = this is an important rule. 'You mustn't' = don't do it. There is no 'to' after 'must'.",
+        "id": "'Must' berarti wajib, dan 'mustn't' berarti dilarang atau tidak boleh. Jangan menambahkan 'to' setelahnya."
+      },
+      "examples": [
+        {
+          "en": "You must close the gate.",
+          "id": "Kamu wajib menutup gerbangnya."
+        },
+        {
+          "en": "Children mustn't swim alone.",
+          "id": "Anak-anak tidak boleh berenang sendirian."
+        }
+      ]
+    },
+    {
+      "id": "pr-mustnt-dont-have-to",
+      "kind": "explanation",
+      "text": {
+        "en": "Be careful! 'You mustn't pay him' = don't do it. 'You don't have to pay him' = you can, but it isn't necessary.",
+        "id": "Ini dua hal yang sangat berbeda. 'Mustn't' berarti tidak boleh, sedangkan 'don't have to' berarti tidak harus. Karena 'must' berarti harus, banyak orang mengira 'mustn't' berarti tidak harus. Itu keliru."
+      },
+      "examples": [
+        {
+          "en": "You mustn't take photos in this room.",
+          "id": "Kamu tidak boleh memotret di ruangan ini."
+        },
+        {
+          "en": "You don't have to take photos. I have some.",
+          "id": "Kamu tidak perlu memotret. Saya sudah punya beberapa foto."
+        }
+      ]
+    },
+    {
+      "id": "pr-must-have-to",
+      "kind": "explanation",
+      "text": {
+        "en": "'Must' and 'have to' are nearly the same. We often see 'must' in rules. In questions, people usually say 'Do I have to ...?'",
+        "id": "Dalam kalimat positif, 'must' dan 'have to' hampir sama artinya. 'Must' sering muncul dalam aturan tertulis. Untuk bertanya, pakailah 'Do I have to ...?'."
+      },
+      "examples": [
+        {
+          "en": "Do we have to buy a ticket?",
+          "id": "Apakah kami harus membeli tiket?"
+        },
+        {
+          "en": "My wife has to work today, so she isn't here.",
+          "id": "Istri saya harus bekerja hari ini, jadi dia tidak ada di sini."
+        }
+      ]
+    },
+    {
+      "id": "pr-how",
+      "kind": "explanation",
+      "text": {
+        "en": "Say how with -ly: 'Drive slowly.' With 'be', don't use -ly: 'Be careful.' 'Drive carefully.'",
+        "id": "Setelah kata kerja biasa, pakai kata berakhiran -ly: 'drive carefully'. Setelah 'be', pakai kata sifat tanpa -ly: 'be careful'."
+      },
+      "examples": [
+        {
+          "en": "Close the door quietly, please.",
+          "id": "Tolong tutup pintunya pelan-pelan, jangan berisik."
+        },
+        {
+          "en": "Be quiet! The baby is sleeping.",
+          "id": "Jangan berisik! Bayinya sedang tidur."
+        }
+      ]
+    },
+    {
+      "id": "pr-signs",
+      "kind": "explanation",
+      "text": {
+        "en": "Signs are short. 'No swimming', 'Do not swim' and 'You mustn't swim here' say the same thing. To a person, say the full sentence.",
+        "id": "Rambu memakai kalimat yang sangat singkat. 'No' diikuti kata benda atau bentuk -ing, misalnya 'No litter' dan 'No parking'. Saat menjelaskannya kepada orang lain, pakailah kalimat lengkap dengan 'mustn't'."
+      },
+      "examples": [
+        {
+          "en": "NO PARKING. You mustn't park here.",
+          "id": "DILARANG PARKIR. Kamu tidak boleh parkir di sini."
+        }
+      ]
+    },
+    {
+      "id": "pr-kind-rule",
+      "kind": "tip",
+      "text": {
+        "en": "A rule with a reason sounds kinder: 'You mustn't touch it, because it's very old.'",
+        "id": "Saat mengingatkan orang yang belum kamu kenal, mulailah dengan 'Excuse me', lalu tambahkan alasannya. Dengan begitu, kamu tidak terdengar marah."
+      },
+      "examples": [
+        {
+          "en": "Excuse me, you mustn't sit there. The paint is still wet.",
+          "id": "Permisi, jangan duduk di situ. Catnya masih basah."
+        }
+      ]
+    },
+    {
+      "id": "pr-path-trail",
+      "kind": "tip",
+      "text": {
+        "en": "A path is for people on foot. A trail is a path for walks in nature. Litter is paper, bottles and bags on the ground.",
+        "id": "'Path' bisa ada di mana saja, termasuk di taman kota, sedangkan 'trail' adalah jalur untuk berjalan-jalan di alam. 'Litter' hanya untuk sampah yang tercecer di tempat umum. Sampah di rumah disebut 'rubbish'."
+      }
+    },
+    {
+      "id": "pr-sounds",
+      "kind": "tip",
+      "text": {
+        "en": "'Path' ends with 'th': put your tongue between your teeth. 'Must' and 'forest' end with 's' and 't'. In 'mustn't', we don't say the first 't': 'musn't'.",
+        "id": "Untuk 'th' dalam 'path', letakkan ujung lidah di antara gigi, lalu embuskan udara. Dalam 'must' dan 'forest', ucapkan s, lalu t. Jangan hilangkan t di akhir. Sebaliknya, t pertama dalam 'mustn't' memang tidak diucapkan."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-at-the-gate",
+      "title": "At the park gate",
+      "context": {
+        "en": "Wulan and her son are at the gate of a national park. She talks to Yosef, the ranger.",
+        "id": "Wulan dan anaknya berada di gerbang taman nasional. Dia berbicara dengan Yosef, penjaga taman."
+      },
+      "turns": [
+        {
+          "speaker": "Wulan",
+          "text": "Good morning! We'd like to walk to the waterfall. Is it safe?"
+        },
+        {
+          "speaker": "Yosef",
+          "text": "Yes, it is, but you must stay on the path. People get lost very easily in this forest."
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Do we have to take a guide?"
+        },
+        {
+          "speaker": "Yosef",
+          "text": "No, you don't have to. The trail is short, and there are a lot of signs."
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Good. My son has some bananas for the monkeys."
+        },
+        {
+          "speaker": "Yosef",
+          "text": "Oh, I'm sorry, but you mustn't feed them. They're wild animals, and they can bite."
+        },
+        {
+          "speaker": "Wulan",
+          "text": "I see. So he has to keep the bananas in his bag."
+        },
+        {
+          "speaker": "Yosef",
+          "text": "Yes, and close it well. The monkeys here open bags very quickly!"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Really? And what about snakes?"
+        },
+        {
+          "speaker": "Yosef",
+          "text": "There are a few. When you see one, don't run. Walk away slowly."
+        },
+        {
+          "speaker": "Wulan",
+          "text": "All right. Can we swim at the waterfall?"
+        },
+        {
+          "speaker": "Yosef",
+          "text": "Yes, you can, but the children mustn't jump from the rocks. It's dangerous."
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Of course. Thank you for your help!"
+        },
+        {
+          "speaker": "Yosef",
+          "text": "Enjoy your walk! And please take your litter home with you."
+        }
+      ]
+    },
+    {
+      "id": "d-on-the-path",
+      "title": "A hungry monkey",
+      "context": {
+        "en": "One hour later, Wulan meets Mateus, a visitor from Brazil. He is holding a piece of bread, and a monkey is watching him.",
+        "id": "Satu jam kemudian, Wulan bertemu Mateus, pengunjung dari Brasil. Mateus sedang memegang sepotong roti, dan seekor monyet memperhatikannya."
+      },
+      "turns": [
+        {
+          "speaker": "Wulan",
+          "text": "Excuse me! Please don't give him your bread."
+        },
+        {
+          "speaker": "Mateus",
+          "text": "Why not? He looks so hungry!"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "I know, but the ranger says we mustn't feed them. It's one of the rules."
+        },
+        {
+          "speaker": "Mateus",
+          "text": "Oh, sorry! I didn't know that. Is there a sign?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Yes, there's a big one at the gate."
+        },
+        {
+          "speaker": "Mateus",
+          "text": "I walked past it very quickly. Do I have to leave now?"
+        },
+        {
+          "speaker": "Wulan",
+          "text": "No, you don't have to leave! You can watch the monkeys from here."
+        },
+        {
+          "speaker": "Mateus",
+          "text": "Thanks. They're really funny."
+        },
+        {
+          "speaker": "Wulan",
+          "text": "Watch out! There's one behind you, and it wants your hat!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-words",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o3-safety-talk",
+        "o5-signs-leaflet"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "ranger",
+          "right": "penjaga taman"
+        },
+        {
+          "left": "snake",
+          "right": "ular"
+        },
+        {
+          "left": "campfire",
+          "right": "api unggun"
+        },
+        {
+          "left": "sign",
+          "right": "rambu"
+        },
+        {
+          "left": "visitor",
+          "right": "pengunjung"
+        },
+        {
+          "left": "danger",
+          "right": "bahaya"
+        },
+        {
+          "left": "protect",
+          "right": "melindungi"
+        },
+        {
+          "left": "bite",
+          "right": "menggigit"
+        }
+      ]
+    },
+    {
+      "id": "a02-choose-guide",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-explain-rules",
+        "o5-signs-leaflet"
+      ],
+      "instructions": {
+        "en": "Read the notice. Then complete Hana's sentence.",
+        "id": "Bacalah pengumuman ini, lalu lengkapi kalimat Hana."
+      },
+      "scoring": "deterministic",
+      "passage": "LAKE WALK\nTwo hours, 4 km\nWith a guide: 80,000 rupiah\nWithout a guide: free",
+      "stem": "Hana: \"We ___ take a guide. We can go alone.\"",
+      "options": [
+        "mustn't",
+        "have to",
+        "don't have to"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "You can walk with a guide or without one, so a guide isn't necessary. 'We mustn't take a guide' means that guides are not OK here.",
+        "id": "Pengunjung boleh berjalan dengan pemandu atau tanpa pemandu, jadi pemandu tidak wajib: 'don't have to'. 'We mustn't take a guide' berarti memakai pemandu dilarang."
+      }
+    },
+    {
+      "id": "a03-gap-three-rules",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-tell-a-group",
+        "o3-safety-talk"
+      ],
+      "instructions": {
+        "en": "Yosef talks to a group of students. Type 'must', 'mustn't' or 'don't have to' in each gap.",
+        "id": "Yosef berbicara kepada serombongan siswa. Ketik 'must', 'mustn't', atau 'don't have to' di setiap bagian kosong."
+      },
+      "scoring": "deterministic",
+      "text": "Yosef: \"Listen carefully, please. You ___ stay with the group, because it's easy to get lost here. You ___ touch the snakes. Some of them are dangerous. The walk is six kilometres, but you ___ do all of it. There's a bus back from the lake, after three kilometres. You ___ carry your big bags, because you can leave them in my office. And you ___ make a campfire. The forest is very dry this month.\"",
+      "answers": [
+        [
+          "must",
+          "have to"
+        ],
+        [
+          "mustn't",
+          "must not",
+          "can't",
+          "cannot"
+        ],
+        [
+          "don't have to"
+        ],
+        [
+          "don't have to"
+        ],
+        [
+          "mustn't",
+          "must not",
+          "can't",
+          "cannot"
+        ]
+      ],
+      "explanation": {
+        "en": "Look at the reason. Is it a danger? 'Must' or 'mustn't'. Is there another way? 'Don't have to'.",
+        "id": "Perhatikan alasannya. Kalau berbahaya, itu kewajiban ('must') atau larangan ('mustn't'). Kalau ada pilihan lain, seperti naik bus atau menitipkan tas, artinya tidak harus: 'don't have to'."
+      }
+    },
+    {
+      "id": "a04-match-signs",
+      "type": "match",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-signs-leaflet"
+      ],
+      "instructions": {
+        "en": "You see these signs in a park. Match each sign with a visitor's explanation.",
+        "id": "Kamu melihat rambu-rambu ini di sebuah taman. Pasangkan setiap rambu dengan penjelasan seorang pengunjung."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "NO CAMPFIRES",
+          "right": "We mustn't cook our fish here."
+        },
+        {
+          "left": "KEEP TO THE PATH",
+          "right": "We mustn't walk between the trees."
+        },
+        {
+          "left": "DANGER! DEEP WATER",
+          "right": "It isn't safe to swim here."
+        },
+        {
+          "left": "CHILDREN UNDER 6: FREE",
+          "right": "You have to pay, but your little boy doesn't."
+        },
+        {
+          "left": "DO NOT FEED THE ANIMALS",
+          "right": "We have to keep our sandwiches in the bag."
+        },
+        {
+          "left": "LAST BOAT: 4 PM",
+          "right": "We have to be back at the lake before four."
+        },
+        {
+          "left": "TAKE YOUR LITTER HOME",
+          "right": "We mustn't leave these bottles on the grass."
+        }
+      ]
+    },
+    {
+      "id": "a05-gap-park-words",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o3-safety-talk",
+        "o5-signs-leaflet"
+      ],
+      "instructions": {
+        "en": "This is from a park website. Type one word in each gap: 'away', 'bite', 'lost', 'protect', 'safe' or 'wild'. Use each word one time.",
+        "id": "Ini kutipan dari situs web sebuah taman. Ketik satu kata di setiap bagian kosong: 'away', 'bite', 'lost', 'protect', 'safe', atau 'wild'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Our rangers ___ the forest and everything in it. The monkeys here are ___ animals, not pets. They can ___, so please keep ___ from them. Always take a map with you. Visitors get ___ here every month! After heavy rain, the path near the river isn't ___, so take the road.",
+      "answers": [
+        [
+          "protect"
+        ],
+        [
+          "wild"
+        ],
+        [
+          "bite"
+        ],
+        [
+          "away"
+        ],
+        [
+          "lost"
+        ],
+        [
+          "safe"
+        ]
+      ],
+      "explanation": {
+        "en": "Learn the phrases 'wild animals', 'keep away from' and 'get lost'.",
+        "id": "Hafalkan sebagai frasa utuh: 'wild animals' (binatang liar), 'keep away from' (jangan mendekati), dan 'get lost' (tersesat)."
+      }
+    },
+    {
+      "id": "a06-dictation",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-safety-talk",
+        "o4-th-st-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to the ranger and write the sentence.",
+        "id": "Dengarkan penjaga taman, lalu tulis kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "You must stay on the path and walk quietly.",
+      "accepted_answers": [
+        "You must stay on the path and walk quietly."
+      ]
+    },
+    {
+      "id": "a07-fix-must-to",
+      "type": "error_correction",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-tell-a-group",
+        "o6-write-rules"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "All visitors must to leave the park before six.",
+      "accepted_answers": [
+        "All visitors must leave the park before six.",
+        "All visitors have to leave the park before six."
+      ],
+      "error_category": "modal",
+      "explanation": {
+        "en": "There is no 'to' after 'must'. But we say 'have to leave'.",
+        "id": "Setelah 'must' langsung kata kerja: 'must leave'. Kata 'to' hanya ada dalam 'have to leave'."
+      }
+    },
+    {
+      "id": "a08-shadow-hungry-monkey",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-ask-explain-rules",
+        "o4-th-st-sounds"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it. Say 'mustn't' without the first 't'.",
+        "id": "Dengarkan setiap baris lalu tirukan. Ucapkan 'mustn't' tanpa bunyi t yang pertama."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-on-the-path"
+    },
+    {
+      "id": "a09-pairs-th-st",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-st-sounds"
+      ],
+      "instructions": {
+        "en": "Listen. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan. Kata mana yang kamu dengar? Kamu belum perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "three",
+          "b": "tree",
+          "focus": "TH and T"
+        },
+        {
+          "a": "tenth",
+          "b": "tent",
+          "focus": "TH and T"
+        },
+        {
+          "a": "guest",
+          "b": "guess",
+          "focus": "final ST and S"
+        },
+        {
+          "a": "past",
+          "b": "pass",
+          "focus": "final ST and S"
+        },
+        {
+          "a": "mist",
+          "b": "miss",
+          "focus": "final ST and S"
+        }
+      ]
+    },
+    {
+      "id": "a10-listen-set-turtles",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-safety-talk"
+      ],
+      "instructions": {
+        "en": "Nanda is a ranger at a beach. Tonight she's taking visitors to see turtles (penyu). Listen, then answer the questions.",
+        "id": "Nanda adalah penjaga di sebuah pantai. Malam ini dia mengajak pengunjung melihat penyu ('turtles'). Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good evening, everybody. I'm Nanda, and I'm your ranger tonight. It's eight o'clock now, and our walk takes an hour and a half. You must stay behind me, and you must talk very quietly. You mustn't use your phones, because turtles don't like the light. You don't have to take off your shoes, but the sand is wet, so I always do. When a turtle comes near you, don't touch it. Just sit down slowly and watch. Your bus leaves at ten, so please don't be late.",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Why are phones a problem on this walk?",
+          "options": [
+            "They're noisy.",
+            "They're bright.",
+            "They get wet."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Turtles don't like light, and phones have a light.",
+            "id": "Kata Nanda, penyu tidak menyukai cahaya. Jadi masalahnya bukan suara ponsel, melainkan cahayanya."
+          }
+        },
+        {
+          "stem": "A visitor wants to keep his shoes on. Is that OK?",
+          "options": [
+            "Yes. He can choose.",
+            "No. Shoes are dangerous for turtles.",
+            "No. Nanda says he must take them off."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "'You don't have to take off your shoes' means you can keep them on.",
+            "id": "'You don't have to take off your shoes' berarti melepas sepatu tidak wajib. Nanda melepas sepatunya, tetapi pengunjung boleh memilih."
+          }
+        },
+        {
+          "stem": "A turtle walks up to a visitor. What must the visitor do?",
+          "options": [
+            "Call Nanda loudly",
+            "Take it back to the sea",
+            "Stay there and look at it"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She says: don't touch it, sit down and watch.",
+            "id": "Pengunjung tidak boleh menyentuhnya. Dia harus duduk pelan-pelan dan melihat saja."
+          }
+        },
+        {
+          "stem": "How much time is there between the end of the walk and the bus?",
+          "options": [
+            "Half an hour",
+            "An hour",
+            "An hour and a half"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They walk from eight o'clock to half past nine. The bus leaves at ten, so there are thirty minutes.",
+            "id": "Jalan-jalannya mulai jam delapan dan berlangsung satu setengah jam, jadi selesai jam setengah sepuluh. Busnya berangkat jam sepuluh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a11-speak-group",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-tell-a-group"
+      ],
+      "instructions": {
+        "en": "Speak for about forty seconds.",
+        "id": "Berbicaralah selama kira-kira empat puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Some friends from another country are visiting you. You're going to walk with them in a forest, on a mountain or on a beach. Before you start, tell them the rules. Say one thing they must do, one thing they mustn't do and why, and one thing they don't have to do or bring. Then say how they have to walk or talk there.",
+        "id": "Beberapa teman dari negara lain sedang mengunjungimu. Kamu akan mengajak mereka berjalan-jalan di hutan, gunung, atau pantai. Sebelum mulai, jelaskan aturannya. Sebutkan satu hal yang wajib, satu hal yang dilarang beserta alasannya, dan satu hal yang tidak harus mereka lakukan atau bawa. Lalu jelaskan bagaimana mereka harus berjalan atau berbicara di sana."
+      },
+      "content_points": [
+        "one thing the group must do",
+        "one thing the group mustn't do, with a reason",
+        "one thing the group doesn't have to do or bring",
+        "how to walk or talk, with a word such as 'slowly' or 'quietly'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "You must to walk in path. No feed monkey. Not have to guide. Walk slow. Is danger."
+        },
+        {
+          "band": "at",
+          "text": "Hello, everyone! Before we start, please listen. You must stay on the path, because the forest is very big. You mustn't touch the plants. Some of them are dangerous. You don't have to bring any water, because there's a small shop near the lake. Please walk slowly and talk quietly."
+        },
+        {
+          "band": "above",
+          "text": "OK, everybody, can you all hear me? We're going to walk up the hill now, and it takes about two hours. You must stay behind me, because there are a lot of small paths and it's easy to get lost. You mustn't leave any food on the ground. The monkeys are cute, but they get angry quickly, and they can bite! You don't have to carry your big bags. My uncle has a car, and he's taking them to the top for us. It rained last night, so walk slowly and watch out for wet rocks. Any questions?"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    },
+    {
+      "id": "a12-reorder-question",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-ask-explain-rules"
+      ],
+      "instructions": {
+        "en": "A visitor asks a ranger a question. Put the words in order.",
+        "id": "Seorang pengunjung bertanya kepada penjaga taman. Susun kata-katanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "back",
+        "have",
+        "before",
+        "we",
+        "five",
+        "to",
+        "Do",
+        "come"
+      ],
+      "answer": "Do we have to come back before five",
+      "explanation": {
+        "en": "Start with 'Do we have to', then the verb. The time is at the end.",
+        "id": "Untuk bertanya dengan 'have to', mulai dengan 'Do'. Setelah 'have to', pakai kata kerja 'come back', lalu keterangan waktunya."
+      }
+    },
+    {
+      "id": "a13-read-set-leaflet",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-signs-leaflet"
+      ],
+      "instructions": {
+        "en": "Read this leaflet from a national park. Then answer the questions.",
+        "id": "Bacalah selebaran dari sebuah taman nasional ini, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "WELCOME TO BUKIT RIMBA NATIONAL PARK\nOpen every day, 7 am to 5 pm\n\nTRAILS\nThe Green Trail (2 km) is short and easy. You don't have to take a ranger with you.\nThe Red Trail (9 km) goes a long way into the forest, and people get lost there. You must walk it with a ranger. There is one walk every day, at 8 am.\n\nANIMALS\nAbout sixty monkeys live near the gate. Photos are fine, but you mustn't feed them. Eat your lunch in the cafe, not on the grass. Please leave your dogs at home. The wild animals run away from them.\n\nFIRE AND LITTER\nThe forest is very dry from June to October, so you mustn't make a campfire in those months. From November to May you can make one, but only on the beach by the lake.\nThere aren't any bins on the trails. Bring your litter back to the gate.\n\nHelp us to protect this beautiful place!",
+      "questions": [
+        {
+          "stem": "Which visitor breaks the rules?",
+          "options": [
+            "Agus walks the Green Trail without a ranger.",
+            "Hassan walks the Red Trail with two friends.",
+            "Mia takes ten photos of a monkey."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "You must have a ranger on the Red Trail, so two friends are not enough. The Green Trail and photos are fine.",
+            "id": "Di 'Red Trail', pengunjung wajib ditemani penjaga taman, jadi dua teman saja tidak cukup. 'Green Trail' boleh dilalui sendiri, dan memotret juga boleh."
+          }
+        },
+        {
+          "stem": "Dewi arrives at ten in the morning. Today she can walk ___.",
+          "options": [
+            "both trails",
+            "only the Red Trail",
+            "only the Green Trail"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "There is only one walk on the Red Trail, at eight, and she mustn't go without a ranger. At ten she's late for it.",
+            "id": "'Red Trail' wajib dilalui bersama penjaga, dan berangkatnya hanya sekali sehari, jam delapan pagi. Jam sepuluh Dewi sudah terlambat, jadi pilihannya tinggal 'Green Trail'."
+          }
+        },
+        {
+          "stem": "It's August. A family wants to make a fire on the beach by the lake. What does a ranger tell them?",
+          "options": [
+            "You mustn't do that this month.",
+            "You can do that, but only in this place.",
+            "You don't have to do that here."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "August is between June and October, so they mustn't make a fire. On the beach it's OK from November to May.",
+            "id": "Agustus termasuk bulan kering (Juni sampai Oktober), jadi api unggun dilarang. Di pantai tepi danau, api unggun hanya boleh dari November sampai Mei."
+          }
+        },
+        {
+          "stem": "Joko finishes his water on the Green Trail. What does he have to do with the bottle?",
+          "options": [
+            "Put it in a bin on the trail",
+            "Carry it to the gate",
+            "Give it to the people in the cafe"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "There aren't any bins on the trails, so he takes it with him.",
+            "id": "Di sepanjang jalur tidak ada tempat sampah. Pengunjung harus membawa sampahnya kembali ke gerbang."
+          }
+        },
+        {
+          "stem": "Why do dogs have to stay at home?",
+          "options": [
+            "The monkeys can bite them.",
+            "They get lost in the forest.",
+            "The animals in the park are afraid of them."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "The wild animals run away from dogs, so they are afraid of them.",
+            "id": "Binatang liar lari saat melihat anjing. Artinya, mereka takut kepada anjing."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a14-roleplay-ranger-visitor",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-ask-explain-rules"
+      ],
+      "instructions": {
+        "en": "Talk to a park ranger. Then help her with another visitor.",
+        "id": "Berbicaralah dengan penjaga taman, lalu bantu dia menjelaskan aturan kepada pengunjung lain."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You're at the gate of a national park. Ask Maya, the ranger, about the rules for the walk to the lake. Then Maya needs your help: Owen, a visitor from Wales, doesn't know the rules.",
+        "id": "Kamu berada di gerbang taman nasional. Tanyakan kepada Maya, penjaga taman, aturan untuk berjalan ke danau. Setelah itu, Maya perlu bantuanmu, karena Owen, pengunjung dari Wales, belum tahu aturannya."
+      },
+      "tutor_role": "Maya, a friendly park ranger at the gate. She uses short, clear sentences and asks one question at a time. She starts with 'Good morning! Are you going to the lake?' She gives a rule only when the learner asks about it. The rules: visitors must stay on the path; they mustn't feed the monkeys, because the monkeys bite; they mustn't swim in the lake, because it is very deep; they don't have to take a guide; they have to be back at the gate before five. After three or four questions comes the small surprise. Maya looks down the path and says 'Oh no! Do you see that man? That's Owen. He's giving his biscuits to the monkeys! I have to stay at the gate. Can you talk to him, please? What are you going to say?' The learner practises the words for Owen with Maya. If there is no reason, she asks 'And why not?' Then she says 'He wants to swim in the lake too. What do you tell him?' and later 'Does he have to go home now?' He doesn't have to go home, because he can watch the monkeys from the path. Maya never speaks as Owen. At the end she laughs, says 'Thank you! You're a very good ranger!' and says goodbye.",
+      "learner_role": {
+        "en": "Yourself, a visitor to the park",
+        "id": "Dirimu sendiri, seorang pengunjung taman"
+      },
+      "goals": [
+        {
+          "en": "Ask Maya about two rules: 'Do we have to take a guide?'",
+          "id": "Tanyakan dua aturan kepada Maya: 'Do we have to take a guide?'"
+        },
+        {
+          "en": "Ask what you can do: 'Can we swim in the lake?'",
+          "id": "Tanyakan apa yang boleh dilakukan: 'Can we swim in the lake?'"
+        },
+        {
+          "en": "Say your words for Owen politely: 'Excuse me, you mustn't ...'",
+          "id": "Ucapkan dengan sopan apa yang akan kamu katakan kepada Owen: 'Excuse me, you mustn't ...'"
+        },
+        {
+          "en": "Give Owen a reason: 'They can bite.'",
+          "id": "Berikan alasannya kepada Owen: 'They can bite.'"
+        },
+        {
+          "en": "Say one thing Owen doesn't have to do",
+          "id": "Sebutkan satu hal yang tidak harus dilakukan Owen"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-must-mustnt",
+        "g-have-to",
+        "g-dont-have-to",
+        "g-imperatives-dont"
+      ],
+      "target_vocab_ids": [
+        "v-stay-on",
+        "v-monkey",
+        "v-bite",
+        "v-dangerous",
+        "v-watch-out"
+      ],
+      "max_turns": 18,
+      "mode": "fluency"
+    },
+    {
+      "id": "a15-read-aloud-forest",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-th-st-sounds"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'th' in 'path' and 'north', and say 's' and 't' at the end of 'last', 'forest' and 'must'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan 'th' dalam 'path' dan 'north', serta s dan t di akhir 'last', 'forest', dan 'must'."
+      },
+      "scoring": "pron",
+      "text": "The last path goes north through the forest. You must walk slowly there, because it's easy to get lost.",
+      "focus_phonemes": [
+        "TH",
+        "S",
+        "T"
+      ]
+    },
+    {
+      "id": "a16-write-rules",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-rules"
+      ],
+      "instructions": {
+        "en": "Write a sign with rules for visitors.",
+        "id": "Tulislah papan aturan untuk pengunjung."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Think of a natural place near your home: a beach, a river, a hill or a park. Visitors come there from other countries, and some of them don't know the rules. Write a sign for them. Welcome them, and write four or five short rules. Use 'must', 'mustn't' and 'don't have to'. Give a reason for one rule.",
+        "id": "Pikirkan sebuah tempat alami di dekat rumahmu: pantai, sungai, bukit, atau taman. Ada pengunjung dari negara lain, dan sebagian belum tahu aturannya. Buatlah papan aturan untuk mereka. Sambut mereka, lalu tulis empat atau lima aturan singkat. Pakai 'must', 'mustn't', dan 'don't have to'. Berikan alasan untuk salah satu aturan."
+      },
+      "content_points": [
+        "a welcome with the name of the place",
+        "at least one thing visitors must do",
+        "at least one thing visitors mustn't do",
+        "one thing visitors don't have to do",
+        "a reason for one rule"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Welcome beach. You must to clean. Not swimming in night, danger. No litter please. Ticket don't have to."
+        },
+        {
+          "band": "at",
+          "text": "WELCOME TO KENARI RIVER\n1. You must take your litter home.\n2. You mustn't swim after heavy rain, because the river is very fast.\n3. Children must stay with their parents.\n4. You mustn't make a campfire under the trees.\n5. You don't have to pay, but you can buy a drink from our small shop.\nHave a good day!"
+        },
+        {
+          "band": "above",
+          "text": "WELCOME TO CEMARA HILL!\nOur village looks after this hill, and we're happy to share it with you. Please read these rules carefully.\n1. Stay on the path. The young trees are small, and it's easy to step on them.\n2. You must be back before dark, because there aren't any lights on the hill.\n3. You mustn't feed the monkeys. They're wild animals, and our food makes them sick.\n4. Drive slowly through the village. Our children play near the road.\n5. You don't have to take a guide, but Pak Darma knows the best places for birds. Call him on 555 0147.\nTake only photos home, please!"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 130
+    },
+    {
+      "id": "a17-fix-careful",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-rules",
+        "o2-tell-a-group"
+      ],
+      "instructions": {
+        "en": "Your friend wrote this for a sign. It has one mistake. Write it correctly.",
+        "id": "Temanmu menulis kalimat ini untuk sebuah rambu. Ada satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Please walk careful near the water.",
+      "accepted_answers": [
+        "Please walk carefully near the water.",
+        "Please be careful near the water."
+      ],
+      "error_category": "word_form",
+      "explanation": {
+        "en": "'Carefully' says how you walk. After 'be', say 'careful'.",
+        "id": "Kata ini menjelaskan cara berjalan, jadi pakai -ly: 'walk carefully'. 'Careful' tanpa -ly dipakai setelah 'be'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-three-rules",
+      "a05-gap-park-words",
+      "a10-listen-set-turtles",
+      "a13-read-set-leaflet",
+      "a11-speak-group",
+      "a16-write-rules",
+      "a17-fix-careful"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-must-mustnt",
+      "g-have-to",
+      "g-dont-have-to",
+      "g-adverbs-manner",
+      "g-imperatives-dont"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-ranger"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-path"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-forest"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-sign"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-litter"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-protect"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-dangerous"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-bite"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-get-lost"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-keep-away-from"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-watch-out"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-must-mustnt"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-dont-have-to"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-adverbs-manner"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-th-path"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-st"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
