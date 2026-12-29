@@ -1,0 +1,1342 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u30",
+  "level": "A2",
+  "sequence": 30,
+  "title": {
+    "en": "My year in five photos",
+    "id": "Setahun dalam lima foto"
+  },
+  "theme": "looking_back_and_forward",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u29"
+  ],
+  "objectives": [
+    {
+      "id": "o1-show-photos",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can show a friend photos of my year, answer questions and ask about theirs.",
+        "id": "Saya bisa memperlihatkan foto-foto setahun ini kepada teman, menjawab pertanyaan, dan menanyakan tahunnya."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-talk-about-year",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can speak for one or two minutes about my year: the best day, a hard day and my plans.",
+        "id": "Saya bisa bercerita selama satu atau dua menit tentang tahun saya: hari terbaik, hari yang sulit, dan rencana saya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-main-moments",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand the main moments when someone talks about their photos, and what they hope for next.",
+        "id": "Saya bisa memahami momen-momen utama saat seseorang bercerita tentang fotonya, dan apa harapannya ke depan."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-ae-eh-st",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the different vowels in 'happy' and 'best', and the last two sounds in 'best' and 'first'.",
+        "id": "Saya bisa membedakan bunyi vokal dalam 'happy' dan 'best', serta mengucapkan dua bunyi terakhir dalam 'best' dan 'first'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-year-letter",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a letter that looks back on a family's year and see what happened and what is still a plan.",
+        "id": "Saya bisa membaca surat tentang setahun sebuah keluarga dan membedakan hal yang sudah terjadi dari yang masih rencana."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-year-letter",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write an end-of-year letter to a friend with two memories and one plan.",
+        "id": "Saya bisa menulis surat akhir tahun kepada teman berisi dua kenangan dan satu rencana."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-moment",
+        "lemma": "moment",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "momen, saat"
+        },
+        "example": "The funniest moment was at my brother's wedding."
+      },
+      {
+        "id": "v-memory",
+        "lemma": "memory",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kenangan, ingatan"
+        },
+        "example": "I have a lot of good memories from that trip."
+      },
+      {
+        "id": "v-look-back-on",
+        "lemma": "look back on",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mengingat kembali, menengok ke belakang"
+        },
+        "example": "In December I like to look back on the year."
+      },
+      {
+        "id": "v-end-of-the-year",
+        "lemma": "the end of the year",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "akhir tahun"
+        },
+        "example": "We always have a big dinner at the end of the year."
+      },
+      {
+        "id": "v-remember",
+        "lemma": "remember",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ingat, mengingat"
+        },
+        "example": "Do you remember our first day here?"
+      },
+      {
+        "id": "v-forget",
+        "lemma": "forget",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lupa, melupakan"
+        },
+        "example": "I'll never forget that day."
+      },
+      {
+        "id": "v-celebrate",
+        "lemma": "celebrate",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "merayakan"
+        },
+        "example": "We celebrated my mother's birthday on a boat."
+      },
+      {
+        "id": "v-win",
+        "lemma": "win",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menang, memenangkan"
+        },
+        "example": "Our village team won the football cup."
+      },
+      {
+        "id": "v-proud-of",
+        "lemma": "proud of",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bangga pada"
+        },
+        "example": "I'm very proud of my daughter."
+      },
+      {
+        "id": "v-get-a-job",
+        "lemma": "get a new job",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mendapat pekerjaan baru"
+        },
+        "example": "Yoga got a new job in a hotel."
+      },
+      {
+        "id": "v-move-house",
+        "lemma": "move house",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "pindah rumah"
+        },
+        "example": "We moved house in the rain, and everything was wet."
+      },
+      {
+        "id": "v-save-money",
+        "lemma": "save money",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "menabung, menghemat uang"
+        },
+        "example": "I cook at home and save money."
+      },
+      {
+        "id": "v-in-hospital",
+        "lemma": "in hospital",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dirawat di rumah sakit"
+        },
+        "example": "My uncle was in hospital for a week."
+      },
+      {
+        "id": "v-get-better",
+        "lemma": "get better",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "membaik, sembuh"
+        },
+        "example": "I hope you'll get better soon."
+      },
+      {
+        "id": "v-miss",
+        "lemma": "miss",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "merindukan, kangen"
+        },
+        "example": "I miss my old neighbours."
+      },
+      {
+        "id": "v-surprise",
+        "lemma": "surprise",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kejutan"
+        },
+        "example": "The cake was a surprise from my students."
+      },
+      {
+        "id": "v-finally",
+        "lemma": "finally",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "akhirnya"
+        },
+        "example": "After three tries, I finally passed the test."
+      },
+      {
+        "id": "v-together",
+        "lemma": "together",
+        "pos": "adverb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bersama-sama"
+        },
+        "example": "The whole family was together in July."
+      },
+      {
+        "id": "v-take-a-course",
+        "lemma": "take a course",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ikut kursus"
+        },
+        "example": "My wife is going to take a photography course."
+      },
+      {
+        "id": "v-look-forward-to",
+        "lemma": "look forward to",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "menantikan (dengan senang)"
+        },
+        "example": "I'm looking forward to the new year."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-past-simple-irregular",
+        "name": "irregular past verbs for the story of a year",
+        "pattern": "begin - began, break - broke, come - came, fall - fell, feel - felt, forget - forgot, get - got, give - gave, leave - left, lose - lost, meet - met, sell - sold, spend - spent, win - won. In questions and with 'not': did / didn't + verb: Did you win? We didn't win.",
+        "note": {
+          "en": "Use the past form for each event: 'we won', 'I fell'. After 'did' and 'didn't', use the first form: 'didn't win'.",
+          "id": "Setiap peristiwa yang sudah lewat memakai bentuk lampau: 'we won', 'I fell'. Setelah 'did' atau 'didn't', kembali ke bentuk dasar: 'didn't win', bukan 'didn't won'."
+        }
+      },
+      {
+        "id": "g-present-perfect-ever-never",
+        "name": "ever and never",
+        "pattern": "Have you ever + past participle?: Have you ever won a race? I've never + past participle: I've never seen snow.",
+        "note": {
+          "en": "Ask about a whole life with 'ever'. For the details, change to the past: 'When did you win?'",
+          "id": "Tanyakan pengalaman seumur hidup dengan 'ever'. Untuk rinciannya, pindah ke bentuk lampau: 'When did you win?'"
+        }
+      },
+      {
+        "id": "g-superlatives",
+        "name": "the happiest, the best, the most important",
+        "pattern": "the + short adjective + -est: the hardest day, the happiest, the funniest. the most + long adjective: the most important moment. the best, the worst. the best day of the year. my happiest memory.",
+        "note": {
+          "en": "For number one of the year, use 'the' and -est, or 'the most'. Don't use both: 'the happiest', not 'the most happiest'.",
+          "id": "Untuk 'paling' atau 'ter-', pilih satu saja: -est untuk kata pendek atau 'the most' untuk kata panjang. 'The most happiest' keliru. 'Terbaik tahun ini' menjadi 'the best of the year'."
+        }
+      },
+      {
+        "id": "g-going-to",
+        "name": "going to for plans",
+        "pattern": "am / is / are + going to + verb: I'm going to take a course. We aren't going to move. What are you going to do next year?",
+        "note": {
+          "en": "Use 'going to' for a plan. You have already decided.",
+          "id": "Pakai 'going to' untuk rencana yang sudah kamu putuskan. Jangan lupa 'am', 'is', atau 'are' di depannya."
+        }
+      },
+      {
+        "id": "g-will-predictions",
+        "name": "will for hopes and ideas",
+        "pattern": "I hope / I think / I'm sure + subject + will + verb: I hope we'll have more time. It will be a good year. I probably won't move.",
+        "note": {
+          "en": "Use 'will' for a hope or an idea about next year. Nobody knows it yet.",
+          "id": "Pakai 'will' untuk harapan atau perkiraan. Belum ada yang tahu apakah itu akan terjadi."
+        }
+      }
+    ],
+    "functions": [
+      "looking_back_on_a_year",
+      "sharing_hopes"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ae-eh-year",
+        "focus": "The vowels in 'happy' and 'best'",
+        "phonemes": [
+          "AE",
+          "EH"
+        ],
+        "examples": [
+          "happy",
+          "family",
+          "best",
+          "friend"
+        ]
+      },
+      {
+        "id": "p-st-best",
+        "focus": "The last two sounds in 'best' and 'first'",
+        "phonemes": [
+          "S",
+          "T"
+        ],
+        "examples": [
+          "best",
+          "first",
+          "last",
+          "lost"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-photo-now-story-past",
+      "kind": "explanation",
+      "text": {
+        "en": "In the photo, use the present: 'I'm holding a fish.' For the story behind it, use the past: 'I fell into the water.'",
+        "id": "Saat menunjukkan foto, apa yang terlihat di dalamnya diceritakan dengan bentuk sekarang: 'I'm holding a fish.' Cerita di balik fotonya sudah lewat, jadi pakai bentuk lampau."
+      },
+      "examples": [
+        {
+          "en": "Here we're standing in front of our new house. We moved in March.",
+          "id": "Di sini kami berdiri di depan rumah baru. Kami pindah bulan Maret."
+        }
+      ]
+    },
+    {
+      "id": "pr-year-verbs",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn the past forms in pairs: begin and began, win and won, fall and fell, lose and lost, spend and spent.",
+        "id": "Kata kerja yang sering muncul dalam cerita setahun banyak yang tidak beraturan. Hafalkan berpasangan, dan jangan menambahkan -ed: 'fell', bukan 'falled'."
+      },
+      "examples": [
+        {
+          "en": "I lost my phone, but I met a kind taxi driver.",
+          "id": "Ponsel saya hilang, tetapi saya bertemu sopir taksi yang baik hati."
+        },
+        {
+          "en": "We spent a week with my parents.",
+          "id": "Kami menghabiskan seminggu bersama orang tua saya."
+        }
+      ]
+    },
+    {
+      "id": "pr-top-moments",
+      "kind": "explanation",
+      "text": {
+        "en": "Choose your number one moments: the happiest, the funniest, the hardest, the most important. Say 'of the year', not 'in the year'.",
+        "id": "Pakai 'the' di depan bentuk paling: 'the hardest month'. 'Dari tahun ini' menjadi 'of the year'. Kalau sudah ada 'my', 'the' tidak dipakai lagi: 'my happiest memory'."
+      },
+      "examples": [
+        {
+          "en": "The hardest day of the year was in June.",
+          "id": "Hari terberat tahun ini ada di bulan Juni."
+        },
+        {
+          "en": "What was the most important moment for you?",
+          "id": "Apa momen terpenting bagimu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-ask-more",
+      "kind": "explanation",
+      "text": {
+        "en": "Be a good listener. Ask about the photo: 'Where was this?' Then ask for the story: 'What happened next?' 'How did you feel?'",
+        "id": "Jangan berhenti di 'Nice photo!'. Tanyakan tempatnya, orangnya, lalu kelanjutan ceritanya. Teman bicaramu akan senang karena kamu tertarik."
+      },
+      "examples": [
+        {
+          "en": "Who's the man with the big hat?",
+          "id": "Siapa laki-laki yang memakai topi besar itu?"
+        },
+        {
+          "en": "Have you ever gone back there?",
+          "id": "Kamu pernah kembali ke sana?"
+        }
+      ]
+    },
+    {
+      "id": "pr-plan-or-hope",
+      "kind": "explanation",
+      "text": {
+        "en": "A plan is ready in your head: 'I'm going to take a course.' A hope is open: 'I hope we'll travel more.'",
+        "id": "Bahasa Indonesia bisa memakai 'mau' atau 'akan' untuk keduanya. Bahasa Inggris membedakan rencana yang sudah diputuskan ('going to') dari harapan atau perkiraan ('will')."
+      },
+      "examples": [
+        {
+          "en": "We're going to paint the kitchen in January.",
+          "id": "Kami mau mengecat dapur bulan Januari."
+        },
+        {
+          "en": "I think it will be a quieter year.",
+          "id": "Saya rasa tahun depan akan lebih tenang."
+        }
+      ]
+    },
+    {
+      "id": "pr-miss-remember",
+      "kind": "tip",
+      "text": {
+        "en": "'I miss my sister' is 'She isn't here, and I'm a little sad'. 'I remember her' is only about your head. A 'memory' is the thing you remember.",
+        "id": "'Miss' berarti rindu atau kangen. 'Remember' berarti ingat, dan 'memory' adalah kenangannya. Di unit ini 'miss' bukan 'ketinggalan', walaupun kata itu juga bisa berarti begitu, misalnya 'miss the bus'."
+      },
+      "examples": [
+        {
+          "en": "I miss our long talks on the balcony.",
+          "id": "Saya kangen obrolan panjang kita di balkon."
+        }
+      ]
+    },
+    {
+      "id": "pr-year-letter",
+      "kind": "culture_note",
+      "text": {
+        "en": "In some countries, people write one letter to friends at the end of the year. They tell the good news and the hard moments, and they ask about the reader's year too.",
+        "id": "Di beberapa negara, ada orang yang menulis surat akhir tahun kepada teman dan keluarga yang jauh. Isinya kabar baik dan juga masa sulit. Supaya tidak terdengar seperti laporan, tanyakan juga kabar pembacanya."
+      },
+      "examples": [
+        {
+          "en": "How was your year? Write soon!",
+          "id": "Bagaimana kabarmu sepanjang tahun ini? Balas segera, ya!"
+        }
+      ]
+    },
+    {
+      "id": "pr-sounds-happy-best",
+      "kind": "tip",
+      "text": {
+        "en": "Open your mouth wide for the 'a' in 'happy' and 'family'. For the 'e' in 'best', open it less. In 'best' and 'first', say the 's' and then the 't'.",
+        "id": "Untuk 'a' dalam 'happy' dan 'family', buka mulut lebih lebar daripada saat mengucapkan e dalam 'best'. Kalau tidak, 'man' terdengar seperti 'men'. Dalam 'best' dan 'first', ucapkan t di akhir, jangan berhenti di s."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-owens-photos",
+      "title": "Number five is empty",
+      "context": {
+        "en": "Fitri and Owen work together. It's the last week of December, and Owen is choosing photos on his phone.",
+        "id": "Fitri dan Owen rekan kerja. Ini minggu terakhir bulan Desember, dan Owen sedang memilih foto di ponselnya."
+      },
+      "turns": [
+        {
+          "speaker": "Owen",
+          "text": "I'm choosing five photos of my year. It's really hard! Have you ever done that?"
+        },
+        {
+          "speaker": "Fitri",
+          "text": "No, never. Can I see yours?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Of course. This is the first one. I moved house in February."
+        },
+        {
+          "speaker": "Fitri",
+          "text": "Why is there a sofa in the street?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "It was too big for the door! We tried for an hour, and then I sold it to a neighbour."
+        },
+        {
+          "speaker": "Fitri",
+          "text": "Oh no! And who's this in hospital?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "That's me. I fell off a chair and broke my arm. May was the hardest month of the year."
+        },
+        {
+          "speaker": "Fitri",
+          "text": "I remember. You couldn't type! And what's this one?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "My daughter won a swimming race. That's the proudest father in the world, next to her."
+        },
+        {
+          "speaker": "Fitri",
+          "text": "What a lovely photo! And number four?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "My brother came home from Canada in August. I missed him a lot. We celebrated all night."
+        },
+        {
+          "speaker": "Fitri",
+          "text": "But number five is empty. Why?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "It's for next year. I'm going to learn to cook rendang, and I think you'll be my teacher."
+        },
+        {
+          "speaker": "Fitri",
+          "text": "Me? Well, all right. But I hope you'll wash the dishes!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-read-iqbal-captions",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-year-letter"
+      ],
+      "instructions": {
+        "en": "Iqbal put five photos on his page and wrote a line under each one. Read the lines and answer the question.",
+        "id": "Iqbal mengunggah lima foto dan menulis satu baris di bawah setiap foto. Baca tulisannya, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "MY YEAR IN FIVE PHOTOS, by Iqbal\n\n1. January. My first day as a bus driver. Look at my face! I was more nervous than the passengers.\n2. April. My daughter's picture of me and my bus. It's on our fridge.\n3. June. Me on the sofa, with a big bandage on my foot. My wife drove me everywhere.\n4. September. Back in my bus again! I missed it.\n5. December. All the drivers together at the beach. We forgot the food, but we had a great day.",
+      "stem": "What do we understand from photos 3 and 4?",
+      "options": [
+        "Iqbal's wife got a job as a bus driver.",
+        "Iqbal couldn't work for part of the year.",
+        "Iqbal changed his job in September."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "In June he had a bandage on his foot and couldn't drive. In September he was back in his bus.",
+        "id": "Pada bulan Juni kakinya diperban dan istrinya yang menyetir. Baru pada bulan September dia kembali ke busnya. Jadi, selama itu dia tidak bisa bekerja."
+      }
+    },
+    {
+      "id": "a02-match-who-says",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-talk-about-year",
+        "o3-main-moments"
+      ],
+      "instructions": {
+        "en": "Six people talk about their year. What is each person talking about?",
+        "id": "Enam orang bercerita tentang pengalaman mereka tahun ini. Apa yang sedang dibicarakan masing-masing?"
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "\"We put our beds in a truck and drove to a new street.\"",
+          "right": "move house"
+        },
+        {
+          "left": "\"I met my new manager and my new team in June.\"",
+          "right": "get a new job"
+        },
+        {
+          "left": "\"The nurses were kind, but I slept badly there.\"",
+          "right": "be in hospital"
+        },
+        {
+          "left": "\"We sang, danced and ate cake until midnight.\"",
+          "right": "celebrate"
+        },
+        {
+          "left": "\"I didn't buy any coffee or new clothes this year.\"",
+          "right": "save money"
+        },
+        {
+          "left": "\"My son studies in Malang now. The house is too quiet.\"",
+          "right": "miss someone"
+        }
+      ]
+    },
+    {
+      "id": "a03-gap-cooks-year",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-talk-about-year"
+      ],
+      "instructions": {
+        "en": "Read about Rahma's year. Type the past form of the verb in brackets.",
+        "id": "Baca cerita Rahma tentang pengalamannya tahun ini. Ketik bentuk lampau kata kerja dalam kurung."
+      },
+      "scoring": "deterministic",
+      "text": "In January I ___ (begin) a cooking course. In April I ___ (leave) my office job and ___ (get) a new one in a hotel kitchen. My first week was terrible! I ___ (forget) the salt in the soup, and I ___ (break) six plates. I ___ (feel) very bad. But on Friday my team ___ (give) me a small cake with the words 'Only six!' on it.",
+      "answers": [
+        [
+          "began"
+        ],
+        [
+          "left"
+        ],
+        [
+          "got"
+        ],
+        [
+          "forgot"
+        ],
+        [
+          "broke"
+        ],
+        [
+          "felt"
+        ],
+        [
+          "gave"
+        ]
+      ],
+      "explanation": {
+        "en": "These verbs have their own past forms, with no -ed. Learn the two forms together.",
+        "id": "Semua kata kerja ini tidak beraturan, jadi tidak memakai -ed. Hafalkan berpasangan, misalnya 'begin, began' dan 'give, gave'."
+      }
+    },
+    {
+      "id": "a04-shadow-owens-photos",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-show-photos",
+        "o4-ae-eh-st"
+      ],
+      "instructions": {
+        "en": "Owen is showing his photos to Fitri. Listen and repeat each line with the same feeling.",
+        "id": "Owen memperlihatkan fotonya kepada Fitri. Dengarkan dan tirukan setiap baris dengan perasaan yang sama."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-owens-photos"
+    },
+    {
+      "id": "a05-listen-chickens",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-main-moments"
+      ],
+      "instructions": {
+        "en": "A woman is showing a photo to a friend. Listen and complete the sentence.",
+        "id": "Seorang perempuan memperlihatkan foto kepada temannya. Dengarkan, lalu lengkapi kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "And this photo? Please don't show it to anyone! It was my first day on a motorbike. I went left, the road went right, and I stopped in my neighbour's chicken house. I was fine, and the chickens were fine too. But there were eggs in my hair and in my shoes. My children still talk about it at dinner, and then nobody can eat.",
+      "stem": "For this family, it was the ___ moment of the year.",
+      "options": [
+        "saddest",
+        "proudest",
+        "funniest"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "She drove into the chicken house, but she and the chickens were fine. Her children still laugh about it.",
+        "id": "Dia menabrak kandang ayam, tetapi dia dan ayam-ayamnya tidak apa-apa. Anak-anaknya masih tertawa kalau mengingatnya."
+      }
+    },
+    {
+      "id": "a06-reorder-best-moment",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-show-photos"
+      ],
+      "instructions": {
+        "en": "Ask a friend about their year. Put the words in order.",
+        "id": "Tanyakan kepada teman tentang pengalamannya tahun ini. Susun kata-katanya."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "moment",
+        "was",
+        "this",
+        "best",
+        "of",
+        "What",
+        "year",
+        "the"
+      ],
+      "answer": "What was the best moment of this year",
+      "explanation": {
+        "en": "'The' comes before 'best', and 'of this year' comes at the end.",
+        "id": "'The' ada di depan 'best', lalu bendanya. 'Tahun ini' di sini menjadi 'of this year' di akhir."
+      }
+    },
+    {
+      "id": "a07-gap-bens-top-four",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-talk-about-year"
+      ],
+      "instructions": {
+        "en": "Ben writes about his top moments. Change the adjective in brackets. Use 'most' where you need it.",
+        "id": "Ben menulis tentang momen-momen utamanya. Ubah kata sifat dalam kurung. Pakai 'most' jika perlu."
+      },
+      "scoring": "deterministic",
+      "text": "The ___ (funny) photo is from March. A goat is eating my hat! The ___ (hard) day of the year was in June, because our old cat was very ill. The ___ (good) news came one week later: she got better. And the ___ (important) moment for me was in October. I gave a short talk in Indonesian, and people understood me!",
+      "answers": [
+        [
+          "funniest"
+        ],
+        [
+          "hardest"
+        ],
+        [
+          "best"
+        ],
+        [
+          "most important"
+        ]
+      ],
+      "explanation": {
+        "en": "Short adjectives take -est, and 'funny' changes to 'funniest'. Long ones take 'most'. 'Good' becomes 'best'.",
+        "id": "Kata pendek memakai -est: 'hardest'. Huruf y dalam 'funny' berubah menjadi i. Kata panjang memakai 'most', dan 'good' punya bentuk sendiri, yaitu 'best'."
+      }
+    },
+    {
+      "id": "a08-pairs-man-men",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ae-eh-st"
+      ],
+      "instructions": {
+        "en": "Listen carefully and choose the word. The first three pairs have different vowels, and the last two have different ends. The meanings are not important.",
+        "id": "Dengarkan baik-baik dan pilih katanya. Tiga pasangan pertama berbeda vokalnya, dua pasangan terakhir berbeda akhirnya. Artinya tidak penting di sini."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "man",
+          "b": "men",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "sad",
+          "b": "said",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "pan",
+          "b": "pen",
+          "focus": "AE and EH"
+        },
+        {
+          "a": "guest",
+          "b": "guess",
+          "focus": "final ST and S"
+        },
+        {
+          "a": "past",
+          "b": "pass",
+          "focus": "final ST and S"
+        }
+      ]
+    },
+    {
+      "id": "a09-listen-set-beatriz",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-main-moments"
+      ],
+      "instructions": {
+        "en": "Beatriz is showing three photos of her year to her English class. Listen and answer the questions.",
+        "id": "Beatriz memperlihatkan tiga foto dari tahun ini di kelas bahasa Inggris. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! I'm Beatriz, and this is my year. In the first photo, I'm standing in front of our bakery. My sister and I opened it in March. The second is from July. That was the hardest month, because our oven broke, and we had no bread for a week. And this is my favourite. An old customer is giving us her oven! She brought it on a truck. We still use it every day. We aren't going to open another shop, but I hope we'll have time for a holiday next year. We haven't had one free Sunday yet!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Why was July so hard?",
+          "options": [
+            "They couldn't bake anything.",
+            "They had too many customers.",
+            "They had to move to a smaller shop."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Their oven broke, so there was no bread for a week.",
+            "id": "Oven mereka rusak, jadi seminggu penuh mereka tidak bisa membuat roti."
+          }
+        },
+        {
+          "stem": "What is Beatriz's favourite photo about?",
+          "options": [
+            "the first day of a new shop",
+            "a very kind person",
+            "a trip with her sister"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "A customer helped them and gave them her own oven. The bakery is in the first photo.",
+            "id": "Seorang pelanggan menolong mereka dengan memberikan ovennya sendiri. Foto di depan toko rotinya adalah foto pertama, bukan foto favoritnya."
+          }
+        },
+        {
+          "stem": "What does Beatriz want next year?",
+          "options": [
+            "a second bakery",
+            "a new oven",
+            "some time to rest"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "They aren't going to open another shop. She hopes for a holiday, because they work every Sunday.",
+            "id": "Mereka tidak berencana membuka toko lagi. Dia berharap bisa berlibur, karena belum pernah libur satu hari Minggu pun."
+          }
+        },
+        {
+          "stem": "What is true about the bakery today?",
+          "options": [
+            "It's closed on Sundays.",
+            "It has an oven from a customer.",
+            "It has two shops in the town."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "They still use the customer's oven, and they have never had a free Sunday.",
+            "id": "Oven dari pelanggan itu masih mereka pakai setiap hari. Tokonya hanya satu dan tetap buka pada hari Minggu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a10-fix-most-happiest",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-year-letter",
+        "o2-talk-about-year"
+      ],
+      "instructions": {
+        "en": "Read this line from a photo album. One thing is wrong. Write the line correctly.",
+        "id": "Baca satu baris dari album foto ini. Ada satu hal yang keliru. Tulis barisnya dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "This was the most happiest day of my life.",
+      "accepted_answers": [
+        "This was the happiest day of my life."
+      ],
+      "error_category": "comparison",
+      "explanation": {
+        "en": "'Happiest' already has -est, so it doesn't need 'most'.",
+        "id": "'Happiest' sudah berarti 'paling bahagia'. Kalau ditambah 'most', artinya menjadi 'paling' dua kali."
+      }
+    },
+    {
+      "id": "a11-choose-real-plan",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-show-photos",
+        "o2-talk-about-year"
+      ],
+      "instructions": {
+        "en": "Fitri asks Owen about July. Read the first part of his answer and choose the next sentence.",
+        "id": "Fitri bertanya kepada Owen tentang bulan Juli. Baca bagian awal jawabannya, lalu pilih kalimat berikutnya."
+      },
+      "scoring": "deterministic",
+      "stem": "Fitri: \"Do you have any plans for next July?\"\nOwen: \"Yes! We've already bought the tickets. ___\"",
+      "options": [
+        "We're going to visit Lombok.",
+        "We visited Lombok together.",
+        "We going to visit Lombok."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "The tickets are ready, so it is a plan for the future: 'going to'. Don't forget 'are' before it.",
+        "id": "Tiketnya sudah dibeli dan pertanyaannya tentang Juli tahun depan. Jadi, ini rencana yang sudah pasti: 'going to', dan 'are' di depannya tidak boleh hilang."
+      }
+    },
+    {
+      "id": "a12-gap-new-year-chat",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-show-photos"
+      ],
+      "instructions": {
+        "en": "Two friends are talking on the last day of December. Type one word in each gap: 'ever', 'going', 'never', 'will' or 'won't'. Use each word one time.",
+        "id": "Dua sahabat mengobrol pada hari terakhir bulan Desember. Lengkapi obrolannya dengan kata-kata ini: 'ever', 'going', 'never', 'will', dan 'won't'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Tari: \"Have you ___ written a plan for a whole year?\"\nJonas: \"No, I've ___ done that. But this time I have one! I'm ___ to take a photography course. It begins on 9 January.\"\nTari: \"Great idea! I'm sure your photos ___ be beautiful.\"\nJonas: \"Thanks! But I'm very slow, so I probably ___ finish the course before June.\"",
+      "answers": [
+        [
+          "ever"
+        ],
+        [
+          "never"
+        ],
+        [
+          "going"
+        ],
+        [
+          "will"
+        ],
+        [
+          "won't",
+          "will not"
+        ]
+      ],
+      "explanation": {
+        "en": "A question about your life: ever. Not one time: never. A plan with a date: going to. An idea about the future: will, or won't for 'not'.",
+        "id": "Pertanyaan 'pernahkah': 'ever'. Belum pernah: 'never'. Rencana yang sudah ada tanggalnya: 'going to'. Perkiraan: 'will'. Karena Jonas lambat, perkiraannya negatif: 'probably won't'."
+      }
+    },
+    {
+      "id": "a13-read-set-amys-letter",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-year-letter"
+      ],
+      "instructions": {
+        "en": "Amy lives in England. She wrote this letter to her friend Hesti in Semarang. Read it. What has happened, and what is only a plan?",
+        "id": "Amy tinggal di Inggris. Dia menulis surat ini untuk temannya, Hesti, di Semarang. Bacalah. Apa yang sudah terjadi, dan apa yang masih rencana?"
+      },
+      "scoring": "deterministic",
+      "passage": "Dear Hesti,\n\nHappy New Year from all of us in Leeds!\n\nIn February I finally passed my driving test. It was my fourth try, so Tom made a cake in the shape of a car. In May, Leo fell off his bike on the way to school and broke his leg. It was the longest month of my life! He's fine now, and he has already won a race.\n\nThe best moment came in September. My father moved into the flat next to ours. He's 78, and he has never lived in a city before, but he already has more friends than me!\n\nAnd next year? Leo wants to learn the drums. Tom and I haven't said yes! I'm going to start a new job at the library in April. And here is the biggest news: we've saved enough money for a trip to Indonesia. We haven't bought the tickets yet, but July will probably be the best month for us. Will you be at home then? I'm looking forward to your letter!\n\nLove,\nAmy",
+      "questions": [
+        {
+          "stem": "What do we know about Amy's driving test?",
+          "options": [
+            "She passed it on her first try.",
+            "She's going to take it again next year.",
+            "She failed it three times."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "She passed on her fourth try, so she didn't pass the first three times.",
+            "id": "Dia lulus pada percobaan keempat. Berarti tiga percobaan sebelumnya gagal."
+          }
+        },
+        {
+          "stem": "Who is Leo?",
+          "options": [
+            "Amy's son",
+            "Amy's husband",
+            "Amy's father"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "He was on the way to school, and he needs a 'yes' from Amy and Tom for the drums.",
+            "id": "Leo sedang berangkat ke sekolah saat jatuh, dan dia menunggu izin Amy dan Tom untuk belajar drum. Jadi, dia anak mereka."
+          }
+        },
+        {
+          "stem": "Which of these things has already happened?",
+          "options": [
+            "Amy has started work at the library.",
+            "Amy's father has come to live near her.",
+            "Leo has had his first drum lesson."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Her father moved in September. The library job begins in April, and there are no drum lessons yet.",
+            "id": "Ayahnya pindah bulan September. Pekerjaan di perpustakaan baru mulai bulan April, dan les drum belum diizinkan."
+          }
+        },
+        {
+          "stem": "What is true about the trip to Indonesia?",
+          "options": [
+            "They have the money, but no tickets.",
+            "They have the tickets, but no date.",
+            "They have a date, but not enough money."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "They've saved enough money, but they haven't bought the tickets yet.",
+            "id": "Uangnya sudah cukup, tetapi tiketnya belum dibeli. Bulan Juli pun masih perkiraan."
+          }
+        },
+        {
+          "stem": "What does Amy want to know from Hesti?",
+          "options": [
+            "the price of a flight in July",
+            "the best place for a holiday",
+            "Hesti's plans for July"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Her last question is 'Will you be at home then?' 'Then' is July, and Hesti's home is in Semarang.",
+            "id": "Pertanyaan terakhirnya 'Will you be at home then?'. 'Then' merujuk ke bulan Juli, dan rumah Hesti ada di Semarang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a14-gap-grandfathers-page",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-talk-about-year",
+        "o6-write-year-letter"
+      ],
+      "instructions": {
+        "en": "A grandfather writes under the photos on his page. Type one word in each gap: 'finally', 'forget', 'memory', 'miss', 'proud' or 'surprise'. Use each word one time.",
+        "id": "Seorang kakek menulis di bawah foto-foto di akun media sosialnya. Isi tulisannya dengan kata-kata ini: 'finally', 'forget', 'memory', 'miss', 'proud', dan 'surprise'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "1. My granddaughter on her first day at school. I'm very ___ of her!\n2. A party for my seventieth birthday. It was a big ___. I didn't know anything about it!\n3. My old friend Wim. He went back to the Netherlands in May. I ___ him and our games of chess.\n4. Our new bridge. After two long years, the workers ___ finished it!\n5. All my children together, with their children too. I'll never ___ that afternoon. It's my best ___ of the year.",
+      "answers": [
+        [
+          "proud"
+        ],
+        [
+          "surprise"
+        ],
+        [
+          "miss"
+        ],
+        [
+          "finally"
+        ],
+        [
+          "forget"
+        ],
+        [
+          "memory"
+        ]
+      ],
+      "explanation": {
+        "en": "Say 'proud of' a person. You 'miss' a friend when he is far away. 'Finally' is for something that took a long time.",
+        "id": "'Bangga pada' adalah 'proud of'. 'Miss' berarti kangen, 'finally' berarti akhirnya setelah menunggu lama. 'Forget' adalah kata kerja, sedangkan 'memory' kata benda."
+      }
+    },
+    {
+      "id": "a15-read-aloud-first-photo",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ae-eh-st"
+      ],
+      "instructions": {
+        "en": "Read this aloud to a friend. Open your mouth wide in 'family', 'sat' and 'happy', and say the 't' in 'best' and 'first'.",
+        "id": "Baca ini dengan suara keras seperti kepada teman. Buka mulut lebar pada 'family', 'sat', dan 'happy', lalu ucapkan t dalam 'best' dan 'first'."
+      },
+      "scoring": "pron",
+      "text": "The best photo is the first one. My family sat on the grass, and we had a very happy lunch.",
+      "focus_phonemes": [
+        "AE",
+        "EH",
+        "S",
+        "T"
+      ]
+    },
+    {
+      "id": "a16-speak-my-year",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-talk-about-year"
+      ],
+      "instructions": {
+        "en": "Choose your moments first. Then speak for one or two minutes.",
+        "id": "Pilih dulu momen-momenmu. Lalu berbicaralah selama satu atau dua menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your English class is having a small party at the end of the year, and everyone talks about their year. Tell the class about the best day and why it was good. Then tell them about a hard day. At the end, tell them one plan and one hope for next year. You can choose small moments. You don't have to talk about private things.",
+        "id": "Kelas bahasa Inggrismu mengadakan pesta kecil akhir tahun, dan semua orang bercerita tentang pengalamannya tahun ini. Ceritakan hari terbaikmu dan alasannya. Lalu ceritakan satu hari yang sulit. Terakhir, sebutkan satu rencana dan satu harapan untuk tahun depan. Kamu boleh memilih momen kecil dan tidak harus bercerita tentang hal pribadi."
+      },
+      "content_points": [
+        "the best day of the year and why it was good, in the past",
+        "one hard day and what happened",
+        "one plan with 'going to'",
+        "one hope with 'I hope' and 'will'"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello. My best day is June, my sister wedding. Very happy, many food. Hard day, my phone lost. Next year I going to learn English more. I hope good."
+        },
+        {
+          "band": "at",
+          "text": "Hi, everyone! The best day of my year was in June. My sister got married, and the whole family was together. We danced and took a lot of photos. It was a great day, because I saw all my cousins again. The hardest day was in October. I lost my phone on the bus, and all my photos were on it. I felt terrible. Next year I'm going to take a computer course. I hope I'll get a better job."
+        },
+        {
+          "band": "above",
+          "text": "Good evening, everyone! When I look back on this year, I remember two days very well. The happiest one was the third of June, because my sister got married. My uncle came all the way from Papua! He sang three songs, and the last one was the funniest, because he forgot all the words. The hardest day came in October. My father was in hospital for a week, and I had to look after his shop alone. It was the most tiring week of my life! But he got better, and he said, 'I'm proud of you.' I'll never forget that. And next year? I'm going to take a computer course in February, and I've already paid for it. I think it will be difficult, but I hope I'll make a website for the shop. And I hope we'll all be here together again!"
+        }
+      ],
+      "min_words": 45,
+      "max_words": 190
+    },
+    {
+      "id": "a17-roleplay-marta-photos",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-show-photos"
+      ],
+      "instructions": {
+        "en": "Show your photos to Marta and ask about hers.",
+        "id": "Tunjukkan fotomu kepada Marta dan tanyakan foto-fotonya."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "It's the last weekend of the year. You're on a video call with Marta, a friend from Poland. You met in an online English class. You both have some photos of your year. Tell her about two or three of yours, answer her questions and ask about hers. Use real photos, or invent them.",
+        "id": "Ini akhir pekan terakhir tahun ini. Kamu sedang melakukan panggilan video dengan Marta, teman dari Polandia. Kalian berkenalan di kelas bahasa Inggris online. Kalian sama-sama punya beberapa foto dari tahun ini. Ceritakan dua atau tiga fotomu, jawab pertanyaannya, dan tanyakan foto-fotonya. Kamu boleh memakai foto sungguhan atau mengarangnya."
+      },
+      "tutor_role": "Marta, a warm and curious friend from Poland. She uses short, simple sentences and asks one question at a time, for example 'Where was this?', 'Who's that?' or 'How did you feel?' She can't see the photos well, because her screen is small, so the learner has to describe them. She has three photos and talks about one only when the learner asks. One: her dog ate her birthday cake in April. Two: she was in hospital in August with a broken foot, and she read eleven books. Three: she is standing next to a big suitcase. Small surprise: when the learner asks about the third photo, she says 'I'm going to work at a language school in Indonesia next year!' She doesn't know the city yet, and she asks what she should see first. If the learner doesn't ask, she says 'You haven't asked about my last photo!' She ends with a hope for the new year.",
+      "learner_role": {
+        "en": "Yourself, with photos of your own year",
+        "id": "Dirimu sendiri, dengan foto-foto tahunmu"
+      },
+      "goals": [
+        {
+          "en": "Say what is in one of your photos: 'Here I'm standing ...'",
+          "id": "Ceritakan apa yang ada di salah satu fotomu: 'Here I'm standing ...'"
+        },
+        {
+          "en": "Tell the story of that photo in the past",
+          "id": "Ceritakan kisah di balik foto itu dengan bentuk lampau"
+        },
+        {
+          "en": "Say which moment was the best or the funniest",
+          "id": "Sebutkan momen yang paling baik atau paling lucu"
+        },
+        {
+          "en": "Ask Marta about two of her photos: 'What happened?'",
+          "id": "Tanyakan dua foto Marta: 'What happened?'"
+        },
+        {
+          "en": "Tell Marta one plan: 'Next year I'm going to ...'",
+          "id": "Sebutkan satu rencana: 'Next year I'm going to ...'"
+        },
+        {
+          "en": "Give Marta a good wish: 'I hope you'll ...'",
+          "id": "Ucapkan harapan baik untuk Marta: 'I hope you'll ...'"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-past-simple-irregular",
+        "g-superlatives",
+        "g-going-to"
+      ],
+      "target_vocab_ids": [
+        "v-moment",
+        "v-remember",
+        "v-surprise",
+        "v-proud-of",
+        "v-celebrate"
+      ],
+      "max_turns": 18,
+      "mode": "fluency"
+    },
+    {
+      "id": "a18-write-end-of-year-letter",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-year-letter"
+      ],
+      "instructions": {
+        "en": "Write a letter to a friend in another country.",
+        "id": "Tulis surat untuk teman yang tinggal jauh."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your friend Clara lives in another country, and you last talked to her in January. Write her a letter at the end of the year. Tell her about two memories, a good one and a funny or hard one. Tell her one plan for next year. Then ask a question about her year.",
+        "id": "Temanmu, Clara, tinggal di negara lain, dan terakhir kali kalian mengobrol bulan Januari. Tulis surat akhir tahun untuknya. Ceritakan dua kenangan: satu yang indah dan satu yang lucu atau sulit. Ceritakan satu rencana untuk tahun depan. Lalu tanyakan satu hal tentang pengalaman Clara tahun ini."
+      },
+      "content_points": [
+        "a greeting to Clara",
+        "two memories of the year, in the past",
+        "one plan for next year",
+        "a question about Clara's year",
+        "a closing and a name"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hello Clara. This year I move house, it is nice. My cat lost and come back. Next year I will go Bali maybe. You how? Dewi"
+        },
+        {
+          "band": "at",
+          "text": "Dear Clara,\nHow are you? I'm writing about my year. My best memory is from May. We moved house, and now I have a small garden. The hardest week was in August, because our cat got lost. She came home after six days! Next year I'm going to learn to drive. How was your year? What was your happiest moment?\nLove,\nDewi"
+        },
+        {
+          "band": "above",
+          "text": "Dear Clara,\nHappy New Year! I can't believe it's December again. I miss our long talks, so here is my news.\nThe best moment of my year was in May. We finally moved house, and on the first evening all our new neighbours came with food. We had eleven plates of fried noodles! The hardest week was in August. Our cat disappeared, and my son cried every night. Six days later she walked into the kitchen and asked for fish. We still don't know her story.\nI also have a big plan. I'm going to learn to drive in February. I've never driven a car before, so I think the streets will be a little dangerous!\nAnd you? Did you get the job at the museum? What was the funniest moment of your year? Please send me some photos too.\nLots of love,\nDewi"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 160
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a03-gap-cooks-year",
+      "a07-gap-bens-top-four",
+      "a09-listen-set-beatriz",
+      "a13-read-set-amys-letter",
+      "a16-speak-my-year",
+      "a18-write-end-of-year-letter",
+      "a10-fix-most-happiest"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-past-simple-irregular",
+      "g-present-perfect-ever-never",
+      "g-superlatives",
+      "g-going-to",
+      "g-will-predictions"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-moment"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-memory"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-remember"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-forget"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-celebrate"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-proud-of"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-move-house"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-save-money"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-get-better"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-miss"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-finally"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-look-forward-to"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-past-simple-irregular"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-superlatives"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-going-to"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ae-eh-year"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-st-best"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. This is the last unit of the level, so it teaches no new grammar and brings five points together. Indonesian leads the learner wrong with one verb form for all times, 'the most happiest' for 'paling bahagia', and 'mau' or 'akan' for both plans and hopes. 'I'm looking forward to' is taught as a fixed phrase and only with a noun."
+  }
+}
