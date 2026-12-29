@@ -1,0 +1,1330 @@
+{
+  "schema_version": "1.0",
+  "id": "a1-u27",
+  "level": "A1",
+  "sequence": 27,
+  "title": {
+    "en": "It's raining. Take an umbrella",
+    "id": "Hujan, bawa payung, ya"
+  },
+  "theme": "weather_and_clothes",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a1-u26"
+  ],
+  "objectives": [
+    {
+      "id": "o1-weather-and-advice",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can talk about today's weather and tell someone what to take with them.",
+        "id": "Saya bisa mengobrol tentang cuaca hari ini dan memberi tahu orang lain apa yang perlu dibawa."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-describe-clothes",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can describe the weather and the clothes that people are wearing now.",
+        "id": "Saya bisa menggambarkan cuaca dan pakaian yang sedang dipakai orang."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-weather-report",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand the weather in two or three cities from a short report.",
+        "id": "Saya bisa memahami cuaca di dua atau tiga kota dari laporan singkat."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-weather-cold-wind",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can say the 'th' sound in 'weather' and all the last sounds in 'cold' and 'wind'.",
+        "id": "Saya bisa mengucapkan bunyi 'th' dalam 'weather' dan semua bunyi terakhir dalam 'cold' dan 'wind'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-weather-page",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a weather page and choose the right clothes for the day.",
+        "id": "Saya bisa membaca halaman cuaca dan memilih pakaian yang cocok untuk hari itu."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-weather-post",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a short post about the weather in my city and what I am wearing.",
+        "id": "Saya bisa menulis unggahan singkat tentang cuaca di kota saya dan pakaian yang sedang saya pakai."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-weather",
+        "lemma": "weather",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "cuaca"
+        },
+        "example": "The weather is lovely today."
+      },
+      {
+        "id": "v-rain",
+        "lemma": "rain",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hujan (turun hujan)"
+        },
+        "example": "It's raining in Bogor."
+      },
+      {
+        "id": "v-snow",
+        "lemma": "snow",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "turun salju"
+        },
+        "example": "It's snowing in Tokyo today."
+      },
+      {
+        "id": "v-sunny",
+        "lemma": "sunny",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "cerah"
+        },
+        "example": "It's sunny and hot at the beach."
+      },
+      {
+        "id": "v-cloudy",
+        "lemma": "cloudy",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berawan, mendung"
+        },
+        "example": "It's cloudy this morning."
+      },
+      {
+        "id": "v-windy",
+        "lemma": "windy",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "berangin"
+        },
+        "example": "It's windy near the lake."
+      },
+      {
+        "id": "v-wind",
+        "lemma": "wind",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "angin"
+        },
+        "example": "The wind is very cold."
+      },
+      {
+        "id": "v-warm",
+        "lemma": "warm",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "hangat"
+        },
+        "example": "It's warm in the kitchen."
+      },
+      {
+        "id": "v-wet",
+        "lemma": "wet",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "basah"
+        },
+        "example": "My shoes are wet."
+      },
+      {
+        "id": "v-dry",
+        "lemma": "dry",
+        "pos": "adjective",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "kering"
+        },
+        "example": "This towel is clean and dry."
+      },
+      {
+        "id": "v-wear",
+        "lemma": "wear",
+        "pos": "verb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "memakai (pakaian)"
+        },
+        "example": "I'm wearing my new jacket."
+      },
+      {
+        "id": "v-coat",
+        "lemma": "coat",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mantel"
+        },
+        "example": "Emma has a warm red coat."
+      },
+      {
+        "id": "v-raincoat",
+        "lemma": "raincoat",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "jas hujan"
+        },
+        "example": "My raincoat is in my backpack."
+      },
+      {
+        "id": "v-boots",
+        "lemma": "boots",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sepatu bot"
+        },
+        "example": "These boots are good for wet days."
+      },
+      {
+        "id": "v-sandals",
+        "lemma": "sandals",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sandal"
+        },
+        "example": "I wear sandals at the beach."
+      },
+      {
+        "id": "v-sweater",
+        "lemma": "sweater",
+        "pos": "noun",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "sweter"
+        },
+        "example": "Take a sweater. It's cold in the mountains."
+      },
+      {
+        "id": "v-put-on",
+        "lemma": "put on",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "mengenakan, memakai (baru mulai)"
+        },
+        "example": "Put on your shoes, please."
+      },
+      {
+        "id": "v-take-off",
+        "lemma": "take off",
+        "pos": "phrase",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "melepas (pakaian, sepatu)"
+        },
+        "example": "Take off your wet jacket."
+      },
+      {
+        "id": "v-outside",
+        "lemma": "outside",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di luar, ke luar"
+        },
+        "example": "It's very cold outside."
+      },
+      {
+        "id": "v-inside",
+        "lemma": "inside",
+        "pos": "adverb",
+        "level_tag": "A1",
+        "gloss": {
+          "id": "di dalam, ke dalam"
+        },
+        "example": "Come inside! It's raining."
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-present-continuous",
+        "name": "am / is / are + verb-ing",
+        "pattern": "I am (I'm) wearing a hat. She is (She's) wearing a coat. They are (They're) waiting. It's raining. Spelling: take, taking. put, putting.",
+        "note": {
+          "en": "Use it for now. Use 'am', 'is' or 'are' and a verb with -ing.",
+          "id": "Dipakai untuk yang sedang terjadi sekarang. Selalu ada dua bagian: 'am', 'is', atau 'are', lalu kata kerja dengan -ing."
+        }
+      },
+      {
+        "id": "g-it-time-weather",
+        "name": "It's + weather",
+        "pattern": "It's sunny / cloudy / windy / warm / wet. It's raining. Fixed phrase: How's the weather?",
+        "note": {
+          "en": "Start with 'It's' to talk about the weather.",
+          "id": "Untuk cuaca, mulailah dengan 'It's', bukan langsung kata cuacanya."
+        }
+      },
+      {
+        "id": "g-imperatives-dont",
+        "name": "Take ... Don't wear ...",
+        "pattern": "Take an umbrella. Put on a sweater. Don't wear sandals. Don't go outside.",
+        "note": {
+          "en": "Start with the verb, or with 'Don't' and the verb.",
+          "id": "Mulai dengan kata kerjanya, atau dengan 'Don't' untuk 'jangan'."
+        }
+      },
+      {
+        "id": "g-adjective-noun",
+        "name": "a warm coat",
+        "pattern": "adjective + noun: a warm coat, wet shoes, an old blue raincoat.",
+        "note": {
+          "en": "The word for the colour or the size comes before the thing.",
+          "id": "Kata sifat ada di depan bendanya: 'a warm coat', bukan 'a coat warm'."
+        }
+      },
+      {
+        "id": "g-article-a-an",
+        "name": "a coat, an umbrella, boots",
+        "pattern": "a + coat / hat / raincoat. an + umbrella / old coat. No 'a' with boots, sandals, trousers, shoes.",
+        "note": {
+          "en": "One thing: a coat, an umbrella. Boots and sandals are two, so don't use 'a'.",
+          "id": "Pakai 'a' atau 'an' untuk satu benda. 'Boots' dan 'sandals' berbentuk jamak, jadi tanpa 'a'."
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_the_weather",
+      "describing_clothes"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-dh-weather",
+        "focus": "The 'th' sound in 'weather', not 'd'",
+        "phonemes": [
+          "DH"
+        ],
+        "examples": [
+          "weather",
+          "mother",
+          "brother"
+        ]
+      },
+      {
+        "id": "p-final-ld-nd",
+        "focus": "All the last sounds in 'cold' and 'wind'",
+        "phonemes": [
+          "L",
+          "N",
+          "D"
+        ],
+        "examples": [
+          "cold",
+          "old",
+          "wind",
+          "and"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-hows-weather",
+      "kind": "explanation",
+      "text": {
+        "en": "Ask: 'How's the weather?' Answer with 'It's': 'It's sunny.' 'It's windy.'",
+        "id": "Kita bisa berkata 'Hari ini cerah', tetapi dalam bahasa Inggris harus ada 'It's': 'It's sunny today', bukan 'Today sunny'."
+      },
+      "examples": [
+        {
+          "en": "How's the weather in Medan? It's cloudy.",
+          "id": "Bagaimana cuaca di Medan? Berawan."
+        },
+        {
+          "en": "It's warm and dry today.",
+          "id": "Hari ini hangat dan kering."
+        }
+      ]
+    },
+    {
+      "id": "pr-its-raining",
+      "kind": "explanation",
+      "text": {
+        "en": "For rain and snow now, say 'It's raining' and 'It's snowing'. Don't say 'It's rain'.",
+        "id": "Kalau hujan sedang turun, katakan 'It's raining'. 'It's rain' keliru, karena 'rain' di sini kata kerja dan memerlukan -ing."
+      },
+      "examples": [
+        {
+          "en": "It's raining. Come inside!",
+          "id": "Hujan. Masuklah!"
+        },
+        {
+          "en": "It's snowing in the mountains.",
+          "id": "Di pegunungan sedang turun salju."
+        }
+      ]
+    },
+    {
+      "id": "pr-now-ing",
+      "kind": "explanation",
+      "text": {
+        "en": "For now, use two things: 'am', 'is' or 'are', and a verb with -ing. I'm wearing a hat. He's waiting outside.",
+        "id": "Bentuk ini seperti 'sedang' dalam bahasa Indonesia. 'Am', 'is', atau 'are' tidak boleh hilang: 'She is wearing', bukan 'She wearing'."
+      },
+      "examples": [
+        {
+          "en": "I'm reading a book.",
+          "id": "Saya sedang membaca buku."
+        },
+        {
+          "en": "Tika is wearing a green dress.",
+          "id": "Tika sedang memakai gaun hijau."
+        },
+        {
+          "en": "They're waiting at the bus stop.",
+          "id": "Mereka sedang menunggu di halte bus."
+        }
+      ]
+    },
+    {
+      "id": "pr-ing-spelling",
+      "kind": "tip",
+      "text": {
+        "en": "Put -ing after the verb: wear, wearing. The 'e' in 'take' goes away: taking. In 'putting' and 'swimming', write two letters: tt, mm.",
+        "id": "Biasanya cukup tambahkan -ing. Huruf e di akhir hilang: 'take' menjadi 'taking'. Pada 'put' dan 'swim', huruf terakhirnya ditulis dua kali."
+      },
+      "examples": [
+        {
+          "en": "Bowo is taking off his boots.",
+          "id": "Bowo sedang melepas sepatu botnya."
+        },
+        {
+          "en": "The children are swimming.",
+          "id": "Anak-anak sedang berenang."
+        }
+      ]
+    },
+    {
+      "id": "pr-wear-put-on",
+      "kind": "explanation",
+      "text": {
+        "en": "'Put on' is the start: the coat is in your hand, and then it's on you. After that, you wear it. 'Take off' is the end.",
+        "id": "Ketiganya soal pakaian. 'Put on' adalah saat mengenakannya, 'wear' adalah saat pakaian itu sudah di badan, dan 'take off' adalah saat melepasnya."
+      },
+      "examples": [
+        {
+          "en": "Put on your coat, please.",
+          "id": "Tolong pakai mantelmu."
+        },
+        {
+          "en": "I wear a uniform at work.",
+          "id": "Saya memakai seragam di tempat kerja."
+        },
+        {
+          "en": "Take off your shoes, please.",
+          "id": "Tolong lepas sepatumu."
+        }
+      ]
+    },
+    {
+      "id": "pr-clothes-words",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'a coat' and 'an umbrella', but 'boots' and 'sandals' with no 'a'. The colour comes first: a red coat, black boots.",
+        "id": "Sepatu bot dan sandal ada dua, jadi memakai bentuk jamak tanpa 'a'. Kata sifat ada di depan: 'a warm coat', bukan 'a coat warm'."
+      },
+      "examples": [
+        {
+          "en": "Emma is wearing a warm coat and black boots.",
+          "id": "Emma memakai mantel hangat dan sepatu bot hitam."
+        },
+        {
+          "en": "I have an old raincoat.",
+          "id": "Saya punya jas hujan lama."
+        }
+      ]
+    },
+    {
+      "id": "pr-take-umbrella",
+      "kind": "explanation",
+      "text": {
+        "en": "Your friend leaves the house. Say 'Take an umbrella.' You can say 'Don't' too: 'Don't wear sandals.'",
+        "id": "'Take' dan 'bring' sama-sama berarti membawa. 'Take' dipakai saat barang dibawa pergi dari sini, 'bring' saat barang dibawa ke sini."
+      },
+      "examples": [
+        {
+          "en": "It's raining. Take an umbrella.",
+          "id": "Hujan. Bawa payung, ya."
+        },
+        {
+          "en": "It's cold. Don't go outside.",
+          "id": "Udaranya dingin. Jangan ke luar."
+        }
+      ]
+    },
+    {
+      "id": "pr-outside-inside",
+      "kind": "explanation",
+      "text": {
+        "en": "Say 'It's cold outside' and 'Go inside'. Don't use 'in' or 'to' before these words.",
+        "id": "'Di luar' dan 'ke luar' sama-sama 'outside', 'di dalam' dan 'ke dalam' sama-sama 'inside'. Tidak perlu 'in' atau 'to' di depannya."
+      },
+      "examples": [
+        {
+          "en": "My boots are outside.",
+          "id": "Sepatu bot saya di luar."
+        },
+        {
+          "en": "Let's go inside.",
+          "id": "Ayo masuk."
+        }
+      ]
+    },
+    {
+      "id": "pr-dh-ld-nd",
+      "kind": "tip",
+      "text": {
+        "en": "For 'th' in 'weather', put your tongue between your teeth and use your voice. In 'cold' and 'wind', say the last 'd' too.",
+        "id": "Untuk 'th' dalam 'weather', letakkan ujung lidah di antara gigi dan getarkan suaramu, jangan ucapkan d biasa. Pada akhir 'cold' dan 'wind' ada dua bunyi, l-d dan n-d. Ucapkan keduanya."
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-take-an-umbrella",
+      "title": "Wait, Bowo!",
+      "context": {
+        "en": "Tika and Bowo are sister and brother. It's seven o'clock in the morning, and Bowo leaves for work.",
+        "id": "Tika dan Bowo kakak beradik. Sekarang jam tujuh pagi, dan Bowo berangkat kerja."
+      },
+      "turns": [
+        {
+          "speaker": "Bowo",
+          "text": "Bye, Tika! See you this evening."
+        },
+        {
+          "speaker": "Tika",
+          "text": "Wait, Bowo! It's raining. Take an umbrella."
+        },
+        {
+          "speaker": "Bowo",
+          "text": "Raining? But it's sunny on my phone!"
+        },
+        {
+          "speaker": "Tika",
+          "text": "That's the weather in Bali, Bowo!"
+        },
+        {
+          "speaker": "Bowo",
+          "text": "Oh no! And it's very windy too."
+        },
+        {
+          "speaker": "Tika",
+          "text": "Then don't take an umbrella. Take my yellow raincoat."
+        },
+        {
+          "speaker": "Bowo",
+          "text": "Thank you. Where are my boots?"
+        },
+        {
+          "speaker": "Tika",
+          "text": "They're outside, and they're very wet."
+        },
+        {
+          "speaker": "Bowo",
+          "text": "OK. I can wear my sandals."
+        },
+        {
+          "speaker": "Tika",
+          "text": "Don't wear sandals to work! Put on your black shoes."
+        },
+        {
+          "speaker": "Bowo",
+          "text": "I'm putting on my shoes now. Oh, the bus is coming!"
+        },
+        {
+          "speaker": "Tika",
+          "text": "Bowo, wait! You're wearing my hat!"
+        },
+        {
+          "speaker": "Bowo",
+          "text": "Oh, sorry! Here you are. Bye!"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-match-weather",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-weather-and-advice",
+        "o5-read-weather-page"
+      ],
+      "instructions": {
+        "en": "Match each word with its meaning.",
+        "id": "Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "weather",
+          "right": "cuaca"
+        },
+        {
+          "left": "sunny",
+          "right": "cerah"
+        },
+        {
+          "left": "cloudy",
+          "right": "berawan"
+        },
+        {
+          "left": "windy",
+          "right": "berangin"
+        },
+        {
+          "left": "warm",
+          "right": "hangat"
+        },
+        {
+          "left": "wet",
+          "right": "basah"
+        },
+        {
+          "left": "dry",
+          "right": "kering"
+        },
+        {
+          "left": "outside",
+          "right": "di luar"
+        }
+      ]
+    },
+    {
+      "id": "a02-listen-answer",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-weather-and-advice",
+        "o3-weather-report"
+      ],
+      "instructions": {
+        "en": "Tika calls you. Listen and choose a good answer.",
+        "id": "Tika meneleponmu. Dengarkan, lalu pilih jawaban yang tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi! It's Tika. I'm on the bus now. It's cold and windy here, and it's raining. How's the weather in your city?",
+      "stem": "You: \"___\"",
+      "options": [
+        "I'm fine, thank you.",
+        "It's dry and sunny here.",
+        "I'm dry and sunny here."
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'How's the weather?' is a question about the weather, not about you. Start with 'It's'.",
+        "id": "'How's the weather?' menanyakan cuaca, bukan kabarmu. Jawabannya dimulai dengan 'It's', bukan 'I'm'."
+      }
+    },
+    {
+      "id": "a03-match-clothes",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-weather-page",
+        "o2-describe-clothes"
+      ],
+      "instructions": {
+        "en": "What is it? Match the sentence with the word.",
+        "id": "Apa ini? Pasangkan kalimat dengan katanya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "You wear it on a motorbike on a wet day.",
+          "right": "raincoat"
+        },
+        {
+          "left": "You need it on wet days too, but you don't wear it.",
+          "right": "umbrella"
+        },
+        {
+          "left": "They're big shoes for wet days.",
+          "right": "boots"
+        },
+        {
+          "left": "They're shoes for the beach.",
+          "right": "sandals"
+        },
+        {
+          "left": "You wear it outside on very cold days, not in the house.",
+          "right": "coat"
+        },
+        {
+          "left": "It's warm, and you can wear it under your coat.",
+          "right": "sweater"
+        }
+      ]
+    },
+    {
+      "id": "a04-gap-weather-words",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-weather-and-advice"
+      ],
+      "instructions": {
+        "en": "Type 'cloudy', 'dry', 'sunny', 'wet' or 'windy'. Use each word one time.",
+        "id": "Ketik 'cloudy', 'dry', 'sunny', 'wet', atau 'windy'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "It's raining, and I don't have an umbrella. My clothes are ___!\nIt's hot and ___. Put on some sun cream.\nIt's very ___ today. Oh no! My hat is in the lake!\nIt isn't sunny now, and there isn't any wind. It's ___.\nMy T-shirt is clean and ___. I can wear it now.",
+      "answers": [
+        [
+          "wet"
+        ],
+        [
+          "sunny"
+        ],
+        [
+          "windy"
+        ],
+        [
+          "cloudy"
+        ],
+        [
+          "dry"
+        ]
+      ],
+      "explanation": {
+        "en": "In the rain, clothes are wet. You need sun cream on a sunny day. The wind takes your hat.",
+        "id": "Pakaian yang kehujanan menjadi basah. Tabir surya dipakai saat cerah. Topi bisa terbang ke danau karena angin, jadi 'windy'."
+      }
+    },
+    {
+      "id": "a05-gap-ing",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-clothes"
+      ],
+      "instructions": {
+        "en": "Emma calls her mother from Tokyo. Type the verb with -ing. Use 'am', 'is' or 'are' too.",
+        "id": "Emma menelepon ibunya dari Tokyo. Ketik kata kerja dalam kurung dengan -ing. Pakai juga 'am', 'is', atau 'are'."
+      },
+      "scoring": "deterministic",
+      "text": "Emma: \"Hello from Tokyo! It ___ (snow) here! I'm at home, and I ___ (drink) hot tea. The children ___ (put on) their coats and boots. My husband is outside. He ___ (take) photos.\"",
+      "answers": [
+        [
+          "is snowing"
+        ],
+        [
+          "am drinking"
+        ],
+        [
+          "are putting on"
+        ],
+        [
+          "is taking"
+        ]
+      ],
+      "explanation": {
+        "en": "Use 'am' with 'I', 'is' with 'it' and 'he', and 'are' with 'the children'. Write 'putting' and 'taking'.",
+        "id": "'I' memakai 'am', 'it' dan 'he' memakai 'is', dan 'the children' memakai 'are'. Perhatikan ejaannya: 'putting' dengan dua t, 'taking' tanpa e."
+      }
+    },
+    {
+      "id": "a06-choose-emmas-message",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o6-write-weather-post",
+        "o2-describe-clothes"
+      ],
+      "instructions": {
+        "en": "Emma writes a message. Choose the correct message.",
+        "id": "Emma menulis pesan. Pilih pesan yang benar."
+      },
+      "scoring": "deterministic",
+      "stem": "Emma: \"Hi from Tokyo! ___\"",
+      "options": [
+        "It's snow. I'm wearing boots and a warm coat.",
+        "It's snowing. I'm wearing a boots and a coat warm.",
+        "It's snowing. I'm wearing boots and a warm coat."
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Say 'It's snowing', not 'It's snow'. Say 'boots' with no 'a', and 'a warm coat'.",
+        "id": "Yang benar 'It's snowing', bukan 'It's snow'. 'Boots' tidak memakai 'a', dan 'warm' ada di depan 'coat'."
+      }
+    },
+    {
+      "id": "a07-gap-put-on-take-off",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o1-weather-and-advice"
+      ],
+      "instructions": {
+        "en": "Type 'put on', 'take', 'take off' or 'wear'. Use each one time.",
+        "id": "Ketik 'put on', 'take', 'take off', atau 'wear'. Pakai masing-masing satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "It's cold outside. ___ your coat before you go.\nCome in! ___ your wet boots, please, and sit down.\nIt's raining. ___ this umbrella with you.\nI work in a hotel. I ___ a uniform from eight to four.",
+      "answers": [
+        [
+          "Put on"
+        ],
+        [
+          "Take off"
+        ],
+        [
+          "Take"
+        ],
+        [
+          "wear"
+        ]
+      ],
+      "explanation": {
+        "en": "Before you go outside, put on a coat. At the door, take off wet boots. You take an umbrella with you. You wear a uniform for many hours.",
+        "id": "'Put on' dilakukan sebelum pergi, 'take off' saat sampai di rumah. Payung dibawa, jadi 'take'. Seragam dipakai selama berjam-jam, jadi 'wear'."
+      }
+    },
+    {
+      "id": "a08-reorder-wearing",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-describe-clothes"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Start with 'My'.",
+        "id": "Susun kata-kata berikut menjadi satu kalimat. Mulai dengan 'My'."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "yellow",
+        "is",
+        "raincoat",
+        "My",
+        "a",
+        "wearing",
+        "sister"
+      ],
+      "answer": "My sister is wearing a yellow raincoat",
+      "explanation": {
+        "en": "First the person, then 'is' and 'wearing'. The colour comes before 'raincoat'.",
+        "id": "Mulai dengan orangnya, lalu 'is' dan 'wearing'. Warnanya ada di depan 'raincoat'."
+      }
+    },
+    {
+      "id": "a09-pairs-ld-nd",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-weather-cold-wind"
+      ],
+      "instructions": {
+        "en": "Listen for the end of the word. Which word do you hear? You do not need the meanings.",
+        "id": "Dengarkan akhir katanya. Kata mana yang kamu dengar? Kamu tidak perlu tahu arti kata-katanya."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "cold",
+          "b": "coal",
+          "focus": "LD and L"
+        },
+        {
+          "a": "field",
+          "b": "feel",
+          "focus": "LD and L"
+        },
+        {
+          "a": "wind",
+          "b": "win",
+          "focus": "ND and N"
+        },
+        {
+          "a": "mind",
+          "b": "mine",
+          "focus": "ND and N"
+        }
+      ]
+    },
+    {
+      "id": "a10-read-aloud-weather",
+      "type": "read_aloud",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-weather-cold-wind"
+      ],
+      "instructions": {
+        "en": "Read the sentences aloud. Say 'th' in 'weather', 'mother' and 'brother', and the last sounds in 'cold' and 'wind'.",
+        "id": "Bacalah kalimat berikut dengan suara keras. Ucapkan bunyi 'th' dalam 'weather', 'mother', dan 'brother', serta semua bunyi terakhir dalam 'cold' dan 'wind'."
+      },
+      "scoring": "pron",
+      "text": "The weather is bad today. It's cold, and the wind is cold too. My mother and my brother are inside.",
+      "focus_phonemes": [
+        "DH",
+        "L",
+        "N",
+        "D"
+      ]
+    },
+    {
+      "id": "a11-shadow-dialogue",
+      "type": "shadowing",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o1-weather-and-advice",
+        "o4-weather-cold-wind"
+      ],
+      "instructions": {
+        "en": "Listen to each line and repeat it.",
+        "id": "Dengarkan setiap baris lalu tirukan."
+      },
+      "scoring": "none",
+      "dialogue_id": "d-take-an-umbrella"
+    },
+    {
+      "id": "a12-speak-weather-clothes",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-describe-clothes"
+      ],
+      "instructions": {
+        "en": "Speak for about thirty seconds.",
+        "id": "Berbicaralah selama kira-kira tiga puluh detik."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "You're on the phone with your friend Emma. She can't see you. Say two things about the weather in your city now. Say what you're wearing: two things, with a colour. Then say what another person is wearing, such as your sister or a friend.",
+        "id": "Kamu sedang menelepon temanmu, Emma. Dia tidak bisa melihatmu. Sebutkan dua hal tentang cuaca di kotamu sekarang. Sebutkan dua benda yang sedang kamu pakai beserta warnanya. Lalu sebutkan apa yang sedang dipakai orang lain, misalnya kakakmu atau temanmu."
+      },
+      "content_points": [
+        "two things about the weather now, with 'It's'",
+        "two things the speaker is wearing, with a colour",
+        "what another person is wearing, with 'is wearing'"
+      ],
+      "rubric_id": "rubric-a1-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Rain today. I wear shirt blue. My sister dress."
+        },
+        {
+          "band": "at",
+          "text": "It's warm today, and it's cloudy. I'm wearing a white T-shirt and blue trousers. My brother is wearing a green shirt."
+        },
+        {
+          "band": "above",
+          "text": "Hi, Emma! It's raining here in Bogor, and it's very windy. It's cold for our city, but I'm inside, and I'm drinking hot tea. I'm wearing black trousers and an old red sweater. My mother is wearing a green dress and a white jacket. My brother is coming home now. He's wearing a yellow raincoat, but his shoes are very wet! How's the weather in Tokyo?"
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a13-roleplay-galang",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-weather-and-advice"
+      ],
+      "instructions": {
+        "en": "Talk with Galang on the phone.",
+        "id": "Berbicaralah dengan Galang lewat telepon."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "Your friend Galang is at home in Malang. This afternoon he takes the train to your city, and he has a small backpack. Tell him about the weather in your city today, and tell him what to bring.",
+        "id": "Temanmu, Galang, ada di rumahnya di Malang. Sore ini dia naik kereta ke kotamu dan hanya membawa ransel kecil. Ceritakan cuaca di kotamu hari ini dan beri tahu dia apa yang perlu dibawa."
+      },
+      "tutor_role": "Galang, a friendly young man from Malang who speaks slowly and uses short sentences. In Malang it's cloudy and cold today, and he's wearing a sweater. He has an umbrella, a raincoat, sandals, boots and a hat at home. He asks one question at a time: 'How's the weather in your city?', 'Do I need an umbrella?' and 'Can I wear my sandals?' He tells the learner about Malang only when the learner asks. When the learner tells him to bring something, he says 'OK, I'm putting it in my backpack.' He never asks a question with a verb in -ing, and he never says a negative sentence with a verb in -ing. He does not use 'will', 'going to' or 'should'. At the end he says 'See you this evening!'",
+      "learner_role": {
+        "en": "Yourself, in your city, with the weather there today",
+        "id": "Dirimu sendiri, di kotamu, dengan cuaca hari ini di sana"
+      },
+      "goals": [
+        {
+          "en": "Say hello and tell Galang about the weather: 'It's raining here.'",
+          "id": "Sapa Galang dan ceritakan cuacanya: 'It's raining here.'"
+        },
+        {
+          "en": "Say one more thing about the weather: 'It's very windy.'",
+          "id": "Sebutkan satu hal lagi tentang cuacanya: 'It's very windy.'"
+        },
+        {
+          "en": "Ask about Malang: 'How's the weather in Malang?'",
+          "id": "Tanyakan cuaca di Malang: 'How's the weather in Malang?'"
+        },
+        {
+          "en": "Say what to bring: 'Bring an umbrella.'",
+          "id": "Beri tahu apa yang perlu dibawa: 'Bring an umbrella.'"
+        },
+        {
+          "en": "Say what to wear, or what not to wear: 'Don't wear sandals.'",
+          "id": "Beri tahu apa yang perlu atau jangan dipakai: 'Don't wear sandals.'"
+        },
+        {
+          "en": "Say goodbye",
+          "id": "Ucapkan salam perpisahan"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-it-time-weather",
+        "g-present-continuous",
+        "g-imperatives-dont"
+      ],
+      "target_vocab_ids": [
+        "v-weather",
+        "v-rain",
+        "v-wear",
+        "v-sandals"
+      ],
+      "max_turns": 12,
+      "mode": "fluency"
+    },
+    {
+      "id": "a14-read-find-galang",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-weather-page",
+        "o2-describe-clothes"
+      ],
+      "instructions": {
+        "en": "Emma is at the station. Read Galang's message to Emma. Then answer the question.",
+        "id": "Emma ada di stasiun. Bacalah pesan Galang untuk Emma. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "Hi, Emma! It's raining, and I'm waiting for you inside the station, near platform two. I'm wearing a green jacket and a black hat. My umbrella is red. It's big, and we can both use it!\nGalang",
+      "stem": "Emma sees three men with red umbrellas. Who is Galang?",
+      "options": [
+        "He's inside, next to platform two. His jacket is green, and his hat is black.",
+        "He's inside, next to platform two. His jacket is black, and his hat is green.",
+        "He's outside, at the bus stop. His jacket is green, and his hat is black."
+      ],
+      "answer_index": 0,
+      "explanation": {
+        "en": "The jacket is green, and the hat is black. Galang is waiting inside the station.",
+        "id": "Jaketnya hijau dan topinya hitam, bukan sebaliknya. Galang menunggu di dalam stasiun, bukan di halte di luar."
+      }
+    },
+    {
+      "id": "a15-read-set-weather-page",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-weather-page"
+      ],
+      "instructions": {
+        "en": "This is a weather page for one weekend in Malang. Read it. Then answer the questions.",
+        "id": "Ini halaman cuaca untuk satu akhir pekan di Malang. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "THE WEATHER IN MALANG\n\nFRIDAY, 19°C\nIt's raining now, and it's very windy. Rain in the afternoon and in the evening too. Umbrellas are not a good idea today!\n\nSATURDAY, 23°C\nCloudy, but dry. A good day for a walk in the park or a trip to the lake. It's cold after six o'clock in the evening.\n\nSUNDAY, 29°C\nSunny and hot in the morning. Rain from two o'clock in the afternoon. Wash your clothes early!",
+      "questions": [
+        {
+          "stem": "It's Friday morning. Tika is walking to the market. She's wearing ___.",
+          "options": [
+            "a dress and sandals",
+            "a raincoat and boots",
+            "a T-shirt and a hat"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "On Friday it's raining, it's windy, and it's cold.",
+            "id": "Hari Jumat hujan, berangin, dan dingin. Jas hujan dan sepatu bot paling cocok."
+          }
+        },
+        {
+          "stem": "On Friday you need a raincoat, not an umbrella. It's wet, and it's very ___.",
+          "options": [
+            "windy",
+            "hot",
+            "dry"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "It's raining, and it's very windy too. A raincoat is good on a windy day.",
+            "id": "Memang hujan, tetapi anginnya kencang, jadi payung sulit dipakai."
+          }
+        },
+        {
+          "stem": "Bowo and his family have a picnic in the park on Sunday. A good time is ___.",
+          "options": [
+            "half past three",
+            "five o'clock",
+            "half past ten"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "On Sunday there's rain from two o'clock in the afternoon. The morning is sunny.",
+            "id": "Hari Minggu hujan turun mulai jam dua siang, jadi piknik lebih baik pagi hari."
+          }
+        },
+        {
+          "stem": "It's Saturday, seven o'clock in the evening. Galang is wearing a T-shirt, and he's leaving for a concert. Tika: \"___\"",
+          "options": [
+            "It's snowing. Put on your boots!",
+            "It's hot outside. Take some sun cream.",
+            "It's cold outside. Take a sweater."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "On Saturday it's cold after six o'clock in the evening.",
+            "id": "Hari Sabtu udaranya dingin setelah jam enam malam, jadi Galang perlu sweter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a16-listen-set-report",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-weather-report"
+      ],
+      "instructions": {
+        "en": "This is a weather report for three cities. Listen, then answer the questions.",
+        "id": "Ini laporan cuaca ('weather report') untuk tiga kota. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning! Here's the weather for today. In Bandung it's cold, and it's raining now. Take an umbrella, and put on a sweater. In Surabaya it's sunny and very hot. Drink some water, and don't walk outside at twelve o'clock. In Manado it's cloudy and dry, but it's very windy. Don't take a boat this afternoon!",
+      "replays_allowed": 2,
+      "questions": [
+        {
+          "stem": "Tika: \"Oh no! My shoes are very wet!\" Tika is in ___.",
+          "options": [
+            "Surabaya",
+            "Manado",
+            "Bandung"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "It's raining in Bandung. Surabaya is sunny, and Manado is dry.",
+            "id": "Yang sedang hujan adalah Bandung. Surabaya cerah, dan Manado kering."
+          }
+        },
+        {
+          "stem": "You're in Surabaya, and you walk in the park. You need ___.",
+          "options": [
+            "a hat",
+            "a sweater",
+            "a coat"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "It's sunny and very hot in Surabaya.",
+            "id": "Di Surabaya cerah dan panas sekali, jadi topi paling cocok."
+          }
+        },
+        {
+          "stem": "Bowo is in Manado today. Bowo: \"___\"",
+          "options": [
+            "Take an umbrella. It's raining.",
+            "It's dry, but it's very windy. Let's go by bus, not by boat.",
+            "It's very hot and sunny today. Put on some sun cream."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "In Manado it's dry and cloudy, but it's very windy. Boats are not a good idea.",
+            "id": "Di Manado kering dan berawan, tetapi anginnya kencang, jadi jangan naik perahu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-write-post",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-weather-post"
+      ],
+      "instructions": {
+        "en": "Write a short post about today.",
+        "id": "Tulislah unggahan singkat tentang hari ini."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Some friends are visiting your city today. Write a short post for them. Say hello, and write the name of your city. Write two things about the weather now. Write two things you're wearing. Then tell your friends one thing to take or to wear.",
+        "id": "Beberapa temanmu sedang berkunjung ke kotamu hari ini. Tulis unggahan singkat untuk mereka. Sapa mereka dan sebutkan nama kotamu. Tulis dua hal tentang cuaca sekarang dan dua benda yang sedang kamu pakai. Lalu beri tahu mereka satu barang yang perlu dibawa atau dipakai."
+      },
+      "content_points": [
+        "a greeting and the name of the city",
+        "two things about the weather now, with 'It's'",
+        "two things the writer is wearing, with 'I'm wearing'",
+        "one thing to take or to wear today"
+      ],
+      "rubric_id": "rubric-a1-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "medan rain now. i wearing jacket. umbrella"
+        },
+        {
+          "band": "at",
+          "text": "Good morning from Medan! It's raining, and it's windy. I'm wearing a blue raincoat and boots. Take a raincoat today!"
+        },
+        {
+          "band": "above",
+          "text": "Hello from Semarang! It's very hot and sunny here this morning. I'm waiting for the bus with my sister. I'm wearing a white T-shirt, black trousers and my old sandals. My sister is wearing a big yellow hat, and she's drinking cold tea. Put on some sun cream, please, and take a hat and a bottle of water. Don't wear a sweater! See you this afternoon!"
+        }
+      ],
+      "min_words": 14,
+      "max_words": 80
+    },
+    {
+      "id": "a18-fix-wearing",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-weather-post",
+        "o2-describe-clothes"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "My mother wearing a blue sweater today.",
+      "accepted_answers": [
+        "My mother is wearing a blue sweater today.",
+        "My mother's wearing a blue sweater today."
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "For now, you need two things, 'is' and 'wearing': 'My mother is wearing'.",
+        "id": "Sebelum kata kerja dengan -ing harus ada 'is': 'My mother is wearing'."
+      }
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a05-gap-ing",
+      "a06-choose-emmas-message",
+      "a16-listen-set-report",
+      "a15-read-set-weather-page",
+      "a12-speak-weather-clothes",
+      "a17-write-post",
+      "a18-fix-wearing"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A1",
+    "allowed_grammar_ids": [
+      "g-present-continuous",
+      "g-it-time-weather",
+      "g-imperatives-dont",
+      "g-adjective-noun",
+      "g-article-a-an"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-weather"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-rain"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-cloudy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-windy"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-wet"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-dry"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-wear"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-raincoat"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-put-on"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-take-off"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-present-continuous"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-it-time-weather"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-dh-weather"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-final-ld-nd"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet."
+  }
+}
