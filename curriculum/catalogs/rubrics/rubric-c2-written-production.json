@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-c2-written-production",
+  "version": 1,
+  "level": "C2",
+  "task_family": "written_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is written about the task, or the text is about something else." } },
+      { "band": 1, "description": { "en": "The text gives information on the subject but does not act on its reader. The kind of text, the reader or the purpose named in the task can hardly be recognised." } },
+      { "band": 2, "description": { "en": "All the content is there and the kind of text is right. The text explains an attitude that it should convey, or is slightly too blunt, too stiff or too long for its reader." } },
+      { "band": 3, "description": { "en": "The text does its work on the reader named in the task. What is stated, what is implied and what is left out are all chosen, and the length is right for the purpose." } },
+      { "band": 4, "description": { "en": "The text does its work and could be published as it stands. It has a point of view of its own and gives the reader something they did not expect." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only a few isolated words." } },
+      { "band": 1, "description": { "en": "Correct but general vocabulary. Abstract words stand where an exact one is needed, and phrases are repeated because no other is at hand." } },
+      { "band": 2, "description": { "en": "Wide vocabulary and varied sentences, with some worn phrases, some padding, and now and then a word whose associations work against the text." } },
+      { "band": 3, "description": { "en": "Exact words with the right associations. Sentence length, register and figures of speech are varied for a reason, and nothing is there to impress." } },
+      { "band": 4, "description": { "en": "The wording is economical and fresh. It says difficult things simply, and a cut or a change of a word would make it weaker." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Frequent mistakes in longer sentences, in articles and in word forms. A reader has to stop and reread." } },
+      { "band": 2, "description": { "en": "Few mistakes, most of them in articles with abstract nouns, prepositions in set phrases, or punctuation in long sentences. A reader notices them but is not held up." } },
+      { "band": 3, "description": { "en": "Clean text. Grammar, spelling and punctuation are reliable in complex sentences too, and a careful editor would mark only one or two places." } },
+      { "band": 4, "description": { "en": "Clean text in which punctuation and sentence structure steer pace and emphasis, and fragments or other liberties are clearly intended." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "Paragraphs exist, but each starts afresh, or the connectors promise links that the content does not have." } },
+      { "band": 2, "description": { "en": "The order is logical and the links are correct, though many are signposts such as moreover or in conclusion. The thread slackens in the longer middle part." } },
+      { "band": 3, "description": { "en": "The text holds together over its whole length through its ideas, through repeated and varied key words, and through the order of information. Signposts are few and needed." } },
+      { "band": 4, "description": { "en": "The text reads as one movement. Early details turn out to matter later, transitions are invisible, and the ending changes how the reader sees the beginning." } }
+    ]
+  }
+}

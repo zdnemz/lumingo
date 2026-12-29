@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-c2-mediation",
+  "version": 1,
+  "level": "C2",
+  "task_family": "mediation",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "The source is not passed on, or the answer is about something else." } },
+      { "band": 1, "description": { "en": "Single facts from the source are passed on, but its main point is missing or wrong, or the learner's own opinion is presented as if it came from the source." } },
+      { "band": 2, "description": { "en": "The main points arrive correctly. A condition, a degree of doubt or a difference between two voices is lost, or the result does not fully suit the person it is for." } },
+      { "band": 3, "description": { "en": "The person it is for gets what they need: the main points, how certain they are, and who says what. Where sources disagree, the disagreement is shown fairly, and nothing is added." } },
+      { "band": 4, "description": { "en": "As in band 3, and the learner also makes the source easier to grasp than it was: names the assumption behind a disagreement, or explains a cultural reference in passing." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only a few isolated words." } },
+      { "band": 1, "description": { "en": "The wording is mostly lifted from the source, or the learner's own words are too general to carry its meaning." } },
+      { "band": 2, "description": { "en": "The learner rephrases much of the source well. Key terms stay unexplained or are swapped for words that say a little more or a little less." } },
+      { "band": 3, "description": { "en": "The learner says it all in words that fit the new reader or listener, moves technical, figurative or heated language into the right register, and keeps its exact strength." } },
+      { "band": 4, "description": { "en": "The learner finds a phrase, an example or a comparison that carries a hard idea in a few words and loses none of it." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Mistakes change what the source says, for example who did something, whether it happened, or how sure it is." } },
+      { "band": 2, "description": { "en": "Language is mostly right. Slips in reported statements, tenses or limiting words such as only and at least blur the source in one or two places." } },
+      { "band": 3, "description": { "en": "Language is reliable, above all where the meaning depends on it: reported claims, conditions, amounts and degrees of certainty." } },
+      { "band": 4, "description": { "en": "Language is reliable throughout, and grammar is used with skill to keep the voices of the sources and of the learner apart." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "Points stand in the order of the source or in no order, and the reader or listener cannot see how they belong together." } },
+      { "band": 2, "description": { "en": "Points are grouped sensibly. With several sources, they are summed up one after the other and compared only at the end." } },
+      { "band": 3, "description": { "en": "The material is put in a new order that serves its new purpose. Several sources are woven together point by point, with their agreements and differences in plain view." } },
+      { "band": 4, "description": { "en": "The result reads as a text in its own right. It leads through complex or conflicting material so lightly that the work behind it does not show." } }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-c2-spoken-interaction",
+  "version": 1,
+  "level": "C2",
+  "task_family": "spoken_interaction",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "None of the goals of the conversation is reached, or the talk is about something else." } },
+      { "band": 1, "description": { "en": "One or two goals are touched, but only their surface: the learner takes hints, irony or evasions at face value and misses what the exchange is about." } },
+      { "band": 2, "description": { "en": "Most goals are reached in substance. At least one that depends on tact, on a hint or on an exact distinction is handled bluntly or left unfinished." } },
+      { "band": 3, "description": { "en": "All the goals are reached, including those that depend on what is implied. The learner hears what the other speaker leaves unsaid and gets the result without damage to the relationship." } },
+      { "band": 4, "description": { "en": "All the goals are reached, and the learner changes the conversation for the better: finds the real point of difference, or opens a way forward that the task did not suggest." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only a few isolated words." } },
+      { "band": 1, "description": { "en": "Clear general vocabulary that serves for facts. Attitude is shown with very, really and I think, whatever the situation." } },
+      { "band": 2, "description": { "en": "Wide vocabulary with some idiom. When a fine difference matters, the learner settles for a near word or explains at length what one phrase would have said." } },
+      { "band": 3, "description": { "en": "Words are chosen for their exact weight and tone. The learner can soften, sharpen, joke or stay vague on purpose, and moves between formal and familiar language as the moment asks." } },
+      { "band": 4, "description": { "en": "The choice of words is a pleasure in itself: fresh images, dry understatement or a borrowed phrase turned to a new use, always in keeping with the speaker and the moment." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Simple sentences are right, but longer ones often break down, and the mistakes blur who did what or how sure the speaker is." } },
+      { "band": 2, "description": { "en": "Good control with recurring slips in demanding places: articles with abstract nouns, prepositions in set phrases, tense in reported or imagined events. Now and then a slip changes the tone." } },
+      { "band": 3, "description": { "en": "Grammar holds even in long or improvised sentences. What remains are the slips and restarts of any fluent speaker, and they are repaired in passing." } },
+      { "band": 4, "description": { "en": "Grammar holds throughout, also under pressure, and broken or unfinished sentences are clearly there for effect." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No reply follows from the one before it." } },
+      { "band": 1, "description": { "en": "Replies fit the last question, but the learner's position shifts or gets lost over several turns." } },
+      { "band": 2, "description": { "en": "The line of thought can be followed. Links rely on a few familiar connectors, and long turns sometimes end somewhere other than where they were heading." } },
+      { "band": 3, "description": { "en": "Each turn grows out of the one before. The learner picks up earlier remarks, leaves the subject and returns to it, and keeps one clear line through the whole conversation." } },
+      { "band": 4, "description": { "en": "The conversation gains a shape through the learner: threads from early turns come back at the right moment, and the closing words gather them up." } }
+    ],
+    "interaction": [
+      { "band": 0, "description": { "en": "The learner does not reply to the other speaker." } },
+      { "band": 1, "description": { "en": "Answers when asked, but does not probe, and responds to pushback by repeating the same point or giving in." } },
+      { "band": 2, "description": { "en": "Takes turns easily and asks good questions. Misses some signals, such as a change of tone, a joke or an evasive answer, or meets them with a reply that is slightly off." } },
+      { "band": 3, "description": { "en": "Reads the other speaker and adjusts: presses when an answer is evasive, gives ground when a point is good, repairs a misunderstanding, and lets the other person save face." } },
+      { "band": 4, "description": { "en": "Brings the best out of the other speaker: rephrases their point more clearly than they did, uses humour or restraint to ease tension, and leaves room at the right moments." } }
+    ]
+  }
+}

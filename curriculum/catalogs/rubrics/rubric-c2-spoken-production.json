@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "rubric-c2-spoken-production",
+  "version": 1,
+  "level": "C2",
+  "task_family": "spoken_production",
+  "dimensions": {
+    "task_achievement": [
+      { "band": 0, "description": { "en": "Nothing is said about the task, or the talk is about something else." } },
+      { "band": 1, "description": { "en": "The subject is covered in general terms. What makes the task hard, such as the tone, the hidden meaning or the opposing view, is not dealt with." } },
+      { "band": 2, "description": { "en": "All parts of the task are covered, but one that calls for judgement or a certain effect is stated and not carried out: the speaker says that something is funny, sad or doubtful and leaves it there." } },
+      { "band": 3, "description": { "en": "The talk does everything the task asks, and has the intended effect on the listeners named in it. Claims are exactly as strong as the reasons behind them." } },
+      { "band": 4, "description": { "en": "The talk does everything the task asks and finds an angle of its own that makes the subject look new without leaving the task." } }
+    ],
+    "range": [
+      { "band": 0, "description": { "en": "No usable English, or only a few isolated words." } },
+      { "band": 1, "description": { "en": "Enough vocabulary to inform, not to move, amuse or persuade. The same evaluating words return, and images are ready-made." } },
+      { "band": 2, "description": { "en": "Wide vocabulary, used with confidence. Some words carry the wrong shade or belong to another register, and stock phrases fill the gaps." } },
+      { "band": 3, "description": { "en": "Words fit in meaning, tone and strength. The speaker uses devices such as understatement, an image or a pattern of three on purpose, and stops before they wear thin." } },
+      { "band": 4, "description": { "en": "The language sounds like one particular person: exact, surprising where it should be, and simple where simplicity is stronger." } }
+    ],
+    "accuracy": [
+      { "band": 0, "description": { "en": "So many mistakes that the meaning is lost." } },
+      { "band": 1, "description": { "en": "Mistakes return in every longer sentence, and the listener has to guess at some of the links between ideas." } },
+      { "band": 2, "description": { "en": "Mostly accurate. Slips gather where the sentences become ambitious, for example in fronted phrases, conditionals about the past or long noun phrases." } },
+      { "band": 3, "description": { "en": "Accurate in simple and in ambitious sentences alike. The rare slip would pass unnoticed in the speech of an educated speaker." } },
+      { "band": 4, "description": { "en": "Accurate throughout, with sentence patterns varied for rhythm and emphasis, and every departure from the rules deliberate." } }
+    ],
+    "coherence": [
+      { "band": 0, "description": { "en": "Nothing is connected. No sentence follows from another." } },
+      { "band": 1, "description": { "en": "A list of points in an order that could be changed without loss." } },
+      { "band": 2, "description": { "en": "A clear beginning, middle and end. The moves between parts are announced with set phrases, and one part gets more time than it deserves." } },
+      { "band": 3, "description": { "en": "The talk is built: each part prepares the next, the weight falls where the point is, and the listener always knows where the speaker stands, without being told each time." } },
+      { "band": 4, "description": { "en": "The structure does some of the work of the argument: an opening image returns changed, a delay pays off, and the last sentence could not stand anywhere else." } }
+    ]
+  }
+}
