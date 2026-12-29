@@ -15,11 +15,11 @@ in [RELEASE_NOTES.md](RELEASE_NOTES.md).
 ## What is not measured
 
 - **The engine choices are unmeasured.** The speech-to-text (STT),
-  text-to-speech (TTS), voice-activity-detection (VAD) and phoneme model
-  candidates have never been run against a model file, on any machine, by
-  anyone. The `sherpa` adapters have never been linked, never loaded a model
-  and never produced a transcript or a sound. The ONNX Runtime path compiles
-  and has never run against a model either. Which engines the program ships
+  text-to-speech (TTS) and voice-activity-detection (VAD) candidates have been
+  run once, as one sentence that the program said and then wrote down
+  (`crates/speech/tests/real_models.rs`). That shows they work together, not how
+  good they are. The phoneme model and the ONNX Runtime path have never run
+  against a model file. Which engines the program ships
   with is still an open decision, not a settled one.
 - **The end-to-end latency target is unmeasured.** PRD NFR-P1 asks for a p95 of
   at or under `3000 ms` from the last speech sample to the first tutor audio
@@ -52,53 +52,46 @@ The speech engines sit behind Cargo features that are **off by default**:
 - `ort-backend` in `crates/pron-engine` — the ONNX Runtime adapter that reads
   a WAV file for phoneme scoring.
 
-`apps/server` re-exports `sherpa` and `cpal-backend`, and the release
-pipeline builds the server with neither. So the default build has **no speech
-engine** and **no microphone**. The speaking steps — the roleplay, the
-read-aloud drill, the pronunciation check — cannot be run from this build at
-all. They are not slow; they are absent.
+The desktop app turns the first two on with its own `voice` feature. The release
+build has it on. A plain `cargo build` has **no speech engine** and **no
+microphone**: the listening tasks are left out of a lesson and a conversation is
+typed. The screens for the models, the microphone test, the spoken conversation
+and the listening tasks have been tried with pretend sound only, never with a
+microphone or a speaker. Tasks that judge how the learner speaks are left out in
+every build.
 
-The models are in neither the repository nor the release. Every entry in
-`models/manifest.toml` carries `version = "candidate"` and an empty `files`
-list, and the model manager refuses such an entry before it makes any network
-request. **No model can be downloaded yet**, and nothing has been downloaded
-from `github.com` or `huggingface.co`, the two hosts the manifest names as
-the sources for its candidates. The download path checks the URL and not the
+The models are in neither the repository nor the release. Three entries of
+`models/manifest.toml` can be downloaded, one for each part of the voice. The
+others carry `version = "candidate"` and an empty `files` list, and the model
+manager refuses such an entry before it makes any network request. The hosts
+the manifest names are `github.com` and `huggingface.co`. If a file changes or
+disappears there, the download fails until a new version of Lumingo names
+another one. The download path checks the URL and not the
 host, so a redirect could reach another HTTPS host. In the release build the
-program looks for `models/manifest.toml` next to the executable, and the zip
-holds no `models/` folder, so the manifest is not found there. The server's
-own reason is that the model manifest cannot be read, and the settings screen
-lists no rows: it says the model list could not be loaded. In a source
-checkout the manifest is found in the working directory instead, the settings
-screen lists the ten manifest rows, and each row carries the server's own
-reason that it cannot be fetched.
+program looks for `models/manifest.toml` next to the executable, where the zip
+puts it.
 
 ## The release build
 
-The release truth is a Windows x64 zip with five members — `.env.example`,
-`LICENSE`, `NOTICE`, `README.md` and `lumingo.exe` — and a `checksums.txt`
-sibling. The program serves its interface on `http://127.0.0.1:8765`.
+A release is three zips, for Windows x64, macOS (both chips) and Linux x64, with a
+`checksums.txt` next to them. The program opens in its own window.
 
-- **The Windows half of the pipeline is reviewable and correct but
-  unproven.** The pipeline runs on `windows-latest` in CI and has been read
-  carefully. No `windows-latest` run exists: CI was never executed, and
-  **nobody has run the Windows binary**. The only local build was a `Linux`
-  stand-in — the same packaging code, built on `Linux`, and named
-  `linux-standin` precisely so that it cannot be mistaken for the release
-  artifact. It says the packaging and the interface embedding work. It says
-  nothing about the Windows binary, the Windows runner, or the size of the
-  Windows zip against the size cap.
-- **The zip carries no curriculum.** The curriculum is not one of the five
-  members, and the shipped program starts with an empty unit list. The
-  clean-account walk of PRD 13.8 — a fresh Windows 11 account unpacking the
-  zip and completing unit A1-01 from the README alone — is therefore **not
-  reachable from this artifact**. No claim is made that it is.
-- **The program is unsigned.** Windows SmartScreen shows a warning on the
-  first run, because Windows cannot check who published it. The README in the
-  zip explains the warning, and the sums in `checksums.txt` let the reader
-  check the five files themselves.
-- **The default build has no microphone and no speech engines.** The speaking
-  steps in the owner's release walk are recorded as untested, never as
+- **The pipeline is unproven.** `.github/workflows/release.yml` has never run. The
+  Windows app was opened on Windows 11 from a build made on Linux. The Linux zip
+  was opened on Ubuntu, under a virtual X11 display with a software renderer.
+  **Nobody has built or opened the macOS app.** Wayland and a screen reader are
+  untested.
+- **Three things the old web interface had are not in the app.** They are the
+  screen that shows the last requests to the AI, the diagnostics screen and
+  the recordings switch. The engine still has all three.
+- **The course is not finished.** The zips hold the units that are written so far,
+  out of 180 that are planned. A second model checked them; the owner has not
+  reviewed them.
+- **The program is unsigned.** Windows and macOS warn on the first start, because
+  they cannot check who published it. [INSTALL.md](INSTALL.md) says how to open it,
+  and `checksums.txt` lets the reader check the zip.
+- **The release build listens and speaks only after its models are downloaded.**
+  The speaking steps in the owner's release walk are recorded as untested, never as
   passed.
 
 ## The estimates
@@ -121,10 +114,13 @@ sentences they were taken on are in `docs/GRAMMAR_CHECK.md`.
 
 ## The soak
 
-One soak run has been made. The `soak` command starts the real
-`tutor-server`, drives a scripted text-chat session against a local stub
-provider, reads the working set of the server process every five seconds,
-and writes one result file under `benchmarks/results/`. The numbers it
+One soak run has been made. It drove the local server that the project had
+before the desktop app replaced it. The `soak` command now starts the learning
+engine on its own (`crates/app-core/examples/session_host.rs`), and no
+acceptance run has been made with it. The run held a scripted text-chat session
+against a local stub provider, read the working set of the server process every
+five seconds,
+and wrote one result file under `benchmarks/results/`. The numbers it
 measured are in that file. What follows is what the run covered and what it
 did not, because a limit that is not written down reads as a result.
 
@@ -144,14 +140,14 @@ did not, because a limit that is not written down reads as a result.
   PRD NFR-P6's ceiling of `1.2 GB` for the peak working set on FLOOR is a
   different number from PRD NFR-R2's growth clause, and this run is evidence
   for neither. This run makes no claim about an 8 GB machine.
-- **The browser tab's working set was not measured.** The benchmark plan has
-  the owner read the tab's memory from the browser's task manager and note it
-  in the report. That half is the owner's, and it is still outstanding.
+- **The window's own memory was not measured.** The run measured the engine's
+  process. The desktop app holds the engine and the window in one process, and
+  nobody has measured that process.
 - **It was one run, on one day, on one machine.** A single run shows one
   session. It is not a survey, and it says nothing about another day, another
   machine, another workload or another session length.
 - **The measurement is the server's resident working set.** The driver's own
-  memory is not the measurement, and neither is the browser's.
+  memory is not the measurement.
 
 ## What would close the gap
 
@@ -163,9 +159,9 @@ order is the owner's to set.
 | No engine has been measured | The owner | The benchmark suites run on the owner's machine, with the F2, F3, F5 and F6 recordings made and result files written |
 | The `3000 ms` target is unmeasured | The owner | The same run on the 8 GB profile — `sh scripts/e2e-run.sh --profile floor`, on a machine that is really capped to it — producing the end-to-end result files |
 | Gate G1 is not met, and no gate is approved | The owner | The owner's approval, with the date written next to the gate |
-| The Windows half of the pipeline is unproven | The owner | A real `windows-latest` run of the release pipeline, on the tagged commit |
-| The zip cannot complete a unit | The owner | A curriculum in the artifact, which changes the member list and the size gate |
-| No model can be downloaded | The owner | Real manifest entries: a file path, a SHA-256 of a file the owner downloaded and checked by hand, a size, and a licence read at the source |
-| The default build has no microphone and no speech engine | The owner | A device day on a real 8 GB machine with the audio features enabled, and the network capture taken during a full session |
+| The pipeline is unproven | The owner | A green run of the release workflow, and somebody who opens each zip on a real computer |
+| The course is not finished, and no unit is reviewed | The owner | The rest of the units, and the owner's review |
+| No phoneme model, so nothing scores pronunciation | The owner | A `pron` entry of the manifest with a file path, a SHA-256, a size and a licence read at the source |
+| No microphone and no speaker has been used | The owner | A device day on a real 8 GB machine with the audio features enabled, and the network capture taken during a full session |
 | The program is unsigned | The owner | A signing step in the pipeline, and the decision of whether a release should carry one at all |
-| The browser tab's working set is unmeasured | The owner | The owner reads the UI tab's memory from the browser's task manager during a session, and notes it in the report |
+| The memory of the whole app is unmeasured | The owner | The owner reads the app's memory from the Windows task manager during a session, and notes it in the report |

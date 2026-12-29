@@ -18,12 +18,6 @@ Recorded on 2026-10-05.
 | Node | v22.22.0 | `node -v` |
 | npm | 10.9.4 | `npm -v` |
 | pnpm | 10.28.0 | `pnpm -v` |
-| Test browser | Chromium 141.0.7390.37 (headless) | `chrome --version` |
-| Next.js | 16.3.8 (Turbopack, static export) | `pnpm --dir apps/web exec next --version` |
-| React, React DOM | 19.3.0 | `apps/web/package.json` |
-| TypeScript | 5.9.3 | `pnpm --dir apps/web exec tsc --version` |
-| ESLint | 9.39.5 | `pnpm --dir apps/web exec eslint --version` |
-| Vitest | 5.0.3 | `pnpm --dir apps/web exec vitest --version` |
 
 Limits of this machine. It has no audio devices and no audio development
 headers, and it cannot reach Hugging Face, GitHub release downloads, or the
@@ -46,14 +40,38 @@ machine that produced the results.
 | MSVC build tools | not recorded | `vswhere -latest -property catalog_productDisplayVersion` |
 | Node | not recorded | `node -v` |
 | pnpm | not recorded | `pnpm -v` |
-| Browsers used for testing | not recorded | each browser's About page |
+| Graphics card and driver | not recorded | Device Manager |
 
 ## 3. Version choices that are not the newest
 
-- TypeScript is pinned to 5.9 because `typescript-eslint` accepts versions below 6.1 only.
-- ESLint is pinned to 9 because `eslint-plugin-react` 7.37 calls an API that ESLint 10 removed.
+- `gpui-kit` is pinned to exactly 1.2.0, because GPUI is not at 1.0 and changes
+  between releases.
 
 ## 4. Toolchain pin
 
-`rust-toolchain.toml` pins Rust to 1.97.0 with rustfmt and clippy. The pin is
-changed in its own commit, and this file is updated in the same commit.
+`rust-toolchain.toml` pins Rust to 1.100.1 with rustfmt and clippy. The pin is
+changed in its own commit, and this file is updated in the same commit. It was
+raised from 1.97.0 because GPUI 0.3 does not compile there; section 1 still
+lists the version its results were recorded with.
+
+## 5. Native app (`apps/desktop`)
+
+The window is drawn by GPUI. On Windows it needs the MSVC build tools and the Windows SDK. On Ubuntu 24.04 it
+links against system libraries, so install their headers once:
+
+```sh
+sudo apt install libfontconfig-dev libwayland-dev libx11-xcb-dev libxkbcommon-x11-dev
+```
+
+From the root of the repository it finds the lessons in `curriculum/units`:
+
+```sh
+cargo run -p lumingo-desktop
+```
+
+Built and driven on Ubuntu under a virtual X11 display with a software
+renderer. On 2026-12-29 the release build with `voice`, cross-compiled from
+Ubuntu, opened on Windows 11: home, the lesson list, a first lesson screen and
+the voice settings with real models and the machine's own sound devices were
+looked at. Nothing was recorded or played. A build made on Windows itself and
+Wayland: **not recorded**.

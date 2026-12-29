@@ -33,14 +33,14 @@ What does not leave:
 - **Raw audio.** It is not sent to the provider.
 - **Your voice.** It never leaves the device.
 
-Raw audio is not kept either, unless you switch on recordings in Settings. When
-you do, the recording files are written into the `audio/` folder in the data
-folder and stay there.
+Raw audio is not kept either. The engine can keep recordings in the `audio/`
+folder of the data folder, but only with a switch that is off, and this version
+of the app has no control for it.
 
 ## What stays on your computer
 
 - **The audio path.** Your microphone is read by the program on this computer.
-  Audio is handled here and never reaches the browser tab or the network. The
+  Audio is handled here and never reaches the network. The
   speech engines that would turn it into text also run here.
 - **Your work.** Your sessions, turns, transcripts, drafts, attempts and scores
   are written to the database on this disk.
@@ -53,20 +53,16 @@ folder and stay there.
 ## Where your data is stored
 
 Everything the program keeps lives in one folder: `%LOCALAPPDATA%\Lumingo` on
-Windows, for example `C:\Users\YourName\AppData\Local\Lumingo`. It holds:
+Windows (for example `C:\Users\YourName\AppData\Local\Lumingo`),
+`~/Library/Application Support/Lumingo` on macOS and `~/.local/share/lumingo` on
+Linux. It holds:
 
 - `lumingo.sqlite` — the database file, with your history, your attempts and
   your settings.
 - `providers.toml` — the provider profiles you add inside the program. It
   exists only if you add one.
 - `models/` — the speech models you install, one folder per model.
-- `audio/` — the recordings, only if you switch on recordings in Settings.
-
-The session cookie is named `tutor_session`. It holds a random value the
-program makes at start-up, it is not written to disk, and it is gone when the
-program stops. The program listens on `http://127.0.0.1:8765` by default, on
-the loopback address only. If that port is taken, the program takes the next
-free one and prints the address it is using.
+- `audio/` — the recordings, only if that switch is on.
 
 The first-run steps, including what to put in the `.env` file, are in
 [RELEASE_README.md](RELEASE_README.md).
@@ -74,7 +70,7 @@ The first-run steps, including what to put in the `.env` file, are in
 ## Where your key is stored
 
 Your key is saved in plain text in `providers.toml` in that data folder, or it
-is read from the `.env` file you fill in next to the program. Either way it is
+is read from a `.env` file, if you made one next to the program. Either way it is
 a plain-text file on your own disk, and any program running as you can read
 it. That is the trade the program makes on purpose: the file is yours, and
 nothing in it is hidden.
@@ -109,32 +105,26 @@ redirect must be HTTPS, plain HTTP is allowed only for the loopback address,
 and a URL that carries credentials is refused. It does not check the host, so
 a redirect may reach another HTTPS host.
 
-That path is inert in this build. No model can be downloaded yet: every entry
-in the model manifest is a `candidate` with an empty file list, and such an
-entry is refused before any request is made. The rules above are what the code
-enforces once a downloadable entry exists.
+A download starts only when you press the button under the licences. An entry of
+the manifest that is a `candidate` has an empty file list, and it is refused
+before any request is made.
 
-The browser tab contacts only the local server. It talks to the program on
-`http://127.0.0.1:8765` and to nothing else.
+Lumingo opens no port. The window and the learning engine are one program, so
+nothing on your network or in your browser can talk to it.
 
-The payload inspector shows the requests and responses that were actually
-sent. It keeps the last `50` of them. A request or response body is cut at
-`16 KiB`, and the entry says that it was cut. The inspector stores no
-headers, and every body is scrubbed of the key before it is stored. It lives
-in the program's memory, it is shown only on the loopback address, and it is
-not part of the export.
+The engine keeps the last `50` requests and responses in the program's memory.
+A body is cut at `16 KiB`, headers are not stored, and every body is scrubbed of
+the key before it is stored. This record is not written to disk, it is not part
+of the export, and this version of the app has no screen that shows it.
 
 ## What is not yet proven
 
 - **No packet capture of a full session has been done.** That is the owner's
-  step: one capture with a provider configured, one during setup, and the
-  browser's network log for a full session. Until it is done, the host list
+  step: one capture with a provider configured and one during setup. Until it
+  is done, the host list
   above comes from reading the code, not from watching traffic go out.
-- **The payload inspector's populated state is proven only in tests.** The
-  tests show that the ring keeps the newest entries, drops the oldest and
-  counts what it dropped, cuts a long body at the character boundary, and
-  removes the key from both the request body and the response body. Nothing
-  yet shows the inspector filled by a real session.
-- **The Windows release has not been run by an agent.** The release steps, and
-  the list of what has and has not been executed, are in
-  [OWNER_RELEASE.md](OWNER_RELEASE.md).
+- **The record of requests is proven only in tests.** They show that it keeps
+  the newest entries, cuts a long body and removes the key from both the
+  request and the response. Nothing yet shows it filled by a real session.
+- **The release workflow has not run yet.** What has been opened, and on which
+  system, is in [LIMITATIONS.md](LIMITATIONS.md).

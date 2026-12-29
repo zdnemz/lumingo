@@ -6,18 +6,13 @@
 // licence are the ones the build states; every row's status is `ok`; every row
 // is for something the build ships; the attribution table carries a notice for
 // exactly the components whose licence needs one, and for nothing else; and
-// the generated NOTICE and the About page's data are what the generator
-// writes, so the artifacts are complete.
+// the generated NOTICE is what the generator writes, so it is complete.
 //
 // Both tables are keyed on the item's name and its kind. The name alone is
-// not enough: `semver` is in the shipped set twice, once as a crate and once
-// as a package, so a row that named only the item could not say which of the
-// two it was for.
+// not enough: a crate and a font may share one.
 //
 // What this check does NOT prove: licence compatibility. `cargo deny check
-// licenses` (the Rust crates) and `apps/web/scripts/check-licenses.mjs` (the
-// JavaScript packages) own that dimension, and their allow list is not
-// restated here.
+// licenses` owns that dimension, and its allow list is not restated here.
 //
 // The build is derived by `scripts/gen-notices.mjs`, not by a second
 // implementation of the derivation, so the two cannot disagree about what the
@@ -39,7 +34,6 @@ import {
   findTable,
   readAttributions,
   registerSection,
-  renderData,
   renderNotice,
   resolveNotices,
   shippedKey,
@@ -59,14 +53,17 @@ const RULES_SECTION = 2;
 // broken source it reports.
 const MACHINE_COLUMNS = ["Item", "Kind", "Licence", "Status"];
 
-// The files the generator writes, and the ones the register has to agree with.
+// The file the generator writes, which the register has to agree with.
 const NOTICE_PATH = "NOTICE";
-const DATA_PATH = "apps/web/src/about/notices.json";
 
 // The licences that need a notice of their own. The register's rules name
 // them, and this check asserts that they are named, so the list cannot drift
 // away from the register.
 const NOTICE_LICENCES = ["MPL-2.0", "CC-BY-4.0"];
+
+// The kinds whose items get a notice whatever their licence, because no package
+// metadata carries their copyright line.
+const ALWAYS_NOTICED = new Set(["library", "model"]);
 
 /** A file's text, read from the repository root. */
 function read(path) {
@@ -220,9 +217,7 @@ function needsNotice(licence, needing) {
  * every offender is one thing it says wrong.
  *
  * The attribution table is keyed on the item's name and its kind, the way the
- * machine table is: `semver` is in the shipped set twice, once as a crate and
- * once as a package, and a row that named only the item could not say which
- * of the two it was for.
+ * machine table is.
  */
 function compare(components, attributions, register) {
   const offenders = [];
@@ -235,7 +230,7 @@ function compare(components, attributions, register) {
   }));
 
   // The rows, by the item they are for. Two rows can carry the same item when
-  // one is a crate and the other a package, so the kind tells them apart.
+  // they are of different kinds, so the kind tells them apart.
   const rowsByItem = new Map();
   for (const row of machine) {
     if (!rowsByItem.has(row.item)) rowsByItem.set(row.item, []);
@@ -305,7 +300,7 @@ function compare(components, attributions, register) {
   for (const row of attributions) {
     const component = shipped.get(shippedKey(row.kind, row.name));
     if (component === undefined) continue;
-    if (needsNotice(component.licence, needing)) continue;
+    if (ALWAYS_NOTICED.has(component.kind) || needsNotice(component.licence, needing)) continue;
     offenders.push(
       `${row.name} has an attribution notice as a ${row.kind}, but its licence ${component.licence} does not need a notice`,
     );
@@ -319,7 +314,7 @@ function compare(components, attributions, register) {
   // Rule 9: a component whose licence needs a notice and has no row in the
   // attribution table is a notice that was left out.
   for (const component of components) {
-    if (!needsNotice(component.licence, needing)) continue;
+    if (!ALWAYS_NOTICED.has(component.kind) && !needsNotice(component.licence, needing)) continue;
     if (notices.has(shippedKey(component.kind, component.name))) continue;
     offenders.push(
       `${component.name} is licensed ${component.licence} and needs a notice, but has no row in the attribution table`,
@@ -331,7 +326,7 @@ function compare(components, attributions, register) {
 
 function main() {
   const options = parseArgs(process.argv.slice(2));
-  const { components, models, project } = derive();
+  const { components, project } = derive();
 
   if (options.printItems) {
     for (const component of components) {
@@ -344,15 +339,11 @@ function main() {
   const register = read(REGISTER_PATH);
   const { offenders, rowCount, notices } = compare(components, attributions, register);
 
-  // Rule 6: the generated artifacts are what the generator writes.
-  const files = [
-    { path: NOTICE_PATH, text: renderNotice(components, project, notices) },
-    { path: DATA_PATH, text: renderData(components, models, project, notices) },
-  ];
-  for (const file of files) {
-    const current = committed(file.path);
-    if (current === null) offenders.push(`${file.path} is not there`);
-    else if (current !== file.text) offenders.push(`${file.path} is not what the generator writes`);
+  // Rule 6: the generated file is what the generator writes.
+  const current = committed(NOTICE_PATH);
+  if (current === null) offenders.push(`${NOTICE_PATH} is not there`);
+  else if (current !== renderNotice(components, project, notices)) {
+    offenders.push(`${NOTICE_PATH} is not what the generator writes`);
   }
 
   if (offenders.length > 0) {

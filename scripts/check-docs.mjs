@@ -14,7 +14,7 @@
 // code moves the check with it.
 //
 // What this script is NOT: a proof that the documents are true. It does not
-// run the program, it does not build the web app, and it cannot know what a
+// run the program, and it cannot know what a
 // dependency does at run time. It reads files and compares strings. A clean
 // run means this scan found nothing — read it that way.
 //
@@ -22,7 +22,7 @@
 //   0  clean
 //   1  violations found (one line per offender on stderr, `<path>: <what>`)
 //   2  internal error
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -36,23 +36,6 @@ const MANIFEST_PATH = "models/manifest.toml";
 
 // The commit hook: the file that names the gate and runs it.
 const HOOK_PATH = ".husky/pre-commit";
-
-// The web app's router. A folder that holds a `page.tsx` is a screen, and
-// the folder's path under the router is that screen's route.
-const APP_ROUTER = "apps/web/src/app";
-
-// The characters that may follow a route's name in a document: a letter, a
-// digit, `_`, `-` or `/`. A path character means the name is the front of a
-// longer path — a different route — so it does not name the route.
-const PATH_CHARACTER = /[A-Za-z0-9_\-\/]/;
-
-// A folder whose name is wrapped in parentheses is a route group: it is not a
-// segment of the URL, it only groups the folders beside it.
-const ROUTE_GROUP = /^\(.*\)$/;
-
-// A folder whose name is wrapped in brackets is a dynamic segment: it names a
-// parameter, not a path.
-const DYNAMIC_SEGMENT = /^\[.*\]$/;
 
 // The documents, in the order they are reported.
 const DOCUMENTS = [
@@ -88,7 +71,7 @@ const HEADINGS = {
     "## What the models are for",
     "## The candidate models",
     "## Download hosts",
-    "## Why nothing can be downloaded yet",
+    "## What can be downloaded",
     "## Licences",
   ],
   "docs/LIMITATIONS.md": [
@@ -103,9 +86,9 @@ const HEADINGS = {
     "# Installing Lumingo",
     "## What you need",
     "## Unpack the zip",
-    "## Set up your provider",
-    "## Start the program",
     "## Check the files",
+    "## Start the program",
+    "## Connect an AI",
     "## What is not in this build",
   ],
   "docs/RELEASE_NOTES.md": [
@@ -286,14 +269,11 @@ function occurrences(text, value) {
  */
 function deriveFacts() {
   const config = read("crates/app-core/src/config.rs");
-  const security = read("apps/server/src/security.rs");
-  const main = read("apps/server/src/main.rs");
   const inspector = read("crates/llm-client/src/inspector.rs");
   const packaging = read("scripts/package-release.mjs");
   const envTemplate = read(".env.example");
   const manifest = read(MANIFEST_PATH);
   const urlPolicy = read("crates/model-manager/src/manifest.rs");
-  const ownerRelease = read("docs/OWNER_RELEASE.md");
   const hook = read(HOOK_PATH);
 
   // The data folder: the Windows branch of `data_dir_for` joins the folder
@@ -316,23 +296,6 @@ function deriveFacts() {
     "the providers file name from crates/app-core/src/config.rs",
   )[1];
 
-  const cookieName = matches(
-    security,
-    /pub const COOKIE_NAME: &str = "([^"]+)"/,
-    "the session cookie name from apps/server/src/security.rs",
-  )[1];
-  const loopbackHost = matches(
-    security,
-    /hosts: \[format!\("([^"]+):\{port\}"/,
-    "the loopback host from apps/server/src/security.rs",
-  )[1];
-
-  const defaultPort = matches(
-    main,
-    /default_value_t = (\d+)\)/,
-    "the default port from apps/server/src/main.rs",
-  )[1];
-
   const inspectorCapacity = matches(
     inspector,
     /pub const DEFAULT_CAPACITY: usize = (\d+)/,
@@ -346,55 +309,31 @@ function deriveFacts() {
   const bodyBytes = Number(bodyLimit[1]) * Number(bodyLimit[2]);
   const inspectorBodyLimit = bodyBytes % 1024 === 0 ? `${bodyBytes / 1024} KiB` : `${bodyBytes} bytes`;
 
-  // The release zip: the members, the checksum file, the name shape and the
-  // checksum algorithm, all from the packaging script.
+  // The release zips: the members and the name shape, from the packaging script.
   const membersBlock = matches(
     packaging,
     /const members = \[([\s\S]*?)\];/,
     "the release members from scripts/package-release.mjs",
   )[1];
   const zipMembers = [...membersBlock.matchAll(/name:\s*['"]([^'"]+)['"]/g)].map((match) => match[1]);
-  const checksumFile = matches(
-    packaging,
-    /join\(outDir,\s*"([^"]+)"\)/,
-    "the checksum file name from scripts/package-release.mjs",
-  )[1];
   const zipTemplate = matches(
     packaging,
     /join\(outDir,\s*`([^`]+)`\)/,
     "the zip name template from scripts/package-release.mjs",
   )[1];
-  const algorithm = matches(
-    packaging,
-    /createHash\("([^"]+)"\)/,
-    "the checksum algorithm from scripts/package-release.mjs",
-  )[1];
-  const shaBits = /^sha(\d+)$/.exec(algorithm);
-  const checksumAlgorithm = shaBits ? `SHA-${shaBits[1]}` : algorithm.toUpperCase();
+  // The release job writes the checksum file, one line per zip.
+  const workflow = read(".github/workflows/release.yml");
+  const checksums = matches(
+    workflow,
+    /sha(\d+)sum \S+ > (\S+)/,
+    "the checksum step of .github/workflows/release.yml",
+  );
+  const checksumAlgorithm = `SHA-${checksums[1]}`;
+  const checksumFile = checksums[2];
 
-  // The platform of the release: the executable in the archive is a Windows
-  // one, and the owner's release runbook names the artifact the pipeline
-  // writes. The version in that name is a build-time value, so only the
-  // platform part is taken.
-  const exeMember = zipMembers.find((name) => name.endsWith(".exe"));
-  const operatingSystem = exeMember ? "windows" : "linux";
-  const templatePattern = zipTemplate
-    .split(/\$\{[^}]+\}/)
-    .map(escapeRegExp)
-    .join("[^\\s`]+");
-  const artifactName = matches(
-    ownerRelease,
-    new RegExp(templatePattern),
-    "the release artifact name in docs/OWNER_RELEASE.md",
-  )[0];
-  const namePrefix = zipTemplate.slice(0, zipTemplate.indexOf("${"));
-  const nameSuffix = zipTemplate.slice(zipTemplate.lastIndexOf("}") + 1);
-  const artifactMiddle = artifactName.slice(namePrefix.length, artifactName.length - nameSuffix.length);
-  const platformAt = artifactMiddle.indexOf(operatingSystem);
-  if (platformAt === -1) {
-    throw new Error(`the release artifact name ${artifactName} does not carry the platform`);
-  }
-  const zipName = `${artifactMiddle.slice(platformAt)}${nameSuffix}`;
+  // The end of each zip's name. The version in front of it is a build-time value.
+  const zipSuffix = zipTemplate.slice(zipTemplate.lastIndexOf("}") + 1);
+  const zipNames = [...workflow.matchAll(/^\s*- platform: (\S+)$/gm)].map((match) => `${match[1]}${zipSuffix}`);
 
   // The four settings a provider needs, from the empty template.
   const envNames = [...envTemplate.matchAll(/^(TUTOR_LLM_[A-Z_]+)=/gm)].map((match) => match[1]);
@@ -462,13 +401,10 @@ function deriveFacts() {
   fact("localAppData", `%${windows[1]}%`, "the per-user folder the environment names");
   fact("databaseFile", databaseFile, "the database file name");
   fact("providersFile", providersFile, "the providers file name");
-  fact("cookieName", cookieName, "the session cookie name");
-  fact("loopbackHost", loopbackHost, "the loopback address");
-  fact("defaultPort", defaultPort, "the default port");
   fact("inspectorCapacity", inspectorCapacity, "the number of requests the inspector keeps");
   fact("inspectorBodyLimit", inspectorBodyLimit, "the size a captured body is cut at");
   fact("checksumFile", checksumFile, "the checksum file name");
-  fact("zipName", zipName, "the release zip name");
+  for (const name of zipNames) fact(`zip:${name}`, name, `the ${name} release zip`);
   fact("checksumAlgorithm", checksumAlgorithm, "the checksum algorithm");
   fact("envFile", envFile, "the environment file name");
   fact("verifyScript", verifyScript, "the gate script");
@@ -479,7 +415,7 @@ function deriveFacts() {
   for (const member of zipMembers) fact(`member:${member}`, member, `the ${member} archive member`);
   for (const host of downloadHosts) fact(`host:${host}`, host, `the ${host} download host`);
 
-  if (envNames.length === 0 || modelIds.length === 0 || zipMembers.length === 0 || downloadHosts.length === 0) {
+  if (envNames.length === 0 || modelIds.length === 0 || zipMembers.length === 0 || zipNames.length === 0 || downloadHosts.length === 0) {
     throw new Error("a derived list came out empty");
   }
 
@@ -487,15 +423,12 @@ function deriveFacts() {
   // its step list is read out of the script, never written down here.
   const gateCommands = deriveGateCommands(verifyScript);
 
-  // The routes the web app has. The router folder is the source: its folders
-  // are read out of the filesystem, never written down here.
-  const routes = deriveRoutes();
-
   return {
     facts,
     envNames,
     modelIds,
     zipMembers,
+    zipNames,
     downloadHosts,
     manifestPath: MANIFEST_PATH,
     scheme,
@@ -505,44 +438,7 @@ function deriveFacts() {
     downloadableIds,
     verifyScript,
     gateCommands,
-    routes,
   };
-}
-
-/**
- * The routes the web app has, read out of the app router.
- *
- * A folder that holds a `page.tsx` is a screen, and the route's path is that
- * folder's path under the router — the router's own `page.tsx` is the root.
- * A route group, a folder in parentheses, is not a segment of the URL: it only
- * groups the folders beside it, so the walk goes into it and the route is
- * built from the segments around it. A dynamic segment, a folder in brackets,
- * names a parameter rather than a path, so the screens below it are not
- * routes this rule covers and it does not ask the README to name them.
- *
- * The list is derived from the filesystem and never written down here, so a
- * screen added to the app is a route the README has to name from that moment
- * on — which is the whole point of the rule.
- */
-function deriveRoutes() {
-  const routes = [];
-  const walk = (folder, path) => {
-    const entries = readdirSync(join(ROOT, APP_ROUTER, folder), { withFileTypes: true });
-    if (entries.some((entry) => entry.isFile() && entry.name === "page.tsx")) {
-      routes.push({
-        route: path === "" ? "/" : path,
-        page: join(APP_ROUTER, folder, "page.tsx"),
-      });
-    }
-    for (const entry of entries) {
-      if (!entry.isDirectory()) continue;
-      if (DYNAMIC_SEGMENT.test(entry.name)) continue; // a dynamic segment names no path to spell
-      const segment = ROUTE_GROUP.test(entry.name) ? "" : entry.name; // a group is no segment
-      walk(join(folder, entry.name), segment === "" ? path : `${path}/${segment}`);
-    }
-  };
-  walk("", "");
-  return routes;
 }
 
 /**
@@ -783,14 +679,13 @@ function requiredFacts(derived) {
   const env = derived.envNames.map((name) => `env:${name}`);
   const models = derived.modelIds.map((id) => `model:${id}`);
   const members = derived.zipMembers.map((member) => `member:${member}`);
+  const zips = derived.zipNames.map((name) => `zip:${name}`);
   const hosts = derived.downloadHosts.map((host) => `host:${host}`);
   return {
     "README.md": [
       "dataFolder",
       "localAppData",
       "providersFile",
-      "loopbackHost",
-      "defaultPort",
       "inspectorCapacity",
       "inspectorBodyLimit",
       "checksumAlgorithm",
@@ -806,33 +701,26 @@ function requiredFacts(derived) {
       "localAppData",
       "databaseFile",
       "providersFile",
-      "cookieName",
-      "loopbackHost",
-      "defaultPort",
       "inspectorCapacity",
       "inspectorBodyLimit",
       ...env,
       ...hosts,
     ],
     "docs/MODELS.md": [...models, ...hosts, "checksumAlgorithm"],
-    "docs/LIMITATIONS.md": ["loopbackHost", "defaultPort", ...hosts, "checksumAlgorithm"],
+    "docs/LIMITATIONS.md": [...hosts, "checksumAlgorithm"],
     "docs/INSTALL.md": [
       "dataFolder",
       "localAppData",
-      "loopbackHost",
-      "defaultPort",
       ...members,
       "checksumFile",
-      "zipName",
+      ...zips,
       ...env,
       "checksumAlgorithm",
     ],
     "docs/RELEASE_NOTES.md": [
-      "loopbackHost",
-      "defaultPort",
       ...members,
       "checksumFile",
-      "zipName",
+      ...zips,
       ...env,
     ],
     "CONTRIBUTING.md": ["verifyScript", "licenseRegister", "environmentRecord", "providersFile", "envFile"],
@@ -1009,11 +897,8 @@ function sentences(text) {
 /**
  * The over-claims in a paragraph that names a download host.
  *
- * The scope is the paragraph, not the document: `docs/PRIVACY.md` says "the
- * browser tab contacts only the local server", which is true, is not about
- * the download path, and must not be flagged. The ban is scoped to the
- * download context so it cannot fire on a true statement about the provider
- * path or the browser tab.
+ * The scope is the paragraph, not the document, so the ban cannot fire on a
+ * true statement about the provider path.
  */
 function checkOverClaims(path, text, derived) {
   const violations = [];
@@ -1194,14 +1079,14 @@ function checkProviderScheme(path, text, derived) {
 /**
  * The state of the manifest, and what a document says about it.
  *
- * Nothing in the manifest can be downloaded yet: every entry is a candidate
- * with an empty file list, and the model manager refuses such an entry before
- * it makes a request. A document that names a download host or the manifest
+  * While every entry is a candidate with an empty file list, the model manager
+ * refuses each of them before it makes a request. A document that names a
+ * download host or the manifest
  * has to say so — a reader who finds the host list in a document should not
  * walk away believing a download is one click away.
  *
- * The rule follows the manifest. The moment the owner fills in `files` and
- * `sha256`, the derived set is no longer empty, the documents' inertness
+ * The rule follows the manifest. Once `files` and `sha256` of an entry are filled
+ * in, the derived set is no longer empty, the documents' inertness
  * claims become false, and the rule reports them instead. That half is
  * document-wide, because a document that makes the claim need not name a
  * host.
@@ -1233,56 +1118,6 @@ function checkManifestState(path, text, derived) {
   return violations;
 }
 
-/**
- * Whether a text names a path.
- *
- * The path is looked up as it is written — a plain text search, with no
- * pattern that a folder name could break out of — and the character that
- * follows it must not be a path character. So `/settings/` names the route
- * `/settings/` when a backtick or a space follows it, and does not name it
- * when it is the front of `/settings/privacy/`: that is a different route's
- * name, and a rule that cannot tell the two apart cannot catch the next
- * drift. A query string does not change that — `?` is not a path character,
- * so `/unit/?id=1` still names `/unit/`.
- */
-function namesPath(text, path) {
-  let at = text.indexOf(path);
-  while (at !== -1) {
-    const next = text.charAt(at + path.length);
-    if (next === "" || !PATH_CHARACTER.test(next)) return true;
-    at = text.indexOf(path, at + 1);
-  }
-  return false;
-}
-
-/**
- * The routes the README has to name.
- *
- * Every screen of the web app is a route, and the README is where a reader
- * learns which screens there are — a screen the README does not name is a
- * screen nobody was told about. So the README has to name every route the
- * router holds. The root route is left out: the README says the app opens on
- * the home page, and that is not a route name.
- *
- * The rule is positive — it asks for the route to be present — so it fires
- * only when the README stops naming a route, never on a change of wording
- * around it. The routes come from the filesystem, so the rule moves with the
- * app: a screen added to the router is a route the README has to name from
- * that moment on.
- */
-function checkRoutes(path, text, derived) {
-  const violations = [];
-  if (path !== "README.md") return violations; // only the README lists the screens
-  for (const route of derived.routes) {
-    if (route.route === "/") continue;
-    const name = `${route.route}/`;
-    if (!namesPath(text, name)) {
-      violations.push(`${path}: does not name the route "${name}" (the page ${route.page})`);
-    }
-  }
-  return violations;
-}
-
 function main() {
   const derived = deriveFacts();
   const required = requiredFacts(derived);
@@ -1299,7 +1134,6 @@ function main() {
     violations.push(...checkGateCommands(path, text, derived));
     violations.push(...checkProviderScheme(path, text, derived));
     violations.push(...checkManifestState(path, text, derived));
-    violations.push(...checkRoutes(path, text, derived));
   }
   for (const description of gateDescriptions(derived)) {
     violations.push(

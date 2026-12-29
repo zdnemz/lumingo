@@ -6,8 +6,9 @@ pronunciation. The list is [`models/manifest.toml`](../models/manifest.toml).
 It is the only source of download locations; no other file in the repository
 names one.
 
-None of them is installed. Every entry in the manifest is a candidate, and the
-section *Why nothing can be downloaded yet* below says what stops each one.
+None of them is in the release. Three can be downloaded from inside the app, one
+for each part of the voice. The rest are candidates, and the section *What can be
+downloaded* below says what stops them.
 
 ## What the models are for
 
@@ -45,55 +46,40 @@ text-to-speech model is what would speak that text aloud.
 
 ## The candidate models
 
-Ten entries, all of them candidates. The ids, the roles, the engines and the
-licences are copied from the manifest; the `version` is `candidate` and the
-recorded size is `0` for every row, because nothing has been measured yet.
+Eight entries. The ids, the roles, the engines, the licences and the versions are
+copied from the manifest. A `candidate` has a recorded size of `0`, because
+nothing has been measured yet.
 
 | Id | Role | Engine | Licence | Version | Source |
 |---|---|---|---|---|---|
-| `vad-silero` | `vad` | `sherpa-onnx` | MIT | candidate | https://github.com/snakers4/silero-vad |
-| `stt-whisper-base-en` | `stt` | `sherpa-onnx` | MIT | candidate | https://huggingface.co/openai/whisper-base.en |
-| `stt-whisper-small-en` | `stt` | `sherpa-onnx` | MIT | candidate | https://huggingface.co/openai/whisper-small.en |
-| `stt-moonshine-english` | `stt` | `sherpa-onnx` | MIT | candidate | https://github.com/moonshine-ai/moonshine |
-| `stt-parakeet-tdt` | `stt` | `sherpa-onnx` | CC-BY-4.0 | candidate | https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2 |
-| `tts-supertonic-3` | `tts` | `sherpa-onnx` | OpenRAIL-M | candidate | none recorded in the manifest |
-| `tts-kokoro` | `tts` | `sherpa-onnx` | Apache-2.0 | candidate | https://huggingface.co/hexgrad/Kokoro-82M |
-| `tts-kitten` | `tts` | `sherpa-onnx` | Apache-2.0 | candidate | https://github.com/KittenML/KittenTTS |
+| `vad-silero` | `vad` | `sherpa-onnx` | MIT | 2025-07-11 | https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models |
+| `stt-whisper-base-en` | `stt` | `sherpa-onnx` | MIT | base.en-int8-59eea950 | https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base.en |
+| `stt-whisper-small-en` | `stt` | `sherpa-onnx` | MIT | candidate | https://huggingface.co/csukuangfj/sherpa-onnx-whisper-small.en |
+| `stt-moonshine-english` | `stt` | `sherpa-onnx` | MIT | candidate | https://huggingface.co/csukuangfj2/sherpa-onnx-moonshine-base-en-quantized-2026-02-27 |
+| `stt-parakeet-tdt` | `stt` | `sherpa-onnx` | CC-BY-4.0 | candidate | https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 |
+| `tts-supertonic-3` | `tts` | `sherpa-onnx` | OpenRAIL-M | 3-int8-2026-05-11 | https://huggingface.co/csukuangfj2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11 |
 | `pron-wav2vec2-lv-60-espeak` | `pron` | `ort` | Apache-2.0 | candidate | https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft |
 | `pron-zipa-small` | `pron` | `ort` | unknown | candidate | none recorded in the manifest |
 
-Two rows have no source: `tts-supertonic-3` and `pron-zipa-small` have an
-empty `source` in the manifest, so nothing is written in their place. An
-entry whose `source` is a project page rather than a file directory still
-cannot be fetched: the manifest's own note says the source is the upstream
-project or model page, "not yet a directory the files can be fetched from".
+The first six rows name the place the files are fetched from: the ONNX exports
+that the maintainer of sherpa-onnx publishes, at a fixed revision that the
+manifest spells out. The model cards of the original authors are where the
+licences are read. `pron-wav2vec2-lv-60-espeak` still names a project page, and
+`pron-zipa-small` names nothing.
 
-Each entry also carries a `notes` field naming what is still unverified. They
-are copied from the manifest:
+Each entry also carries a `notes` field in the manifest saying what is still
+unverified. The points that decide something:
 
-- `vad-silero`: which ONNX file sherpa-onnx loads, and where it is published.
-- `stt-whisper-base-en`: the source is the upstream model card; sherpa-onnx
-  loads an ONNX export of it, so the export host and the file names are still
-  to be confirmed.
-- `stt-whisper-small-en`: the same open point as base.en about the ONNX
-  export.
+- `stt-whisper-base-en`: the first `stt` entry, so it is the one learners are
+  offered.
 - `stt-moonshine-english`: English models only, because the other languages
-  are non-commercial and are excluded in the register; which size to use and
-  whether sherpa-onnx can run it are decided in stage 1.
-- `stt-parakeet-tdt`: the model card and the licence are to be confirmed, and
-  attribution is required, so a NOTICE line has to be added when it is chosen.
+  are non-commercial and are excluded in the register.
+- `stt-parakeet-tdt`: attribution is required, so a NOTICE line has to be added
+  when it is chosen. At about 661 MB it may be too heavy for 8 GB of memory.
 - `tts-supertonic-3`: the use restrictions of OpenRAIL-M must be read in full
-  and put in `license_text` before this entry is downloadable; the `license_url`
-  and the `source` are empty because nothing has been checked at the source.
-- `tts-kokoro`: the usual text front end needs espeak-ng, which is GPL and
-  excluded, so the entry stays empty until it is confirmed how sherpa-onnx
-  packages the front end.
-- `tts-kitten`: the upstream location of the ONNX files, and that the model
-  licence is Apache-2.0.
-- `pron-wav2vec2-lv-60-espeak`: the licence on the model card and the ONNX
-  export are to be confirmed.
-- `pron-zipa-small`: the licence and the ONNX export are both unverified, so
-  the licence stays `unknown` and the entry stays refused.
+  and put in `license_text` before this entry is downloadable.
+- `pron-wav2vec2-lv-60-espeak` and `pron-zipa-small`: nothing in the app can use
+  them yet, and their licences are not confirmed.
 
 The manifest fields are described field by field in
 [`models/README.md`](../models/README.md).
@@ -101,10 +87,9 @@ The manifest fields are described field by field in
 ## Download hosts
 
 The `source` URLs of the entries above point at two hosts: `github.com` and
-`huggingface.co`. `github.com` carries the Silero VAD page, the Moonshine
-repository and the Kitten TTS repository; `huggingface.co` carries the Whisper
-model cards, the Parakeet model card, the Kokoro model card and the wav2vec2
-model card. The two entries with no source name no host at all.
+`huggingface.co`. `github.com` carries the Silero VAD file; `huggingface.co`
+carries the Whisper, Moonshine, Parakeet and Supertonic files and the wav2vec2
+model card.
 
 Those two are the hosts the manifest names, and the manifest is where a
 download starts from. The rule the download path enforces is on the URL, not on
@@ -120,37 +105,94 @@ tutor's text goes to the AI provider the user has chosen, that request goes to
 the host that provider profile names, and the models above have nothing to do
 with it. See [PRIVACY.md](PRIVACY.md) for what leaves the machine and where.
 
-## Why nothing can be downloaded yet
+## What can be downloaded
 
-The short version: no model can be downloaded yet.
+`vad-silero` (0.6 MB), `stt-whisper-base-en` (161 MB) and `tts-supertonic-3`
+(145 MB). Their files were downloaded from the source and measured on
+2026-12-29, and the checksums agree with the ones the two hosts publish.
 
-Every entry in the manifest is a `candidate`, every entry has an empty `files`
-list, and no file has a checksum recorded. There is nothing to fetch and
-nothing to verify, and the code refuses each entry before it opens a
-connection. `ModelEntry::check_downloadable` returns an error for an entry
-with no files, and `ModelManager::install` calls it first and stops there. The
-same check refuses a file whose `sha256` is empty or is not 64 hexadecimal
-characters, an entry with no licence or no licence URL, and an entry whose
-licence is the word `unknown`. `model-manager verify` lists the entries that
-are refused and why.
+Every other entry is a `candidate` with an empty `files` list. The code refuses
+it before it opens a connection. `ModelEntry::check_downloadable` returns an
+error for an entry with no files, and `ModelManager::install` calls it first and
+stops there. The same check refuses a file whose `sha256` is empty or is not 64
+hexadecimal characters, an entry with no licence or no licence URL, and an entry
+whose licence is the word `unknown`. `model-manager verify` lists the entries
+that are refused and why.
 
 The manifest is the only source of download locations. Nothing else in the
 repository names a file, a host or a path to a model, and there is no bundled
 copy to fall back on: no model file is stored in this repository or in the
 release zip.
 
-No model is installed on any machine from this repository. Not on the machine
-that built it, not on the machine that committed it, not on a learner's
-machine. This is a known limit, recorded in [LIMITATIONS.md](LIMITATIONS.md),
-and not a bug to be worked around. There is no supported way to make an entry
-downloadable from outside the manifest, and the downloader will not do it.
+## Filling in a model
 
-The way out is the way the manifest describes: the owner downloads each file
-from the upstream host, checks the licence at the source, computes the SHA-256
-of the file they downloaded, and fills in `files`, `size_bytes`, `version`,
-`license_url` and `license_text`. A checksum copied from anywhere else does
-not count. Until that has happened for an entry, it stays a candidate, and the
-whole manifest stays a list of what Lumingo expects to use.
+These are the steps for each further model. A learner needs three: one `vad`, one
+`stt` and one `tts`, and those are filled in. The app offers the download only when all three
+can be downloaded, and takes the first one of each role in the manifest.
+
+1. **Read the licence at the source.** Open the model card of the original
+   author. Write the name in `license`, the address of the licence text in
+   `license_url` and, when it limits what people may do, the whole text in
+   `license_text` with `license_review = true`.
+2. **Download the files** that `[model.setup]` names, from the address in
+   `source`, into an empty folder. Keep their names. For `vad-silero` that is
+   one file, `silero_vad.onnx`.
+3. **Measure them:**
+
+   ```
+   cargo run -p model-manager -- files <folder>
+   ```
+
+   It prints `size_bytes` and `files`. Put them in the entry in place of the
+   empty ones, above `[model.setup]`.
+4. **Set `version`** to the version or revision you downloaded.
+5. **Update `docs/LICENSE_REGISTER.md`**, section 6, and `NOTICE` when the
+   licence asks for attribution.
+6. **Check the entry:**
+
+   ```
+   cargo run -p model-manager -- verify
+   cargo test -p model-manager --test shipped_manifest
+   cargo test -p app-core --test models
+   ```
+
+   `verify` prints `ok` for the entry. The tests fail when `[model.setup]` names
+   a file that is not in `files`.
+7. **Try it on Windows** with a build that has sound:
+
+   ```
+   node scripts/sherpa-lib.mjs
+   cargo run --release -p lumingo-desktop --features voice
+   ```
+
+   Open Settings, then Voice, download, and try the microphone. Then talk with
+   Lumi for a few minutes, and do a lesson with listening tasks.
+
+The release workflow already builds with sound and puts `models/manifest.toml`
+into the zip, so a filled entry is in the next release.
+
+## The native library
+
+`node scripts/sherpa-lib.mjs` makes the library the `voice` build links, in
+`target/sherpa-onnx`. It fetches the archive sherpa-onnx publishes, checks its
+SHA-256 and leaves espeak-ng (GPL-3.0) out of it. Run it once, and again after
+`cargo clean`. Without that folder the build stops; it never falls back to the
+upstream archive. `node scripts/sherpa-lib.mjs --check <program>` looks for
+espeak-ng in a finished program.
+
+The price is that voices which are read through espeak-ng (Kokoro, Kitten,
+Piper, Matcha) cannot be used. The engines file refuses them.
+
+To hear the three models work together without the app, put them in a folder
+laid out as `<folder>/<model id>/<file>` and run
+
+```
+LUMINGO_MODELS_DIR=<folder> cargo test --release -p speech --features sherpa --test real_models -- --ignored --nocapture
+```
+
+The voice says a sentence, and the test passes when the recogniser writes down
+the same words. It passed on 2026-12-29 on Linux and on Windows 11, with
+`vad-silero`, `stt-whisper-base-en` and `tts-supertonic-3`.
 
 ## Licences
 
@@ -162,9 +204,9 @@ by `check_downloadable` before any request. `tts-supertonic-3` is marked
 to be read in full.
 
 The licences are recorded in `docs/LICENSE_REGISTER.md`, section 6, with the
-status they are still at. The rows there are what the register expected to
-find; they are not what anyone has read at the source yet, and each one stays
-`verify` until someone reads the licence at the source.
+status they are at. The licences of the three models that can be downloaded were
+read at the source on 2026-12-29. The other rows are what the register expected
+to find, and each stays `verify` until someone reads the licence at the source.
 
 A download needs two things, in this order.
 

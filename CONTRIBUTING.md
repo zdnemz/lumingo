@@ -7,10 +7,9 @@ is, and the rules for committing.
 ## What this repository is
 
 Lumingo trains listening, speaking, reading and writing for a learner from A1 to
-C2. One Rust program owns the microphone, the speakers, the speech models and
-the data, and it serves the interface on the loopback address. The learner
-brings their own AI provider, and text is the only thing that leaves the
-computer.
+C2. It is one native program: a window drawn with GPUI and the learning engine
+behind it. The learner brings their own AI provider, and text is the only thing
+that leaves the computer.
 
 | Path | What it is |
 |---|---|
@@ -20,9 +19,8 @@ computer.
 | `crates/model-manager` | The speech model manifest, the resumable download and the SHA-256 check of each installed model |
 | `crates/storage` | The SQLite layer: schema, migrations and repositories |
 | `crates/game` | The cosmetic game layer: ranks, sparks and unlockables |
-| `apps/server` | The Rust server: HTTP API, WebSocket events and the embedded interface |
-| `apps/web` | The interface, built as a static export in English and Indonesian |
-| `tools/tutor-cli` | The command-line tutor, which plays the same engine as the server |
+| `apps/desktop` | The desktop app: every screen in English and Indonesian, the design tokens and Lumi |
+| `tools/tutor-cli` | The command-line tutor, which plays the same engine as the app |
 | `tools/content-cli` | The content tooling: validates the curriculum units and catalogs |
 | `tools/bench` | The benchmark harness for the engines |
 | `curriculum/`, `contracts/` | The unit schema and catalogs, and the JSON Schemas every model answer is checked against |
@@ -30,8 +28,8 @@ computer.
 ## Before you start
 
 The exact toolchain versions are recorded in
-[docs/ENVIRONMENT.md](docs/ENVIRONMENT.md): Rust, Cargo, Node, pnpm, the
-browser used for the tests, and which machine each row was checked on. Read it
+[docs/ENVIRONMENT.md](docs/ENVIRONMENT.md): Rust, Cargo, Node, pnpm, and
+which machine each row was checked on. Read it
 instead of copying versions into a script or into a document. It is the record
 of what was actually run, and it changes with the pin in
 `rust-toolchain.toml`.
@@ -39,10 +37,8 @@ of what was actually run, and it changes with the pin in
 Branch from `development` and merge back into `development`. `main` is stale and
 is not used.
 
-The pre-commit hook runs the whole CI set: the format, the lint, the
-typecheck, every Rust test and every interface test, plus the build and the
-licence checks. On the owner's machine that takes about eight minutes, which
-surprises people. While iterating, use the short form:
+The pre-commit hook runs the whole CI set: the format, the lint, every test and
+the licence checks. That takes minutes. While iterating, use the short form:
 
 ```sh
 LUMINGO_PRECOMMIT=quick git commit ...
@@ -59,7 +55,6 @@ runs, in order:
 
 ```sh
 node scripts/check-case-collisions.mjs
-node scripts/check-export-only.mjs
 node scripts/check-docs.mjs
 node scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md
 node scripts/check-bench-contract.mjs
@@ -67,34 +62,21 @@ cargo fmt --all -- --check
 node scripts/check-license-register.mjs
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
-git diff --quiet -- apps/web/src/generated
 cargo deny check licenses
-pnpm install --frozen-lockfile
-pnpm --dir apps/web install --frozen-lockfile
-pnpm --dir apps/web lint
-pnpm --dir apps/web typecheck
-pnpm --dir apps/web test
-pnpm --dir apps/web build
-pnpm --dir apps/web run check:licenses
 ```
 
-Two lines are not plain commands. The `git diff --quiet -- apps/web/src/generated`
-line is the check that the generated TypeScript types match what is committed,
-and the `cargo deny check licenses` line runs only when `cargo deny` is
-installed.
+The `cargo deny check licenses` line runs only when `cargo deny` is installed.
 
-`LUMINGO_PRECOMMIT=quick` runs nine checks only:
-`scripts/check-case-collisions.mjs`, `scripts/check-export-only.mjs`,
-`scripts/check-docs.mjs`,
+`LUMINGO_PRECOMMIT=quick` runs six checks only:
+`scripts/check-case-collisions.mjs`, `scripts/check-docs.mjs`,
 `scripts/check-benchmark-report.mjs docs/BENCHMARK_REPORT.md`,
 `scripts/check-bench-contract.mjs`,
-`cargo fmt --all -- --check`, `scripts/check-license-register.mjs`,
-`pnpm --dir apps/web lint` and `pnpm --dir apps/web typecheck`. It is an
+`cargo fmt --all -- --check` and `scripts/check-license-register.mjs`. It is an
 iteration shortcut, not a way to skip CI, and CI still runs everything.
 `git commit --no-verify` skips the hook; CI still runs every check.
 
-The browser suite, `pnpm test:e2e`, is manual. It never runs in the hook and
-never runs in CI, so a green commit does not mean the browser suite passed.
+There is no automated test that drives the window. A change to a screen is
+checked by running the app.
 
 ## Commit rules
 
@@ -154,7 +136,7 @@ that runs on someone else's machine.
 
 The allowed column gives the phrasing to use instead:
 
-- "Runs on your own computer and opens in your browser."
+- "Runs on your own computer, in its own window."
 - "Your voice stays on your device."
 - "Text is sent to the AI provider you choose."
 - "Estimated level, based on your recorded work."

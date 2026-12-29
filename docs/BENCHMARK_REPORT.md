@@ -12,6 +12,11 @@ measurements.
 | e2e | [The end-to-end run](#the-end-to-end-run) | `benchmarks/results/e2e-dev-warm-2026-10-21T13-36-44Z.json` |
 
 The closing table lists every PRD target next to what was measured for it here.
+Both runs drove `tutor-server`, the local server the project had until the
+desktop app replaced it. The harness now drives the learning engine on its own
+(`crates/app-core/examples/session_host.rs`); no run of record has been made
+that way.
+
 One target is met, none is revised, and the rest are open: these two runs did
 not measure them. The gaps are also listed in
 [LIMITATIONS.md](LIMITATIONS.md).

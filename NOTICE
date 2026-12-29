@@ -12,12 +12,22 @@ Third-party components keep their own licenses. The list below is
 generated from this build, so it names exactly what this release
 contains.
 
-Rust crates in this build (345):
+Rust crates in this build (681):
 
+- accesskit — MIT OR Apache-2.0
+- accesskit_atspi_common — MIT OR Apache-2.0
+- accesskit_consumer — MIT OR Apache-2.0
+- accesskit_macos — MIT OR Apache-2.0
+- accesskit_unix — MIT OR Apache-2.0
+- accesskit_windows — MIT OR Apache-2.0
+- addr2line — Apache-2.0 OR MIT
 - adler2 — 0BSD OR MIT OR Apache-2.0
+- aes — MIT OR Apache-2.0
 - ahash — MIT OR Apache-2.0
 - aho-corasick — Unlicense OR MIT
 - allocator-api2 — MIT OR Apache-2.0
+- alsa — Apache-2.0/MIT
+- alsa-sys — MIT
 - ammonia — MIT OR Apache-2.0
 - anstream — MIT OR Apache-2.0
 - anstyle — MIT OR Apache-2.0
@@ -25,25 +35,48 @@ Rust crates in this build (345):
 - anstyle-query — MIT OR Apache-2.0
 - anstyle-wincon — MIT OR Apache-2.0
 - anyhow — MIT OR Apache-2.0
+- arrayref — BSD-2-Clause
+- arrayvec — MIT OR Apache-2.0
+- as-raw-xcb-connection — MIT OR Apache-2.0
+- ash — MIT OR Apache-2.0
+- ashpd — MIT
+- async-broadcast — MIT OR Apache-2.0
+- async-channel — Apache-2.0 OR MIT
+- async-executor — Apache-2.0 OR MIT
+- async-fs — Apache-2.0 OR MIT
+- async-io — Apache-2.0 OR MIT
+- async-lock — Apache-2.0 OR MIT
+- async-net — Apache-2.0 OR MIT
+- async-process — Apache-2.0 OR MIT
+- async-recursion — MIT OR Apache-2.0
+- async-signal — Apache-2.0 OR MIT
+- async-task — Apache-2.0 OR MIT
 - async-trait — MIT OR Apache-2.0
 - atoi — MIT
 - atomic-waker — Apache-2.0 OR MIT
 - atomic_float — Apache-2.0 OR MIT OR Unlicense
+- atspi — Apache-2.0 OR MIT
+- atspi-common — Apache-2.0 OR MIT
+- atspi-proxies — Apache-2.0 OR MIT
 - audio-codec-algorithms — 0BSD OR Apache-2.0
 - audioadapter — MIT OR Apache-2.0
 - audioadapter-buffers — MIT OR Apache-2.0
 - audioadapter-sample — MIT OR Apache-2.0
 - autocfg — Apache-2.0 OR MIT
-- axum — MIT
-- axum-core — MIT
+- backtrace — MIT OR Apache-2.0
 - base64 — MIT OR Apache-2.0
 - bincode — MIT
 - bit-set — Apache-2.0 OR MIT
 - bit-vec — Apache-2.0 OR MIT
+- bit_field — MIT OR Apache-2.0
 - bitflags — MIT OR Apache-2.0
 - blanket — MIT
 - block-buffer — MIT OR Apache-2.0
+- block-padding — MIT OR Apache-2.0
+- block2 — MIT
+- blocking — Apache-2.0 OR MIT
 - borrow-or-share — MIT-0
+- bumpalo — MIT OR Apache-2.0
 - burn — MIT OR Apache-2.0
 - burn-common — MIT OR Apache-2.0
 - burn-core — MIT OR Apache-2.0
@@ -54,67 +87,135 @@ Rust crates in this build (345):
 - bytecount — Apache-2.0/MIT
 - bytemuck — Zlib OR Apache-2.0 OR MIT
 - bytemuck_derive — Zlib OR Apache-2.0 OR MIT
+- byteorder — Unlicense OR MIT
+- byteorder-lite — Unlicense OR MIT
 - bytes — MIT
+- bzip2 — MIT/Apache-2.0
+- bzip2-sys — MIT/Apache-2.0
 - cached — MIT
 - cached_proc_macro — MIT
 - cached_proc_macro_types — MIT
+- calloop — MIT
+- calloop-wayland-source — MIT
+- cbc — MIT OR Apache-2.0
 - cc — MIT OR Apache-2.0
 - cfg-if — MIT OR Apache-2.0
+- cfg_aliases — MIT
 - chrono — MIT OR Apache-2.0
+- cipher — MIT OR Apache-2.0
 - clap — MIT OR Apache-2.0
 - clap_builder — MIT OR Apache-2.0
 - clap_derive — MIT OR Apache-2.0
 - clap_lex — MIT OR Apache-2.0
+- cmov — Apache-2.0 OR MIT
+- codespan-reporting — Apache-2.0
+- color_quant — MIT
 - colorchoice — MIT OR Apache-2.0
 - colored — MPL-2.0
   Unmodified, used as a dependency of harper-core 0.68.0. Its source
   is at https://crates.io/crates/colored and the Mozilla Public
   License 2.0 text is at https://www.mozilla.org/MPL/2.0/
+- concurrent-queue — Apache-2.0 OR MIT
 - const-oid — Apache-2.0 OR MIT
+- const-random — MIT OR Apache-2.0
+- const-random-macro — MIT OR Apache-2.0
+- constant_time_eq — CC0-1.0 OR MIT-0 OR Apache-2.0
 - convert_case — MIT
+- core-foundation — MIT OR Apache-2.0
+- core-foundation-sys — MIT OR Apache-2.0
+- core-graphics — MIT OR Apache-2.0
+- core-graphics-types — MIT OR Apache-2.0
+- core-text — MIT OR Apache-2.0
+- core_maths — MIT
+- coreaudio-rs — MIT/Apache-2.0
+- cosmic-text — MIT OR Apache-2.0
+- cpal — Apache-2.0
+- cpubits — MIT OR Apache-2.0
 - cpufeatures — MIT OR Apache-2.0
 - crc — MIT OR Apache-2.0
 - crc-catalog — MIT OR Apache-2.0
 - crc32fast — MIT OR Apache-2.0
+- crossbeam-deque — MIT OR Apache-2.0
+- crossbeam-epoch — MIT OR Apache-2.0
 - crossbeam-queue — MIT OR Apache-2.0
 - crossbeam-utils — MIT OR Apache-2.0
+- crunchy — MIT
 - crypto-common — MIT OR Apache-2.0
 - cssparser — MPL-2.0
   Unmodified, used as a dependency of harper-core 0.68.0. Its source
   is at https://crates.io/crates/cssparser and the Mozilla Public
   License 2.0 text is at https://www.mozilla.org/MPL/2.0/
+- ctor — Apache-2.0 OR MIT
+- ctutils — Apache-2.0 OR MIT
 - cubecl-common — MIT OR Apache-2.0
 - darling — MIT
 - darling_core — MIT
 - darling_macro — MIT
+- dasp_sample — MIT OR Apache-2.0
 - data-encoding — MIT
+- data-url — MIT OR Apache-2.0
+- deflate64 — MIT
 - deranged — MIT OR Apache-2.0
 - derive-new — MIT
 - derive_more — MIT
 - derive_more-impl — MIT
 - digest — MIT OR Apache-2.0
+- dirs — MIT OR Apache-2.0
+- dirs-sys — MIT OR Apache-2.0
+- dispatch2 — Zlib OR Apache-2.0 OR MIT
 - displaydoc — MIT OR Apache-2.0
+- dlib — MIT
+- document-features — MIT OR Apache-2.0
+- downcast-rs — MIT/Apache-2.0
 - dtoa — MIT OR Apache-2.0
 - dtoa-short — MPL-2.0
   Unmodified, used as a dependency of harper-core 0.68.0. Its source
   is at https://crates.io/crates/dtoa-short and the Mozilla Public
   License 2.0 text is at https://www.mozilla.org/MPL/2.0/
+- dunce — CC0-1.0 OR MIT-0 OR Apache-2.0
+- dyn-clone — MIT OR Apache-2.0
 - either — MIT OR Apache-2.0
 - email_address — MIT
 - embassy-futures — MIT OR Apache-2.0
+- embed-resource — MIT
+- encoding_rs — (Apache-2.0 OR MIT) AND BSD-3-Clause
+- endi — MIT
+- enumflags2 — MIT OR Apache-2.0
+- enumflags2_derive — MIT OR Apache-2.0
+- enumn — MIT OR Apache-2.0
 - equivalent — Apache-2.0 OR MIT
+- errno — MIT OR Apache-2.0
+- etagere — MIT/Apache-2.0
+- euclid — MIT OR Apache-2.0
 - event-listener — Apache-2.0 OR MIT
+- event-listener-strategy — Apache-2.0 OR MIT
+- exr — BSD-3-Clause
 - fancy-regex — MIT
 - fastrand — Apache-2.0 OR MIT
+- fax — MIT
+- fdeflate — MIT OR Apache-2.0
+- filedescriptor — MIT
+- filetime — MIT/Apache-2.0
 - find-msvc-tools — MIT OR Apache-2.0
 - flate2 — MIT OR Apache-2.0
+- float-cmp — MIT
+- float-ord — MIT / Apache-2.0
 - fluent-uri — MIT
 - flume — Apache-2.0/MIT
 - fnv — Apache-2.0 / MIT
 - foldhash — Zlib
+- font-types — MIT OR Apache-2.0
+- fontconfig-parser — MIT
+- fontdb — MIT
+- foreign-types — MIT/Apache-2.0
+- foreign-types-macros — MIT/Apache-2.0
+- foreign-types-shared — MIT/Apache-2.0
 - form_urlencoded — MIT OR Apache-2.0
 - fraction — MIT OR Apache-2.0
+- freetype-sys — MIT
 - fst — Unlicense/MIT
+- futf — MIT / Apache-2.0
+- futures — MIT OR Apache-2.0
 - futures-channel — MIT OR Apache-2.0
 - futures-core — MIT OR Apache-2.0
 - futures-executor — MIT OR Apache-2.0
@@ -126,71 +227,143 @@ Rust crates in this build (345):
 - futures-task — MIT OR Apache-2.0
 - futures-util — MIT OR Apache-2.0
 - generic-array — MIT
+- gethostname — Apache-2.0
 - getopts — MIT OR Apache-2.0
 - getrandom — MIT OR Apache-2.0
+- gif — MIT OR Apache-2.0
+- gimli — MIT OR Apache-2.0
+- glow — MIT OR Apache-2.0 OR Zlib
+- gpu-allocator — MIT OR Apache-2.0
+- gpui — Apache-2.0
+- gpui-base — Apache-2.0
+- gpui-kit — Apache-2.0
+- gpui-macros — Apache-2.0
+- gpui-pre-macros — Apache-2.0
+- gpui_derive_refineable — Apache-2.0
+- gpui_http_client — Apache-2.0
+- gpui_platform — Apache-2.0
+- gpui_platform_apple — Apache-2.0
+- gpui_platform_linux — Apache-2.0
+- gpui_platform_macos — Apache-2.0
+- gpui_platform_windows — Apache-2.0
+- gpui_refineable — Apache-2.0
+- gpui_renderer_d3d11 — Apache-2.0
+- gpui_renderer_wgpu — Apache-2.0
+- gpui_scheduler — Apache-2.0
+- gpui_shared_string — Apache-2.0
+- gpui_sum_tree — Apache-2.0
+- gpui_util — Apache-2.0
 - half — MIT OR Apache-2.0
+- harfrust — MIT
 - harper-brill — Apache-2.0
 - harper-core — Apache-2.0
 - harper-pos-utils — Apache-2.0
+- hash32 — MIT OR Apache-2.0
 - hashbrown — MIT OR Apache-2.0
 - hashlink — MIT OR Apache-2.0
+- heapless — MIT OR Apache-2.0
 - heck — MIT OR Apache-2.0
+- hex — MIT OR Apache-2.0
+- hkdf — MIT OR Apache-2.0
+- hmac — MIT OR Apache-2.0
 - html5ever — MIT OR Apache-2.0
 - http — MIT OR Apache-2.0
 - http-body — MIT
 - http-body-util — MIT
 - httparse — MIT OR Apache-2.0
-- httpdate — MIT OR Apache-2.0
 - hybrid-array — MIT OR Apache-2.0
 - hyper — MIT
 - hyper-tls — MIT/Apache-2.0
 - hyper-util — MIT
+- iana-time-zone — MIT OR Apache-2.0
 - icu_collections — Unicode-3.0
 - icu_locale_core — Unicode-3.0
+- icu_locale_fallback — Unicode-3.0
+- icu_locale_fallback_data — Unicode-3.0
 - icu_normalizer — Unicode-3.0
 - icu_normalizer_data — Unicode-3.0
 - icu_properties — Unicode-3.0
 - icu_properties_data — Unicode-3.0
 - icu_provider — Unicode-3.0
+- icu_segmenter — Unicode-3.0
+- icu_segmenter_data — Unicode-3.0
 - ident_case — MIT/Apache-2.0
 - idna — MIT OR Apache-2.0
 - idna_adapter — Apache-2.0 OR MIT
+- image — MIT OR Apache-2.0
+- image-webp — MIT OR Apache-2.0
+- imagesize — MIT
 - indexmap — Apache-2.0 OR MIT
+- inout — MIT OR Apache-2.0
+- inventory — MIT OR Apache-2.0
 - ipnet — MIT OR Apache-2.0
+- is-docker — MIT
 - is-macro — Apache-2.0
+- is-wsl — MIT
 - is_terminal_polyfill — MIT OR Apache-2.0
 - itertools — MIT OR Apache-2.0
 - itoa — MIT OR Apache-2.0
+- jiff — Unlicense OR MIT
+- jiff-core — Unlicense OR MIT
+- jiff-tzdb — Unlicense OR MIT
+- jiff-tzdb-platform — Unlicense OR MIT
+- jobserver — MIT OR Apache-2.0
 - jsonschema — MIT
 - jsonschema-regex — MIT
 - jsonschema-value — MIT
+- khronos-egl — MIT/Apache-2.0
+- kurbo — Apache-2.0 OR MIT
 - lazy_static — MIT OR Apache-2.0
+- lebe — BSD-3-Clause
 - levenshtein_automata — MIT
 - libc — MIT OR Apache-2.0
+- libloading — ISC
 - libm — MIT
 - libsqlite3-sys — MIT
+- linebender_resource_handle — Apache-2.0 OR MIT
+- link-section — Apache-2.0 OR MIT
+- linktime-proc-macro — Apache-2.0 OR MIT
+- linux-raw-sys — Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
 - litemap — Unicode-3.0
+- litrs — MIT OR Apache-2.0
 - lock_api — MIT OR Apache-2.0
 - log — MIT OR Apache-2.0
 - lru — MIT
+- lsp-types — MIT
+- lyon_geom — MIT OR Apache-2.0
+- lyon_path — MIT OR Apache-2.0
+- lzma-rs — MIT
+- lzma-sys — MIT/Apache-2.0
+- mac — MIT/Apache-2.0
+- mach2 — BSD-2-Clause OR MIT OR Apache-2.0
+- macro_rules_attribute — Apache-2.0 OR MIT OR Zlib
+- macro_rules_attribute-proc_macro — Apache-2.0 OR MIT OR Zlib
 - maplit — MIT/Apache-2.0
+- markdown — MIT
 - markup5ever — MIT OR Apache-2.0
+- markup5ever_rcdom — MIT OR Apache-2.0
 - matchers — MIT
-- matchit — MIT AND BSD-3-Clause
 - matrixmultiply — MIT/Apache-2.0
+- md-5 — MIT OR Apache-2.0
 - memchr — Unlicense OR MIT
+- memmap2 — MIT OR Apache-2.0
 - micromap — MIT
-- mime — MIT OR Apache-2.0
-- mime_guess — MIT
 - miniz_oxide — MIT OR Zlib OR Apache-2.0
 - mio — MIT
+- moxcms — BSD-3-Clause OR Apache-2.0
+- multiversion — MIT OR Apache-2.0
+- multiversion-macros — MIT OR Apache-2.0
+- naga — MIT OR Apache-2.0
+- naga-types — MIT OR Apache-2.0
 - native-tls — MIT OR Apache-2.0
 - ndarray — MIT OR Apache-2.0
 - new_debug_unreachable — MIT
+- notify-rust — MIT/Apache-2.0
 - ntapi — Apache-2.0 OR MIT
 - nu-ansi-term — MIT
 - num — MIT OR Apache-2.0
 - num-bigint — MIT OR Apache-2.0
+- num-bigint-dig — MIT/Apache-2.0
 - num-cmp — MIT/Apache-2.0
 - num-complex — MIT OR Apache-2.0
 - num-conv — MIT OR Apache-2.0
@@ -198,36 +371,97 @@ Rust crates in this build (345):
 - num-iter — MIT OR Apache-2.0
 - num-rational — MIT OR Apache-2.0
 - num-traits — MIT OR Apache-2.0
+- num_cpus — MIT OR Apache-2.0
+- objc-sys — MIT
+- objc2 — MIT
+- objc2-app-kit — Zlib OR Apache-2.0 OR MIT
+- objc2-audio-toolbox — Zlib OR Apache-2.0 OR MIT
+- objc2-cloud-kit — Zlib OR Apache-2.0 OR MIT
+- objc2-core-audio — Zlib OR Apache-2.0 OR MIT
+- objc2-core-audio-types — Zlib OR Apache-2.0 OR MIT
+- objc2-core-data — Zlib OR Apache-2.0 OR MIT
+- objc2-core-foundation — Zlib OR Apache-2.0 OR MIT
+- objc2-core-graphics — Zlib OR Apache-2.0 OR MIT
+- objc2-core-image — Zlib OR Apache-2.0 OR MIT
+- objc2-core-text — Zlib OR Apache-2.0 OR MIT
+- objc2-core-video — Zlib OR Apache-2.0 OR MIT
+- objc2-encode — MIT
+- objc2-foundation — MIT
+- objc2-io-kit — Zlib OR Apache-2.0 OR MIT
+- objc2-metal — Zlib OR Apache-2.0 OR MIT
+- objc2-quartz-core — Zlib OR Apache-2.0 OR MIT
+- objc2-security — Zlib OR Apache-2.0 OR MIT
+- objc2-uniform-type-identifiers — Zlib OR Apache-2.0 OR MIT
+- objc2-user-notifications — Zlib OR Apache-2.0 OR MIT
+- object — Apache-2.0 OR MIT
 - once_cell — MIT OR Apache-2.0
 - once_cell_polyfill — MIT OR Apache-2.0
+- oo7 — MIT
+- open — MIT
+- openssl — Apache-2.0
+- openssl-macros — MIT/Apache-2.0
+- openssl-probe — MIT OR Apache-2.0
+- openssl-sys — MIT
+- option-ext — MPL-2.0
+  Unmodified, used as a dependency of GPUI, in the Linux program
+  only. Its source is at https://crates.io/crates/option-ext and the
+  Mozilla Public License 2.0 text is at
+  https://www.mozilla.org/MPL/2.0/
 - ordered-float — MIT
+- ordered-stream — MIT OR Apache-2.0
 - outref — MIT
 - parking — Apache-2.0 OR MIT
 - parking_lot — MIT OR Apache-2.0
 - parking_lot_core — MIT OR Apache-2.0
 - paste — MIT OR Apache-2.0
+- pastey — MIT OR Apache-2.0
+- pathfinder_geometry — MIT/Apache-2.0
+- pathfinder_simd — MIT OR Apache-2.0
+- pbkdf2 — MIT OR Apache-2.0
 - percent-encoding — MIT OR Apache-2.0
 - phf — MIT
 - phf_codegen — MIT
 - phf_generator — MIT
+- phf_macros — MIT
 - phf_shared — MIT
+- pico-args — MIT
+- pin-project — Apache-2.0 OR MIT
+- pin-project-internal — Apache-2.0 OR MIT
 - pin-project-lite — Apache-2.0 OR MIT
+- piper — MIT OR Apache-2.0
 - pkg-config — MIT OR Apache-2.0
+- png — MIT OR Apache-2.0
+- polling — Apache-2.0 OR MIT
+- pollster — Apache-2.0/MIT
+- polycool — MIT OR Apache-2.0
 - portable-atomic — Apache-2.0 OR MIT
 - potential_utf — Unicode-3.0
 - powerfmt — MIT OR Apache-2.0
 - ppv-lite86 — MIT OR Apache-2.0
 - precomputed-hash — MIT
+- presser — MIT OR Apache-2.0
 - primal-check — MIT OR Apache-2.0
+- proc-macro-crate — MIT OR Apache-2.0
 - proc-macro2 — MIT OR Apache-2.0
+- profiling — MIT OR Apache-2.0
+- profiling-procmacros — MIT OR Apache-2.0
 - pulldown-cmark — MIT
 - pulldown-cmark-escape — MIT
+- pxfm — BSD-3-Clause OR Apache-2.0
+- qoi — MIT/Apache-2.0
+- quick-error — MIT/Apache-2.0
+- quick-xml — MIT
 - quote — MIT OR Apache-2.0
 - rand — MIT OR Apache-2.0
 - rand_chacha — MIT OR Apache-2.0
 - rand_core — MIT OR Apache-2.0
 - rand_distr — MIT OR Apache-2.0
+- rangemap — MIT/Apache-2.0
+- raw-window-handle — MIT OR Apache-2.0 OR Zlib
 - rawpointer — MIT/Apache-2.0
+- rayon — MIT OR Apache-2.0
+- rayon-core — MIT OR Apache-2.0
+- read-fonts — MIT OR Apache-2.0
 - realfft — MIT
 - ref-cast — MIT OR Apache-2.0
 - ref-cast-impl — MIT OR Apache-2.0
@@ -235,71 +469,113 @@ Rust crates in this build (345):
 - regex — MIT OR Apache-2.0
 - regex-automata — MIT OR Apache-2.0
 - regex-syntax — MIT OR Apache-2.0
+- renderdoc-sys — MIT OR Apache-2.0
 - reqwest — MIT OR Apache-2.0
+- resvg — Apache-2.0 OR MIT
+- rgb — MIT
+- ring — Apache-2.0 AND ISC
 - rmp — MIT
 - rmp-serde — MIT
+- ropey — MIT OR Apache-2.0
+- roxmltree — MIT OR Apache-2.0
 - rs-conllu — MIT OR Apache-2.0
 - rtrb — MIT OR Apache-2.0
 - rubato — MIT OR Apache-2.0
-- rust-embed — MIT
-- rust-embed-impl — MIT
-- rust-embed-utils — MIT
+- rustc-demangle — MIT/Apache-2.0
+- rustc-hash — Apache-2.0/MIT
 - rustc_version — MIT OR Apache-2.0
 - rustfft — MIT OR Apache-2.0
+- rustix — Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+- rustls — Apache-2.0 OR ISC OR MIT
 - rustls-pki-types — MIT OR Apache-2.0
+- rustls-webpki — ISC
 - ryu — Apache-2.0 OR BSL-1.0
 - same-file — Unlicense/MIT
 - schannel — MIT
+- schemars — MIT
+- schemars_derive — MIT
+- scoped-tls — MIT/Apache-2.0
 - scopeguard — MIT OR Apache-2.0
+- seahash — MIT
+- security-framework — MIT OR Apache-2.0
+- security-framework-sys — MIT OR Apache-2.0
+- self_cell — Apache-2.0 OR GPL-2.0-only
 - semver — MIT OR Apache-2.0
 - serde — MIT OR Apache-2.0
 - serde_bytes — MIT OR Apache-2.0
 - serde_core — MIT OR Apache-2.0
 - serde_derive — MIT OR Apache-2.0
+- serde_derive_internals — MIT OR Apache-2.0
 - serde_json — MIT OR Apache-2.0
-- serde_path_to_error — MIT OR Apache-2.0
+- serde_repr — MIT OR Apache-2.0
 - serde_spanned — MIT OR Apache-2.0
 - serde_urlencoded — MIT/Apache-2.0
 - sha1 — MIT OR Apache-2.0
+- sha1_smol — BSD-3-Clause
 - sha2 — MIT OR Apache-2.0
 - sharded-slab — MIT
+- sherpa-onnx — Apache-2.0
+- sherpa-onnx-sys — Apache-2.0
 - shlex — MIT OR Apache-2.0
+- signal-hook-registry — MIT OR Apache-2.0
 - simd-adler32 — MIT
+- simplecss — Apache-2.0 OR MIT
 - siphasher — MIT OR Apache-2.0
+- skrifa — MIT OR Apache-2.0
 - slab — MIT
+- slotmap — Zlib
 - smallvec — MIT OR Apache-2.0
+- smol — Apache-2.0 OR MIT
+- smol_str — MIT OR Apache-2.0
 - socket2 — MIT OR Apache-2.0
 - spin — MIT
+- spirv — Apache-2.0
 - sqlx — MIT OR Apache-2.0
 - sqlx-core — MIT OR Apache-2.0
 - sqlx-sqlite — MIT OR Apache-2.0
 - stable_deref_trait — MIT OR Apache-2.0
+- static_assertions — MIT OR Apache-2.0
+- str_indices — MIT OR Apache-2.0
 - strength_reduce — MIT OR Apache-2.0
+- strict-num — MIT
 - string_cache — MIT OR Apache-2.0
 - string_cache_codegen — MIT OR Apache-2.0
 - strsim — MIT
 - strum — MIT
 - strum_macros — MIT
+- subtle — BSD-3-Clause
+- svg_fmt — MIT/Apache-2.0
+- svgtypes — Apache-2.0 OR MIT
+- swash — Apache-2.0 OR MIT
 - syn — MIT OR Apache-2.0
 - sync_wrapper — Apache-2.0
 - synstructure — MIT
+- sys-locale — MIT OR Apache-2.0
 - sysinfo — MIT
-- tendril — MIT OR Apache-2.0
-- termcolor — Unlicense OR MIT
+- taffy — MIT
+- tar — MIT OR Apache-2.0
+- target-features — MIT OR Apache-2.0
+- tempfile — MIT OR Apache-2.0
+- tendril — MIT/Apache-2.0
 - thiserror — MIT OR Apache-2.0
 - thiserror-impl — MIT OR Apache-2.0
 - thread_local — MIT OR Apache-2.0
+- tiff — MIT
 - time — MIT OR Apache-2.0
 - time-core — MIT OR Apache-2.0
+- tiny-keccak — CC0-1.0
+- tiny-skia — BSD-3-Clause
+- tiny-skia-path — BSD-3-Clause
 - tinystr — Unicode-3.0
+- tinyvec — Zlib OR Apache-2.0 OR MIT
 - tokio — MIT
 - tokio-macros — MIT
 - tokio-native-tls — MIT
 - tokio-stream — MIT
-- tokio-tungstenite — MIT
 - tokio-util — MIT
 - toml — MIT OR Apache-2.0
 - toml_datetime — MIT OR Apache-2.0
+- toml_edit — MIT OR Apache-2.0
 - toml_parser — MIT OR Apache-2.0
 - toml_writer — MIT OR Apache-2.0
 - tower — MIT
@@ -313,20 +589,26 @@ Rust crates in this build (345):
 - tracing-subscriber — MIT
 - transpose — MIT OR Apache-2.0
 - try-lock — MIT
-- ts-rs — MIT
-- ts-rs-macros — MIT
-- tungstenite — MIT OR Apache-2.0
+- ttf-parser — MIT OR Apache-2.0
 - typenum — MIT OR Apache-2.0
 - unicase — MIT OR Apache-2.0
+- unicode-bidi — MIT OR Apache-2.0
 - unicode-blocks — MIT
 - unicode-general-category — Apache-2.0
+- unicode-id — MIT OR Apache-2.0
 - unicode-ident — (MIT OR Apache-2.0) AND Unicode-3.0
+- unicode-linebreak — Apache-2.0
 - unicode-script — MIT OR Apache-2.0
 - unicode-segmentation — MIT OR Apache-2.0
+- unicode-vo — MIT/Apache-2.0
 - unicode-width — MIT OR Apache-2.0
 - unicode-xid — MIT OR Apache-2.0
+- untrusted — ISC
 - unty — MIT OR Apache-2.0
+- ureq — MIT OR Apache-2.0
 - url — MIT OR Apache-2.0
+- usvg — Apache-2.0 OR MIT
+- utf-8 — MIT OR Apache-2.0
 - utf8_iter — Apache-2.0 OR MIT
 - utf8parse — Apache-2.0 OR MIT
 - uuid — Apache-2.0 OR MIT
@@ -335,11 +617,29 @@ Rust crates in this build (345):
 - version_check — MIT/Apache-2.0
 - visibility — Zlib OR MIT OR Apache-2.0
 - vsimd — MIT
+- waker-fn — Apache-2.0 OR MIT
 - walkdir — Unlicense/MIT
 - want — MIT
+- wayland-backend — MIT
+- wayland-client — MIT
+- wayland-cursor — MIT
+- wayland-protocols — MIT
+- wayland-protocols-plasma — MIT
+- wayland-protocols-wlr — MIT
+- wayland-scanner — MIT
+- wayland-sys — MIT
 - web-time — MIT OR Apache-2.0
 - web_atoms — MIT OR Apache-2.0
-- webbrowser — MIT OR Apache-2.0
+- webpki-roots — CDLA-Permissive-2.0
+- weezl — MIT OR Apache-2.0
+- wgpu — MIT OR Apache-2.0
+- wgpu-core — MIT OR Apache-2.0
+- wgpu-core-deps-linux-android-bsd — MIT OR Apache-2.0
+- wgpu-hal — MIT OR Apache-2.0
+- wgpu-naga-bridge — MIT OR Apache-2.0
+- wgpu-sync — MIT OR Apache-2.0
+- wgpu-types — MIT OR Apache-2.0
+- which — MIT
 - winapi — MIT/Apache-2.0
 - winapi-util — Unlicense OR MIT
 - windowfunctions — MIT
@@ -351,98 +651,231 @@ Rust crates in this build (345):
 - windows-interface — MIT OR Apache-2.0
 - windows-link — MIT OR Apache-2.0
 - windows-numerics — MIT OR Apache-2.0
+- windows-registry — MIT OR Apache-2.0
 - windows-result — MIT OR Apache-2.0
 - windows-strings — MIT OR Apache-2.0
 - windows-sys — MIT OR Apache-2.0
 - windows-threading — MIT OR Apache-2.0
 - winnow — MIT
 - writeable — Unicode-3.0
+- x11rb — MIT OR Apache-2.0
+- x11rb-protocol — MIT OR Apache-2.0
+- xattr — MIT OR Apache-2.0
+- xcursor — MIT
+- xkbcommon — MIT
+- xkeysym — MIT OR Apache-2.0 OR Zlib
+- xml5ever — MIT OR Apache-2.0
+- xmlwriter — MIT
+- xz2 — MIT/Apache-2.0
+- yazi — Apache-2.0 OR MIT
+- yeslogic-fontconfig-sys — MIT
 - yoke — Unicode-3.0
 - yoke-derive — Unicode-3.0
+- zbus — MIT
+- zbus-lockstep — MIT
+- zbus-lockstep-macros — MIT
+- zbus_macros — MIT
+- zbus_names — MIT
+- zbus_utils — MIT
+- zbus_xml — MIT
+- zcheapstr — MIT
+- zed-font-kit — MIT OR Apache-2.0
+- zed-xim — MIT
+- zed-xim-ctext — MIT
+- zed-xim-parser — MIT
+- zeno — Apache-2.0 OR MIT
 - zerocopy — BSD-2-Clause OR Apache-2.0 OR MIT
 - zerocopy-derive — BSD-2-Clause OR Apache-2.0 OR MIT
 - zerofrom — Unicode-3.0
 - zerofrom-derive — Unicode-3.0
 - zeroize — Apache-2.0 OR MIT
+- zeroize_derive — Apache-2.0 OR MIT
 - zerotrie — Unicode-3.0
 - zerovec — Unicode-3.0
 - zerovec-derive — Unicode-3.0
+- zgvariant — MIT
+- zgvariant_derive — MIT
+- zip — MIT
 - zmij — MIT
+- zopfli — Apache-2.0
+- zruntime — MIT
+- zstd — MIT
+- zstd-safe — BSD-3-Clause
+- zstd-sys — BSD-3-Clause
+- zune-core — MIT OR Apache-2.0 OR Zlib
+- zune-inflate — MIT OR Apache-2.0 OR Zlib
+- zune-jpeg — MIT OR Apache-2.0 OR Zlib
+- zvariant — MIT
+- zvariant_derive — MIT
+- zvariant_utils — MIT
 
-JavaScript packages in this build (51):
+Native libraries inside the program, linked through sherpa-onnx:
 
-- @babel/code-frame — MIT
-- @babel/compat-data — MIT
-- @babel/core — MIT
-- @babel/generator — MIT
-- @babel/helper-compilation-targets — MIT
-- @babel/helper-globals — MIT
-- @babel/helper-module-imports — MIT
-- @babel/helper-module-transforms — MIT
-- @babel/helper-string-parser — MIT
-- @babel/helper-validator-identifier — MIT
-- @babel/helper-validator-option — MIT
-- @babel/helpers — MIT
-- @babel/parser — MIT
-- @babel/template — MIT
-- @babel/traverse — MIT
-- @babel/types — MIT
-- @jridgewell/gen-mapping — MIT
-- @jridgewell/remapping — MIT
-- @jridgewell/resolve-uri — MIT
-- @jridgewell/sourcemap-codec — MIT
-- @jridgewell/trace-mapping — MIT
-- @next/env — MIT
-- @swc/helpers — Apache-2.0
-- baseline-browser-mapping — Apache-2.0
-- browserslist — MIT
-- caniuse-lite — CC-BY-4.0
-  caniuse-lite, browser support data used by the Next.js build, is
-  licensed under CC BY 4.0
-  (https://creativecommons.org/licenses/by/4.0/). It is not part of
-  the shipped application.
-- client-only — MIT
-- convert-source-map — MIT
-- debug — MIT
-- electron-to-chromium — ISC
-- escalade — MIT
-- gensync — MIT
-- js-tokens — MIT
-- jsesc — MIT
-- json5 — MIT
-- lru-cache — ISC
-- ms — MIT
-- nanoid — MIT
-- next — MIT
-- node-releases — MIT
-- picocolors — ISC
-- postcss — MIT
-- react — MIT
-- react-dom — MIT
-- scheduler — MIT
-- semver — ISC
-- source-map-js — BSD-3-Clause
-- styled-jsx — MIT
-- tslib — 0BSD
-- update-browserslist-db — MIT
-- yallist — ISC
+- Eigen — MPL-2.0
+  Version 5.0.1, unmodified, used inside sherpa-onnx and
+  kaldi-decoder. Its source is at
+  https://gitlab.com/libeigen/eigen/-/tree/5.0.1 and the Mozilla
+  Public License 2.0 text is at https://www.mozilla.org/MPL/2.0/
+- KISS FFT — BSD-3-Clause
+  Copyright (c) 2003-2010 Mark Borgerding. Source and licence text:
+  https://github.com/mborgerding/kissfft
+- ONNX Runtime — MIT
+  Copyright (c) Microsoft Corporation. Version 1.28.2. The notices
+  of the software inside it are at
+  https://github.com/microsoft/onnxruntime/blob/v1.28.2/ThirdPartyNotices.txt
+- OpenFst — Apache-2.0
+  Source and licence text:
+  https://github.com/csukuangfj/openfst/tree/v1.8.5-2026-07-09
+- hclust-cpp — BSD-2-Clause
+  Copyright 2011 Daniel Müllner; copyright 2018 Christoph Dalitz.
+  Source and licence text:
+  https://github.com/csukuangfj/hclust-cpp/tree/2026-02-25
+- kaldi-decoder — Apache-2.0
+  Source and licence text:
+  https://github.com/k2-fsa/kaldi-decoder/tree/v0.3.0
+- kaldi-native-fbank — Apache-2.0
+  Source and licence text:
+  https://github.com/csukuangfj/kaldi-native-fbank/tree/v1.22.3
+- kaldifst — Apache-2.0
+  Source and licence text: https://github.com/k2-fsa/kaldifst
+- nlohmann/json — MIT
+  Copyright (c) 2013-2025 Niels Lohmann. Source and licence text:
+  https://github.com/nlohmann/json/tree/v3.12.0
+- sherpa-onnx — Apache-2.0
+  Version 1.13.8, linked without espeak-ng, piper_phonemize and ucd,
+  which `scripts/sherpa-lib.mjs` replaces with stand-ins. Source and
+  licence text: https://github.com/k2-fsa/sherpa-onnx/tree/v1.13.8
+- simple-sentencepiece — Apache-2.0
+  Source and licence text:
+  https://github.com/pkufool/simple-sentencepiece/tree/v0.7
 
-Bundled fonts (SIL Open Font License 1.1; the license texts are served with the fonts from /fonts/licenses/):
+Fonts inside the program (the licence text is at the end of this file):
 
-- Noto Sans Mono — OFL-1.1 — Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
-- Pixelify Sans — OFL-1.1 — Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans)
-- Press Start 2P — OFL-1.1 — Copyright 2012 The Press Start 2P Project Authors (cody@zone38.net), with Reserved Font Name "Press Start 2P"
+- Atkinson Hyperlegible Next — OFL-1.1 — Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next)
 
 Speech models:
 
-No speech model is part of this release. Every model is downloaded
-by the user's own machine, under its own terms, once it has been
-checked at the source; none of them can be downloaded yet.
+No speech model is part of this release. The program downloads one from
+its own source, under its own terms, after showing them and asking.
+These can be downloaded:
+
+- stt-whisper-base-en — MIT
+  Copyright (c) 2022 OpenAI. Exported to ONNX by the maintainer of
+  sherpa-onnx. Licence text:
+  https://github.com/openai/whisper/blob/main/LICENSE
+- tts-supertonic-3 — OpenRAIL-M
+  Copyright (c) 2026 Supertone Inc. Exported to ONNX by the
+  maintainer of sherpa-onnx. Subject to the use restrictions of
+  Attachment A of its licence:
+  https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/LICENSE
+- vad-silero — MIT
+  Copyright (c) 2020-present Silero Team. Licence text:
+  https://github.com/snakers4/silero-vad/blob/master/LICENSE
 
 Files in this release:
 
 - .env.example — Apache-2.0
 - LICENSE — Apache-2.0
+- LICENSE-CONTENT — CC-BY-SA-4.0
 - NOTICE — Apache-2.0
 - README.md — Apache-2.0
+- curriculum/catalogs — CC-BY-SA-4.0
+- curriculum/units — CC-BY-SA-4.0
 - lumingo.exe — Apache-2.0
+- models/manifest.toml — Apache-2.0
+
+Licence of the font Atkinson Hyperlegible Next:
+
+Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

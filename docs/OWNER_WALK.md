@@ -1,5 +1,9 @@
 # The owner walk
 
+> **Out of date.** This walk describes the web interface, which was removed on
+> 2026-12-28. Its menus, addresses and tests no longer exist. A walk for the
+> desktop app has not been written.
+
 The tests in this repository prove that the surfaces exist and behave. This walk proves that
 they work on your machine: with your network, your provider, your display and your browser.
 Nothing in this document has been walked yet. It is the checklist, not the result, and it says

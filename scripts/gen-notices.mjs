@@ -1,11 +1,10 @@
 #!/usr/bin/env node
-// Writes the NOTICE, and the About page's data, from what the build ships.
+// Writes the NOTICE from what the build ships.
 //
-// The release zip carries a NOTICE, and the About page lists the same set.
-// Both are derived here, at run time, from the sources that decide what the
-// artifact contains: the crates the release binary links, the JavaScript
-// packages the static export is built from, the fonts the export serves, the
-// models the manifest names and the files the release zip holds.
+// The release zip carries a NOTICE. It is derived here, at run time, from the
+// sources that decide what the artifact contains: the crates the desktop app
+// links, the native libraries inside the speech library, the fonts it embeds, the models the manifest names and the files the
+// release zip holds.
 //
 // A hand-written list goes stale the moment a dependency changes, and a stale
 // NOTICE is worse than none: it names components the artifact does not
@@ -24,21 +23,22 @@
 // renders them under the component's own line.
 //
 // Exit codes:
-//   0  the files were written, or --check found them already correct
-//   1  --check found a committed file that differs from what it would write
+//   0  the file was written, or --check found it already correct
+//   1  --check found a committed NOTICE that differs from what it would write
 //   2  internal error
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { CONTENTS as LIBRARIES } from "./sherpa-lib.mjs";
 
 // The repository root, found from this script's own path, so the script works
 // from any working directory.
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 
-// The files this script owns.
+// The file this script owns, and the folder the embedded fonts are in.
 const NOTICE_PATH = "NOTICE";
-const DATA_PATH = "apps/web/src/about/notices.json";
+const FONTS_DIR = "apps/desktop/fonts";
 
 // The licence register, and the section of it that holds the shipped set.
 const REGISTER_PATH = "docs/LICENSE_REGISTER.md";
@@ -49,46 +49,35 @@ const REGISTER_SECTION = 10;
 // narrower and the whole line stays inside the same measure.
 const NOTICE_WIDTH = 68;
 
-// The target the release artifact is built for.
+// The targets the release is built for, as in .github/workflows/release.yml.
 //
-// The target is pinned, and it has to be: the release artifact is a Windows
-// x64 binary, so the dependency set is the one cargo resolves for that
-// target, on this machine and on the Windows runner alike. Without the pin
-// the same command gives a different set per host (on Linux the openssl
-// stack replaces schannel and the windows-* crates appear).
-const CARGO_TARGET = "x86_64-pc-windows-msvc";
+// They are pinned, so the set is the same on every machine that runs this. One
+// NOTICE goes into every zip, so it lists what any of them carries.
+const CARGO_TARGETS = [
+  "x86_64-pc-windows-msvc",
+  "aarch64-apple-darwin",
+  "x86_64-apple-darwin",
+  "x86_64-unknown-linux-gnu",
+];
 
 // The kinds, in the order the register and the NOTICE list them.
-const KINDS = ["crate", "package", "font", "model", "release"];
+const KINDS = ["crate", "library", "font", "model", "release"];
 
 /** A file's text, read from the repository root. */
 function read(path) {
   return readFileSync(join(ROOT, path), "utf8");
 }
 
-/**
- * A command's output, run from the repository root.
- *
- * The commands are run from the root on purpose: `cargo tree` reads the
- * workspace, and `pnpm --dir apps/web` reads the lockfile of the web app.
- *
- * Whether the command goes through a shell is the caller's decision, because
- * the two commands need different things. `cargo` is a real executable and
- * must not go through a shell: the format string holds a space, and a shell
- * would split it into two arguments on Windows. `pnpm` is a `.cmd` file on
- * Windows and cannot be spawned without a shell, so it takes one; none of
- * its arguments holds a space, so the shell has nothing to split.
- */
-function run(command, args, what, options = {}) {
+/** The output of cargo, run from the repository root. */
+function cargo(args) {
   try {
-    return execFileSync(command, args, {
+    return execFileSync("cargo", args, {
       cwd: ROOT,
       encoding: "utf8",
-      shell: options.shell === true,
       stdio: ["ignore", "pipe", "inherit"],
     });
   } catch (error) {
-    throw new Error(`cannot run ${what} (${command} ${args.join(" ")}): ${error.message}`);
+    throw new Error(`cannot run cargo ${args.join(" ")}: ${error.message}`);
   }
 }
 
@@ -142,14 +131,10 @@ function parseCrateLine(line) {
  * states on its own.
  */
 function deriveCrates() {
-  // No shell, on any platform: the format string holds a space, and cargo is
-  // a real executable that takes it as one argument.
-  const output = run(
-    "cargo",
-    ["tree", "--edges", "normal,build", "--prefix", "none", "--format", "{p} {l}", "--target", CARGO_TARGET],
-    "the cargo tree",
-    { shell: false },
-  );
+  const output = cargo([
+    "tree", "-p", "lumingo-desktop", "--features", "voice", "--edges", "normal,build", "--prefix", "none",
+    "--format", "{p} {l}", ...CARGO_TARGETS.flatMap((target) => ["--target", target]),
+  ]);
   const crates = new Map();
   for (const line of output.split(/\r?\n/)) {
     const parsed = parseCrateLine(line);
@@ -160,67 +145,21 @@ function deriveCrates() {
 }
 
 /**
- * The JavaScript packages the static export is built from.
+ * The fonts the app embeds, with the text of their licence.
  *
- * The `@next/swc-*` family is the Next.js compiler: it compiles the app and
- * never reaches the export, and it is the only part of the closure that
- * differs per platform. The rest is the same on every machine.
- */
-function derivePackages() {
-  // A shell, on Windows only: pnpm is a `.cmd` file there and cannot be
-  // spawned without one. None of these arguments holds a space, so the shell
-  // has nothing to split.
-  const output = run(
-    "pnpm",
-    ["--dir", "apps/web", "licenses", "list", "--prod", "--json"],
-    "the pnpm licence list",
-    { shell: process.platform === "win32" },
-  );
-  const listing = JSON.parse(output.slice(output.indexOf("{"), output.lastIndexOf("}") + 1));
-  const packages = new Map();
-  for (const group of Object.values(listing)) {
-    for (const pkg of group) {
-      if (pkg.name.startsWith("@next/swc-")) continue;
-      packages.set(pkg.name, pkg.license);
-    }
-  }
-  return packages;
-}
-
-/**
- * The fonts the export serves, with the text of their licence.
- *
- * The stylesheet names the family and the file; the licence text sits next
- * to the fonts in `public/fonts/licenses/`, named after the family with
- * every non-alphanumeric character removed.
+ * A licence text is `<name>-OFL.txt`; the font files of that family sit next to
+ * it. The family's name is in its copyright line.
  */
 function deriveFonts() {
-  const css = read("apps/web/src/styles/fonts.css");
-  const families = new Map();
-  for (const block of css.matchAll(/@font-face\s*\{([\s\S]*?)\}/g)) {
-    const family = block[1].match(/font-family:\s*"([^"]+)"/)?.[1];
-    const file = block[1].match(/url\("\/fonts\/([^"]+)"\)/)?.[1];
-    if (!family || !file) continue;
-    if (!families.has(family)) families.set(family, []);
-    families.get(family).push(file);
-  }
-  const fonts = [];
-  for (const [family, files] of families) {
-    for (const file of files) {
-      if (!existsSync(join(ROOT, "apps/web/public/fonts", file))) {
-        throw new Error(`the font ${family} names a file that is not bundled: ${file}`);
-      }
-    }
-    const stem = family.replace(/[^a-zA-Z0-9]/g, "");
-    const textPath = `apps/web/public/fonts/licenses/${stem}-OFL.txt`;
-    if (!existsSync(join(ROOT, textPath))) {
-      throw new Error(`the font ${family} has no licence text: ${textPath}`);
-    }
-    const attribution = read(textPath).split(/\r?\n/)[0].trim();
-    if (attribution === "") throw new Error(`the licence text of the font ${family} has no first line`);
-    fonts.push({ name: family, licence: "OFL-1.1", attribution });
-  }
-  return fonts;
+  return readdirSync(join(ROOT, FONTS_DIR))
+    .filter((file) => file.endsWith("-OFL.txt"))
+    .map((file) => {
+      const text = read(`${FONTS_DIR}/${file}`).replace(/\r\n/g, "\n").trim();
+      const attribution = text.split("\n")[0].trim();
+      const name = attribution.match(/^Copyright .*? The (.+?) Project Authors/)?.[1];
+      if (!name) throw new Error(`cannot read the font's name from ${file}`);
+      return { name, licence: "OFL-1.1", attribution, text };
+    });
 }
 
 /** A string field of a manifest block, or an empty string when it has none. */
@@ -250,9 +189,8 @@ function manifestArray(block, key) {
  *
  * The manifest is read as text, the way the model manager reads it: an entry
  * is a `[[model]]` block, and the downloader refuses an entry whose file
- * list is empty, before it makes a request. An entry that passes is part of
- * a release; an entry that does not is a candidate, and the About page says
- * so.
+ * list is empty, before it makes a request. An entry that passes is listed in
+ * the notice; an entry that does not is a candidate.
  */
 function deriveModels() {
   const manifest = read("models/manifest.toml");
@@ -305,20 +243,23 @@ function deriveProjectLicences() {
 /**
  * Every shipped component, sorted by kind and then by name.
  *
- * The sort is the register's order: the crates, then the packages, then the
- * fonts, then the models, then the files of the release.
+ * The sort is the register's order: the crates, the native libraries, the
+ * fonts, the models, then the files of the release.
  */
-function deriveComponents(crates, packages, fonts, models, members, project) {
+function deriveComponents(crates, fonts, models, members, project) {
   const components = [];
   for (const [name, licence] of crates) components.push({ name, kind: "crate", licence });
-  for (const [name, licence] of packages) components.push({ name, kind: "package", licence });
+  for (const library of LIBRARIES) components.push({ name: library.name, kind: "library", licence: library.licence });
   for (const font of fonts) {
-    components.push({ name: font.name, kind: "font", licence: font.licence, attribution: font.attribution });
+    components.push({ name: font.name, kind: "font", licence: font.licence, attribution: font.attribution, text: font.text });
   }
   for (const model of models) {
     if (model.downloadable) components.push({ name: model.id, kind: "model", licence: model.licence });
   }
-  for (const member of members) components.push({ name: member, kind: "release", licence: project.code });
+  for (const member of members) {
+    const content = member.startsWith("curriculum/") || member === "LICENSE-CONTENT";
+    components.push({ name: member, kind: "release", licence: content ? "CC-BY-SA-4.0" : project.code });
+  }
   return components.sort(
     (a, b) => KINDS.indexOf(a.kind) - KINDS.indexOf(b.kind) || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0),
   );
@@ -418,9 +359,7 @@ export function findTable(markdown, header) {
 /**
  * The key a shipped component is looked up by: its kind and its name.
  *
- * The name alone is not enough: `semver` is in the shipped set twice, once as
- * a crate and once as a package, so a table that is keyed on the name alone
- * cannot say which of the two a row is for.
+ * The name alone is not enough: a crate and a font may share one.
  */
 export function shippedKey(kind, name) {
   return JSON.stringify([kind, name]);
@@ -556,16 +495,14 @@ function renderNotice(components, project, notices) {
     lines.push(...noticeLines(notices.get(shippedKey(crate.kind, crate.name))));
   }
   lines.push("");
-  lines.push(`JavaScript packages in this build (${ofKind(components, "package").length}):`);
+  lines.push("Native libraries inside the program, linked through sherpa-onnx:");
   lines.push("");
-  for (const pkg of ofKind(components, "package")) {
-    lines.push(`- ${pkg.name} — ${pkg.licence}`);
-    lines.push(...noticeLines(notices.get(shippedKey(pkg.kind, pkg.name))));
+  for (const library of ofKind(components, "library")) {
+    lines.push(`- ${library.name} — ${library.licence}`);
+    lines.push(...noticeLines(notices.get(shippedKey(library.kind, library.name))));
   }
   lines.push("");
-  lines.push(
-    "Bundled fonts (SIL Open Font License 1.1; the license texts are served with the fonts from /fonts/licenses/):",
-  );
+  lines.push("Fonts inside the program (the licence text is at the end of this file):");
   lines.push("");
   for (const font of ofKind(components, "font")) {
     lines.push(`- ${font.name} — ${font.licence} — ${font.attribution}`);
@@ -575,11 +512,11 @@ function renderNotice(components, project, notices) {
   lines.push("Speech models:");
   lines.push("");
   const models = ofKind(components, "model");
-  if (models.length === 0) {
-    lines.push("No speech model is part of this release. Every model is downloaded");
-    lines.push("by the user's own machine, under its own terms, once it has been");
-    lines.push("checked at the source; none of them can be downloaded yet.");
-  } else {
+  lines.push("No speech model is part of this release. The program downloads one from");
+  lines.push("its own source, under its own terms, after showing them and asking.");
+  if (models.length > 0) {
+    lines.push("These can be downloaded:");
+    lines.push("");
     for (const model of models) {
       lines.push(`- ${model.name} — ${model.licence}`);
       lines.push(...noticeLines(notices.get(shippedKey(model.kind, model.name))));
@@ -592,45 +529,14 @@ function renderNotice(components, project, notices) {
     lines.push(`- ${member.name} — ${member.licence}`);
     lines.push(...noticeLines(notices.get(shippedKey(member.kind, member.name))));
   }
+  for (const font of ofKind(components, "font")) {
+    lines.push("");
+    lines.push(`Licence of the font ${font.name}:`);
+    lines.push("");
+    lines.push(font.text);
+  }
   lines.push("");
   return lines.join("\n");
-}
-
-/**
- * The data the About page renders.
- *
- * It is data, not prose: the page imports it at build time, so the file adds
- * no server feature and no file the release zip does not already hold.
- *
- * The `attribution` field carries the notice of every component the
- * register's attribution table names, and the font's own OFL line. It is the
- * notice verbatim: this is JSON, not a letter.
- */
-function renderData(components, models, project, notices) {
-  return `${JSON.stringify(
-    {
-      project: { code: project.code, content: project.content },
-      components: components.map((component) => {
-        const attribution = notices.get(shippedKey(component.kind, component.name)) ?? component.attribution;
-        return attribution === undefined
-          ? { name: component.name, kind: component.kind, licence: component.licence }
-          : {
-              name: component.name,
-              kind: component.kind,
-              licence: component.licence,
-              attribution,
-            };
-      }),
-      models: models.map((model) => ({
-        id: model.id,
-        licence: model.licence,
-        licenceUrl: model.licenceUrl,
-        downloadable: model.downloadable,
-      })),
-    },
-    null,
-    2,
-  )}\n`;
 }
 
 /** A markdown table cell: a pipe inside the cell would end the cell. */
@@ -658,21 +564,19 @@ function renderRows(components) {
 /** Everything the file is built from, read once. */
 function derive() {
   const crates = deriveCrates();
-  const packages = derivePackages();
   const fonts = deriveFonts();
   const models = deriveModels();
   const members = deriveReleaseMembers();
   const project = deriveProjectLicences();
 
   if (crates.size === 0) throw new Error("no crate came out of the cargo tree");
-  if (packages.size === 0) throw new Error("no JavaScript package came out of the licence list");
-  if (fonts.length === 0) throw new Error("no font came out of the stylesheet");
+  if (fonts.length === 0) throw new Error("no font came out of the fonts folder");
   if (models.length === 0) throw new Error("no model came out of the manifest");
   if (members.length === 0) throw new Error("no release member came out of the packaging script");
 
-  const components = deriveComponents(crates, packages, fonts, models, members, project);
+  const components = deriveComponents(crates, fonts, models, members, project);
   if (components.length === 0) throw new Error("no shipped component was derived");
-  return { components, models, project };
+  return { components, project };
 }
 
 /** The command line. */
@@ -695,7 +599,7 @@ function committed(path) {
 
 function main() {
   const options = parseArgs(process.argv.slice(2));
-  const { components, models, project } = derive();
+  const { components, project } = derive();
 
   if (options.print) {
     process.stdout.write(`${renderRows(components)}\n`);
@@ -714,21 +618,11 @@ function main() {
     const row = duplicates[0];
     throw new Error(`the attribution table has two rows for ${row.name} as a ${row.kind}`);
   }
-  const files = [
-    { path: NOTICE_PATH, text: renderNotice(components, project, notices) },
-    { path: DATA_PATH, text: renderData(components, models, project, notices) },
-  ];
+  const text = renderNotice(components, project, notices);
 
   if (options.check) {
-    const stale = [];
-    for (const file of files) {
-      const current = committed(file.path);
-      if (current === null) stale.push(`${file.path}: the file is not there`);
-      else if (current !== file.text) stale.push(`${file.path}: the committed file differs from what this script writes`);
-    }
-    if (stale.length > 0) {
-      console.error("The notice files must be what the build generates. These are not:");
-      for (const line of stale) console.error(`  ${line}`);
+    if (committed(NOTICE_PATH) !== text) {
+      console.error(`${NOTICE_PATH} is not what the build generates.`);
       console.error("Run `node scripts/gen-notices.mjs` and commit what it writes.");
       return 1;
     }
@@ -736,18 +630,15 @@ function main() {
     return 0;
   }
 
-  for (const file of files) {
-    mkdirSync(dirname(join(ROOT, file.path)), { recursive: true });
-    writeFileSync(join(ROOT, file.path), file.text, "utf8");
-    console.log(file.path);
-  }
+  writeFileSync(join(ROOT, NOTICE_PATH), text, "utf8");
+  console.log(NOTICE_PATH);
   return 0;
 }
 
 // The derivation and the renderers are exported, so the register check reads
 // the build the same way this script does and the two cannot disagree about
 // what the artifact contains.
-export { derive, renderData, renderNotice, renderRows };
+export { derive, renderNotice, renderRows };
 
 // This script runs only when it is the entry point. The check imports it, and
 // an import must not write the files.

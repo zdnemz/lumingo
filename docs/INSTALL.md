@@ -1,154 +1,113 @@
 # Installing Lumingo
 
-This guide is for someone who has never set up an AI service before. It
-covers the Windows build: one zip, five files, nothing to compile. By the end
-of it, the program runs on your own computer and opens in your browser.
+This guide covers the three downloads, one each for Windows, macOS and Linux.
+There is nothing to compile. By the end of it, Lumingo is open in its own window.
 
 If you want to know first what this build can and cannot do, read
 [LIMITATIONS.md](LIMITATIONS.md).
 
 ## What you need
 
-- A Windows 11 machine, 64-bit, with about 8 GB of RAM.
-- A current browser, and an internet connection, so the program can reach the
-  provider you choose.
-- A microphone and speakers, if you want to talk to the tutor. This build has
-  no microphone support and no speech engines, so the speaking steps do not
-  run here. The last section explains that in full.
-- An API key from a provider that speaks the OpenAI-compatible or the
-  Anthropic-compatible message format.
+| Your computer | The download |
+|---|---|
+| Windows 11, 64-bit | `lumingo-1.0.0-windows-x64.zip` |
+| macOS 12 or newer, Apple chip or Intel chip | `lumingo-1.0.0-macos-universal.zip` |
+| 64-bit Linux as new as Ubuntu 24.04, with a Vulkan driver | `lumingo-1.0.0-linux-x64.zip` |
 
-An API key is a long string of characters that a provider gives you when you
-sign up, and it is what lets Lumingo ask that provider for an answer; the use
-is charged to your account, so treat it like a password and keep it out of
-screenshots and out of chat messages. Providers often give a free allowance
-for some of their models, so you may be able to try the program before you
-pay anything. What is free, and for how long, is set by the provider, not by
-Lumingo.
+- About 8 GB of RAM.
+- For chat and for checked writing only: an internet connection and an API key
+  from an AI service that speaks the OpenAI-compatible or the
+  Anthropic-compatible message format. Lessons work without either.
 
-You also need some free disk space. The program writes its own data to
-`%LOCALAPPDATA%\Lumingo` on your computer.
+An API key is a long string of characters that a service gives you when you
+sign up. Its use is charged to your account, so treat it like a password. Some
+services give a free allowance; what is free, and for how long, is set by the
+service, not by Lumingo.
+
+The program writes its own data to `%LOCALAPPDATA%\Lumingo` on Windows,
+`~/Library/Application Support/Lumingo` on macOS and `~/.local/share/lumingo` on
+Linux.
 
 ## Unpack the zip
 
-The download is `lumingo-1.0.0-windows-x64.zip`. Unpack it before you do
-anything else: do not run the program from inside the zip.
+Unpack the zip before you do anything else: do not run the program from inside
+it. On Windows and Linux it holds:
 
-The zip holds exactly five files, and nothing else:
+- `lumingo.exe`, or `lumingo` on Linux: the program itself.
+- `curriculum/units` and `curriculum/catalogs`: the lessons.
+- `models/manifest.toml`: the list of speech models the program may download.
+- `.env.example`: a template for people who prefer to set the AI service in a
+  file. You do not need it to start.
+- `README.md`: the short guide that ships with the program.
+- `LICENSE` and `LICENSE-CONTENT`: the licences of the code and of the lessons.
+- `NOTICE`: the notices that have to travel with the program.
 
-- `lumingo.exe` — the program itself.
-- `.env.example` — an empty template with the four settings you will fill in.
-- `README.md` — the short guide that ships with the program.
-- `LICENSE` — the licence of the code.
-- `NOTICE` — the notices that have to travel with the code.
-
-Unpack it into a folder you can write to, for example `C:\Lumingo`. The
-program keeps its data in `%LOCALAPPDATA%\Lumingo`, but the `.env` file with
-your key stays next to `lumingo.exe`, so the folder has to be one you can
-write to. A folder inside `Program Files` is a bad idea: Windows protects
-that folder, and the program cannot create the files it needs there.
-
-## Set up your provider
-
-In the unpacked folder, copy `.env.example` and rename the copy `.env`. The
-new name must be exactly `.env`. Windows hides file extensions by default, so
-turn on "File name extensions" in File Explorer first, or the copy ends up
-named `.env.example.txt` and the program will not find it.
-
-Open `.env` in a text editor such as Notepad. It is a template with four
-empty settings, and nothing works until you fill in all four:
-
-- `TUTOR_LLM_PROTOCOL` — which of the two message formats your provider
-  speaks. Lumingo accepts only two words here, the OpenAI-style chat format
-  and the Anthropic-style messages format, and it says so in the error it
-  prints when the setting holds anything else. The provider's own page tells
-  you which format it uses.
-- `TUTOR_LLM_BASE_URL` — the address of the provider's service, copied
-  exactly as the provider's own page shows it.
-- `TUTOR_LLM_MODEL` — the name of one model that the provider offers.
-- `TUTOR_LLM_API_KEY` — your key from the provider.
-
-Save the file.
-
-The key in `.env` is saved in plain text, on your own computer, in the folder
-you unpacked the zip into. Lumingo sends it only to the base URL of the
-profile you have set up, and nowhere else. Do not put the key in a
-screenshot, in a chat message, or in any file you hand to somebody else. What
-else leaves your computer, and what does not, is written out in
-[PRIVACY.md](PRIVACY.md).
-
-## Start the program
-
-Double-click `lumingo.exe`. A black window opens, it prints the address it
-is actually using, and your browser opens on that address. The line normally
-looks like this:
-
-```
-Lumingo is running at http://127.0.0.1:8765
-```
-
-`127.0.0.1` is your own computer, so nothing else on your network can open
-the program.
-
-If the port `8765` is already taken on your machine, the program takes the
-next free one and prints that address instead. Use the address it prints, not
-the one above. If the browser does not open by itself, copy the address out of
-the black window and paste it into your browser. To stop the program, close
-the black window.
-
-**The SmartScreen warning.** The first time you start the program, Windows
-may show a blue SmartScreen warning. This build is **unsigned**, so Windows
-has no signature to check and warns about programs it has not seen before.
-Choose "More info", then "Run anyway", to start it.
-
-The warning is about the missing signature, not about your download. It does
-not say that something is wrong with the program or that the files were
-changed. The sums in the next section tell you whether the files on your disk
-are the ones that were published.
+On macOS it holds `Lumingo.app`, which has the same files inside, and
+`README.md`.
 
 ## Check the files
 
-Next to the zip in your download folder there is a file called
-`checksums.txt`. It is not inside the zip. It is in the `sha256sum` format:
-one line per member of the zip, and each line holds the SHA-256 sum of that
-file together with its name. There are five lines, one for each of the five
-files.
+On the release page there is also a file called `checksums.txt`. It holds one
+line per zip, with the SHA-256 sum of that zip and its name. To compare, run the
+command for your system in the folder of the download:
 
-Check the sums before you run the program. Windows has a checksum tool built
-in: open PowerShell in the unpacked folder and run
-
-```powershell
-Get-FileHash -Algorithm SHA256 .env.example, LICENSE, NOTICE, README.md, lumingo.exe
+```sh
+Get-FileHash -Algorithm SHA256 lumingo-1.0.0-windows-x64.zip   # Windows, in PowerShell
+shasum -a 256 lumingo-1.0.0-macos-universal.zip                # macOS
+sha256sum lumingo-1.0.0-linux-x64.zip                          # Linux
 ```
 
-and compare each sum with the matching line in `checksums.txt`. If you copy
-`checksums.txt` into the unpacked folder and you have a `sha256sum` tool,
-the same check is one command:
+A mismatch means the file on your disk is not the file that was published. Do
+not run the program: download the zip again, and if the sums still do not match,
+do not use it.
 
-```
-sha256sum -c checksums.txt
-```
+## Start the program
 
-Every line has to say `OK`. A mismatch means the file on your disk is not the
-file that was published: the download is damaged, or the file was changed
-after you unpacked it. Do not run the program. Unpack the zip again and
-check once more, and if the sums still do not match, do not use the
-download.
+**Windows.** Double-click `lumingo.exe`. The first time, Windows may show a blue
+SmartScreen warning. Choose "More info", then "Run anyway".
+
+**macOS.** Move `Lumingo.app` to your Applications folder and open it. The first
+time, macOS refuses. Close the message, open System Settings, then Privacy &
+Security, scroll down and choose "Open Anyway" next to Lumingo.
+
+**Linux.** Open a terminal in the unpacked folder and run `./lumingo`. If a
+library is missing, `README.md` in the zip names the packages.
+
+The warnings come because this build is **unsigned**: neither Microsoft nor Apple
+can tell you who published it. They do not say that something is wrong with the
+program; the sum above tells you whether your file is the one that was published.
+
+To stop Lumingo, close its window.
+
+## Connect an AI
+
+You can skip this until you want to chat or have a text checked. Lumingo shows
+the steps the first time a feature needs an AI, and they are also in Settings:
+choose a service, paste its key, and test the connection.
+
+The key is saved in plain text in a file on your own computer. Lumingo sends it
+only to the service you chose. What else leaves your computer, and what does
+not, is in [PRIVACY.md](PRIVACY.md).
+
+On Windows and Linux there is a second way, for people who keep such settings in
+files. Copy `.env.example` to `.env` in the folder of the program and fill in
+four settings:
+
+- `TUTOR_LLM_PROTOCOL`: `openai_chat` or `anthropic_messages`.
+- `TUTOR_LLM_BASE_URL`: the address of the service.
+- `TUTOR_LLM_MODEL`: the name of one model that the service offers.
+- `TUTOR_LLM_API_KEY`: your key.
 
 ## What is not in this build
 
-Four things are missing on purpose. They are known limits of this release,
-not a broken download:
+Three things are missing. They are known limits of this release, not a broken
+download:
 
-- **No curriculum.** The zip has no units in it, so the unit list starts
-  empty and no unit can be completed from this artifact. What you can do is
-  set the program up and see that it runs.
-- **No microphone support.** The default build does not open a microphone.
-- **No speech engines.** The default build ships no speech engines, so the
-  speaking steps cannot be run in it. The text steps — chat, lessons, reading
-  and writing — work.
-- **No signature.** The program is not code-signed, which is why Windows
-  shows the SmartScreen warning.
+- **Most of the course.** The zip holds the units that are written so far, and
+  the project's owner has not reviewed them yet.
+- **No speech models.** To listen and speak, the program needs three models of
+  about 307 MB together. Get them in Settings, then Voice. The program shows their
+  licences first, and every address and every redirect has to be `https`.
+- **No signature.** That is why Windows and macOS show a warning.
 
-The full list is in [LIMITATIONS.md](LIMITATIONS.md) and
-[RELEASE_README.md](RELEASE_README.md).
+The full list is in [LIMITATIONS.md](LIMITATIONS.md).
