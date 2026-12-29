@@ -1,0 +1,1333 @@
+{
+  "schema_version": "1.0",
+  "id": "a2-u14",
+  "level": "A2",
+  "sequence": 14,
+  "title": {
+    "en": "I don't like studying alone",
+    "id": "Saya tidak suka belajar sendirian"
+  },
+  "theme": "a_study_group",
+  "estimated_minutes": 60,
+  "prerequisites": [
+    "a2-u13"
+  ],
+  "objectives": [
+    {
+      "id": "o1-set-up-group",
+      "skill": "speaking_interaction",
+      "can_do": {
+        "en": "I can set up a study group with classmates and agree on when, where and how we want to study.",
+        "id": "Saya bisa membentuk kelompok belajar dengan teman sekelas dan menyepakati kapan, di mana, dan bagaimana kami mau belajar."
+      },
+      "cefr_scale_ref": "Overall oral interaction"
+    },
+    {
+      "id": "o2-how-i-study",
+      "skill": "speaking_production",
+      "can_do": {
+        "en": "I can say how I like to study, what I need to practise and why.",
+        "id": "Saya bisa menceritakan cara belajar yang saya sukai, apa yang perlu saya latih, dan alasannya."
+      },
+      "cefr_scale_ref": "Overall oral production"
+    },
+    {
+      "id": "o3-three-students",
+      "skill": "listening",
+      "can_do": {
+        "en": "I can understand how three students prepare for an exam and what each one finds hard.",
+        "id": "Saya bisa memahami bagaimana tiga pelajar bersiap menghadapi ujian dan apa yang sulit bagi masing-masing."
+      },
+      "cefr_scale_ref": "Overall oral comprehension"
+    },
+    {
+      "id": "o4-ih-iy",
+      "skill": "pronunciation",
+      "can_do": {
+        "en": "I can hear and say the difference between the last vowel in 'begin' and the vowel in 'read'.",
+        "id": "Saya bisa membedakan dan mengucapkan vokal terakhir dalam 'begin' dan vokal dalam 'read'."
+      },
+      "cefr_scale_ref": "Phonological control"
+    },
+    {
+      "id": "o5-read-tips",
+      "skill": "reading",
+      "can_do": {
+        "en": "I can read a page with study tips and choose the ones that suit a busy person.",
+        "id": "Saya bisa membaca halaman berisi tips belajar dan memilih yang cocok untuk orang sibuk."
+      },
+      "cefr_scale_ref": "Overall reading comprehension"
+    },
+    {
+      "id": "o6-write-invitation",
+      "skill": "writing",
+      "can_do": {
+        "en": "I can write a message to classmates to invite them to a study group and explain the plan.",
+        "id": "Saya bisa menulis pesan kepada teman sekelas untuk mengajak mereka belajar bersama dan menjelaskan rencananya."
+      },
+      "cefr_scale_ref": "Overall written production"
+    }
+  ],
+  "targets": {
+    "vocabulary": [
+      {
+        "id": "v-exam",
+        "lemma": "exam",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "ujian"
+        },
+        "example": "I have an English exam in June."
+      },
+      {
+        "id": "v-take-an-exam",
+        "lemma": "take an exam",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "mengikuti ujian"
+        },
+        "example": "My son takes an exam every year."
+      },
+      {
+        "id": "v-get-ready-for",
+        "lemma": "get ready for",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bersiap untuk"
+        },
+        "example": "We're getting ready for the test."
+      },
+      {
+        "id": "v-revise",
+        "lemma": "revise",
+        "pos": "verb",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "mengulang pelajaran sebelum ujian"
+        },
+        "example": "I need to revise the first three chapters."
+      },
+      {
+        "id": "v-notes",
+        "lemma": "notes",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "catatan (dari pelajaran)"
+        },
+        "example": "Can I look at your notes from Monday?"
+      },
+      {
+        "id": "v-timetable",
+        "lemma": "timetable",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "jadwal"
+        },
+        "example": "There's a new timetable on the classroom door."
+      },
+      {
+        "id": "v-chapter",
+        "lemma": "chapter",
+        "pos": "noun",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "bab"
+        },
+        "example": "Chapter two is about food."
+      },
+      {
+        "id": "v-mark",
+        "lemma": "mark",
+        "pos": "noun",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "nilai (ujian, tugas)"
+        },
+        "example": "She got a very good mark for her story."
+      },
+      {
+        "id": "v-pass",
+        "lemma": "pass",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "lulus"
+        },
+        "example": "I want to pass my driving test."
+      },
+      {
+        "id": "v-fail",
+        "lemma": "fail",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "gagal, tidak lulus"
+        },
+        "example": "He failed the test, but he's going to try again."
+      },
+      {
+        "id": "v-quiet-place",
+        "lemma": "quiet place",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "tempat yang tenang"
+        },
+        "example": "Is there a quiet place near your office?"
+      },
+      {
+        "id": "v-study-partner",
+        "lemma": "study partner",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "teman belajar"
+        },
+        "example": "My study partner lives in Kupang."
+      },
+      {
+        "id": "v-study-group",
+        "lemma": "study group",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "kelompok belajar"
+        },
+        "example": "Our study group meets every Wednesday."
+      },
+      {
+        "id": "v-join",
+        "lemma": "join",
+        "pos": "verb",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "bergabung, ikut"
+        },
+        "example": "Can I join your group?"
+      },
+      {
+        "id": "v-on-my-own",
+        "lemma": "on my own",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "sendirian, sendiri"
+        },
+        "example": "I live on my own."
+      },
+      {
+        "id": "v-learn-by-heart",
+        "lemma": "learn by heart",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "menghafal"
+        },
+        "example": "My daughter is learning a poem by heart."
+      },
+      {
+        "id": "v-make-a-mistake",
+        "lemma": "make a mistake",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "membuat kesalahan"
+        },
+        "example": "Everybody makes mistakes in a new language."
+      },
+      {
+        "id": "v-take-a-break",
+        "lemma": "take a break",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "beristirahat sebentar"
+        },
+        "example": "I'm tired. Let's take a break."
+      },
+      {
+        "id": "v-test-yourself",
+        "lemma": "test yourself",
+        "pos": "phrase",
+        "level_tag": "B1",
+        "gloss": {
+          "id": "menguji diri sendiri"
+        },
+        "example": "Close the book and test yourself."
+      },
+      {
+        "id": "v-id-love-to",
+        "lemma": "I'd love to",
+        "pos": "phrase",
+        "level_tag": "A2",
+        "gloss": {
+          "id": "dengan senang hati, mau sekali"
+        },
+        "example": "Dinner on Friday? Yes, I'd love to!"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "g-verb-to-or-ing",
+        "name": "want to study, enjoy studying",
+        "pattern": "want / need / would like + to + verb: I want to pass. I need to revise. enjoy / finish / don't mind + verb + -ing: I enjoy studying here. like / love / hate + verb + -ing: She likes working alone. 'Like to work' is also correct.",
+        "note": {
+          "en": "The first verb decides: 'want to go', but 'enjoy going'. Learn the two verbs together.",
+          "id": "Bentuk kata kerja kedua ditentukan oleh kata kerja pertama. Dalam bahasa Indonesia keduanya sama saja: 'ingin belajar', 'suka belajar'."
+        }
+      },
+      {
+        "id": "g-would-like",
+        "name": "Would you like to join us?",
+        "pattern": "Would you like to + verb? Yes, I'd love to. / I'd love to, but + reason. I'd like to + verb. Not the same: Do you like + verb + -ing? Yes, I do.",
+        "note": {
+          "en": "'Would you like to ...?' invites a person. 'Do you like ...?' asks about habits and interests.",
+          "id": "'Would you like to ...?' dipakai untuk mengajak (Mau ...?). 'Do you like ...?' menanyakan kesukaan (Suka ...?)."
+        }
+      },
+      {
+        "id": "g-because-so",
+        "name": "because, so",
+        "pattern": "result + because + reason: I study here because it's quiet. reason + so + result: It's quiet here, so I study here.",
+        "note": {
+          "en": "Use one of them, not two: 'because' for the reason or 'so' for the result.",
+          "id": "Kita sering berkata 'Karena ..., jadi ...'. Dalam bahasa Inggris, pilih salah satu: 'because' atau 'so'."
+        }
+      },
+      {
+        "id": "g-comparatives",
+        "name": "easier, more difficult, better",
+        "pattern": "adjective + -er + than: quieter than, easier than. more + long adjective + than: more difficult than. good, better; bad, worse.",
+        "note": {
+          "en": "Compare two places, times or chapters. Don't say 'more easier'.",
+          "id": "Untuk membandingkan dua hal, pilih -er atau 'more', jangan keduanya: 'easier', bukan 'more easier'."
+        }
+      },
+      {
+        "id": "g-present-simple-wh",
+        "name": "When do you want to meet?",
+        "pattern": "When / Where / What / Why / How + do you + verb? When do you want to meet? Where do you study?",
+        "note": {
+          "en": "Put 'do' before 'you'. After 'you', the verb does not change.",
+          "id": "Letakkan 'do' sebelum 'you': 'Where do you study?', bukan 'Where you study?'"
+        }
+      }
+    ],
+    "functions": [
+      "talking_about_preferences",
+      "planning_study_time"
+    ],
+    "pronunciation": [
+      {
+        "id": "p-ih-iy",
+        "focus": "The short vowel in 'begin' and the long vowel in 'read'",
+        "phonemes": [
+          "IH",
+          "IY"
+        ],
+        "examples": [
+          "begin",
+          "six",
+          "read",
+          "need"
+        ]
+      }
+    ]
+  },
+  "presentation": [
+    {
+      "id": "pr-exam-words",
+      "kind": "explanation",
+      "text": {
+        "en": "You study or revise, you take an exam, and then you pass or you fail. Your mark is the number: 80 out of 100.",
+        "id": "'Take an exam' berarti mengikuti ujian, belum tentu lulus. 'Lulus' adalah 'pass'. 'Revise' dipakai untuk mengulang pelajaran sebelum ujian, sedangkan 'study' lebih umum."
+      },
+      "examples": [
+        {
+          "en": "I took the exam in May, and I passed.",
+          "id": "Saya ikut ujian bulan Mei dan saya lulus."
+        },
+        {
+          "en": "What was your mark?",
+          "id": "Berapa nilaimu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-to",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'want', 'need' and 'would like', use 'to' and the verb. Do not forget the 'to'.",
+        "id": "Kita berkata 'mau belajar' dan 'perlu belajar' tanpa kata penghubung. Bahasa Inggris memerlukan 'to': 'want to study', 'need to study'."
+      },
+      "examples": [
+        {
+          "en": "I need to practise speaking.",
+          "id": "Saya perlu berlatih berbicara."
+        },
+        {
+          "en": "We'd like to meet on Thursday.",
+          "id": "Kami ingin bertemu hari Kamis."
+        }
+      ]
+    },
+    {
+      "id": "pr-ing",
+      "kind": "explanation",
+      "text": {
+        "en": "After 'enjoy', 'finish' and 'don't mind', use the verb with -ing. After 'like', 'love' and 'hate' we use it too. 'I don't mind' means 'It's OK for me'.",
+        "id": "Setelah 'enjoy', 'finish', dan 'don't mind' (tidak keberatan), kata kerjanya memakai -ing. Setelah 'like', 'love', dan 'hate', bentuk dengan 'to' juga benar, tetapi unit ini memakai -ing."
+      },
+      "examples": [
+        {
+          "en": "I enjoy explaining things to other people.",
+          "id": "Saya senang menjelaskan sesuatu kepada orang lain."
+        },
+        {
+          "en": "He doesn't mind getting up early.",
+          "id": "Dia tidak keberatan bangun pagi."
+        }
+      ]
+    },
+    {
+      "id": "pr-like-would-like",
+      "kind": "explanation",
+      "text": {
+        "en": "'Do you like studying here?' is a question about every day. 'Would you like to study here today?' is an invitation. Say 'Yes, I'd love to' or 'I'd love to, but ...'.",
+        "id": "Perhatikan bedanya: 'Do you like ...?' (Kamu suka ...?) dan 'Would you like to ...?' (Kamu mau ...?). Untuk menolak ajakan dengan sopan, ucapkan 'I'd love to, but ...' lalu alasannya."
+      },
+      "examples": [
+        {
+          "en": "Do you like working in a group? Yes, I do.",
+          "id": "Kamu suka bekerja dalam kelompok? Ya."
+        },
+        {
+          "en": "Would you like to join us? I'd love to, but I work on Saturday.",
+          "id": "Mau ikut kami? Mau sekali, tetapi saya bekerja hari Sabtu."
+        }
+      ]
+    },
+    {
+      "id": "pr-because-so",
+      "kind": "explanation",
+      "text": {
+        "en": "'Because' gives the reason. 'So' gives the result. One sentence needs only one of them.",
+        "id": "Hati-hati dengan pola 'Karena ..., jadi ...'. Dalam bahasa Inggris, 'because' dan 'so' tidak dipakai bersama dalam satu kalimat."
+      },
+      "examples": [
+        {
+          "en": "I study at night because the house is quiet.",
+          "id": "Saya belajar malam hari karena rumah sepi."
+        },
+        {
+          "en": "The house is quiet at night, so I study then.",
+          "id": "Rumah sepi pada malam hari, jadi saya belajar saat itu."
+        }
+      ]
+    },
+    {
+      "id": "pr-compare",
+      "kind": "explanation",
+      "text": {
+        "en": "Which is better for you, morning or evening? Compare: 'I'm slower in the evening', 'Listening is more difficult than reading'.",
+        "id": "Saat menyepakati rencana, bandingkan pilihannya. Kata pendek memakai -er ('quieter'), kata panjang memakai 'more' ('more difficult')."
+      },
+      "examples": [
+        {
+          "en": "The library is quieter than my flat.",
+          "id": "Perpustakaan lebih tenang daripada flat saya."
+        },
+        {
+          "en": "Is Tuesday better for you?",
+          "id": "Apakah hari Selasa lebih cocok untukmu?"
+        }
+      ]
+    },
+    {
+      "id": "pr-word-pairs",
+      "kind": "explanation",
+      "text": {
+        "en": "Learn these words together: make a mistake, take a break, learn by heart, get ready for an exam, test yourself. 'On my own' and 'alone' mean the same here.",
+        "id": "Hafalkan pasangan katanya: 'make a mistake' (bukan 'do a mistake'), 'take a break', 'learn by heart', dan 'get ready for an exam'. 'On my own' sama artinya dengan 'alone', yaitu sendirian."
+      },
+      "examples": [
+        {
+          "en": "I made three mistakes in the test.",
+          "id": "Saya membuat tiga kesalahan dalam tes itu."
+        },
+        {
+          "en": "Look at the timetable. We can take a break at ten.",
+          "id": "Lihat jadwalnya. Kita bisa istirahat jam sepuluh."
+        }
+      ]
+    },
+    {
+      "id": "pr-ih-iy",
+      "kind": "tip",
+      "text": {
+        "en": "The last vowel in 'begin' is short, as in 'six'. 'Read' and 'need' have a long one, and you smile a little.",
+        "id": "Bahasa Indonesia tidak membedakan 'i' pendek dan 'i' panjang. Dalam 'begin', bunyinya pendek dan lebih santai. Dalam 'read', bunyinya panjang, dan bibirmu sedikit tersenyum."
+      },
+      "examples": [
+        {
+          "en": "Let's begin on page six.",
+          "id": "Mari mulai di halaman enam."
+        },
+        {
+          "en": "We need to read chapter three.",
+          "id": "Kita perlu membaca bab tiga."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-three-classmates",
+      "title": "And no phones on the table",
+      "context": {
+        "en": "Galuh, Hesti and Viktor go to the same evening class. The lesson is finished, and they're talking on the stairs.",
+        "id": "Galuh, Hesti, dan Viktor ikut kelas malam yang sama. Pelajaran sudah selesai, dan mereka mengobrol di tangga."
+      },
+      "turns": [
+        {
+          "speaker": "Viktor",
+          "text": "The exam is on the twenty-fifth. I need to revise eight chapters!"
+        },
+        {
+          "speaker": "Hesti",
+          "text": "I know. And I don't like studying alone. I always look at my phone."
+        },
+        {
+          "speaker": "Galuh",
+          "text": "So let's start a study group! Would you like to join, Viktor?"
+        },
+        {
+          "speaker": "Viktor",
+          "text": "I'd love to. Where do you want to meet?"
+        },
+        {
+          "speaker": "Galuh",
+          "text": "How about my flat? It's near here."
+        },
+        {
+          "speaker": "Hesti",
+          "text": "With your brother and his drums? We need a quiet place, Galuh."
+        },
+        {
+          "speaker": "Galuh",
+          "text": "That's true. The library is quieter, and it's open until eight."
+        },
+        {
+          "speaker": "Viktor",
+          "text": "Thursday is good for me, because I finish working at four."
+        },
+        {
+          "speaker": "Hesti",
+          "text": "Thursday at five, then. What do you want to do first?"
+        },
+        {
+          "speaker": "Galuh",
+          "text": "Chapter six! I enjoy explaining grammar. But I need to practise speaking."
+        },
+        {
+          "speaker": "Viktor",
+          "text": "And I need to learn a hundred words by heart."
+        },
+        {
+          "speaker": "Hesti",
+          "text": "We can do that together. But no phones on the table, please."
+        },
+        {
+          "speaker": "Viktor",
+          "text": "No phones? This is going to be harder than the exam."
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "a01-listen-invitation",
+      "type": "mcq",
+      "skill": "listening",
+      "objective_ids": [
+        "o1-set-up-group"
+      ],
+      "instructions": {
+        "en": "Hesti leaves you a voice message. You'd like to go. Listen and choose the best answer.",
+        "id": "Hesti mengirim pesan suara untukmu. Kamu mau ikut. Dengarkan, lalu pilih jawaban yang paling tepat."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Hi, it's Hesti from the evening class. You always say your street is noisy. Well, Galuh, Viktor and I study at the library every Thursday evening, and there's a free chair at our table. Would you like to come with us this week?",
+      "stem": "You: \"Hi, Hesti! ___\"",
+      "options": [
+        "Yes, I do. I like the library.",
+        "Yes, I'd love to. When do you start?",
+        "Yes, I like. See you at the library!"
+      ],
+      "answer_index": 1,
+      "explanation": {
+        "en": "'Would you like to come?' is an invitation, so say 'I'd love to'. 'Yes, I do' answers 'Do you like ...?', and 'Yes, I like' is not a full answer.",
+        "id": "'Would you like to come?' adalah ajakan, jadi jawabannya 'I'd love to'. 'Yes, I do' menjawab pertanyaan 'Do you ...?'. 'Yes, I like' tidak lengkap dan tidak dipakai untuk menerima ajakan."
+      }
+    },
+    {
+      "id": "a02-match-meanings",
+      "type": "match",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o5-read-tips",
+        "o3-three-students"
+      ],
+      "instructions": {
+        "en": "What is it? Match each word with its meaning.",
+        "id": "Apa ini? Pasangkan setiap kata dengan artinya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "timetable",
+          "right": "It shows the days and times of your lessons."
+        },
+        {
+          "left": "chapter",
+          "right": "It's one part of a long book."
+        },
+        {
+          "left": "mark",
+          "right": "It's the number a teacher gives your work."
+        },
+        {
+          "left": "notes",
+          "right": "You write them in class and read them again at home."
+        },
+        {
+          "left": "study partner",
+          "right": "This person gets ready for the exam with you."
+        },
+        {
+          "left": "break",
+          "right": "It's a short rest between two lessons."
+        }
+      ]
+    },
+    {
+      "id": "a03-choose-question",
+      "type": "mcq",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-set-up-group"
+      ],
+      "instructions": {
+        "en": "What's Viktor's question? Look carefully at Hesti's answer.",
+        "id": "Apa pertanyaan Viktor? Perhatikan baik-baik jawaban Hesti."
+      },
+      "scoring": "deterministic",
+      "stem": "Viktor: \"___\"\nHesti: \"Yes, I do. It's more fun than studying on my own.\"",
+      "options": [
+        "Would you like to study with a partner tonight?",
+        "Are you studying with a partner?",
+        "Do you like studying with a partner?"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "'Yes, I do' answers a question with 'do'. Hesti talks about what she likes in general, not about tonight.",
+        "id": "'Yes, I do' menjawab pertanyaan yang dimulai dengan 'Do'. Hesti berbicara tentang kesukaannya secara umum, bukan tentang ajakan malam ini."
+      }
+    },
+    {
+      "id": "a04-gap-to-ing",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-how-i-study",
+        "o6-write-invitation"
+      ],
+      "instructions": {
+        "en": "Viktor is writing to his sister. Type the verb in brackets with 'to' or with -ing.",
+        "id": "Viktor menulis pesan kepada kakaknya. Ketik kata kerja dalam kurung dengan 'to' atau dengan -ing."
+      },
+      "scoring": "deterministic",
+      "text": "I'm in a study group now! I enjoy ___ (learn) with Galuh and Hesti, because they're funny. We usually finish ___ (work) at eight, and then we have noodles. I don't mind ___ (go) home late on Thursdays. But I need ___ (find) a better chair for my room, and I want ___ (buy) some small cards for new words. Would you like ___ (test) me on Sunday?",
+      "answers": [
+        [
+          "learning"
+        ],
+        [
+          "working"
+        ],
+        [
+          "going"
+        ],
+        [
+          "to find"
+        ],
+        [
+          "to buy"
+        ],
+        [
+          "to test"
+        ]
+      ],
+      "explanation": {
+        "en": "Use -ing after 'enjoy', 'finish' and 'don't mind'. Use 'to' after 'need', 'want' and 'would like'.",
+        "id": "Setelah 'enjoy', 'finish', dan 'don't mind' pakai -ing. Setelah 'need', 'want', dan 'would like' pakai 'to' dan kata kerja dasar."
+      }
+    },
+    {
+      "id": "a05-fix-want-to",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-invitation",
+        "o2-how-i-study"
+      ],
+      "instructions": {
+        "en": "This sentence has one mistake. Write it correctly.",
+        "id": "Kalimat ini memiliki satu kesalahan. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "I want learn ten new words every day.",
+      "accepted_answers": [
+        "I want to learn ten new words every day."
+      ],
+      "error_category": "verb_form",
+      "explanation": {
+        "en": "Say 'want to learn'. The 'to' is small, but English needs it.",
+        "id": "'Ingin mempelajari' menjadi 'want to learn'. Kata 'to' tidak boleh hilang setelah 'want'."
+      }
+    },
+    {
+      "id": "a06-match-reasons",
+      "type": "match",
+      "skill": "grammar",
+      "objective_ids": [
+        "o2-how-i-study"
+      ],
+      "instructions": {
+        "en": "Match the two parts of each sentence. Think about the reason or the result.",
+        "id": "Pasangkan kedua bagian kalimat. Pikirkan alasan atau akibatnya."
+      },
+      "scoring": "deterministic",
+      "pairs": [
+        {
+          "left": "The library is closed on Saturdays, so",
+          "right": "we meet at my flat on that day."
+        },
+        {
+          "left": "I sit at the front of the class because",
+          "right": "I can hear the teacher better there."
+        },
+        {
+          "left": "Chapter nine is longer than chapter eight, so",
+          "right": "we need two evenings for it."
+        },
+        {
+          "left": "I always borrow Hesti's notebook because",
+          "right": "her notes are clearer than mine."
+        },
+        {
+          "left": "My mark was worse than my sister's, so",
+          "right": "she's helping me this time."
+        }
+      ]
+    },
+    {
+      "id": "a07-read-room-rules",
+      "type": "mcq",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-tips",
+        "o1-set-up-group"
+      ],
+      "instructions": {
+        "en": "Read the notice in the library. Then answer the question.",
+        "id": "Baca pengumuman di perpustakaan. Lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "STUDY ROOM, SECOND FLOOR\nOpen Monday to Friday, 9.00 to 20.00. Closed at the weekend.\n\nSmall tables: one person at each table. No talking, please.\nBig table: for groups of three to six people. You can talk there, but quietly.\n\nWould you like to use the big table? Write your name on the list at the front desk one day before.",
+      "stem": "Galuh, Hesti and Viktor want to practise speaking here on Thursday at five. What do they need to do?",
+      "options": [
+        "find another room, because nobody can talk here",
+        "come early on Thursday and take three small tables",
+        "write a name on the list on Wednesday"
+      ],
+      "answer_index": 2,
+      "explanation": {
+        "en": "Three people can use the big table and talk quietly. The name goes on the list one day before, so on Wednesday.",
+        "id": "Mereka bertiga, jadi boleh memakai meja besar dan berbicara pelan. Nama harus ditulis satu hari sebelumnya, yaitu hari Rabu."
+      }
+    },
+    {
+      "id": "a08-pairs-ih-iy",
+      "type": "minimal_pairs",
+      "skill": "pronunciation",
+      "objective_ids": [
+        "o4-ih-iy"
+      ],
+      "instructions": {
+        "en": "Listen. Is the vowel short or long? Choose the word. You do not need the meanings.",
+        "id": "Dengarkan. Vokalnya pendek atau panjang? Pilih katanya. Kamu tidak perlu tahu arti semua kata ini."
+      },
+      "scoring": "deterministic",
+      "mode": "listen_choose",
+      "pairs": [
+        {
+          "a": "bin",
+          "b": "bean",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "hit",
+          "b": "heat",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "still",
+          "b": "steel",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "grin",
+          "b": "green",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "pick",
+          "b": "peak",
+          "focus": "IH and IY"
+        },
+        {
+          "a": "fill",
+          "b": "feel",
+          "focus": "IH and IY"
+        }
+      ]
+    },
+    {
+      "id": "a09-gap-second-try",
+      "type": "gap_fill",
+      "skill": "vocabulary",
+      "objective_ids": [
+        "o2-how-i-study",
+        "o6-write-invitation"
+      ],
+      "instructions": {
+        "en": "Type one word in each gap: 'failed', 'heart', 'join', 'mark', 'pass' or 'revise'. Use each word one time.",
+        "id": "Ketik satu kata di setiap bagian kosong: 'failed', 'heart', 'join', 'mark', 'pass', atau 'revise'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Last June I ___ my exam. I didn't study much, and my ___ was only 38 out of 100. But this year is different! I'm learning the new words by ___, and I ___ my notes every evening after dinner. I'm also going to ___ a study group next week. This time I really want to ___!",
+      "answers": [
+        [
+          "failed"
+        ],
+        [
+          "mark"
+        ],
+        [
+          "heart"
+        ],
+        [
+          "revise"
+        ],
+        [
+          "join"
+        ],
+        [
+          "pass"
+        ]
+      ],
+      "explanation": {
+        "en": "38 out of 100 is a bad mark, so the writer failed. You revise notes, join a group and pass an exam.",
+        "id": "Nilai 38 dari 100 berarti tidak lulus: 'failed'. Hafalkan pasangannya: 'learn by heart', 'revise my notes', 'join a group', 'pass an exam'."
+      }
+    },
+    {
+      "id": "a10-reorder-chapters",
+      "type": "reorder",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-set-up-group"
+      ],
+      "instructions": {
+        "en": "Put the words in order. Make a question for your study group.",
+        "id": "Susun kata-kata berikut menjadi pertanyaan untuk kelompok belajarmu."
+      },
+      "scoring": "deterministic",
+      "tokens": [
+        "need",
+        "chapters",
+        "we",
+        "many",
+        "to",
+        "do",
+        "How",
+        "revise"
+      ],
+      "answer": "How many chapters do we need to revise",
+      "explanation": {
+        "en": "Start with 'How many chapters', then 'do we'. After 'need', use 'to' and the verb.",
+        "id": "Mulai dengan 'How many chapters', lalu 'do we'. Setelah 'need' pakai 'to' dan kata kerja."
+      }
+    },
+    {
+      "id": "a11-read-set-tips",
+      "type": "reading_set",
+      "skill": "reading",
+      "objective_ids": [
+        "o5-read-tips"
+      ],
+      "instructions": {
+        "en": "This is a page from a college magazine. Read it. Then answer the questions.",
+        "id": "Ini satu halaman dari majalah kampus. Bacalah, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "passage": "HOW DO YOU GET READY FOR AN EXAM?\nFive students give their best tips.\n\nFitri, bus driver: \"I write each new word on a small card and keep the cards in my pocket. At every long stop I test myself.\"\n\nAgnes, cook: \"I explain each chapter to my husband. He doesn't know the subject, so he asks a lot of questions. Sometimes I can't answer, and then I open the book again.\"\n\nRafi, shop assistant: \"I don't study from Monday to Friday. On Saturday I enjoy sitting in the library from nine to three with all my notes.\"\n\nYohanes, father of three: \"I read my notes aloud and record them on my phone. Then I listen to them in the kitchen. My hands are busy, but my ears are free!\"\n\nMei, nurse: \"My study partner and I meet online every Tuesday evening. She's always there, so I need to be there too.\"",
+      "questions": [
+        {
+          "stem": "Bayu works every day and every evening. He goes to work by train. Whose tip suits him best?",
+          "options": [
+            "Fitri's",
+            "Rafi's",
+            "Mei's"
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Bayu has no free Saturday and no free evening, but he can test himself with cards on the train.",
+            "id": "Bayu tidak punya Sabtu atau malam yang kosong, tetapi dia bisa menguji diri dengan kartu di kereta. Itu tips dari Fitri."
+          }
+        },
+        {
+          "stem": "Why is Agnes's husband a good help?",
+          "options": [
+            "He knows the subject, so he can teach it to her.",
+            "His questions show her what she doesn't understand.",
+            "He reads the book to her in the evening."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He doesn't know the subject. But she can't answer some of his questions, so she reads those parts again.",
+            "id": "Suaminya tidak menguasai mata pelajaran itu. Namun, dari pertanyaannya Agnes tahu bagian mana yang belum dia pahami."
+          }
+        },
+        {
+          "stem": "What's the same for Fitri and Yohanes?",
+          "options": [
+            "They both study with another person.",
+            "They both use a phone and listen to their own notes.",
+            "They both study during their work or housework."
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Fitri uses her stops at work, and Yohanes listens to his notes in the kitchen.",
+            "id": "Fitri belajar saat busnya berhenti lama, dan Yohanes belajar sambil bekerja di dapur. Hanya Yohanes yang memakai ponsel."
+          }
+        },
+        {
+          "stem": "Mei is tired this Tuesday, but she still wants to study. Why?",
+          "options": [
+            "Her partner is waiting for her.",
+            "Her exam is the next morning.",
+            "She studies better in the evening."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Her partner is always there, so Mei doesn't want to stay away.",
+            "id": "Teman belajarnya selalu hadir, jadi Mei merasa perlu hadir juga. Hari ujian dan waktu terbaiknya tidak disebut."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a12-speak-how-i-study",
+      "type": "guided_speaking",
+      "skill": "speaking_production",
+      "objective_ids": [
+        "o2-how-i-study"
+      ],
+      "instructions": {
+        "en": "Speak for about one minute.",
+        "id": "Berbicaralah selama kira-kira satu menit."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your new teacher asks: 'How do you like to study?' Say where and when you like studying, and why. Compare two places or two times. Then say what you need to practise and why it is hard for you.",
+        "id": "Guru barumu bertanya: 'How do you like to study?' Ceritakan di mana dan kapan kamu suka belajar, dan apa alasannya. Bandingkan dua tempat atau dua waktu. Lalu sebutkan apa yang perlu kamu latih dan mengapa itu sulit bagimu."
+      },
+      "content_points": [
+        "where and when the speaker likes studying",
+        "a reason with 'because' or 'so'",
+        "a comparison of two places or two times",
+        "what the speaker needs to practise, and why it is hard"
+      ],
+      "rubric_id": "rubric-a2-spoken-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "I study in home. Night. I like study with music. Speaking is hard. I want practise."
+        },
+        {
+          "band": "at",
+          "text": "I like studying in my bedroom because it's quiet. I usually study in the morning, before work. The morning is better than the evening, because I'm not tired. I enjoy reading, and I don't mind learning new words. But I need to practise listening. It's hard for me because people speak very fast."
+        },
+        {
+          "band": "above",
+          "text": "I'm a morning person, so I love studying at five o'clock with a cup of tea. My house is quieter then than in the evening, because my children are still sleeping. I don't like studying on my own for a long time, so on Sundays I meet my study partner online. She's better at grammar than me, and I'm better at new words, so we help each other. I really need to practise speaking. I know the words, but I'm afraid of making a mistake, so I stop in the middle of a sentence. This year I want to talk more and think less!"
+        }
+      ],
+      "min_words": 35,
+      "max_words": 140
+    },
+    {
+      "id": "a13-dictation-place",
+      "type": "dictation",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-three-students",
+        "o1-set-up-group"
+      ],
+      "instructions": {
+        "en": "Listen and type the sentence.",
+        "id": "Dengarkan, lalu ketik kalimatnya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "We need to find a quiet place before the exam.",
+      "accepted_answers": [
+        "We need to find a quiet place before the exam."
+      ]
+    },
+    {
+      "id": "a14-gap-questions",
+      "type": "gap_fill",
+      "skill": "grammar",
+      "objective_ids": [
+        "o1-set-up-group"
+      ],
+      "instructions": {
+        "en": "Galuh is talking to Asma, a new person in the group. Type one question word in each gap: 'How', 'What', 'When', 'Where' or 'Why'. Use each word one time.",
+        "id": "Galuh berbicara dengan Asma, anggota baru di kelompoknya. Ketik satu kata tanya di setiap bagian kosong: 'How', 'What', 'When', 'Where', atau 'Why'. Pakai setiap kata satu kali."
+      },
+      "scoring": "deterministic",
+      "text": "Galuh: \"___ do you usually study?\"\nAsma: \"At the kitchen table.\"\nGaluh: \"___ do you learn new words?\"\nAsma: \"With small cards. I test myself on the bus.\"\nGaluh: \"___ do you need to practise?\"\nAsma: \"Writing. My spelling is terrible!\"\nGaluh: \"___ do you want to study with us?\"\nAsma: \"Because I never open my books on my own.\"\nGaluh: \"I know that feeling! ___ do you finish work?\"\nAsma: \"At four, so five o'clock is fine.\"",
+      "answers": [
+        [
+          "Where"
+        ],
+        [
+          "How"
+        ],
+        [
+          "What"
+        ],
+        [
+          "Why"
+        ],
+        [
+          "When"
+        ]
+      ],
+      "explanation": {
+        "en": "Look at the answers: a place, a way, a thing, a reason and a time.",
+        "id": "Lihat jawabannya: tempat ('Where'), cara ('How'), hal ('What'), alasan ('Why'), dan waktu ('When')."
+      }
+    },
+    {
+      "id": "a15-fix-because-so",
+      "type": "error_correction",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-invitation",
+        "o2-how-i-study"
+      ],
+      "instructions": {
+        "en": "This sentence has one word too many. Write it correctly.",
+        "id": "Kalimat ini kelebihan satu kata. Tulis ulang dengan benar."
+      },
+      "scoring": "deterministic",
+      "sentence": "Because the library was closed, so we studied in a cafe.",
+      "accepted_answers": [
+        "Because the library was closed, we studied in a cafe.",
+        "The library was closed, so we studied in a cafe.",
+        "We studied in a cafe because the library was closed.",
+        "Because the library was closed we studied in a cafe.",
+        "The library was closed so we studied in a cafe.",
+        "We studied in a cafe, because the library was closed."
+      ],
+      "error_category": "linking",
+      "explanation": {
+        "en": "Use 'because' or 'so', but never the two together. The meaning is the same.",
+        "id": "Pola 'Karena ..., jadi ...' tidak bisa diterjemahkan langsung. Pilih 'because' atau 'so'."
+      }
+    },
+    {
+      "id": "a16-listen-set-three",
+      "type": "listening_set",
+      "skill": "listening",
+      "objective_ids": [
+        "o3-three-students"
+      ],
+      "instructions": {
+        "en": "Putri leaves a voice message for her teacher about her study group. Listen, then answer the questions.",
+        "id": "Putri mengirim pesan suara kepada gurunya tentang kelompok belajarnya. Dengarkan, lalu jawab pertanyaannya."
+      },
+      "scoring": "deterministic",
+      "audio_text": "Good morning, it's Putri. The exam is in two weeks, and our group is getting ready in different ways. I look at my notes on the train. Grammar is easy for me, but I'm very slow at writing. Ivan listens to English songs all day, so he understands everything. But he hates learning words by heart, and he forgets them quickly. Asih studies at five in the morning, before her children wake up. She writes better than all of us, but in speaking tests she gets nervous and says nothing. So we're going to help each other!",
+      "replays_allowed": 3,
+      "questions": [
+        {
+          "stem": "What's hard for Ivan?",
+          "options": [
+            "understanding fast English",
+            "keeping new words in his head",
+            "speaking in a test"
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "He hates learning words by heart, and he forgets them. Listening is easy for him.",
+            "id": "Ivan tidak suka menghafal kosakata dan cepat lupa. Mendengarkan justru mudah baginya."
+          }
+        },
+        {
+          "stem": "Why does Asih study so early?",
+          "options": [
+            "The house is quiet then.",
+            "She goes to work by train.",
+            "The exam is in the morning."
+          ],
+          "answer_index": 0,
+          "explanation": {
+            "en": "Her children are still sleeping at five. Putri is the one on the train.",
+            "id": "Jam lima anak-anaknya belum bangun, jadi rumahnya tenang. Yang naik kereta adalah Putri."
+          }
+        },
+        {
+          "stem": "Who's the best person to help Putri?",
+          "options": [
+            "Ivan",
+            "her teacher",
+            "Asih"
+          ],
+          "answer_index": 2,
+          "explanation": {
+            "en": "Putri is slow at writing, and Asih writes better than the others.",
+            "id": "Putri lambat menulis, sedangkan Asih paling pandai menulis di antara mereka."
+          }
+        },
+        {
+          "stem": "Which task is a problem for Asih?",
+          "options": [
+            "She writes a story about her family.",
+            "She answers a teacher's questions aloud.",
+            "She listens and chooses the right picture."
+          ],
+          "answer_index": 1,
+          "explanation": {
+            "en": "Asih gets nervous in speaking tests. 'Aloud' means with your voice.",
+            "id": "Asih gugup dalam ujian berbicara, jadi menjawab pertanyaan guru secara lisan sulit baginya. Menulis bukan masalah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a17-roleplay-group",
+      "type": "roleplay",
+      "skill": "speaking_interaction",
+      "objective_ids": [
+        "o1-set-up-group"
+      ],
+      "instructions": {
+        "en": "Make a plan with Lukas.",
+        "id": "Buatlah rencana bersama Lukas."
+      },
+      "scoring": "none",
+      "scenario": {
+        "en": "You and Lukas are in the same English class. The exam is in three weeks. Start a study group with Lukas and agree on a day, a time, a place and the first thing to study.",
+        "id": "Kamu dan Lukas ikut kelas bahasa Inggris yang sama. Ujiannya tiga minggu lagi. Bentuk kelompok belajar bersama Lukas, lalu sepakati hari, jam, tempat, dan hal pertama yang mau dipelajari."
+      },
+      "tutor_role": "Lukas, a friendly classmate who works in a bakery from Tuesday to Saturday, five in the morning to two in the afternoon. He uses short, clear sentences and asks one question at a time. He likes studying with other people because he falls asleep over his books. He needs to practise writing, and he enjoys explaining new words. He goes to bed at nine, so late evenings are bad for him. Small surprise: he wants to meet in his favourite cafe because the cakes are good, but it's very noisy, with loud music. When the learner says that a quiet place is better, he laughs, agrees and asks 'So where do you want to meet?' He asks 'What do you need to practise?' and 'Why?' At the end he repeats the plan with one wrong detail, for example another time, and waits for the learner to correct him.",
+      "learner_role": {
+        "en": "Yourself, a student in the same class",
+        "id": "Dirimu sendiri, murid di kelas yang sama"
+      },
+      "goals": [
+        {
+          "en": "Invite Lukas: 'Would you like to study with me?'",
+          "id": "Ajak Lukas: 'Would you like to study with me?'"
+        },
+        {
+          "en": "Ask when he's free: 'When do you finish work?'",
+          "id": "Tanyakan kapan dia punya waktu: 'When do you finish work?'"
+        },
+        {
+          "en": "Say no to the cafe and give a reason: 'It's noisy, so I'd like to meet at the library.'",
+          "id": "Tolak kafe itu dan berikan alasan: 'It's noisy, so I'd like to meet at the library.'"
+        },
+        {
+          "en": "Say what you need to practise: 'I need to practise speaking.'",
+          "id": "Sebutkan apa yang perlu kamu latih: 'I need to practise speaking.'"
+        },
+        {
+          "en": "Say the plan again: the day, the time and the place",
+          "id": "Ulangi rencananya: hari, jam, dan tempat"
+        }
+      ],
+      "target_grammar_ids": [
+        "g-verb-to-or-ing",
+        "g-would-like",
+        "g-because-so",
+        "g-present-simple-wh"
+      ],
+      "target_vocab_ids": [
+        "v-study-group",
+        "v-quiet-place",
+        "v-revise",
+        "v-join"
+      ],
+      "max_turns": 18,
+      "mode": "fluency"
+    },
+    {
+      "id": "a18-write-invitation",
+      "type": "guided_writing",
+      "skill": "writing",
+      "objective_ids": [
+        "o6-write-invitation"
+      ],
+      "instructions": {
+        "en": "Write a message of 35 to 80 words.",
+        "id": "Tulislah pesan sepanjang 35 sampai 80 kata."
+      },
+      "scoring": "rubric",
+      "prompt": {
+        "en": "Your class has an exam next month. Write a message to your classmates and invite them to a study group. Say why you want to study together. Say when and where you want to meet, and why the place is good. Say what you want to study first. End with a question.",
+        "id": "Kelasmu akan menghadapi ujian bulan depan. Tulis pesan kepada teman-teman sekelasmu dan ajak mereka bergabung dalam kelompok belajar. Jelaskan mengapa kamu ingin belajar bersama. Sebutkan kapan dan di mana kamu ingin bertemu, dan mengapa tempat itu cocok. Sebutkan apa yang ingin kamu pelajari dulu. Tutup dengan pertanyaan."
+      },
+      "content_points": [
+        "an invitation to the classmates",
+        "a reason for studying together",
+        "the day, the time and the place, and why the place is good",
+        "what to study first",
+        "a question at the end"
+      ],
+      "rubric_id": "rubric-a2-written-production",
+      "model_answers": [
+        {
+          "band": "below",
+          "text": "Hi. Exam next month. I want study together. Saturday my house. You come?"
+        },
+        {
+          "band": "at",
+          "text": "Hi, everyone!\nThe exam is in four weeks, and I don't like studying on my own. Would you like to join my study group? I want to meet on Saturday at ten o'clock. We can use the room behind the mosque. It's a good place, because nobody is there in the morning. I need to revise chapter four first. Please bring your notes. Who wants to come?\nGalih"
+        },
+        {
+          "band": "above",
+          "text": "Hello, everybody!\nAre you nervous about the exam? Me too! I enjoy studying more with other people, so I'd like to start a group. How about Tuesday at seven, at my aunt's cafe? It's closed then, so it's quieter than the library, and she doesn't mind making tea for us. Let's begin with listening, because it's harder than reading for most of us. Would you like to join? Write your name under this message before Sunday.\nMaria"
+        }
+      ],
+      "min_words": 30,
+      "max_words": 95
+    }
+  ],
+  "checkpoint": {
+    "pass_score": 0.7,
+    "activity_ids": [
+      "a04-gap-to-ing",
+      "a14-gap-questions",
+      "a16-listen-set-three",
+      "a11-read-set-tips",
+      "a12-speak-how-i-study",
+      "a18-write-invitation",
+      "a05-fix-want-to"
+    ]
+  },
+  "generation_policy": {
+    "allowed_types": [
+      "mcq",
+      "gap_fill",
+      "reorder"
+    ],
+    "max_items_per_session": 6,
+    "max_level": "A2",
+    "allowed_grammar_ids": [
+      "g-verb-to-or-ing",
+      "g-would-like",
+      "g-because-so",
+      "g-comparatives",
+      "g-present-simple-wh"
+    ]
+  },
+  "review_items": [
+    {
+      "kind": "vocab",
+      "ref": "v-revise"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-notes"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-timetable"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-mark"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-pass"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-fail"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-study-partner"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-join"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-on-my-own"
+    },
+    {
+      "kind": "vocab",
+      "ref": "v-learn-by-heart"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-verb-to-or-ing"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-would-like"
+    },
+    {
+      "kind": "grammar",
+      "ref": "g-because-so"
+    },
+    {
+      "kind": "pron",
+      "ref": "p-ih-iy"
+    }
+  ],
+  "provenance": {
+    "authored_by": "Lumingo curriculum agent",
+    "authoring_model": "claude-opus-5-6",
+    "review_status": "critic_passed",
+    "content_version": "0.2.0",
+    "sources": [
+      "Original content written for this project"
+    ],
+    "updated": "2026-12-30",
+    "notes": "Level tags come from general knowledge. They have not been checked against a word list yet. 'Like to do' is correct too, and the unit says so; no gap asks for a choice after 'like', 'love' or 'hate'. 'Revise' has its British meaning, study again before an exam."
+  }
+}
