@@ -1,14 +1,19 @@
 # Installing Lumingo
 
-This guide covers the three downloads, one each for Windows, macOS and Linux.
-There is nothing to compile. By the end of it, Lumingo is open in its own window.
+This guide covers packaged desktop builds for Windows, macOS and Linux.
+Public packages, when available, appear in
+[GitHub Releases](https://github.com/zdnemz/lumingo/releases). Development packages
+are attached to successful [release workflow runs](https://github.com/zdnemz/lumingo/actions/workflows/release.yml).
+Use the zip for your platform. To build instead, see [Get started](../README.md#get-started).
 
 If you want to know first what this build can and cannot do, read
 [LIMITATIONS.md](LIMITATIONS.md).
 
 ## What you need
 
-| Your computer | The download |
+Replace `1.0.0` in the examples with the version on your zip.
+
+| Your computer | Example package |
 |---|---|
 | Windows 11, 64-bit | `lumingo-1.0.0-windows-x64.zip` |
 | macOS 12 or newer, Apple chip or Intel chip | `lumingo-1.0.0-macos-universal.zip` |

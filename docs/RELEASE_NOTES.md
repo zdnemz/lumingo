@@ -1,8 +1,8 @@
 # Lumingo 1.0.0
 
-Lumingo 1.0.0 is the English tutor for Windows, macOS and Linux. This note is the
-text of the release, so it says what the zips contain and what has and has not
-been checked.
+Lumingo 1.0.0 is the English tutor for Windows, macOS and Linux. This is the
+draft release note. It records what the packages contain and which checks
+have been completed.
 
 ## What is in this release
 
@@ -31,8 +31,6 @@ and free chat, in English and Indonesian.
   address and every redirect of a download has to be `https`.
 - **The `3000 ms` end-to-end latency target is unmeasured.** No latency figure
   is claimed, and `Gate G1` is not met.
-- **The release workflow has not run.** Nobody has seen the macOS build, and only
-  a build made on Linux has been opened on Windows.
 
 ## What has been checked
 
@@ -40,14 +38,14 @@ and free chat, in English and Indonesian.
 - **The window, by hand,** on Ubuntu under a virtual X11 display with a software
   renderer: every screen in both languages, light and dark, with the largest
   text and with the smallest window.
-- **The Linux zip:** unpacked and opened on Ubuntu under a virtual display, where
-  it stayed open and found every lesson.
+- **The Windows, macOS and Linux packages:** the [release workflow smoke test](https://github.com/zdnemz/lumingo/actions/workflows/release.yml)
+  unpacks each zip, opens the app for 25 seconds, and checks the number of
+  installed lessons.
 
 ## What has not been checked
 
-- **The published Windows binary.** A build made on Linux opened on Windows 11
-  and showed its main screens. The one the workflow makes has not been run.
-- **The macOS build,** in any way. It is made only by the workflow.
+- **A manual walkthrough of the Windows and macOS workflow builds.** A separate
+  Windows build was opened on Windows 11 and showed its main screens.
 - **The clean-account walk** on a computer that never had Lumingo: unpack, check
   the sum, run the program, finish a unit, connect an AI.
 - **The live network capture.** What leaves the machine has not been shown on

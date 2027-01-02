@@ -1,17 +1,17 @@
 # Lumingo
 
-**An open-source English tutor for A1 to C2 that runs on your own computer.**
+**An open-source desktop tutor for practising English at your own pace.**
 
-Lumingo is a native desktop app, drawn with [GPUI](https://gpui.rs) in Rust. It
-has lessons, a writing workshop, graded reading and free chat, in English and
-Indonesian. Lumi, a small lantern, gets brighter as you practise. The window and
-the learning engine are one program: no server, no browser, no account. Lessons
-work without an AI; chat and checked writing use the AI provider you choose.
+[Explore Lumingo](https://lumingo-web.vercel.app/) · [Installation guide](docs/INSTALL.md) · [Privacy](docs/PRIVACY.md)
 
-The app is being rebuilt. `docs/intent/native-redesign.md` says what is agreed
-and in which order it is done. The two promo videos in `docs/` show the earlier
-web interface; their voiceover and sound effects were generated with
-[elevenlabs.io](https://elevenlabs.io).
+Follow a lesson, read at your level, revise your writing, or chat with Lumi.
+The app runs on your own computer and supports English and Indonesian. Guided
+lessons work without an AI key. Free chat and checked writing use an AI provider
+you connect.
+
+Lumingo is built in Rust with [GPUI](https://gpui.rs). The interface and learning
+engine run in one desktop process. The project page introduces the app and publishes
+a snapshot of its documentation.
 
 ## Why Lumingo
 
@@ -52,22 +52,20 @@ session or a generated item never counts toward an estimate.
 
 ## Status
 
-Early development. Nothing in this repository has been measured yet, and no
-performance number is claimed. Features are listed here only when they work.
+Lumingo is in early development. The repository includes all 30 A1 units and
+additional A2 lessons. The full course is planned to cover A1 through C2, with
+180 units. The owner is still reviewing the course material.
 
-Lessons, the writing workshop, graded reading, text chat, the progress screen
-and the settings work in the desktop app and are tested in the engine. Listening
-and speaking are in the release builds; nobody has tried them with a real
-microphone yet. The three models they need (about 307 MB) are downloaded from
-inside the app, after their licences are shown. The course has 30 of the 180 units
-that are planned, the whole of A1, and the owner has not reviewed them.
+The desktop app includes guided lessons, a writing workshop, graded reading,
+text chat, progress and settings. Voice-enabled packages download three speech
+models from Settings after showing their licences (about 307 MB total).
+Interactive testing with a real microphone remains pending.
 
-`.github/workflows/release.yml` builds the app for Windows, macOS and Linux on
-GitHub's machines and opens each zip there for 25 seconds. It was also opened
-on Windows 11 and on Ubuntu, from builds made on Ubuntu. Nobody has used it on a Mac.
-`docs/LIMITATIONS.md` has the full list of what is missing or unmeasured.
-`docs/ENVIRONMENT.md` records what has been built and tested on which machine,
-and each crate README states its own UNVERIFIED list.
+The [release workflow](.github/workflows/release.yml) builds packages for Windows,
+macOS and Linux, opens each app for 25 seconds, and verifies that it finds the
+bundled lessons. These runs produce build artifacts during development.
+[Limitations](docs/LIMITATIONS.md) lists the remaining manual checks, and
+[Environment](docs/ENVIRONMENT.md) records the systems used for testing.
 
 ## How it works
 
@@ -82,7 +80,8 @@ and each crate README states its own UNVERIFIED list.
 
 ## Get started
 
-You need [Rust](https://rustup.rs) 1.100.1 (pinned in `rust-toolchain.toml`). On
+For a packaged build, follow the [installation guide](docs/INSTALL.md). To run
+from source, you need [Rust](https://rustup.rs) 1.100.1 (pinned in `rust-toolchain.toml`). On
 Ubuntu the window also needs a few system headers, listed in
 `docs/ENVIRONMENT.md`.
 
@@ -138,7 +137,7 @@ once the manifest names a real file. See `docs/MODELS.md`.
 | `crates/storage` | SQLite through sqlx, migrations, repositories |
 | `crates/curriculum`, `crates/game`, `crates/model-manager` | Unit schema and validators, the game layer, model downloads |
 | `tools/tutor-cli`, `tools/content-cli`, `tools/bench` | Command-line tutor, content validator, benchmarks |
-| `curriculum/` | The unit schema, the catalogs, the syllabuses of all six levels, the units of A1 and the rules for writing more |
+| `curriculum/` | The unit schema, the catalogs, the syllabuses for all six levels, the available units and the rules for writing more |
 | `contracts/` | JSON Schemas every model output is validated against |
 
 ## Privacy, in one table
