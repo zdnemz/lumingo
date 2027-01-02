@@ -12,7 +12,7 @@ Third-party components keep their own licenses. The list below is
 generated from this build, so it names exactly what this release
 contains.
 
-Rust crates in this build (681):
+Rust crates in this build (684):
 
 - accesskit — MIT OR Apache-2.0
 - accesskit_atspi_common — MIT OR Apache-2.0
@@ -617,6 +617,8 @@ Rust crates in this build (681):
 - version_check — MIT/Apache-2.0
 - visibility — Zlib OR MIT OR Apache-2.0
 - vsimd — MIT
+- vswhom — MIT
+- vswhom-sys — MIT
 - waker-fn — Apache-2.0 OR MIT
 - walkdir — Unlicense/MIT
 - want — MIT
@@ -657,6 +659,7 @@ Rust crates in this build (681):
 - windows-sys — MIT OR Apache-2.0
 - windows-threading — MIT OR Apache-2.0
 - winnow — MIT
+- winreg — MIT
 - writeable — Unicode-3.0
 - x11rb — MIT OR Apache-2.0
 - x11rb-protocol — MIT OR Apache-2.0

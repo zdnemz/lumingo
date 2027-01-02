@@ -123,23 +123,41 @@ function parseCrateLine(line) {
 }
 
 /**
- * The third-party crates in the release build.
- *
- * `cargo tree` resolves from the lockfile; it is not a build, so it compiles
- * nothing and needs no network. The workspace crates are dropped: they are
- * Lumingo's own code and they carry the project's licence, which the NOTICE
- * states on its own.
+ * The third-party crates for the release targets, including build tools.
+ * Cargo resolves build-dependencies for the machine running Cargo even when
+ * given explicit targets. Include both host variants of the release build tools
+ * so the shared NOTICE is identical on Windows, macOS and Linux.
  */
 function deriveCrates() {
-  const output = cargo([
-    "tree", "--color", "never", "-p", "lumingo-desktop", "--features", "voice", "--edges", "normal,build", "--prefix", "none",
-    "--format", "{p} {l}", ...CARGO_TARGETS.flatMap((target) => ["--target", target]),
-  ]);
+  const args = [
+    "tree", "--locked", "--color", "never", "-p", "lumingo-desktop", "--features", "voice",
+    "--edges", "normal,build", "--prefix", "none", "--format", "{p} {l}",
+  ];
+  const releaseTargets = CARGO_TARGETS.flatMap((target) => ["--target", target]);
   const crates = new Map();
-  for (const line of output.split(/\r?\n/)) {
+  for (const line of cargo([...args, ...releaseTargets]).split(/\r?\n/)) {
     const parsed = parseCrateLine(line);
-    if (parsed === null || parsed.workspace) continue;
-    crates.set(parsed.name, parsed.licence);
+    if (parsed && !parsed.workspace) crates.set(parsed.name, parsed.licence);
+  }
+
+  // ponytail: these are the known host variants of the resource compiler and
+  // speech archive tool. If more tools diverge, derive their cross-host
+  // build graphs instead of extending the list to unrelated target crates.
+  const missing = new Set();
+  if (crates.has("embed-resource")) {
+    for (const name of ["vswhom", "vswhom-sys", "winreg"]) {
+      if (!crates.has(name)) missing.add(name);
+    }
+  }
+  if (crates.has("tar") && !crates.has("xattr")) missing.add("xattr");
+
+  if (missing.size > 0) {
+    for (const line of cargo([...args, "--target", "all"]).split(/\r?\n/)) {
+      const parsed = parseCrateLine(line);
+      if (parsed && !parsed.workspace && missing.has(parsed.name)) {
+        crates.set(parsed.name, parsed.licence);
+      }
+    }
   }
   return crates;
 }

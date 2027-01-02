@@ -184,13 +184,15 @@ crates the release build links. The workspace's own crates are the project itsel
 project's licence is stated in section 1. The set is derived four ways: the
 crates by
 `cargo tree -p lumingo-desktop --features voice --edges normal,build --prefix none --format "{p} {l}"`
-with a `--target` for each of the four builds;
-the fonts by the licence texts in `apps/desktop/fonts/`; the models by
-`models/manifest.toml`; and the release files by the `members` array in
-`scripts/package-release.mjs`. The targets are pinned in
+with a `--target` for each of the four builds. Cargo resolves build dependencies
+for the host, so the generator also reads the Windows and Unix variants of
+the resource compiler and speech archive tools from Cargo's all-target tree.
+The remaining entries come from the font licence texts in
+`apps/desktop/fonts/`, the `models/manifest.toml` file and the `members` array
+in `scripts/package-release.mjs`. The targets are pinned in
 `scripts/gen-notices.mjs`, so the set is the same on every machine.
-Today that is 681 third-party crates, 11 native libraries, 1 font family, 3
-downloadable models and 9 release members: 705 components in all, every one of them listed
+Today that is 684 third-party crates, 11 native libraries, 1 font family, 3
+downloadable models and 9 release members: 708 components in all, every one of them listed
 in the `NOTICE`. The check proves that this table agrees with the build
 (NFR-L1). It does **not** check licence compatibility: that is
 `cargo deny check licenses`, which is already in the gate.
@@ -804,6 +806,8 @@ Checked 2026-12-29.
 | version_check | crate | MIT/Apache-2.0 | ok |
 | visibility | crate | Zlib OR MIT OR Apache-2.0 | ok |
 | vsimd | crate | MIT | ok |
+| vswhom | crate | MIT | ok |
+| vswhom-sys | crate | MIT | ok |
 | waker-fn | crate | Apache-2.0 OR MIT | ok |
 | walkdir | crate | Unlicense/MIT | ok |
 | want | crate | MIT | ok |
@@ -844,6 +848,7 @@ Checked 2026-12-29.
 | windows-sys | crate | MIT OR Apache-2.0 | ok |
 | windows-threading | crate | MIT OR Apache-2.0 | ok |
 | winnow | crate | MIT | ok |
+| winreg | crate | MIT | ok |
 | writeable | crate | Unicode-3.0 | ok |
 | x11rb | crate | MIT OR Apache-2.0 | ok |
 | x11rb-protocol | crate | MIT OR Apache-2.0 | ok |
