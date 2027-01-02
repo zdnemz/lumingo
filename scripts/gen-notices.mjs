@@ -132,7 +132,7 @@ function parseCrateLine(line) {
  */
 function deriveCrates() {
   const output = cargo([
-    "tree", "-p", "lumingo-desktop", "--features", "voice", "--edges", "normal,build", "--prefix", "none",
+    "tree", "--color", "never", "-p", "lumingo-desktop", "--features", "voice", "--edges", "normal,build", "--prefix", "none",
     "--format", "{p} {l}", ...CARGO_TARGETS.flatMap((target) => ["--target", target]),
   ]);
   const crates = new Map();
